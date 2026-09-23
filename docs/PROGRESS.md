@@ -1985,3 +1985,16 @@ I checked a fresh Search Console "Not found (404)" export (about 140 URLs) live,
 To regenerate, run `yarn build:legacy-redirects` and then `yarn build:duplicate-redirects`. Run them in that order or the duplicate-post rules get reordered. Don't pipe either one into `head`: the pipe closes early and `vercel.json` is left half-written.
 
 After a future VAMOS import, re-check the remaining 404 posts in `data/legacy-404s.json` against `out/blog/*/<slug>/`, since more may have come back the same way.
+
+### 2026-09-23 — Draft preview and Edit link planned
+
+Decided through a grilling session, not built yet. The plan is in
+[plan-draft-preview.md](plan-draft-preview.md) (branch `feat/draft-preview`).
+
+- Drop `output: "export"` for a mostly-static site with Next.js Draft Mode
+  ([ADR 0001](adr/0001-mostly-static-site-with-draft-mode.md)).
+- No site login: `?edit` reveals an "Edit in Contentful" link, and drafts are
+  reachable only through Contentful's Preview button
+  ([ADR 0002](adr/0002-edit-link-without-site-login.md)).
+- Draft preview covers Blog posts only, at one Contentful call per view.
+  Listings stay published-only. Mi Movilicemos is out of scope.
