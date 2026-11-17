@@ -3,11 +3,37 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "../_components/PageHero";
 
+const DESCRIPTION =
+  "Da a los obreros de SIM Latinoamérica o apoya un proyecto: envía más misioneros latinos y capacita a la Iglesia para la misión global de Dios.";
+const OG_IMAGE = "/heroes/dar-og.jpg";
+
 export const metadata: Metadata = {
   title: "Dar",
-  description:
-    "Tu apoyo fortalece a la misión global de Dios. Da hoy para ser parte de la facilitación de más latinos participando en ministerios transculturales.",
+  description: DESCRIPTION,
   alternates: { canonical: "/dar/" },
+  // Page-level openGraph/twitter replace the layout's homepage banner.
+  openGraph: {
+    type: "website",
+    siteName: "SIM Latinoamérica",
+    locale: "es_419",
+    url: "/dar/",
+    title: "Dar · SIM Latinoamérica",
+    description: DESCRIPTION,
+    images: [
+      {
+        url: OG_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: "Equipo de SIM Latinoamérica reunido en un parque",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dar · SIM Latinoamérica",
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
+  },
 };
 
 // Gifts are taken on SIM USA's Spanish giving page; this site has no payment
