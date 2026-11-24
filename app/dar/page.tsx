@@ -93,7 +93,7 @@ const PROYECTOS: {
     title: "Capacitación y recursos",
     text: "Para que la Iglesia latinoamericana siga creciendo como fuerza misionera y alcance más naciones con el Evangelio.",
     image: "/pages/dar-proyecto-capacitacion.webp",
-    alt: "Un grupo conversa alrededor de una mesa en un tiempo con pastores enviadores",
+    alt: "Un grupo de hermanos en una iglesia sostiene materiales de capacitación misionera junto a un mapa del mundo",
     href: projectUrl("P099717"),
     cta: "Apoyar este proyecto",
   },
