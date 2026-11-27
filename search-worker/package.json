@@ -1,0 +1,11 @@
+{
+  "name": "misionessim-search-worker",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker behind search.misionessim.org. See docs/search-spec.md and docs/search-plan.md.",
+  "scripts": {
+    "dev": "wrangler dev --env dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run"
+  }
+}

@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Cloudflare Worker code is linted/typed by search-worker/ itself; its
+    // shared/ module stays covered here.
+    "search-worker/src/**",
+    "search-worker/test/**",
+    "search-worker/node_modules/**",
   ]),
 ]);
 

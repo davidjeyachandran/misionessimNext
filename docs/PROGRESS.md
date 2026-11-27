@@ -1627,3 +1627,18 @@ Phase P0 of `docs/search-plan.md`, verified:
 - The first token tried was an "Edit Cloudflare Workers" token with no Workers AI permission; it fails with `10000 Authentication error`. If that error reappears, check the token's permissions first.
 
 Next: P1 (shared module). Still a prerequisite for P2: the first real `yarn sync:contentful`.
+
+### 2026-11-27 — Site search P1: shared module
+
+`search-worker/shared/`: pure TS, no Node or Worker APIs. Imported by the misionessim index builder and by the Worker; copied into the Historias repo in P3.
+
+- `normalize.ts`: lowercase, strip accents (ñ → n), punctuation → single space, plus a per-character map back to the original for highlighting accented text.
+- `language.ts`: Spanish check from distinctive function words (es/en/fr/pt). Short texts are rejected only on clear evidence.
+- `chunk.ts`: chunk 0 = title + description. Body chunks are packed per section to ≤350 words with ≤40 words of sentence-aligned overlap. Short sections and tiny tails are merged; a sentence longer than the maximum is hard-split.
+- `query.ts`: whole-query phrase, quoted phrases (straight, curly, «»), terms, and content terms with stopwords removed.
+- `index-format.ts`: R2 layout and types; little-endian float32 `vectors.bin` encode/decode (zero-copy when aligned).
+- `hash.ts`: SHA-256 via Web Crypto. A chunk's hash covers model + embedded text.
+- Root config: the Worker's `src/` and `test/` are excluded from the root tsconfig and ESLint; `shared/**/*.test.ts` is added to vitest. 45 new tests; the suite is at 185, all passing. The root `tsc` still reports the same 7 errors it did before, all in `tests/` files.
+- **Checked on real Historias data** (`data/stories-index.json`, 1,448 stories): 0 rejected as non-Spanish; 5,677 chunks (median 3 per story, max 13); body chunks p10 113, median 283, p90 344, max 406 words. That's ~23 MB of float32 vectors for Historias, below the spec's estimate.
+
+Next: P2 (misionessim index builder). Needs the first real `yarn sync:contentful` first.
