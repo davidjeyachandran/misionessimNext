@@ -24,6 +24,7 @@ const NAV_LINKS = [
   { label: "Blog", href: "/blog/", external: false },
   { label: "Historias", href: "https://historias.misionessim.org/", external: true },
   { label: "Ora", href: "/ora/", external: false },
+  { label: "Da", href: "/dar/", external: false },
 ];
 
 export function SiteHeader() {
@@ -47,16 +48,18 @@ export function SiteHeader() {
             {NAV_LINKS.map((link) => (
               <li key={link.label}>
                 {link.external ? (
-                  // Same tab, so Back returns here; the arrow flags that
-                  // the destination is a separate site with its own menu.
+                  // Opens in a new tab; the arrow flags that the destination
+                  // is a separate site with its own menu.
                   <a
                     href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="nav-external"
                     onClick={() => setOpen(false)}
                   >
                     {link.label}
                     <span aria-hidden="true">↗</span>
-                    <span className="sr-only"> (sitio externo)</span>
+                    <span className="sr-only"> (sitio externo, se abre en una pestaña nueva)</span>
                   </a>
                 ) : (
                   <Link href={link.href} onClick={() => setOpen(false)} prefetch={PREFETCH}>
