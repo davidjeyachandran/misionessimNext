@@ -1,0 +1,75 @@
+# search.misionessim.org — see docs/search-spec.md and docs/search-plan.md (P4).
+name = "misionessim-search"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+# Custom domain: Cloudflare creates and manages the DNS record. workers.dev
+# stays on for now (handy for testing); P7 turns it off so /admin is only
+# reachable through search.misionessim.org behind Cloudflare Access.
+workers_dev = true
+routes = [{ pattern = "search.misionessim.org", custom_domain = true }]
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "misionessim-search"
+database_id = "4234e589-b799-4b22-94d8-aea3b7453305"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "INDEX"
+bucket_name = "misionessim-search"
+
+# Per-IP guardrail; the IP is the key only and is never stored. Per Cloudflare
+# location and approximate by design: the daily cap is the hard stop.
+[[ratelimits]]
+name = "RL"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }
+
+[observability]
+enabled = true
+
+[vars]
+SITES = "sim,historias"
+ALLOWED_ORIGINS = "https://misionessim.org,https://www.misionessim.org,https://historias.misionessim.org"
+MIN_SCORE = "0.45"
+MAX_RESULTS = "10"
+DAILY_CAP = "1000"
+W_BM25 = "0.5"
+W_SEM = "0.5"
+DUP_COS = "0.97"
+
+# `wrangler dev --env dev`: same bindings, plus localhost in CORS.
+[env.dev]
+name = "misionessim-search-dev"
+
+[env.dev.ai]
+binding = "AI"
+
+[[env.dev.d1_databases]]
+binding = "DB"
+database_name = "misionessim-search"
+database_id = "4234e589-b799-4b22-94d8-aea3b7453305"
+migrations_dir = "migrations"
+
+[[env.dev.r2_buckets]]
+binding = "INDEX"
+bucket_name = "misionessim-search"
+
+[[env.dev.ratelimits]]
+name = "RL"
+namespace_id = "1002"
+simple = { limit = 20, period = 60 }
+
+[env.dev.vars]
+SITES = "sim,historias"
+ALLOWED_ORIGINS = "https://misionessim.org,https://www.misionessim.org,https://historias.misionessim.org,http://localhost:3000"
+MIN_SCORE = "0.45"
+MAX_RESULTS = "10"
+DAILY_CAP = "1000"
+W_BM25 = "0.5"
+W_SEM = "0.5"
+DUP_COS = "0.97"

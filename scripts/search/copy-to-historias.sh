@@ -22,7 +22,7 @@ copy() { # <source path relative to SRC> <dest path relative to DEST>
   echo "  $2"
 }
 
-for f in normalize stopwords-es language sections chunk hash index-format query; do
+for f in normalize stopwords-es language sections chunk hash index-format query keyword-index; do
   copy "search-worker/shared/$f.ts" "lib/search-shared/$f.ts"
 done
 for f in workers-ai r2 publish-index; do

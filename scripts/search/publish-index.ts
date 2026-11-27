@@ -27,6 +27,7 @@ import {
   type IndexDoc,
   type Site,
 } from "../../search-worker/shared/index-format";
+import { buildKeywordIndex, encodeKeywordIndex } from "../../search-worker/shared/keyword-index";
 import type { Section } from "../../search-worker/shared/sections";
 import type { ObjectStore } from "./r2";
 
@@ -80,7 +81,7 @@ export interface PublishResult {
   embedded: number;
   reused: number;
   embeddedWords: number;
-  bytes: { docs: number; chunks: number; vectors: number };
+  bytes: { docs: number; chunks: number; vectors: number; keyword: number };
   deletedVersions: string[];
 }
 
@@ -103,9 +104,12 @@ export const estimateTokens = (text: string) => Math.ceil(text.length / 3);
 
 export const DEFAULT_MAX_BATCH_TOKENS = 40_000;
 
+/** Bump when keyword.bin's layout or tokenisation changes (forces a new version). */
+const KEYWORD_FORMAT = 1;
+
 /** Same content + model + chunking and embedding rules → same version. */
 async function versionOf(contentHash: string): Promise<string> {
-  const recipe = `${MODEL}\n${JSON.stringify(DEFAULT_CHUNK_OPTIONS)}\nmaxEmbedChars=${MAX_EMBED_CHARS}`;
+  const recipe = `${MODEL}\n${JSON.stringify(DEFAULT_CHUNK_OPTIONS)}\nmaxEmbedChars=${MAX_EMBED_CHARS}\nkeyword=${KEYWORD_FORMAT}`;
   return (await sha256Hex(`${recipe}\n${contentHash}`)).slice(0, 12);
 }
 
@@ -212,11 +216,14 @@ export async function publishIndex(sources: SourceDoc[], opts: PublishOptions): 
   const docsJson = JSON.stringify(docsFile);
   const chunksJson = JSON.stringify(chunksFile);
   const vectors = encodeVectors(chunks.map((c) => cache.get(c.hash)!), DIMS);
+  // Prebuilt so a cold Worker doesn't tokenise the corpus (see keyword-index.ts).
+  const keyword = encodeKeywordIndex(buildKeywordIndex(chunks.map((c) => c.text)));
 
   mkdirSync(opts.outDir, { recursive: true });
   writeFileSync(path.join(opts.outDir, "docs.json"), docsJson);
   writeFileSync(path.join(opts.outDir, "chunks.json"), chunksJson);
   writeFileSync(path.join(opts.outDir, "vectors.bin"), vectors);
+  writeFileSync(path.join(opts.outDir, "keyword.bin"), keyword);
 
   // 6. Upload, then flip the pointer, then prune.
   const deletedVersions: string[] = [];
@@ -225,6 +232,7 @@ export async function publishIndex(sources: SourceDoc[], opts: PublishOptions): 
     await opts.store.put(k.docs, docsJson, "application/json");
     await opts.store.put(k.chunks, chunksJson, "application/json");
     await opts.store.put(k.vectors, vectors, "application/octet-stream");
+    await opts.store.put(k.keyword, keyword, "application/octet-stream");
 
     const previous = current
       ? [current.version, ...(current.previous ?? [])].filter((v) => v !== version).slice(0, keep - 1)
@@ -263,7 +271,7 @@ export async function publishIndex(sources: SourceDoc[], opts: PublishOptions): 
     embedded: todo.length,
     reused: chunks.length - todo.length,
     embeddedWords,
-    bytes: { docs: Buffer.byteLength(docsJson), chunks: Buffer.byteLength(chunksJson), vectors: vectors.byteLength },
+    bytes: { docs: Buffer.byteLength(docsJson), chunks: Buffer.byteLength(chunksJson), vectors: vectors.byteLength, keyword: keyword.byteLength },
     deletedVersions,
   };
 }

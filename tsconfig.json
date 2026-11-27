@@ -32,10 +32,8 @@
   ],
   "exclude": [
     "node_modules",
-    // The Worker has its own tsconfig (Worker types); only search-worker/shared
-    // is shared with the site and scripts.
-    "search-worker/src",
-    "search-worker/test",
+    // The Worker's own dependencies (wrangler). Its src/ declares the binding
+    // shapes it uses (search-worker/src/env.ts), so it type-checks here too.
     "search-worker/node_modules"
   ]
 }

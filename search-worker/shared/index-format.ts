@@ -5,6 +5,7 @@
 //   <site>/<version>/docs.json     one row per page
 //   <site>/<version>/chunks.json   one row per chunk; array index = vectors.bin row
 //   <site>/<version>/vectors.bin   float32 little-endian, chunks × DIMS, row-major
+//   <site>/<version>/keyword.bin   prebuilt keyword index (shared/keyword-index.ts)
 
 export const MODEL = "@cf/baai/bge-m3";
 export const DIMS = 1024;
@@ -61,6 +62,7 @@ export const indexKeys = (site: Site, version: string) => ({
   docs: `${site}/${version}/docs.json`,
   chunks: `${site}/${version}/chunks.json`,
   vectors: `${site}/${version}/vectors.bin`,
+  keyword: `${site}/${version}/keyword.bin`,
 });
 
 export const currentKey = (site: Site) => `${site}/current.json`;

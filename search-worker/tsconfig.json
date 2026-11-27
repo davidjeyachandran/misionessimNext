@@ -1,9 +1,10 @@
 {
-  // Worker-side config (P4 adds @cloudflare/workers-types). shared/ is also
-  // type-checked by the root tsconfig, so it must stay free of Worker and Node APIs.
+  // Worker-side config. src/ declares the binding shapes it uses itself
+  // (src/env.ts) instead of relying on @cloudflare/workers-types, so the same
+  // files also type-check under the repo root, where the tests live.
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["ES2022"],
+    "lib": ["ES2022", "DOM"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "strict": true,
@@ -11,5 +12,5 @@
     "skipLibCheck": true,
     "isolatedModules": true
   },
-  "include": ["shared/**/*.ts", "src/**/*.ts", "test/**/*.ts"]
+  "include": ["shared/**/*.ts", "src/**/*.ts"]
 }

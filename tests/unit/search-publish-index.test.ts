@@ -68,6 +68,7 @@ describe("publishIndex", () => {
       `sim/${r.version}/docs.json`,
       `sim/${r.version}/chunks.json`,
       `sim/${r.version}/vectors.bin`,
+      `sim/${r.version}/keyword.bin`,
       "sim/current.json",
     ]);
     const vectors = decodeVectors(store.data.get(`sim/${r.version}/vectors.bin`)!, DIMS);

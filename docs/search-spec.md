@@ -120,6 +120,7 @@ Nothing under `public/`, and nothing large in git.
 docs.json    { version, model, site, generatedAt, docs: [{ id, url, canonical, title, description, image, date, site }] }
 chunks.json  { chunks: [{ id, doc, n, heading, text, hash }] }   // array index = row in vectors.bin
 vectors.bin  float32 little-endian, chunks.length × 1024, row-major
+keyword.bin  prebuilt keyword index: postings, term frequencies, chunk lengths (search-worker/shared/keyword-index.ts)
 ```
 
 Estimated size: ~10–11k chunks, so `vectors.bin` is ~45 MB and `chunks.json` ~20 MB across both sites. With 3 versions kept, that's well under 1 GB in R2.

@@ -6,6 +6,12 @@
   "scripts": {
     "dev": "wrangler dev --env dev",
     "deploy": "wrangler deploy",
-    "test": "vitest run"
+    "migrate": "wrangler d1 migrations apply misionessim-search --remote",
+    "tail": "wrangler tail",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "wrangler": "4.169.0"
   }
 }

@@ -1725,3 +1725,46 @@ In sim-blog (`abd57342`): `yarn build:search-index:cf` indexes exactly the stori
 Tests: 216 passing here, 118 in sim-blog.
 
 Next: P4 (Worker core and memory gate).
+
+### 2026-11-28 — Site search P4: Worker live at search.misionessim.org
+
+The `misionessim-search` Worker (Workers Paid) serves `POST /api/search` and `GET /health` at **https://search.misionessim.org**. The workers.dev URL is still on; P7 turns it off.
+
+**Code** (`search-worker/src/`):
+- `indexes.ts` loads each site through `<site>/current.json`, re-checks the pointer at most every 5 minutes, and keeps the old version if a new one fails to load.
+- `rank.ts` does the five tiers, BM25 + semantic fusion, newer-first ties (0.01 bands), dedupe (same canonical URL, same title, or chunk-0 cosine ≥ 0.97; canonical copy wins, else the newer) and the `scope` filter.
+- `passage.ts` builds ~200-character passages with highlights mapped back to the accented text.
+- `index.ts` handles CORS (allowlist; no-Origin callers allowed), validation, the per-IP rate limit (the IP is never stored), the daily cap counted in D1, and logging through `waitUntil`. If the embedding call fails, keyword tiers still answer.
+- `env.ts` declares the binding shapes the Worker uses. It doesn't use `@cloudflare/workers-types`, so its code type-checks and lints under the repo root.
+
+**D1** `misionessim-search` holds migration `0001_init.sql`, including the `scope` column.
+
+**Tests:** `tests/unit/search-worker.test.ts`, 27 tests, run with in-memory R2 and AI fakes and a `node:sqlite` D1 running the real migration. These replace the plan's `@cloudflare/vitest-pool-workers` setup, so the repo's normal vitest and tsc cover them.
+
+**Cold starts, found and fixed during the memory gate:**
+- The first deploy took **~10 s on every new instance** (4.1–9.5 s of CPU in `wrangler tail`). The Worker was tokenising ~13M characters with a per-character normaliser. At ~100 searches a month most searches would be cold.
+- Fix 1: `normalize()` now has a native whole-string fast path. It is identical to the per-character version on all 10,596 chunks, after fixing that version's handling of a standalone combining mark.
+- Fix 2: the keyword index is **prebuilt at publish time** as `keyword.bin` (`shared/keyword-index.ts`: postings, frequencies, lengths and terms, read as typed-array views). It's 3.0 MB for sim and 4.3 MB for Historias. Indexes without it are still built in the Worker as a fallback.
+- Both indexes re-published with every vector reused: sim `295f8cdd71f6`, Historias `457c65e34c48`.
+- Result: cold-start CPU 126–248 ms; first answer 0.8–2.0 s.
+
+**Memory gate: passed.** About 43 MB of vectors and 7 MB of keyword index loaded.
+
+| Measure | Result |
+|---|---|
+| Searches (both sites, all scopes) | 120 of 120 returned 200 |
+| Errors in 138 tail events | No memory errors, exceptions or restarts |
+| Latency from here | median 0.27 s, p95 0.45 s, worst 0.94 s (a cold start) |
+| CPU per search | median 39 ms, p95 211 ms, worst 698 ms (cold) |
+
+The 140 test rows were deleted from D1 afterwards.
+
+**Quality notes for P8:**
+- "ministerio deportivo" now ranks the "8 pasos…" page first through tier 1. Quoted queries return exact phrases only. Scoped searches stay in scope.
+- No gate query returned zero results, so `MIN_SCORE` 0.45 is probably too permissive.
+- Tier 4 ("every word somewhere on the page") is too generous for long natural-language queries: "cómo saber si Dios me llama" lets a Christmas story with "saber", "Dios" and "llama" outrank better meaning-only matches. Try requiring the words within one chunk, or applying tier 4 only to short queries.
+- No typo tolerance yet. Consider fuzzy matching on rare terms if the eval shows misspellings.
+
+Algolia compared on 2026-11-28 (algolia.com/pricing): its free tier covers this volume but is keyword-only. Semantic search ("NeuralSearch") is on Elevate only, which is custom-priced on an annual contract. Staying with the Worker.
+
+Next: P5 (misionessim `/buscar/`), P6 (Historias `/buscar/`) and P7 (clicks, retention, admin) can run in parallel.

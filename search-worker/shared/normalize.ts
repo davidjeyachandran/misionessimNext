@@ -30,6 +30,12 @@ export function normalizeWithMap(input: string): Normalized {
   let i = 0;
   for (const ch of input) {
     const folded = ch.normalize("NFD").replace(COMBINING_MARK, "").toLowerCase();
+    // A standalone combining mark (e.g. U+0331 in romanised Thai) belongs to
+    // the letter before it: drop it without breaking the word.
+    if (folded === "" && ch.normalize("NFD").replace(COMBINING_MARK, "") === "" && ch.trim() !== "") {
+      i += ch.length;
+      continue;
+    }
     let emitted = false;
     for (const out of folded) {
       if (WORD_CHAR.test(out)) {
@@ -53,8 +59,17 @@ export function normalizeWithMap(input: string): Normalized {
   return { text, map };
 }
 
+const NON_WORD_RUN = new RegExp("[^\\p{L}\\p{N}]+", "gu");
+
+/**
+ * Same result as normalizeWithMap(input).text, done with whole-string native
+ * operations instead of a per-character loop. The Worker tokenises ~13M
+ * characters when it loads an index, and the per-character version cost
+ * 4–9 s of CPU per cold start. Equality with normalizeWithMap is asserted in
+ * normalize.test.ts and was checked across every indexed chunk.
+ */
 export function normalize(input: string): string {
-  return normalizeWithMap(input).text;
+  return input.normalize("NFD").replace(COMBINING_MARK, "").toLowerCase().replace(NON_WORD_RUN, " ").trim();
 }
 
 export function tokenize(input: string): string[] {

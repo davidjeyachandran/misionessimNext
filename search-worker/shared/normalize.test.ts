@@ -51,3 +51,19 @@ describe("tokenize / countWords", () => {
     expect(countWords("")).toBe(0);
   });
 });
+
+describe("normalize fast path", () => {
+  it("matches normalizeWithMap exactly", () => {
+    const samples = [
+      "¿Cómo saber si Dios me llama?",
+      "  ¡Hola!  «mundo» — fin.  ",
+      "Côte d'Ivoire, Año 2014: pingüino.",
+      "😀 Fe y\tesperanza\n\nİstanbul ÉCOLE",
+      "",
+      " ¿?¡! ",
+      "Ministerio​deportivo",
+      "phi\u0331nxng sus", // standalone combining mark inside a word
+    ];
+    for (const s of samples) expect(normalize(s)).toBe(normalizeWithMap(s).text);
+  });
+});

@@ -63,6 +63,7 @@ describe("R2 keys", () => {
       docs: "sim/abc123/docs.json",
       chunks: "sim/abc123/chunks.json",
       vectors: "sim/abc123/vectors.bin",
+      keyword: "sim/abc123/keyword.bin",
     });
     expect(currentKey("historias")).toBe("historias/current.json");
   });

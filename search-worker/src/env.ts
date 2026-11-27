@@ -1,0 +1,52 @@
+// The binding shapes this Worker uses, declared structurally instead of via
+// @cloudflare/workers-types. The real bindings satisfy them, and so do the
+// small fakes in tests/unit/search-worker-*.test.ts, which keeps the Worker
+// testable under the repo's normal vitest + tsc.
+
+export interface D1Statement {
+  bind(...values: unknown[]): D1Statement;
+  first<T = Record<string, unknown>>(): Promise<T | null>;
+  all<T = Record<string, unknown>>(): Promise<{ results: T[] }>;
+  run(): Promise<unknown>;
+}
+
+export interface D1Like {
+  prepare(sql: string): D1Statement;
+}
+
+export interface R2ObjectLike {
+  arrayBuffer(): Promise<ArrayBuffer>;
+  text(): Promise<string>;
+}
+
+export interface R2Like {
+  get(key: string): Promise<R2ObjectLike | null>;
+}
+
+export interface AiLike {
+  run(model: string, input: { text: string[] }): Promise<unknown>;
+}
+
+export interface RateLimitLike {
+  limit(options: { key: string }): Promise<{ success: boolean }>;
+}
+
+export interface Env {
+  AI: AiLike;
+  DB: D1Like;
+  INDEX: R2Like;
+  RL: RateLimitLike;
+  /** Comma-separated sites to load: "sim,historias". */
+  SITES: string;
+  ALLOWED_ORIGINS: string;
+  MIN_SCORE: string;
+  MAX_RESULTS: string;
+  DAILY_CAP: string;
+  W_BM25: string;
+  W_SEM: string;
+  DUP_COS: string;
+}
+
+export interface ExecutionContextLike {
+  waitUntil(promise: Promise<unknown>): void;
+}

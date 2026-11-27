@@ -206,3 +206,6 @@ export/vamos-*/
 
 # Local copy of the search index (published to R2 by yarn build:search-index)
 .search-index/
+
+# Wrangler local state (search-worker)
+**/.wrangler/
