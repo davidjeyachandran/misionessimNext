@@ -58,6 +58,25 @@ export function readMeta(dir: string): SnapshotMeta {
   return readJson<SnapshotMeta>(path.join(dir, "meta.json"));
 }
 
+/**
+ * Whether reads should come from the snapshot: yes when one exists, unless
+ * CONTENTFUL_SOURCE=live forces the API. CONTENTFUL_SOURCE=snapshot with no
+ * snapshot on disk is an error rather than a silent fall-back to the API.
+ * Shared by the site (lib/contentful.ts) and build scripts, so both always
+ * read the same source.
+ */
+export function shouldUseSnapshot(dir: string = DEFAULT_SNAPSHOT_DIR): boolean {
+  const forced = process.env.CONTENTFUL_SOURCE;
+  if (forced === "live") return false;
+  const present = snapshotExists(dir);
+  if (forced === "snapshot" && !present) {
+    throw new Error(
+      "CONTENTFUL_SOURCE=snapshot but content-snapshot/ is missing. Run `yarn sync:contentful` first.",
+    );
+  }
+  return present;
+}
+
 export function readCatalogue<T>(dir: string): T[] {
   return readJson<T[]>(path.join(dir, "catalogue.json"));
 }

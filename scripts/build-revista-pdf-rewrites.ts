@@ -30,6 +30,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildRevistaCatalogue } from "../lib/content/revista-catalogue";
 import { revistaPdfPath } from "../lib/publishing/paths";
+import {
+  DEFAULT_SNAPSHOT_DIR,
+  readRevistas,
+  shouldUseSnapshot,
+} from "../lib/contentful/snapshot";
 
 const VERCEL_JSON = path.join(process.cwd(), "vercel.json");
 
@@ -44,6 +49,14 @@ export const REVISTA_PDF_PREFIX = "/revistavamos/";
 async function fetchRevistaPdfs(): Promise<
   Array<{ id: string; slug: string; url: string; fecha: string }>
 > {
+  // Same source as the build: when content-snapshot/ exists the site renders
+  // from it, so the rewrites must be checked against it too (and the
+  // prebuild check then needs no Contentful credentials or API calls).
+  if (shouldUseSnapshot()) {
+    return toPdfRows(
+      readRevistas<RevistaPdfRow>(DEFAULT_SNAPSHOT_DIR),
+    );
+  }
   // Read at call time, not module scope: importers may populate the
   // environment (e.g. from .env.local) after this module has been hoisted.
   const SPACE_ID = process.env.CONTENTFUL_SPACE_ID;
@@ -82,7 +95,20 @@ async function fetchRevistaPdfs(): Promise<
   };
   if (json.errors) throw new Error(JSON.stringify(json.errors));
 
-  return json.data.revistaCollection.items
+  return toPdfRows(json.data.revistaCollection.items);
+}
+
+interface RevistaPdfRow {
+  sys: { id: string };
+  slug: string;
+  fecha: string;
+  revistaPdf?: { url: string } | null;
+}
+
+function toPdfRows(
+  items: RevistaPdfRow[],
+): Array<{ id: string; slug: string; url: string; fecha: string }> {
+  return items
     .filter((r) => r.revistaPdf?.url && r.slug)
     .map((r) => {
       const url = r.revistaPdf!.url.startsWith("//")

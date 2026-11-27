@@ -21,7 +21,7 @@ import {
   readCatalogue,
   readPost,
   readRevistas,
-  snapshotExists,
+  shouldUseSnapshot,
 } from "./contentful/snapshot";
 import { revistaPdfPath as buildRevistaPdfPath } from "./publishing/paths";
 
@@ -35,15 +35,7 @@ import { revistaPdfPath as buildRevistaPdfPath } from "./publishing/paths";
 // CONTENTFUL_SOURCE=live|snapshot forces one or the other.
 
 function useSnapshot(): boolean {
-  const forced = process.env.CONTENTFUL_SOURCE;
-  if (forced === "live") return false;
-  const present = snapshotExists(DEFAULT_SNAPSHOT_DIR);
-  if (forced === "snapshot" && !present) {
-    throw new Error(
-      "CONTENTFUL_SOURCE=snapshot but content-snapshot/ is missing. Run `yarn sync:contentful` first.",
-    );
-  }
-  return present;
+  return shouldUseSnapshot(DEFAULT_SNAPSHOT_DIR);
 }
 
 // Created on first use, so a snapshot build needs no Contentful credentials.
