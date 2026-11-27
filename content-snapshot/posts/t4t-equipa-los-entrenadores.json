@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:03.739Z\"},\"slug\":\"t4t-equipa-los-entrenadores\",\"title\":\"T4T: Equipa a los entrenadores\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"T4T: Equipa a los entrenadores\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JUoxNONC0yej8mrwJASOn/386b106d86eafccdd29c7eb3e4ad18d3/t4t-equipa_a_los_entrenadores.jpg\",\"width\":503,\"height\":354,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/t4t-equipa-los-entrenadores\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:24:03.739Z"
+  },
+  "slug": "t4t-equipa-los-entrenadores",
+  "title": "T4T: Equipa a los entrenadores",
+  "publishDate": "2020-01-30T00:00:00.000Z",
+  "description": "T4T: Equipa a los entrenadores",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias",
+   "title": "Plantación de Iglesias"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2JUoxNONC0yej8mrwJASOn/386b106d86eafccdd29c7eb3e4ad18d3/t4t-equipa_a_los_entrenadores.jpg",
+   "width": 503,
+   "height": 354,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/t4t-equipa-los-entrenadores\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "T4T es un proceso de movilizar y entrenar a todos los creyentes para evangelizar a los perdidos (especialmente en su círculo de influencia), discipular a los nuevos creyentes, empezar grupos pequeños o iglesias, desarrollar líderes, y entrenar a estos nuevos discípulos para hacer lo mismo. El discipulado se define como obedecer la Palabra y enseñar a otros (por lo tanto, entrenadores).La meta es ayudar a cada generación de creyentes a entrenar entrenadores, que puedan entrenar entrenadores que puedan entrenar entrenadores.Equipa a los entrenadores para usar un proceso de tres tercios de discipulado cada semana –",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "mirar atrás para evaluar y celebrar la obediencia a Dios",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "mirar arriba para recibir de Su Palabra y",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "mirar adelante estableciendo metas de oración y practicando cómo impartir estas cosas con los demás.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

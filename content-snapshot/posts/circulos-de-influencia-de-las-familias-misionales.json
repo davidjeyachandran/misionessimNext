@@ -1,0 +1,409 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:33.345Z\"},\"slug\":\"circulos-de-influencia-de-las-familias-misionales\",\"title\":\"Círculos de influencia de las familias misionales\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Las familias pueden hacer misiones influenciando en sus círculos de vida, ya sea en el campo o desde donde estén:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Dk4G6Hkam2H7VUs87eoiu/e13ecb4dc9fbcdb319848eaf5e7c1f04/imagen_7_0.jpg\",\"width\":439,\"height\":286,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/circulos-de-influencia-de-las-familias-misionales\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:22:33.345Z"
+  },
+  "slug": "circulos-de-influencia-de-las-familias-misionales",
+  "title": "Círculos de influencia de las familias misionales",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "Las familias pueden hacer misiones influenciando en sus círculos de vida, ya sea en el campo o desde donde estén:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5Dk4G6Hkam2H7VUs87eoiu/e13ecb4dc9fbcdb319848eaf5e7c1f04/imagen_7_0.jpg",
+   "width": 439,
+   "height": 286,
+   "description": "Hero blog image for <a href=\"/blog/2020-02/circulos-de-influencia-de-las-familias-misionales\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Influyendo en tu propio hogar:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "heading-3"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Tener a Dios como centro del hogar.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Respetar y amar al esposo(a). Establecer los roles y compartir las responsabilidades.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Educar, cuidar, discipular y ser ejemplo en palabra y acción a los hijos.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Orar y crecer en la Palabra de Dios juntos.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Ser sal y luz para el resto de tus parientes.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           }
+          ],
+          "nodeType": "unordered-list"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Influyendo en la comunidad:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "heading-3"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Ser de ejemplo y reflejo de Cristo para otras familias, amigos y la comunidad.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Compartir de Cristo a tus vecinos, amigos, compañeros de trabajo y escuela.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Ayudar, animar, visitar, orar por y con otras personas cercanas a ustedes.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Servir en algún ministerio de la iglesia local.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Movilizar a otras familias, a orar y ofrendar por otras familias misioneras.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           }
+          ],
+          "nodeType": "unordered-list"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Influyendo en las naciones:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "heading-3"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Ir al campo misionero de manera transcultural como familia.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Evangelizar y discipular en el campo de manera intencional y práctica.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Orar por las necesidades de su campo y el mundo entero.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Compartir lo que Dios está haciendo a través de ustedes con tu \niglesia local y animarlos a visitarlos y/o participar de alguna manera.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           },
+           {
+            "data": {},
+            "content": [
+             {
+              "data": {},
+              "content": [
+               {
+                "data": {},
+                "marks": [],
+                "value": "Ayudar a otras familias misioneras en el campo, sobre todo las no cristianas.",
+                "nodeType": "text"
+               }
+              ],
+              "nodeType": "paragraph"
+             }
+            ],
+            "nodeType": "list-item"
+           }
+          ],
+          "nodeType": "unordered-list"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:20.674Z\"},\"slug\":\"merecen-tener-la-oportunidad-de-servir\",\"title\":\"Merecen tener la oportunidad de servir\",\"publishDate\":\"2024-09-01T00:19:00.000Z\",\"description\":\"Esta es la historia de Alicia, una niña con síndrome Down que ama a Dios y siempre inspira a los demás cuando canta en la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ymVMAEsRt1QcAvn4edrez/f22768f1258340b9e8134d4619742644/doc-19_3.jpg\",\"width\":480,\"height\":640,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:20.674Z"
+  },
+  "slug": "merecen-tener-la-oportunidad-de-servir",
+  "title": "Merecen tener la oportunidad de servir",
+  "publishDate": "2024-09-01T00:19:00.000Z",
+  "description": "Esta es la historia de Alicia, una niña con síndrome Down que ama a Dios y siempre inspira a los demás cuando canta en la iglesia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7ymVMAEsRt1QcAvn4edrez/f22768f1258340b9e8134d4619742644/doc-19_3.jpg",
+   "width": 480,
+   "height": 640,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta es la historia de Alicia, una niña con síndrome Down que ama a Dios y siempre inspira a los demás cuando canta en la iglesia. El Espíritu Santo se puede sentir alrededor de cada pueblo cuando Alicia canta a Dios. Ella ora antes de adorar a Dios. Alicia comienza a llorar durante y después de la alabanza en un servicio de adoración al Señor. Ella realizó un viaje misionero a República Dominicana y la gloria de Dios siempre estuvo con ella. Alicia oró por los niños y los abrazó. Hoy continúa sirviendo al Señor con pasión. Sí, niños como Alicia marcan la diferencia en la vida de los demás. Podemos mencionar otra historia de un niño autista que se convirtió en misionero en un viaje a Japón. A Steven le diagnosticaron autismo siendo muy pequeño, un trastorno del desarrollo que causa problemas de conducta, comunicación e interacción social. A los 5 años, Steven no podía hablar. Hoy, siendo ya un adulto, habla siete idiomas y sigue aprendiendo. Hoy, es un misionero de carrera en Japón, su mentor dijo: \"Era como si un niño muriera y otro naciera. Pero Dios, en su voluntad permitió que esto sucediera. Y Dios, en su soberanía, tenía un plan\". Steven le canta a Dios y toca la guitarra y predica fluidamente. El abraza su autismo para la Gloria de Dios. Como especialista en educación especial y consejero clínico, puedo concluir y confirmar que todos los niños con necesidades especiales merecen tener la oportunidad de servir al Señor con su corazón puro, y pueden cumplir la voluntad de Dios. Steve Kunkel - Misionero con autismo en Japón.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Alcanzando japoneses a través del evangelismo personal y del arte manga creado por él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

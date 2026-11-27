@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:13.530Z\"},\"slug\":\"un-desafio-imperativo\",\"title\":\"Un desafío imperativo\",\"publishDate\":\"2022-12-01T00:09:00.000Z\",\"description\":\"Dios nos ha llamado a proclamar las Buenas Noticias a todo ser humano y en toda latitud geográfica: que Jesucristo es Señor de señores, y que sólo en Él existe \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3FhrPX820ahJwNAgEURIVa/8e71d4612e452b564155258c96ba3bfd/doc-9_6.jpg\",\"width\":313,\"height\":259,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:13.530Z"
+  },
+  "slug": "un-desafio-imperativo",
+  "title": "Un desafío imperativo",
+  "publishDate": "2022-12-01T00:09:00.000Z",
+  "description": "Dios nos ha llamado a proclamar las Buenas Noticias a todo ser humano y en toda latitud geográfica: que Jesucristo es Señor de señores, y que sólo en Él existe ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3FhrPX820ahJwNAgEURIVa/8e71d4612e452b564155258c96ba3bfd/doc-9_6.jpg",
+   "width": 313,
+   "height": 259,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios nos ha llamado a proclamar las Buenas Noticias a todo ser humano y en toda latitud geográfica: que Jesucristo es Señor de señores, y que sólo en Él existe la esperanza certera de Salvación. Dios no nos ha llamado a establecer denominaciones; el llamado de Dios para Su Iglesia consiste en establecer y acrecentar Su Reino en todo lugar geográfico. La iglesia tiene como misión honrar y glorificar a Dios por medio de la proclamación del Evangelio Cristo- céntrico, hasta lo último de la tierra. Para este propósito, la práctica de dar financieramente con amor, sacrificio e incondicionalmente; es de vital importancia. Si la iglesia no aplica ni vive semejante misión, esa iglesia ha dejado de ser iglesia, pues se ha convertido simplemente en un “club”, una “instancia” que entretiene y congrega a sus miembros sin un propósito bíblico doxológico. Necesitamos imperativamente hacer discípulos de Jesucristo, necesitamos hacer discipulado intencional y no “disimulado” circunstancial. Se alude al término “disimulado” en sentido sugestivo, para denotar que la iglesia en vez de hacer discípulos de Jesucristo, su accionar posee una connotación de simulo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Iván Bonilla, director nacional de misiones para la Alianza de Colombia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

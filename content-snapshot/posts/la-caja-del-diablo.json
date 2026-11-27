@@ -1,0 +1,188 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:59.206Z\"},\"heroImage\":null,\"revista\":null,\"slug\":\"la-caja-del-diablo\",\"title\":\"¿La caja del diablo?\",\"publishDate\":\"2024-07-11T16:06:05.000Z\",\"description\":\"Quizás uno de los episodios más tristes de la historia de los medios fueron las campañas de quema de la caja del diablo. Algunos predicadores con un celo real por Dios, pero con poco entendimiento, llamaban a los creyentes a realizar hogueras donde quemaban la caja del diablo (el televisor) sin entender que este podía\",\"categories\":[\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:16:59.206Z"
+  },
+  "heroImage": null,
+  "revista": null,
+  "slug": "la-caja-del-diablo",
+  "title": "¿La caja del diablo?",
+  "publishDate": "2024-07-11T16:06:05.000Z",
+  "description": "Quizás uno de los episodios más tristes de la historia de los medios fueron las campañas de quema de la caja del diablo. Algunos predicadores con un celo real por Dios, pero con poco entendimiento, llamaban a los creyentes a realizar hogueras donde quemaban la caja del diablo (el televisor) sin entender que este podía",
+  "categories": [
+   "Misión Urbana",
+   "Tecnología"
+  ],
+  "tags": null,
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Quizás uno de los episodios más tristes de la historia de los medios fueron las campañas de quema de la caja del diablo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Algunos predicadores con un celo real por Dios, pero con poco entendimiento, llamaban a los creyentes a realizar hogueras donde quemaban la caja del diablo (el televisor) sin entender que este podía ser un medio y canal también para la presentación del evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hoy en día, son estos mismos ministerios los que ahora salen por televisión, satélite, etc. En realidad, el aparato no ha cambiado, sino la forma en cómo es usado. Eso es lo que debemos entender de los medios: el conocimiento para desarrollar no ha venido de otro lado si no es de Dios y deben ser usados para cumplir sus propósitos. Ha llegado la hora de redimir los medios para Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El problema de la lectura",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue en 1455 cuando Gutenberg diseñó la imprenta y la gente del mundo, que puede leer y quiere leer, se ha beneficiado inmensamente desde entonces. Qué emocionante pensar que la Biblia iba a encabezar ese increíble invento. Sin embargo, hay otro lado de la historia:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cincuenta millones (50 millones) de personas con discapacidad visual.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un billón trescientos millones (1.300 millones) son analfabetos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La mitad del mundo, aunque pueden, no leen.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Hay miles de grupos lingüísticos que no tienen forma escrita para su idioma.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras todavía no están disponibles para millones de personas en su propio idioma",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

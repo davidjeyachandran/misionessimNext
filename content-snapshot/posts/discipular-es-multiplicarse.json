@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:56.645Z\"},\"slug\":\"discipular-es-multiplicarse\",\"title\":\"Discipular es multiplicarse\",\"publishDate\":\"2025-06-01T00:26:00.000Z\",\"description\":\"El discipulado no es simplemente un programa más dentro de la iglesia; es un estilo de vida que refleja el llamado de Jesús a seguirle y ser transformados a su \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6a8PZKGSbkvlUXwHD2O6RI/d6af59dfc8fedf2e2784a0d5e49479c0/doc-26_4.jpg\",\"width\":268,\"height\":406,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:56.645Z"
+  },
+  "slug": "discipular-es-multiplicarse",
+  "title": "Discipular es multiplicarse",
+  "publishDate": "2025-06-01T00:26:00.000Z",
+  "description": "El discipulado no es simplemente un programa más dentro de la iglesia; es un estilo de vida que refleja el llamado de Jesús a seguirle y ser transformados a su ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6a8PZKGSbkvlUXwHD2O6RI/d6af59dfc8fedf2e2784a0d5e49479c0/doc-26_4.jpg",
+   "width": 268,
+   "height": 406,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El discipulado no es simplemente un programa más dentro de la iglesia; es un estilo de vida que refleja el llamado de Jesús a seguirle y ser transformados a su imagen. La frase “aprender de Él para ser como Él” encapsula la esencia del discipulado cristiano. Se trata de una búsqueda continua de conocer a Cristo, imitar su carácter y trasmitir ese aprendizaje a la vida de otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el contexto de la iglesia, el discipulado debe trascender el conocimiento teórico para convertirse en una cultura vivida. Cuando el discipulado es un valor fundamental en una congregación, las relaciones interpersonales reflejan un compromiso genuino con la formación espiritual de cada miembro. La cultura de discipulado fortalece la identidad cristiana y proporciona una base firme para el crecimiento y la multiplicación de creyentes maduros en la fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algo importante es entender que el discipulado tiene un impacto tanto personal como comunitario. A nivel personal, desafía a cada creyente a vivir en obediencia a Cristo, transformando su carácter y prioridades. A nivel comunitario, fomenta una iglesia saludable y centrada en la misión de hacer discípulos a todas las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jorge Vasconcelos, pastor de Iglesia Alianza Cristiana y Misionera en Paraguay",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Dado que hacer discípulos es la tarea principal de la iglesia, cada iglesia debería poder responder dos preguntas: ¿Cuál es nuestro plan para hacer discípulos? ¿Está funcionando nuestro plan?\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Finalmente, cada iglesia será evaluada por una sola cosa: sus discípulos”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Neil Cole, fundador de Multiplicación de Iglesias",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Lo que has oído de mí ante muchos testigos, esto encarga a hombres fieles que sean idóneos para enseñar también a otros\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

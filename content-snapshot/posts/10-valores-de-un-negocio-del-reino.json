@@ -1,0 +1,347 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:05.619Z\"},\"slug\":\"10-valores-de-un-negocio-del-reino\",\"title\":\"10 Valores de un negocio del reino\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"La integridad de una estructura firme depende de sus valores. Estos valores deben ser evidenciados por nuestro compartimiento con los demás y aquellos cercanos y ajenos a la empresa. No poseemos valores como empresa para tener éxito, sino tenemos éxito por nuestros valores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4RvgONzWBx4mLqcFK6a7pT/d3eac3d2fe61233eb17dcc9882f21c79/pexels-dmitry-zvolskiy-2199190.jpg\",\"width\":3024,\"height\":4032,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:05.619Z"
+  },
+  "slug": "10-valores-de-un-negocio-del-reino",
+  "title": "10 Valores de un negocio del reino",
+  "publishDate": "2015-10-01T00:00:00.000Z",
+  "description": "La integridad de una estructura firme depende de sus valores. Estos valores deben ser evidenciados por nuestro compartimiento con los demás y aquellos cercanos y ajenos a la empresa. No poseemos valores como empresa para tener éxito, sino tenemos éxito por nuestros valores.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4RvgONzWBx4mLqcFK6a7pT/d3eac3d2fe61233eb17dcc9882f21c79/pexels-dmitry-zvolskiy-2199190.jpg",
+   "width": 3024,
+   "height": 4032,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Ser digno de confianza e íntegro:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Seremos confiables, cuando hagamos lo que se nos dice hacer en el tiempo límite y no ocultemos la verdad por más dura que sea.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Valorar a cada integrante:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Los negocios son para personas, no para nuestra riqueza o poder. La regla de oro en la toma de decisión es respetar la vida humana, dignidad, y derechos de cada uno considerando su salud y seguridad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Estabilidad en la familia y las relaciones:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " La familia es la unidad fundamental de la sociedad, tiene mayor prioridad que el trabajo y es rentable.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Comunicación honesta y confiable:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Debemos buscar tener relaciones genuinas y abiertas para que al reportar los hechos sea de manera honesta y correcta.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Responsabilidad de cada miembro del equipo:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Para alcanzar metas de equipo es necesario motivar a cada uno más que criticar para crear un ambiente de productividad y donde cada miembro admita sus errores libremente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Trabajo y descanso balanceado:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Las vacaciones y descanso para recrearse y reflexionar aumenta la efectividad y productividad a largo plazo. Debemos trabajar duro pero no hasta estar agotados.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Recompensa a la productividad:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Dar un cumplido, un aumento, premio o beneficio ayudará a desarrollar el potencial total de la empresa.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Rendimiento de cuentas a la autoridad: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cada empresa debe tener una estructura y organización. Y cada persona debe rendir cuentas a la autoridad mayor.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Líderes siervos: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "En cada organización hay muchos administradores, pero pocos líderes. Un líder efectivo es un servidor lleno de pasión, visión, integridad y amor por su gente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Buena mayordomía:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Debemos anhelar usar sabia y prudentemente los recursos que se nos han encomendado.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Kent Humphreys, líder del Compañerismo Internacional de Negocios para Cristo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

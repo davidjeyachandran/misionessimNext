@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:01.803Z\"},\"slug\":\"canalizar-donaciones-para-servir-en-asia\",\"title\":\"Canalizar donaciones para servir en Asia\",\"publishDate\":\"2025-12-01T00:19:00.000Z\",\"description\":\"En realidad, el motivo por el cual decidí servir con SIM fue por la necesidad de poder canalizar donaciones desde distintos países.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iXp07a3v9PR1hkHI8dxFR/f01028bf4968fcd652323bc32137328d/doc-19_8.jpg\",\"width\":262,\"height\":343,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:46:01.803Z"
+  },
+  "slug": "canalizar-donaciones-para-servir-en-asia",
+  "title": "Canalizar donaciones para servir en Asia",
+  "publishDate": "2025-12-01T00:19:00.000Z",
+  "description": "En realidad, el motivo por el cual decidí servir con SIM fue por la necesidad de poder canalizar donaciones desde distintos países.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7iXp07a3v9PR1hkHI8dxFR/f01028bf4968fcd652323bc32137328d/doc-19_8.jpg",
+   "width": 262,
+   "height": 343,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En realidad, el motivo por el cual decidí servir con SIM fue por la necesidad de poder canalizar donaciones desde distintos países. Para mi sorpresa, sentí mucho la bendición de Dios en ser parte de mi equipo SIM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mis primeros años en el campo fueron sin ninguna organización, de manera independiente, pero ser parte de SIM me ayudó mucho, pues tuve un equipo que se volvió una comunidad que necesitaba para ser fortalecida en el campo, que me cuidaba y apoyaba y también podía rendir cuentas para seguir enfocada en el llamado que Dios me dio y permanecer fiel.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También lo que más amo de servir con SIM es la diversidad en el equipo. Aprendí y sigo aprendiendo tanto sirviendo con un equipo diverso en medio de las diferencias y obstáculos en cultura en idioma, ya que requiere de humildad y unidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estoy muy agradecida por el equipo de SIM también con la comunidad internacional el cual provee muchos entrenamientos y talleres que animan a seguir creciendo en distintas áreas para seguir siendo equipados y poder servir bien en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julia, paraguaya, sirviendo en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

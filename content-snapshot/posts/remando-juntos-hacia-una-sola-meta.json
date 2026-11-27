@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:33.792Z\"},\"slug\":\"remando-juntos-hacia-una-sola-meta\",\"title\":\"Remando juntos hacia una sola meta\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Confianza, cooperación, respeto uno por otro, son algunas de las características de equipos saludables, pero ¿por qué es tan importante trabajar en equipo?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/297OLNrTiovDxBe8u33YiW/8468b5d26d44a4b51fa6f694d4026dbd/m1_0.png\",\"width\":469,\"height\":368,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/remando-juntos-hacia-una-sola-meta\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:37:33.792Z"
+  },
+  "slug": "remando-juntos-hacia-una-sola-meta",
+  "title": "Remando juntos hacia una sola meta",
+  "publishDate": "2020-01-21T00:00:00.000Z",
+  "description": "Confianza, cooperación, respeto uno por otro, son algunas de las características de equipos saludables, pero ¿por qué es tan importante trabajar en equipo?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/297OLNrTiovDxBe8u33YiW/8468b5d26d44a4b51fa6f694d4026dbd/m1_0.png",
+   "width": 469,
+   "height": 368,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/remando-juntos-hacia-una-sola-meta\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia está llena de ejemplos del trabajo en comunidad, es un modelo efectivo que podemos observar desde el ejemplo mismo de la Trinidad y es el anhelo de nuestro Padre que caminemos en unidad para así reflejemos Su amor.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fuimos hechos para sostenernos unos a otros, sin importar cuán dotados seamos, nuestro diseño es caminar juntos, Wayne Cordeiro, pastor de la iglesia Nueva Esperanza en Hawaii y autor del libro “La Iglesia como un equipo”, enfatiza que es el deber de los miembros de la congregación involucrarse: “Dios nos diseñó para necesitarnos los unos a otros. Para alcanzar a nuestras comunidades, y mucho más al mundo, necesitamos que cada ministerio haga su parte y cada congregación esté entusiasmada haciendo el trabajo de la iglesia en equipo”. Juan 15:16 dice: “Ustedes no me eligieron a mí. Más bien, yo los elegí a ustedes, y los he puesto para que vayan y lleven fruto, y su fruto permanezca…",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "”En medio del plan soberano de Dios, nos eligió a nosotros, es interesante porque nos llama en plural, así como cuando menciona que somos la luz del mundo en Mateo 5:16. Es innegable que Dios se deleita cuando trabajamos como un solo cuerpo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En una era relativista como la que vivimos, remar juntos con una sola meta parece un desafío inimaginable, pero en nuestros corazones debe habitar la importancia de fijar nuestra mirada en Jesús como único guía; a pesar de la adversidad, trabajar en equipo es el sueño de Dios para Su Iglesia y ser parte del cuerpo significa seguir la voluntad del Padre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  }
+ }
+}

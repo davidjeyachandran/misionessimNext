@@ -1,0 +1,235 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:02.725Z\"},\"slug\":\"tus-padres-como-prepararlos\",\"title\":\"Tus padres, ¿cómo prepararlos?\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Si un hijo anuncia que se irá a vivir al otro lado del mundo, o aún en el mismo país, pero a una ciudad distinta, donde no hay nadie de la familia, es normal que los padres no reaccionen de la mejor manera, incluso si son cristianos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/fHEnaxo2cyfRJgHjVWATS/48dd001e4adf9c373e2633209808a8f4/prep-padres.png\",\"width\":532,\"height\":712,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/tus-padres-como-prepararlos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:02.725Z"
+  },
+  "slug": "tus-padres-como-prepararlos",
+  "title": "Tus padres, ¿cómo prepararlos?",
+  "publishDate": "2020-01-23T00:00:00.000Z",
+  "description": "Si un hijo anuncia que se irá a vivir al otro lado del mundo, o aún en el mismo país, pero a una ciudad distinta, donde no hay nadie de la familia, es normal que los padres no reaccionen de la mejor manera, incluso si son cristianos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/fHEnaxo2cyfRJgHjVWATS/48dd001e4adf9c373e2633209808a8f4/prep-padres.png",
+   "width": 532,
+   "height": 712,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/tus-padres-como-prepararlos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Siempre imaginaron que tendrían a sus hijos cerca, aún si no estuvieran en la misma casa, pero ¿tenerlos a miles de kilómetros? ¿Que estén en otro país? Eso es algo muy distinto. Entonces, ¿qué pueden hacer los misioneros para suavizar este shock? Estas son algunas pautas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Comunica",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " a tus padres tu llamado desde un inicio. Ellos incluso podrán orar contigo y te acompañarán en el camino.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Cuéntales",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " acerca de cada nuevo paso y mantenlos informados. Esto les dará tiempo para procesarlo con cuidado.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Pregúntales",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " qué piensan acerca de las decisiones que vas a tomar.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Permite",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " que te ayuden a preparar algunos de los aspectos del viaje",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "No tomes a mal",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " sus comentarios. Recuerda que para ellos es difícil dejarte ir. Sé paciente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Déjales saber",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " que los extrañarás. No lo olvides, para ellos es una pérdida sumamente difícil. Muéstrales que para ti también lo es.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:54.347Z\"},\"slug\":\"pasa-a-las-amazonas\",\"title\":\"¡Pasa a las amazonas!\",\"publishDate\":\"2026-06-01T00:24:00.000Z\",\"description\":\"El Alto Río Negro de la Amazonía brasileña es una clara invitación de Dios a sus hijos a reconocer las oportunidades y necesidades que solo pueden ser atendidas\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4zwgZ2fA7NGBBbA4r2WzLh/c06ca7dc6d71a98e43f62bd6d8c3ff1c/doc-24_3.jpg\",\"width\":718,\"height\":388,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-22T10:27:54.347Z"
+  },
+  "slug": "pasa-a-las-amazonas",
+  "title": "¡Pasa a las amazonas!",
+  "publishDate": "2026-06-01T00:24:00.000Z",
+  "description": "El Alto Río Negro de la Amazonía brasileña es una clara invitación de Dios a sus hijos a reconocer las oportunidades y necesidades que solo pueden ser atendidas",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4zwgZ2fA7NGBBbA4r2WzLh/c06ca7dc6d71a98e43f62bd6d8c3ff1c/doc-24_3.jpg",
+   "width": 718,
+   "height": 388,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Alto Río Negro de la Amazonía brasileña es una clara invitación de Dios a sus hijos a reconocer las oportunidades y necesidades que solo pueden ser atendidas mediante la acción salvadora y transformadora del evangelio que predicamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ubicado en la triple frontera entre Brasil, Colombia y Venezuela, es una región llena de oportunidades: ríos enteros con decenas de comunidades pertenecientes a 23 pueblos indígenas aún esperan por un obrero y por una iglesia plantada como una luz que comience a disipar la oscuridad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las personas viven en sus comunidades atadas a vicios, conflictos y prácticas espirituales que solo los esclavizan. Se necesitan obreros de corto y largo plazo para desarrollar ministerios enfocados en la niñez y la juventud, una generación que tiene en sus manos la oportunidad de dar un rumbo diferente a su sociedad. También se necesitan obreros para evangelizar, discipular y plantar iglesias en las comunidades indígenas, así como equipos que fortalezcan la fe de la iglesia nativa y capaciten a sus obreros para continuar su misión local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La similitud entre el portugués y el español es una ventaja para los obreros latinos, y los equipos misioneros que ya trabajan aquí han abierto caminos que otros pueden recorrer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tal como dijo Jesús hace dos mil años, la mies sigue siendo mucha y los obreros pocos. Hay pueblos indígenas esperando el evangelio que nosotros ya hemos experimentado, y hay equipos misioneros esperándote para continuar la tarea. Ellos no pueden esperar más.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Dios te llama, y el Amazonas te espera para servir en el Reino y proclamar al Rey!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:17.715Z\"},\"slug\":\"sirviendo-a-las-personas-con-discapacidad\",\"title\":\"Sirviendo a las Personas Con Discapacidad\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"“Nuestra actitud debe ser de amor, aceptación y respeto mutuo.” Paul Turner, Director de Latin Link Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pA7LiZ2UiRGfkMyV5WWRi/8d7294f55f3740c2e38e305b8fc17e77/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":597,\"height\":473,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:17.715Z"
+  },
+  "slug": "sirviendo-a-las-personas-con-discapacidad",
+  "title": "Sirviendo a las Personas Con Discapacidad",
+  "publishDate": "2014-11-01T00:00:00.000Z",
+  "description": "“Nuestra actitud debe ser de amor, aceptación y respeto mutuo.” Paul Turner, Director de Latin Link Perú.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5pA7LiZ2UiRGfkMyV5WWRi/8d7294f55f3740c2e38e305b8fc17e77/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
+   "width": 597,
+   "height": 473,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es necesario que como Iglesia estemos preparados para servir a las personas con discapacidad cuando ellos lo necesiten y de acuerdo a sus necesidades.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“A veces pensamos que las personas con discapacidad son todas iguales, pero no lo son, hay personas con discapacidad sensorial, otras con discapacidad física e intelectual”, dijo Brenda Darke sirviendo con Uno en Cristo en Costa Rica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además de adecuar el local de la Iglesia para personas con discapacidad, hay mucho que los pastores y la congregación pueden hacer para acogerlos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Cambiar nuestra forma de hablar y recordar que la persona es principal y la discapacidad es secundaria. En vez de decir: “la señora Pérez es discapacitada”, diga: “la señora Pérez tiene una discapacidad”. El hombre “tiene” esclerosis múltiple, es preferible a que “sufre” de ella. Además de usar lenguaje personal, asegúrese de dar la bienvenida con una sonrisa cordial y hablarle directamente, no a sus ayudantes o acompañantes. Pregúntele si necesita ayuda y cuál es la mejor manera de ayudar. No suponga que actividades puede o no puede hacer. Cada vez que sea posible, la persona con discapacidad debe sentarse junto a por lo menos un amigo. Durante el tiempo de saludos en un culto de la iglesia, asegúrese de que no se pase por alto a esta persona. Si no tiene pronunciación clara, pídale gentilmente que aclare lo que ha dicho en lugar de simular que entiende lo que dice”, dijo Blanca Rosado, sirviendo con AMIES desde Puerto Rico.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ellos no quieren ser tratados como si fueran diferentes o especiales, más bien que se les trate con la misma dignidad y respeto que cada persona merece. “Todos tenemos alguna debilidad o dificultad que enfrentar en la vida, para algunos es más pronunciado. Un error que a veces se comete con las personas adultas con discapacidad es tratarles como si fueran niños o con lástima, esto les resta su dignidad como personas”, dijo Paul Turner, Director de Latin Link en Perú.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En algunas iglesias no se considera importante o necesario el trabajo entre las personas con discapacidad por el porcentaje mínimo de cristianos con discapacidad en el continente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Pero eso no debe ser de desánimo. El Buen Pastor fue tras una sola oveja, así que aun cuando asista una sola persona con discapacidad, la Iglesia debe darle cobertura espiritual para que se sienta parte de la familia de Dios”, dijo Marjorie Andrade de la Fundación Cristo Vive Internacional en Ecuador.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
+  }
+ }
+}

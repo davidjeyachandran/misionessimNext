@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:53.539Z\"},\"slug\":\"tenemos-que-hablar-de-esta-cultura-posmoderna\",\"title\":\"Tenemos que hablar de esta cultura posmoderna\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Muchos nos sentiremos identificados con frases como: “Este mundo está totalmente al revés”, “En mi época todo era mejor...” o “los valores se están perdiendo cada vez más”. Pero ¿a qué se debe esta percepción de estar viviendo en un mundo completamente diferente al de la generación anterior?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7f8gzk1KH5OfyzmgZv2oVu/69443ab59d5843136f5a270f4b925680/pexels-daniel-narinian-11677348.jpg\",\"width\":5472,\"height\":3078,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:29:53.539Z"
+  },
+  "slug": "tenemos-que-hablar-de-esta-cultura-posmoderna",
+  "title": "Tenemos que hablar de esta cultura posmoderna",
+  "publishDate": "2021-10-01T00:00:00.000Z",
+  "description": "Muchos nos sentiremos identificados con frases como: “Este mundo está totalmente al revés”, “En mi época todo era mejor...” o “los valores se están perdiendo cada vez más”. Pero ¿a qué se debe esta percepción de estar viviendo en un mundo completamente diferente al de la generación anterior?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7f8gzk1KH5OfyzmgZv2oVu/69443ab59d5843136f5a270f4b925680/pexels-daniel-narinian-11677348.jpg",
+   "width": 5472,
+   "height": 3078,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para tener un poco de contexto, es necesario saber que vivimos dentro de una era en la historia llamada: “posmodernidad” o “modernidad líquida”, muchos estudiosos también lo definen como “postverdad” o hasta algunos afirman que ya salimos de la postmodernidad y estamos situados en la “Pospostmodernidad”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Podemos estar de acuerdo que existe un sentimiento real que atraviesa a la humanidad, lleno de desencanto ante el mundo anterior o generaciones anteriores, una real pérdida de conciencia histórica, individualismo, importancia de la emoción antes que la razón, incertidumbre, globalización, subjetividad, reacción, búsqueda de justicia, y mucho más, lo que sitúa a la iglesia en un momento de retos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Es quizá más acertado decir que ahora vivimos en un clima de modernidad tardía, puesto que en el principio básico de la modernidad fue la autonomía del individuo y la libertad personal por encima de las exigencias de la tradición, religión, la familia y la comunidad. Esto es, en verdad, lo que tenemos hoy, pero intensificado...” Timothy Keller, pastor, y apologeta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {
+       "target": {
+        "sys": {
+         "id": "k5gdQuJTwshXfSty44y68",
+         "type": "Link",
+         "linkType": "Asset"
+        }
+       }
+      },
+      "content": [],
+      "nodeType": "embedded-asset-block"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": [
+      {
+       "sys": {
+        "id": "k5gdQuJTwshXfSty44y68"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/k5gdQuJTwshXfSty44y68/e49c9a56eb57e9d193926e82f7d7ef9b/screenshot_2021-10-28_at_15-27-47_apolgeticavamosoct21_pdf.png",
+       "width": 706,
+       "height": 607,
+       "title": "screenshot 2021-10-28 at 15-27-47 apolgeticavamosoct21 pdf",
+       "description": ""
+      }
+     ]
+    }
+   }
+  }
+ }
+}

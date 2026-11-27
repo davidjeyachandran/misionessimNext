@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:42.879Z\"},\"slug\":\"la-batalla-espiritual-un-estilo-de-vida\",\"title\":\"La batalla espiritual: un estilo de vida\",\"publishDate\":\"2026-03-01T00:13:00.000Z\",\"description\":\"La batalla espiritual no es un evento aislado, sino un estilo de vida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6mRHNtJDYkfrtYFVVNHflS/cc9a1d942fa3a4f367bcd093f6aaabdc/doc-13_4.jpg\",\"width\":1032,\"height\":729,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:42.879Z"
+  },
+  "slug": "la-batalla-espiritual-un-estilo-de-vida",
+  "title": "La batalla espiritual: un estilo de vida",
+  "publishDate": "2026-03-01T00:13:00.000Z",
+  "description": "La batalla espiritual no es un evento aislado, sino un estilo de vida.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6mRHNtJDYkfrtYFVVNHflS/cc9a1d942fa3a4f367bcd093f6aaabdc/doc-13_4.jpg",
+   "width": 1032,
+   "height": 729,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La batalla espiritual no es un evento aislado, sino un estilo de vida. Implica comprender y aplicar nuestra identidad en Cristo, nuestra herencia espiritual y la autoridad que Él nos dio a través de su muerte y resurrección, que despojó a las tinieblas de su poder.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cristo reina, sobre todo, y nosotros, sentados con Él en los cielos, debemos vivir esta verdad para evitar un ministerio sin poder, reducido a simple activismo religioso.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La comunión constante con Dios, más que la simple oración, es clave para vivir victoriosamente. Esto requiere humildad, rendir nuestra voluntad y vivir postrados ante Él. Una relación íntima con Dios desarrolla discernimiento y sabiduría espiritual, esenciales para distinguir entre lo natural y lo demoníaco. Cuestionar el trasfondo de las situaciones nos protege del engaño del enemigo, permitiendo que Dios ilumine nuestro entendimiento.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vivir alineados con los preceptos de Dios protege nuestro cuerpo, alma, mente y espíritu. Cuando detectamos ataques, debemos evaluar si estamos desalineados, lo que nos expone al enemigo. Reajustarnos nos coloca bajo la protección de la sangre de Cristo. Aunque los ataques son constantes, no nos derribarán si permanecemos alineados. El ayuno y la adoración son armas poderosas que fortalecen nuestra comunión con Dios y le cierre puertas al enemigo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  }
+ }
+}

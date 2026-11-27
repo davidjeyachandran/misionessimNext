@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:10.792Z\"},\"slug\":\"buscar-ser-vulnerables\",\"title\":\"Buscar ser vulnerables\",\"publishDate\":\"2023-12-01T00:28:00.000Z\",\"description\":\"Dios quiere que seamos transparentes y que compartamos nuestras luchas no solo nuestras victorias, como misioneros estamos acostumbrados a solo compartir nuestr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4c4vUfT5Kg0rSBKvgCEauP/ff1e78bf804881f268024d156fd52243/doc-28_4.jpg\",\"width\":412,\"height\":330,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:10.792Z"
+  },
+  "slug": "buscar-ser-vulnerables",
+  "title": "Buscar ser vulnerables",
+  "publishDate": "2023-12-01T00:28:00.000Z",
+  "description": "Dios quiere que seamos transparentes y que compartamos nuestras luchas no solo nuestras victorias, como misioneros estamos acostumbrados a solo compartir nuestr",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4c4vUfT5Kg0rSBKvgCEauP/ff1e78bf804881f268024d156fd52243/doc-28_4.jpg",
+   "width": 412,
+   "height": 330,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios quiere que seamos transparentes y que compartamos nuestras luchas no solo nuestras victorias, como misioneros estamos acostumbrados a solo compartir nuestras victorias y no nuestras luchas por el temor a ser vulnerables.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas veces pensamos ¿qué van a decir?, me van a juzgar, y he estado aprendiendo en este tiempo, que tengo que ser honesta, “me está doliendo dejar a esta gente que tanto amo, estoy en este proceso de adaptación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estoy contenta de estar de regreso en casa pero a la vez, también parte de mi corazón se quedó en Colombia”. Se que la adaptación el Señor la va a ir acomodando, pero uno tiene que ser vulnerable, tiene que ser transparente en decir lo que está pasando dentro de nuestro corazón.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al llegar a nuestra iglesia, van a venir a buscarnos porque somos \"los héroes”, cuando realmente somos personas que somos parte de la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En calidad de miembro, tienes que buscar esa ayuda, no que te llegue, sino nosotros ir a buscar a ese mentor, esa amiga con la que te puedas abrir, con la que tú puedas ser vulnerable, porque ese es el secreto, yo creo que es la vulnerabilidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rocío Pisano, encargada del área de cuidado integral de Pioneros México",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

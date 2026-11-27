@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:43.687Z\"},\"slug\":\"mostrando-el-cuerpo-de-cristo\",\"title\":\"Mostrando el cuerpo de Cristo\",\"publishDate\":\"2011-07-01T00:03:00.000Z\",\"description\":\"Un equipo multicultural ejemplifica mejor la diversidad del cuerpo de Cristo y la gente puede ver personas de diferentes trasfondos, personalidades e incluso pr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FZI83XlKGv9hm4ZtnvyuL/b3a1dcf1a43860ea2fc4389c65a6fd59/doc-3_3.jpg\",\"width\":375,\"height\":284,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:43.687Z"
+  },
+  "slug": "mostrando-el-cuerpo-de-cristo",
+  "title": "Mostrando el cuerpo de Cristo",
+  "publishDate": "2011-07-01T00:03:00.000Z",
+  "description": "Un equipo multicultural ejemplifica mejor la diversidad del cuerpo de Cristo y la gente puede ver personas de diferentes trasfondos, personalidades e incluso pr",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6FZI83XlKGv9hm4ZtnvyuL/b3a1dcf1a43860ea2fc4389c65a6fd59/doc-3_3.jpg",
+   "width": 375,
+   "height": 284,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un equipo multicultural ejemplifica mejor la diversidad del cuerpo de Cristo y la gente puede ver personas de diferentes trasfondos, personalidades e incluso provenientes de países en conflicto, trabajando en unidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así nos lo mostró Debbie, una misionera taiwanesa casada con un indio, quien trabajó en un equipo multicultural en Sudán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En Sudán, teníamos misioneros de África, Nigeria, Etiopia, occidentales, europeos, norteamericanos. El país ha experimentado más de 20 años de guerra civil. El norte peleando contra el sur, los europeos con los africanos, incluso diferentes clanes peleando entre ellos. Como equipo trabajando ahí somos un gran testimonio. ¿Cómo este equipo multicultural, de tantas naciones puede trabajar en unidad, si nosotros como país ni siquiera podemos vivir en paz? Es un poderoso testimonio para ellos de que es posible tener paz y unidad si tenemos a Cristo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta es una preciosa muestra del poder restaurador de Dios, del amor que debe caracterizar a todos Sus hijos, y es la marca de que nuestros equipos no son sólo grupos de trabajo, sino equipos que ejemplifican el cuerpo de Cristo y cuando la gente los vea, el impacto los lleve a creer en Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros”. (Juan 13:35)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/equipos-multiculturales",
+   "title": "Equipos Multiculturales"
+  }
+ }
+}

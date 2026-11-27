@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:33.972Z\"},\"slug\":\"comibam-tendra-su-quinto-congreso\",\"title\":\"COMIBAM tendrá su quinto Congreso\",\"publishDate\":\"2024-06-01T00:35:00.000Z\",\"description\":\"COMIBAM tendrá su quinto Congreso en la Ciudad de Panamá del 22-25 de abril de 2025.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4sgQLoLh8OMBXkjtJ2qQn1/352461420a64cabe17c12e02178d4021/doc-35_6.jpg\",\"width\":411,\"height\":182,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:33.972Z"
+  },
+  "slug": "comibam-tendra-su-quinto-congreso",
+  "title": "COMIBAM tendrá su quinto Congreso",
+  "publishDate": "2024-06-01T00:35:00.000Z",
+  "description": "COMIBAM tendrá su quinto Congreso en la Ciudad de Panamá del 22-25 de abril de 2025.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4sgQLoLh8OMBXkjtJ2qQn1/352461420a64cabe17c12e02178d4021/doc-35_6.jpg",
+   "width": 411,
+   "height": 182,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "COMIBAM tendrá su quinto Congreso en la Ciudad de Panamá del 22-25 de abril de 2025.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cristian Castro, director ejecutivo de COMIBAM, dijo que van a celebrar lo que Dios está haciendo en Latinoamérica y en todas las naciones a través de las iglesias y a través de sus misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“También queremos escuchar la voz del Señor, dónde nos quiere enviar, cuáles son las tendencias de misiones en nuestros tiempos y cuáles son las estrategias que nos está dando para llevar el Evangelio a todas las naciones”, dijo Cristian.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Van a ser momentos de conexión con muchas personas y muchos ministerios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esperan a los pastores, misioneros y líderes de agencias misioneras en el Congreso.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Queremos ver a los pastores porque creemos que la iglesia es responsable para avanzar con la obra misionera. Queremos ver a los misioneros para poder celebrar lo que Dios está haciendo en el campo misionero y queremos invitar a las organizaciones porque están listas para dar soporte a las iglesias para que juntos podamos predicar el Nombre de Jesús entre los que nunca han escuchado”, dijo Paulo Feniman, presidente de COMIBAM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

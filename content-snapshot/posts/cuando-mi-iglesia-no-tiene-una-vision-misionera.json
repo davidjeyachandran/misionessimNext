@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:06.701Z\"},\"slug\":\"cuando-mi-iglesia-no-tiene-una-vision-misionera\",\"title\":\"Cuando mi iglesia no tiene una visión misionera\",\"publishDate\":\"2016-02-01T00:22:00.000Z\",\"description\":\"Muchas veces, somos llamados a ir al campo misionero, en medio de una congregación con poca o nula visión misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ryKhpU9lGA9lxYwsRp57F/6ea7bacc17dc215b7d8dd4d6a1d09f5a/doc-22_5.png\",\"width\":837,\"height\":886,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:06.701Z"
+  },
+  "slug": "cuando-mi-iglesia-no-tiene-una-vision-misionera",
+  "title": "Cuando mi iglesia no tiene una visión misionera",
+  "publishDate": "2016-02-01T00:22:00.000Z",
+  "description": "Muchas veces, somos llamados a ir al campo misionero, en medio de una congregación con poca o nula visión misionera.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/ryKhpU9lGA9lxYwsRp57F/6ea7bacc17dc215b7d8dd4d6a1d09f5a/doc-22_5.png",
+   "width": 837,
+   "height": 886,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas veces, somos llamados a ir al campo misionero, en medio de una congregación con poca o nula visión misionera. No desesperes, Dios te está preparando y te ha dado un reto de fe: involucrar a tu iglesia en Su plan. No esperes que la iglesia despierte, ¡despiértala!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los obstáculos que muchas veces vas a encontrar son la falta de visión bíblica, de información adecuada y de compromiso permanente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El equipo pastoral es clave ya que dirige la iglesia con la visión. La congregación no va a obedecer a la Gran Comisión si no observa que es prioridad en la vida, ministerio, y mensaje del equipo pastoral.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Habla acerca de misiones con el equipo pastoral. He escuchado la excusa, “mi pastor no me apoya.” O “la iglesia no tiene la costumbre.” A veces cuando pregunto más, encuentro que muchas personas no han intentado mucho cambiar la idea de la iglesia ni del pastor. Es una excusa nada más. No te rindas tan fácilmente. ¿Sabes? Quizás tu rol es preparar el camino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Manual VAMOS, capitulo: Cómo Involucrar a su Iglesia en Misiones",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ver todo el manual en www.misionessim.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

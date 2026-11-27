@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:20.444Z\"},\"slug\":\"comibam-realiza-segunda-consulta-alcance-una-etnia\",\"title\":\"COMIBAM realiza Segunda Consulta \\\"Alcance Una Etnia\\\"\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"Misioneros, pastores y líderes de organizaciones misioneras se reunieron del 7 al 9 de marzo del 2023 en Ciudad de Panamá en la segunda Consulta Alcance Una Etnia. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/77BRIKlHT96pfJiNPCw2GD/22bb25f845792f7ecfc61c62353e98bf/noalcanzadosvamossep23-pdf.png\",\"width\":546,\"height\":558,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:20.444Z"
+  },
+  "slug": "comibam-realiza-segunda-consulta-alcance-una-etnia",
+  "title": "COMIBAM realiza Segunda Consulta \"Alcance Una Etnia\"",
+  "publishDate": "2023-09-01T00:00:00.000Z",
+  "description": "Misioneros, pastores y líderes de organizaciones misioneras se reunieron del 7 al 9 de marzo del 2023 en Ciudad de Panamá en la segunda Consulta Alcance Una Etnia. ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/77BRIKlHT96pfJiNPCw2GD/22bb25f845792f7ecfc61c62353e98bf/noalcanzadosvamossep23-pdf.png",
+   "width": 546,
+   "height": 558,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El evento fue realizado por la Cooperación Misionera Iberoamericana-COMIBAM y contó con la presencia de 151 participantes de 40 organizaciones y 21 Cooperaciones Misioneras Nacionales (CMN) de países de la región iberoamericana y comunidades hispanas de Estados Unidos y Canadá.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El evento se propuso generar reflexión, actualizar las listas de etnias no alcanzadas asignadas a los países, discutir posibilidades y reafirmar ante el Señor y la Iglesia el compromiso y el llamado a predicar el Evangelio donde Cristo aún no ha sido anunciado. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se planearon tres etapas para la consulta. La primera tuvo lugar en los meses previos y consistió en reuniones de CMN para discutir los detalles de las listas a las que se comprometerían y nombrar a los delegados de sus países.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La segunda etapa fue la consulta propiamente dicha y la tercera es la postconsulta, en la que se espera que las CMN y las organizaciones participantes desarrollen estrategias y formas de compartir la información con el movimiento misionero de su país y movilicen a la iglesia local para que se una al esfuerzo de llegar a aquellas etnias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente: Comunicaciones COMIBAM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

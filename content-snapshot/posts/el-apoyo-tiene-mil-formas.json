@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:05.289Z\"},\"slug\":\"el-apoyo-tiene-mil-formas\",\"title\":\"El apoyo tiene mil formas\",\"publishDate\":\"2016-02-01T00:12:00.000Z\",\"description\":\"Muchas personas piensan que el apoyo que los misioneros necesitan es meramente financiero, sin embargo ¡es muy diferente!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7KYC3J83COCw9mHRzpDkVE/e186fa0aff49f69c90af55d979bdb8fd/doc-12_7.png\",\"width\":434,\"height\":786,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:05.289Z"
+  },
+  "slug": "el-apoyo-tiene-mil-formas",
+  "title": "El apoyo tiene mil formas",
+  "publishDate": "2016-02-01T00:12:00.000Z",
+  "description": "Muchas personas piensan que el apoyo que los misioneros necesitan es meramente financiero, sin embargo ¡es muy diferente!",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7KYC3J83COCw9mHRzpDkVE/e186fa0aff49f69c90af55d979bdb8fd/doc-12_7.png",
+   "width": 434,
+   "height": 786,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas personas piensan que el apoyo que los misioneros necesitan es meramente financiero, sin embargo ¡es muy diferente! Hay muchas formas en que las personas de tu equipo pueden apoyarte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La forma más importante de apoyo no es dando dinero, sino orando por ti. Forma un equipo de oración con personas cercanas a quienes puedas darle tus peticiones más específicas. Cuando estés lejos de tu ciudad, el apoyo de quienes oran por ti será fundamental para mantenerte fiel y firme en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También puedes necesitar a alguien que se encargue de tu comunicación, tanto por internet como personal, mandando los boletines que tú elabores mes a mes. Si no sabes manejar muy bien la computadora, otra persona podría encargarse de realizar los boletines. Quizás a alguien le gustaría abrir su casa para que realices una reunión de información de tu proyecto y otros podrían querer regalarte maletas o alguna cosa que necesites.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuéntales a todos los interesados que hay muchas formas de apoyar, para que no piensen que si no tienen dinero, no hay nada que puedan hacer; sino que al contrario, se animen a participar en misiones y apoyarte de diferentes maneras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Meredith Block, misionera de ReachGlobal desde hace 15 años",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ve, envía o desobedece.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

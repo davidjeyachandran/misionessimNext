@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:06.349Z\"},\"slug\":\"es-el-trato-que-tenemos-para-el-projimo\",\"title\":\"Es el trato que tenemos para el prójimo\",\"publishDate\":\"2024-03-01T00:13:00.000Z\",\"description\":\"“El impacto es llegar al corazón de las personas a través de las enseñanzas bíblicas y seculares”, dijo Enma Palacios, guatemalteca, misionera sirviendo en San \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EovFWCfpae51ZjhrjNoTI/0fdb841c26ddedea27af136eebb146d7/doc-13_3.jpg\",\"width\":728,\"height\":623,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:06.349Z"
+  },
+  "slug": "es-el-trato-que-tenemos-para-el-projimo",
+  "title": "Es el trato que tenemos para el prójimo",
+  "publishDate": "2024-03-01T00:13:00.000Z",
+  "description": "“El impacto es llegar al corazón de las personas a través de las enseñanzas bíblicas y seculares”, dijo Enma Palacios, guatemalteca, misionera sirviendo en San ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1EovFWCfpae51ZjhrjNoTI/0fdb841c26ddedea27af136eebb146d7/doc-13_3.jpg",
+   "width": 728,
+   "height": 623,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El impacto es llegar al corazón de las personas a través de las enseñanzas bíblicas y seculares”, dijo Enma Palacios, guatemalteca, misionera sirviendo en San Juan Cotzal, El Quiché.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Enma ha servido por 33 años en este lugar, y ella dice: “la influencia debe darse a través de la conducta personal, en la forma de hablar y el trato que se tiene para con el prójimo.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La manera de vivir predica y de esa manera se da testimonio de lo que Dios ha hecho en la vida de cada uno, por tal razón, Enma nos cuenta una experiencia que tuvo en el tiempo de su vida académica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En el instituto en donde estudié para maestra de educación primaria urbana, realizaban dos desfiles: el de carnaval y el de la feria patronal de la comunidad. En dichas actividades durante mis estudios no participé. Por ende, no obtenía los puntos que cada catedrático daba por la participación. Pero, al final de mis estudios Dios me honró, permitiendo que me graduara con honores”, dijo Enma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Realmente Enma tuvo un impacto con su actuar en esa institución, pero otros de los regalos que ha obtenido del Señor, es que muchos de sus alumnos hoy se encuentran sirviendo en su iglesia local, ella les ha influenciado en gran manera. Esto es parte del impacto que su fe ha tenido en la vida de niños y jóvenes, que la llaman: seño Enmita.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

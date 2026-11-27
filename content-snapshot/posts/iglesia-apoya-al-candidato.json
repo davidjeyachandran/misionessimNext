@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:28.338Z\"},\"slug\":\"iglesia-apoya-al-candidato\",\"title\":\"Iglesia: Apoya al candidato\",\"publishDate\":\"2022-09-01T00:27:00.000Z\",\"description\":\"Algunos pastores consideran que el aprendizaje de la cultura e idioma local debe realizarse en un tiempo sumamente corto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2rPeqHxHlgDr3CIeNxu7gC/ce5d62e92056ae8315e47d10f9669316/doc-27_4.jpg\",\"width\":292,\"height\":374,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:28.338Z"
+  },
+  "slug": "iglesia-apoya-al-candidato",
+  "title": "Iglesia: Apoya al candidato",
+  "publishDate": "2022-09-01T00:27:00.000Z",
+  "description": "Algunos pastores consideran que el aprendizaje de la cultura e idioma local debe realizarse en un tiempo sumamente corto.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2rPeqHxHlgDr3CIeNxu7gC/ce5d62e92056ae8315e47d10f9669316/doc-27_4.jpg",
+   "width": 292,
+   "height": 374,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos pastores consideran que el aprendizaje de la cultura e idioma local debe realizarse en un tiempo sumamente corto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto seguramente es a raíz de la falta de una experiencia transcultural. Hay que entender que es necesario aprender estando con ellos, porque eso permitirá una mejor comunicación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Si un pastor da poco tiempo para entender la cultura, está más interesado en los resultados que en la misma cultura. Le interesa más producir cosas y no estar con ellos. Para tener una contextualización fuerte se necesita pasar tiempo con la cultura”, dijo Carlos Abarca, encargado del área de envío con COMIBAM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El idioma es otro factor importante en los candidatos, principalmente el aprendizaje del inglés.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carlos detalla algunos aspectos: uno de los problemas fundamentales que tenemos, quizá no toda Latinoamérica, porque hay excepciones, es que la mayoría de los candidatos tiene que pagar sus propios estudios, usan su propio dinero para estudiar, aprender y preparase en misiones. Sería muy gratificante que la iglesia considerara al candidato pagando, ayudando e invirtiendo en él para que salga mejor equipado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Dios llama a la iglesia a apoyar al candidato, pero no cuando él ya está por salir; sino antes, durante el periodo del servicio en el campo, aun cuando regrese. Se nota a la iglesia que apoya, se nota cuando el pastor es amigo”, dijo Carlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

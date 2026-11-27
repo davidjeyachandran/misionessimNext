@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:50.233Z\"},\"slug\":\"tu-primer-llamado-amar-a-dios\",\"title\":\"Tu primer llamado: amar a Dios\",\"publishDate\":\"2023-03-01T00:25:00.000Z\",\"description\":\"El llamado sigue siendo el mismo; tu primer llamado es amar a Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2CRSInY67PBUawoA2RlO5j/703460d759f09294ec8884a37853adea/doc-25_3.jpg\",\"width\":232,\"height\":164,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:50.233Z"
+  },
+  "slug": "tu-primer-llamado-amar-a-dios",
+  "title": "Tu primer llamado: amar a Dios",
+  "publishDate": "2023-03-01T00:25:00.000Z",
+  "description": "El llamado sigue siendo el mismo; tu primer llamado es amar a Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2CRSInY67PBUawoA2RlO5j/703460d759f09294ec8884a37853adea/doc-25_3.jpg",
+   "width": 232,
+   "height": 164,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El llamado sigue siendo el mismo; tu primer llamado es amar a Dios. Las transiciones son necesarias y debemos aceptarlas e ir cerrando cada capítulo y terminar bien.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo saber que es tiempo de cambios? Cuando ya no hay gozo, no creces, no das fruto, estás desmotivado; otros síntomas pueden ser que necesitas ser de apoyo en otra área y en otro rol.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es muy importante que estemos listos para las transiciones y para ser obedientes a Dios. Puedes cambiar de área, pero detrás de ti, también debe de venir alguien siguiendo tus pasos para que continúe. Hay que tener un sucesor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "De igual manera, debemos evitar apropiarnos del ministerio, y de las personas, debemos innovar, si queremos seguir creciendo y terminar bien debemos ceder y permitir que otros crezcan y permitir cambios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debemos evaluarnos y pedir a Dios que nos muestre qué cambios necesitamos hacer y también escuchar a los compañeros y mentores. Dios empezará a mostrarte otras necesidades y oportunidades donde Él quiere que sirvas y debes hacerlo con gozo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julieta Murillo, directora de SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

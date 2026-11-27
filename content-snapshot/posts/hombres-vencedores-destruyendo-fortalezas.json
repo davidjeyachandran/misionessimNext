@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:20.151Z\"},\"slug\":\"hombres-vencedores-destruyendo-fortalezas\",\"title\":\"Hombres vencedores: destruyendo fortalezas\",\"publishDate\":\"2013-10-01T00:05:00.000Z\",\"description\":\"El Encuentro de Varones en el Espíritu de Cristo (EVEC) nació en el corazón de DIOS.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7oAiCuZB1r6kPsFZLTgnnl/e792bf84b44a8a9bfeee95b7f7a5aa25/doc-5_2.jpg\",\"width\":278,\"height\":341,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:20.151Z"
+  },
+  "slug": "hombres-vencedores-destruyendo-fortalezas",
+  "title": "Hombres vencedores: destruyendo fortalezas",
+  "publishDate": "2013-10-01T00:05:00.000Z",
+  "description": "El Encuentro de Varones en el Espíritu de Cristo (EVEC) nació en el corazón de DIOS.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7oAiCuZB1r6kPsFZLTgnnl/e792bf84b44a8a9bfeee95b7f7a5aa25/doc-5_2.jpg",
+   "width": 278,
+   "height": 341,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Encuentro de Varones en el Espíritu de Cristo (EVEC) nació en el corazón de DIOS. En enero del 2007, el pastor Antonio Rojas, fundador y movilizador del ministerio, realizó un retiro para líderes de iglesia con algunos temas que Dios le había hablado al corazón, el impacto fue tan extraordinario que entendieron que Dios les había mostrado un medio poderoso para bendecir a hombres que necesitan un toque de su poder transformador. “EVEC es un programa diseñado por hombres y para hombres, un ejército de hombres agradecidos que honran a Jesucristo, adorando, orando y siendo fieles a la palabra de DIOS. Hombres que sirven por gratitud ofrendando su tiempo y sus recursos, hombres que se comprometen a construir matrimonios y familias sólidas, hombres que se atreven a marcar la diferencia”. dijo el Ps. Antonio Rojas, fundador de Hombres Vencedores - EVEC “EVEC es más que un evento, es el poder de DIOS en acción para ¡DERRIBAR FORTALEZAS!, es decir murallas de pecado y de incredulidad que se levantan en la mente y corazón de los hombres para impedir que la paz, el gozo y el amor de Dios lleguen a sus vidas”. agregó Antonio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

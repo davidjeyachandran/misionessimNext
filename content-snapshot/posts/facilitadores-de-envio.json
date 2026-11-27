@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:06.004Z\"},\"slug\":\"facilitadores-de-envio\",\"title\":\"Facilitadores de envío\",\"publishDate\":\"2010-11-01T00:01:00.000Z\",\"description\":\"En un pequeño pueblo de un país del Asia, Rafo lleva un mes comiendo sólo arroz y un poco de pan.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5qjg4OilmDIstDVVb4orOl/7da091aa21fbc3164a7afd637e11fbd8/doc-1_2.jpg\",\"width\":223,\"height\":327,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:06.004Z"
+  },
+  "slug": "facilitadores-de-envio",
+  "title": "Facilitadores de envío",
+  "publishDate": "2010-11-01T00:01:00.000Z",
+  "description": "En un pequeño pueblo de un país del Asia, Rafo lleva un mes comiendo sólo arroz y un poco de pan.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/agencias-misioneras",
+   "title": "Agencias Misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5qjg4OilmDIstDVVb4orOl/7da091aa21fbc3164a7afd637e11fbd8/doc-1_2.jpg",
+   "width": 223,
+   "height": 327,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En un pequeño pueblo de un país del Asia, Rafo lleva un mes comiendo sólo arroz y un poco de pan. Sus provisiones han escaseado en los últimos días y deberá esperar tres meses hasta poder ir a la ciudad más cercana y recoger la ofrenda misionera que su iglesia le envía. También ha tenido problemas para conseguir un lugar dónde vivir y ha gastado energías tratando de ubicarse. Se siente solo, desanimado y un poco desorientado; con vergüenza de contarle a su iglesia que aún no ha podido empezar el ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rafo se pregunta si habrá una manera de recibir más apoyo, estando tan lejos de su iglesia local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La historia de Rafo no es un caso aislado en las misiones. Como él, muchos otros misioneros pasan experiencias similares y dificiles en el campo. La falta de orientación al misionero dentro del campo; los problemas de logística, ubicación y adaptación; la falta de una evaluación realista de lo que necesitará en el campo, entre otros, son algunos de los problemas que experimentan los misioneros que no tiene un agencia misionera que los apoye en esos temas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La función de las agencias es ayudar de una manera global en todo el proceso de misiones, colaborando con la iglesia y con el misionero en la parte logística, de envío, e incluso en el área pastoral y de cuidado al misionero en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "José y su esposa trabajan con SIM en un país de acceso creativo, ellos dicen que si la agencia es fuerte y está funcionando saludablemente en el campo, en cooperación y alianzas estratégicas; la agencia podrá dar cuidado pastoral y liderazgo. Ayudando de esta forma a la iglesia, ya que es difícil para ella hacerlo desde tan lejos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por lo tanto, las agencias misioneras no sólo son organizaciones que se ocupan de papeleos y de los trámites de visa; son agentes que trabajan para continuar con el cumplimiento del llamado que Dios hace a toda su iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

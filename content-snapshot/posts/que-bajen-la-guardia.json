@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:10.148Z\"},\"slug\":\"que-bajen-la-guardia\",\"title\":\"Que bajen la guardia\",\"publishDate\":\"2024-03-01T00:27:00.000Z\",\"description\":\"Yo uso el contenido en redes sociales para pre-evangelizar, por llamarlo de alguna manera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gEtTQxsD3URuTCs0gZ6bF/ebfa1e31ead96de27cd8d167bee30d42/doc-27_7.jpg\",\"width\":588,\"height\":757,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:10.148Z"
+  },
+  "slug": "que-bajen-la-guardia",
+  "title": "Que bajen la guardia",
+  "publishDate": "2024-03-01T00:27:00.000Z",
+  "description": "Yo uso el contenido en redes sociales para pre-evangelizar, por llamarlo de alguna manera.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2gEtTQxsD3URuTCs0gZ6bF/ebfa1e31ead96de27cd8d167bee30d42/doc-27_7.jpg",
+   "width": 588,
+   "height": 757,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yo uso el contenido en redes sociales para pre-evangelizar, por llamarlo de alguna manera. Mi contenido actual no está dirigido a cristianos como tal, no tiene un corte cristiano literal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Son más que todo pensamientos que tengo sobre la religión, Jesús, la Biblia, videojuegos y es un contenido específicamente para crear puentes con las personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Identifiqué que a veces como creyentes, como sabemos que tenemos la verdad, creemos que las personas están en la obligación de escucharnos y estar de acuerdo con nosotros, pero la realidad es otra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada vez más personas no desean ser parte de una comunidad de fe, pero mi anhelo con mi “estrategia” es que las personas reflexionen con mi contenido, hagamos una amistad profunda y me gane ese espacio y ese “derecho” a ser escuchado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Deseo que en medio de mi contenido cotidiano donde puedo mostrarme como soy, con mis hobbies, con mis defectos, mis virtudes y mis gustos, las personas puedan bajar la guardia a la hora de exponer el Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jeff Villalta, \"Mordekai\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

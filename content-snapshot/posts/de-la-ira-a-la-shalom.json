@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:54.468Z\"},\"slug\":\"de-la-ira-a-la-shalom\",\"title\":\"De la ira a la Shalom\",\"publishDate\":\"2013-06-01T00:08:00.000Z\",\"description\":\"Shalom significa integridad. Shalom significa lo completo. La Shalom está faltando en las vidas de muchos sud-asiáticos que luchan con el VIH.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2VyUXhDTe66knsc5MhhyLr/3180fc135f36cebda044d0b3f0fd7cc9/doc-8_2.jpg\",\"width\":699,\"height\":409,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:54.468Z"
+  },
+  "slug": "de-la-ira-a-la-shalom",
+  "title": "De la ira a la Shalom",
+  "publishDate": "2013-06-01T00:08:00.000Z",
+  "description": "Shalom significa integridad. Shalom significa lo completo. La Shalom está faltando en las vidas de muchos sud-asiáticos que luchan con el VIH.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2VyUXhDTe66knsc5MhhyLr/3180fc135f36cebda044d0b3f0fd7cc9/doc-8_2.jpg",
+   "width": 699,
+   "height": 409,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Shalom significa integridad. Shalom significa lo completo. La Shalom está faltando en las vidas de muchos sud-asiáticos que luchan con el VIH.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Shalom parecía inalcanzable para Sonu y su familia. Todavía sufriendo por la muerte de su madre por el HIV, Sonu observaba a su padre e hija menor luchando con la enfermedad. El padre de Sonu, que trabaja como chofer, apenas gana lo suficiente para apoyar a sus cinco hijos, sin poder sacarlos de su barriada urbana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La carga de la pobreza y el VIH en su familia habían convertido a Sonu en un joven colérico. El estigma del HIV lo aislaba y, sin habilidades básicas para la vida, Sonu carecía de la capacidad de tomar decisiones sabias para su futuro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Afortunadamente para Sonu, Shalom es también el nombre de un ministerio dirigido por la Asociación de Hospitales Emanuel en la India. El personal del Programa de Cuidados Basados en el Hogar de Shalom había estado visitando a la familia de Sonu regularmente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El 2011 lo invitaron a ser parte del programa de nueve meses para adolescentes. El programa facilita el desarrollo holístico de la juventud afectada por el HIV – proveyendo clases de habilidades para la vida y sesiones de consejería grupal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Bajo la tutoría del coordinador del programa, Sonu floreció. Él escuchó atentamente, quedándose hasta tarde para hacer preguntas y abarcar muchos temas. Él comprendió como su ira podría dañarle a él mismo y a los que le rodearan. Llegó a estar profundamente conectado a los demás en su clase, formando amistades con las personas, que entienden las luchas de la vida, afectadas por el HIV. Durante la Escuela Bíblica de Vacaciones de Shalom, Sonu entregó su vida a Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Su deseo de ayudar a otros jóvenes como él también creció, así que él es voluntario del programa de adolescentes. Él ayuda durante las clases, comparte sus experiencias y está siendo entrenando para llegar a ser un educador de compañeros. Sonu, quien antes era un joven amargo y colérico, ahora encuentra gran gozo en traer la Shalom a otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  }
+ }
+}

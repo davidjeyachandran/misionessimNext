@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:47.648Z\"},\"slug\":\"tocando-vidas-oportunidades-de-obediencia\",\"title\":\"Tocando Vidas: Oportunidades de obediencia\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Nunca hubiera adivinado el número de oportunidades que vendrían al tocar en una orquesta. Las oportunidades para las relaciones y conversaciones son numerosas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/47qpXdq2pwd5yecZRgDkWZ/ebd6a5c57c79feb1b8c75e63f4d6aa5b/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":1007,\"height\":492,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:47.648Z"
+  },
+  "slug": "tocando-vidas-oportunidades-de-obediencia",
+  "title": "Tocando Vidas: Oportunidades de obediencia",
+  "publishDate": "2016-08-01T00:00:00.000Z",
+  "description": "Nunca hubiera adivinado el número de oportunidades que vendrían al tocar en una orquesta. Las oportunidades para las relaciones y conversaciones son numerosas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/47qpXdq2pwd5yecZRgDkWZ/ebd6a5c57c79feb1b8c75e63f4d6aa5b/2016-08-EvangelismoVAMOS-pdf.png",
+   "width": 1007,
+   "height": 492,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El otro día no fue diferente, Celeste, una mujer joven que había conocido desde hace varios años en el piano; le pregunte cómo las cosas habían sido desde nuestra última conversación profunda sobre Dios, cuando habíamos hablado si era real.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En ese momento, debido a algunas circunstancias difíciles, había sido tan profundamente tocada por el tema, que terminó bañada en lágrimas. Ella había dicho que necesitaba un poco de tiempo para procesar nuestra conversación En el tiempo que pasó, ella aprendió cómo Dios es tan grande y poderoso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Le expliqué que Jesús dijo que es “el camino, la verdad y la vida” y que “nadie puede venir al Padre sino por Él (Jesús)”. Hablamos durante unos minutos más antes de que otros entraran a clase.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Celeste se encuentra en un viaje con propósito y estoy agradecido de estar a lo largo de diferentes partes de ese camino de Dios mismo que revela a ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Jill, pianista en China",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

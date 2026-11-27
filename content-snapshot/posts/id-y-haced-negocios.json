@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:18.230Z\"},\"slug\":\"id-y-haced-negocios\",\"title\":\"Id y haced negocios…\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"¿La evangelización del siglo XXI?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wF8gA5vxz91xuA5gogGYv/d9238f6a9e7cbc16fab94ad4f42f0979/2015-10-BAMVAMOS-pdf.png\",\"width\":1246,\"height\":338,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:18.230Z"
+  },
+  "slug": "id-y-haced-negocios",
+  "title": "Id y haced negocios…",
+  "publishDate": "2015-10-01T00:00:00.000Z",
+  "description": "¿La evangelización del siglo XXI?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3wF8gA5vxz91xuA5gogGYv/d9238f6a9e7cbc16fab94ad4f42f0979/2015-10-BAMVAMOS-pdf.png",
+   "width": 1246,
+   "height": 338,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Haced negocios para el reino, no es un concepto nuevo. Los primeros cristianos estaban muy familiarizados con presentar el evangelio de manera intencional, a través de su trabajo y negocios, pues estos abarcaban una buena parte de su tiempo y les permitían relacionarse con otros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Los negocios son una buena manera de mostrar a Jesús con nuestra conducta a nuestros jefes, clientes, compañeros, oficiales gubernamentales, etc.”, dice Julián sirviendo con OM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los Negocios Como Misión apuntan a una transformación de personas y sociedades. Son más creíbles que un misionero tradicional. Son en sí mismos misioneros efectivos como lo fue Jesús, que se involucran con un mundo que está atestado de pecado y miseria.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Negocios como Misión apunta a la transformación de personas y sociedades – esa es nuestra misión dada por Dios. Jesús dijo: “Como el Padre me ha enviado, Yo los envío a ustedes”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto implica llenar el mundo con la misión integral de Dios. Este mundo está lleno de gente que no ha oído sobre Jesús, que está sufriendo física y económicamente debido a las tasas de desempleo cada vez más crecientes. Las respuestas de la misión tradicional no serán suficientes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitamos ser Iglesia y hacer misiones de manera renovada; reconociendo los dones y los llamados de emprendedores y gente de negocios y buscando afirmarlos e incentivarlos a llevar adelante Negocios como Misión”, dice Julián.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

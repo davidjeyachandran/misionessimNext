@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:36.958Z\"},\"slug\":\"ten-en-cuenta\",\"title\":\"Ten en cuenta\",\"publishDate\":\"2010-05-01T00:02:00.000Z\",\"description\":\"El llamado misionero es un emocionante desafío pero hay que considerarlo detenidamente\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iq6F8nITL8XrBo2B78WZw/4a48199b920b1486aa55783c67ade7a8/doc-2_5.jpg\",\"width\":430,\"height\":271,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:36.958Z"
+  },
+  "slug": "ten-en-cuenta",
+  "title": "Ten en cuenta",
+  "publishDate": "2010-05-01T00:02:00.000Z",
+  "description": "El llamado misionero es un emocionante desafío pero hay que considerarlo detenidamente",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3iq6F8nITL8XrBo2B78WZw/4a48199b920b1486aa55783c67ade7a8/doc-2_5.jpg",
+   "width": 430,
+   "height": 271,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El llamado misionero es un emocionante desafío pero hay que considerarlo detenidamente",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El que tiene un llamado específico para salir a las misiones está convencido que es Dios llamándote. No debes sentirte presionado a ir por la emoción sino que debes tener convicción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos elementos que te ayudarían a comprobar que es la voz de Dios son: recibir confirmación a través de la Palabra de Dios, el consejo de otros líderes y pastores, la paz de Dios. Asimismo, debes saber que si Dios te ha llamado a las misiones te dará las herramientas necesarias para realizar la tarea.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la Biblia tenemos ejemplos como Moisés o José. Cada uno de ellos tuvo un tiempo y forma en la cual el Señor los usó. Busca constante confirmación de parte de Dios. Habla con Él sobre el tiempo y el lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Si con Moisés tardó 40 años o con José más de 20 años, con nosotros ¿por qué sería diferente?, resaltó Daniel, misionero de SIM trabajando en un país de Asia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El hecho de que hayas sido llamado no significa que todo va ser perfecto. Enfrentarás problemas, temores y luchas, por eso debes responder a cada prueba con madurez.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Imagina a alguien que tiene vocación de médico pero no lleva estudios de medicina. ¿Dejarías que te opere? Un misionero está tratando con vidas por eso su preparación es de suma importancia. Prepárate bíblicamente y espiritualmente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No importa las dificultades que uno enfrenta en el campo, cuando se tiene la certeza y seguridad del llamado, el Señor te da la fortaleza y sabiduría para soportar, amar y perseverar”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Xinia, misionera con FEDEMEC, sirviendo en un país cerrado de Asia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

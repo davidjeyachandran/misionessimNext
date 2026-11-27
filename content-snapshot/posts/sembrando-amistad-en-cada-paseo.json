@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.893Z\"},\"slug\":\"sembrando-amistad-en-cada-paseo\",\"title\":\"Sembrando amistad en cada paseo\",\"publishDate\":\"2026-09-01T00:11:00.000Z\",\"description\":\"He disfrutado tener una mascota y aprender sobre la cultura peruana en torno a los perros y cómo los dueños interactúan.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7q8Pdeef2vIcwWvasJsP9R/2e33746ff5b0368420abbf78cfad60e4/doc-11_3.jpg\",\"width\":418,\"height\":503,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.893Z"
+  },
+  "slug": "sembrando-amistad-en-cada-paseo",
+  "title": "Sembrando amistad en cada paseo",
+  "publishDate": "2026-09-01T00:11:00.000Z",
+  "description": "He disfrutado tener una mascota y aprender sobre la cultura peruana en torno a los perros y cómo los dueños interactúan.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7q8Pdeef2vIcwWvasJsP9R/2e33746ff5b0368420abbf78cfad60e4/doc-11_3.jpg",
+   "width": 418,
+   "height": 503,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "He disfrutado tener una mascota y aprender sobre la cultura peruana en torno a los perros y cómo los dueños interactúan. Descubrí que hay grupos que se reúnen en horarios fijos en el parque, con rutinas donde los perros juegan y los dueños conversan. Es una gran oportunidad para crear relaciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi historia comienza con un cachorro, caminando con él y hablándole en inglés. Una mujer se acercó y me pidió conversar en inglés mientras paseábamos a nuestros perros. Su perro tenía edad similar, jugaban juntos y eso facilitó nuestra conexión. Nos encontrábamos en el parque para charlar en inglés. a su familia, sus preocupaciones y orar por ella, por ejemplo, mientras buscaba trabajo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ganamos amistad más allá de los paseos: ella cuidó a Obie cuando viajé, y yo cuidé a su perro cuando mientras ella se mudaba. Entender la cultura canina aquí – eventos en el parque, cumpleaños y celebraciones con comida y golosinas para perros – abre puertas para compartir y orar por necesidades específicas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si diera un consejo, diría: aprovechen las oportunidades, planten semillas. No siempre será un gran alcance evangelístico, pero sí un acto de fidelidad. Sean sensibles al Espíritu Santo y flexibles; a veces una conversación profunda se interrumpe por los perros, y toca esperar pacientemente otra ocasión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas veces lo uno a uno es lo mejor para invertir en relaciones. Cada acción cotidiana – pasear al perro, llevarlo al veterinario o bañarlo – es una oportunidad para ser luz, ejemplo de Jesús y compartir la esperanza que tenemos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mary Pinkston, sirviendo con SIM en el Perú, acompañando a mujeres encarceladas y también en su vida cotidiana al pasear a Obie.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,449 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:12.008Z\"},\"slug\":\"discipulado-movilizacion-personalizacion\",\"title\":\"Discipulado + movilización = personalización\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"Queremos la “personalización” de las misiones, en la que cada creyente participe personalmente en los diferentes aspectos de la misión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3s9U0bA5eiZG4APpn8EEJF/d2493fd54c5c926aaf2ec696349155fb/screenshot_2021-09-17_at_17-21-12_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":404,\"height\":227,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:12.008Z"
+  },
+  "slug": "discipulado-movilizacion-personalizacion",
+  "title": "Discipulado + movilización = personalización",
+  "publishDate": "2021-08-01T00:00:00.000Z",
+  "description": "Queremos la “personalización” de las misiones, en la que cada creyente participe personalmente en los diferentes aspectos de la misión.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3s9U0bA5eiZG4APpn8EEJF/d2493fd54c5c926aaf2ec696349155fb/screenshot_2021-09-17_at_17-21-12_movilizacionesdiscipuladovamosjago21_pdf.png",
+   "width": 404,
+   "height": 227,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Personalizar es ayudarles a ver cómo pueden usar los dones y talentos que Dios les dio para Su Reino.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Para una personalización, el discipulo llega a:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Entender su identidad en Cristo",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Descubrir sus dones y habilidades",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Entregar todas las áreas de sus vidas",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ser intencional con su uso del tiempo",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ser intencional con su uso del dinero",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Buscar de Dios antes de tomar decisiones",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No escuchar lo que el mundo nos dice",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Actuar ahora con lo que entiende, no después...cuando tenga preparación, cuando se case, etc.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Discipular y movilizar conllevan un proceso",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como discipuladores y movilizadores deseamos alentar a cada cristiano a vivir su fe en casa, en el trabajo, en la comunidad y hasta lo último de la tierra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero, ¿cómo empezamos? Caminamos con cada persona para movilizarla desde donde se encuentre hasta un punto de compromiso y participación en la misión de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Empezamos con oración, pidiéndole a Dios que nos muestre a los que están listos para moverse.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“No podemos mover lo que Dios no ha movido, solo trabajaremos donde Dios ha trabajado primero,” dijo Andrés Robert en su libro “Conciencia Misionera”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Debemos estar listos para ofrecer recursos e ideas, pero la primera cosa es discernir qué necesitan. Después, debemos ver qué tenemos para ofrecer.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Adaptamos y enfocamos las fuerzas en lo que sea más efectivo. Movilizar no es un evento, es caminar, es un proceso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No te desanimes, Dios está obrando. Nos toca hacer nuestra parte y confiar que Él mismo hará la Suya.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para movilizar movilizar a tu a tu discípulodiscípulo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ora para que escuche la voz de Dios y obedezca Su mandato de hacer discípulos en todo el mundo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Conversa sobre la Gran Comisión y su participación en ella.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comparte recursos sobre misiones, empezando con la base bíblica.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Invítalo a que te acompañe a eventos misioneros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Invítalo a que te acompañe en algún trabajo o viaje misionero.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ayúdalo a crear e implementar proyectos misioneros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

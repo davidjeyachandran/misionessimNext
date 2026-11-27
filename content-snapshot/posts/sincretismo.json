@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:00.043Z\"},\"slug\":\"sincretismo\",\"title\":\"Sincretismo\",\"publishDate\":\"2013-07-01T00:03:00.000Z\",\"description\":\"La religión africana es muy prevalente y está profundamente arraigada en los africanos incluso aunque en la superficie o en lo cotidiano ellos puedan proclamar \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QwAjdV2sKLFzkevgHfAjd/aec86ca17e2e5afa46718448f33e0930/doc-3_3.jpg\",\"width\":474,\"height\":306,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:00.043Z"
+  },
+  "slug": "sincretismo",
+  "title": "Sincretismo",
+  "publishDate": "2013-07-01T00:03:00.000Z",
+  "description": "La religión africana es muy prevalente y está profundamente arraigada en los africanos incluso aunque en la superficie o en lo cotidiano ellos puedan proclamar ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6QwAjdV2sKLFzkevgHfAjd/aec86ca17e2e5afa46718448f33e0930/doc-3_3.jpg",
+   "width": 474,
+   "height": 306,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La religión africana es muy prevalente y está profundamente arraigada en los africanos incluso aunque en la superficie o en lo cotidiano ellos puedan proclamar ser cristianos. Esto lleva a un sincretismo en el cual a los espíritus y a los ancestros se les da igual autoridad que a la Palabra de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Casos comunes del sincretismo incluyen este ejemplo:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Enero pasado, en las celebraciones centenarias del partido gobernante, incluyeron dedicar el país a sus ancestros y a los espíritus de sus líderes fallecidos. Sudáfrica es un país que profesa ser cristiano, pero los espíritus ancestrales reciben más honor que Dios mismo. Aunque el matrimonio puede ser entendido superficialmente como una institución divina, en el fondo está la creencia, entre otras, de que el matrimonio es la puerta para la reencarnación de los ancestros. Los cristianos africanos frecuentemente tienen relaciones sexuales antes del matrimonio para ver si su compañera puede tener hijos, y especialmente varones. Los cristianos africanos conversos recurren a médicos brujos para recibir consejo sobre remedios si la oración falla en resolver sus problemas de salud. La Iglesia Cristiana Sión, con sus más de cinco millones de miembros, es el mejor ejemplo de la iglesia nacional en Sudáfrica, por tener elementos del Cristianismo y las costumbres indígenas sincretizadas. Algunos miembros han dicho que pertenecen a la Iglesia Cristiana porque los ancestros revelaron que esa era la iglesia correcta. A continuación un extracto de un miembro que muestra la necesidad de discipulado en muchos lugares en África: “Ellos no usan muti (medicina tradicional), y no dependen de inyangas (sanadores tradicionales) ni sangomas (adivinadores). Solo oran por ti, te dan algo de té, y te hacen vomitar usando agua pura por la que el profeta ha orado. Esta es una de las razones por la que me uní a ellos. Seis meses después de que empecé a asistir a la iglesia fui completamente sanado. Ellos profetizaron sobre mí y me dieron las instrucciones de los ancestros. Después de obedecer todo lo que los ancestros me dijeron, escuché que tenía que volverme un ministro en la iglesia”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

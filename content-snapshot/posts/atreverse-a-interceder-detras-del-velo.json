@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:02.648Z\"},\"slug\":\"atreverse-a-interceder-detras-del-velo\",\"title\":\"Atreverse a interceder detrás del velo\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"En una conferencia del ministerio Manarah se les explicó a los asistentes que “si querían saber de las mujeres musulmanas, no podían atreverse a hablar de ellas, o saber de ellas, si antes no estaban dispuestas a orar por ellas”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2A19zsraaEejl5lvxNwwrA/3f149ada4dbc5ecdeb12fc9a987e2f40/noalcanzadosvamossep23-pdf.png\",\"width\":592,\"height\":393,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:02.648Z"
+  },
+  "slug": "atreverse-a-interceder-detras-del-velo",
+  "title": "Atreverse a interceder detrás del velo",
+  "publishDate": "2023-09-01T00:00:00.000Z",
+  "description": "En una conferencia del ministerio Manarah se les explicó a los asistentes que “si querían saber de las mujeres musulmanas, no podían atreverse a hablar de ellas, o saber de ellas, si antes no estaban dispuestas a orar por ellas”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2A19zsraaEejl5lvxNwwrA/3f149ada4dbc5ecdeb12fc9a987e2f40/noalcanzadosvamossep23-pdf.png",
+   "width": 592,
+   "height": 393,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al entender esto, Cristina Gumbs, Romina Manzini, y Adriana Salcedo decidieron empezar a orar por las mujeres del islam, por lo que abrieron este grupo llamado Detrás del Velo, en septiembre del año 2020.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El propósito de este ministerio, basado en Mateo 28:18-20, tenía dos propósitos; en primer lugar, orar por la mujer latina en el campo transcultural entre los hijos de Ismael, y, en segundo lugar, orar por los contactos de ellas. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desde el primer día, han orado por naciones y pueblos, según las peticiones de Visión 5.9 (Ministerio de alcance a las etnias y pueblos musulmanes).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tampoco han faltado las peticiones de las misioneras. “Empezamos a orar por una hora, este año tuvimos que extenderlo, y aún quedan peticiones que tenemos que cubrir durante el resto de toda la semana. Si sabes de una misionera en tu iglesia, estamos aquí para orar”, dijo Cristina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Movilizadores del equipo Venezuela",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

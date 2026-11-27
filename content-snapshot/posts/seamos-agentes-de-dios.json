@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:43.518Z\"},\"slug\":\"seamos-agentes-de-dios\",\"title\":\"Seamos agentes de Dios\",\"publishDate\":\"2010-06-01T00:04:00.000Z\",\"description\":\"La iglesia que no ora, no está consciente de la presencia de Dios. Se podría decir que “Dios está en el cielo y aquí en la tierra no sentimos Su presencia”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1qrQvPupTwPEsFsSOTAGnY/34d28682b026888c8caf0edf11ab91a9/doc-4_11.jpg\",\"width\":283,\"height\":238,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:43.518Z"
+  },
+  "slug": "seamos-agentes-de-dios",
+  "title": "Seamos agentes de Dios",
+  "publishDate": "2010-06-01T00:04:00.000Z",
+  "description": "La iglesia que no ora, no está consciente de la presencia de Dios. Se podría decir que “Dios está en el cielo y aquí en la tierra no sentimos Su presencia”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1qrQvPupTwPEsFsSOTAGnY/34d28682b026888c8caf0edf11ab91a9/doc-4_11.jpg",
+   "width": 283,
+   "height": 238,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué recomendaciones le daría a una iglesia que no ora?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La iglesia que no ora, no está consciente de la presencia de Dios. Se podría decir que “Dios está en el cielo y aquí en la tierra no sentimos Su presencia”. La única comunión es por medio de la oración y esto empieza al darnos cuenta de Su presencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La misión está en el ADN de la iglesia. Sin misión no hay iglesia y una iglesia sin misión no es una iglesia. La misión es ser enviado, es vivir las palabras de Jesús: “Como el Padre me envió, así también yo los envío. Y al decir esto, sopló, les dijo: Recibid el Espíritu Santo”. En el poder del Espíritu Santo colaboramos en la Missio Dei, la misión de Dios, al testificar por nuestras vidas y palabras sobre las Buenas Nuevas de nuestra salvación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Puede darnos ejemplos prácticos de cómo una iglesia puede orar por las misiones? Hay maneras muy prácticas de participar y orar por la misión de Dios, tales como: 1. Conformar mi corazón más y más al corazón de Cristo y a su misión. 2. Testificar con mi vida y palabras en mi familia que Dios es amor. 3. Colaborar con mi iglesia en ministerios de testimonio y servicio a los más necesitados del barrio y la ciudad donde vivo. 4. Ser informado de las misiones y los misioneros que mi iglesia apoya y sostiene por sus oraciones y ofrendas. 5. Participar y orar por misiones de corto plazo a nivel local, nacional e internacional. 6. Orar a Dios para conocer e identificarme con la misión que Él tiene para mi vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo ve usted que está afectado al mundo entero la oración?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El mundo será afectado por la oración en la medida en que nos mantengamos firmes en nuestro testimonio. La Iglesia madre de Jerusalén nos enseña cómo orar (Hechos 4:29 y 30). El testimonio de los fieles transformará al mundo por sus palabras y hechos. Debemos orar por el mundo en la medida en que estemos dispuestos a comprometernos en ser agentes de Dios para la transformacion de la humanidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oracion"
+  }
+ }
+}

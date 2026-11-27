@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:10.888Z\"},\"slug\":\"haciendo-mucho-con-poco\",\"title\":\"Haciendo mucho con poco\",\"publishDate\":\"2022-12-01T00:04:00.000Z\",\"description\":\"El dinero es casi siempre lo primero que viene a la mente cuando se piensa en las misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4JgYVxudBHOdDGUgnRD97L/c53f4073bc12f8492e344c8053d3beae/doc-4_5.jpg\",\"width\":285,\"height\":188,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:10.888Z"
+  },
+  "slug": "haciendo-mucho-con-poco",
+  "title": "Haciendo mucho con poco",
+  "publishDate": "2022-12-01T00:04:00.000Z",
+  "description": "El dinero es casi siempre lo primero que viene a la mente cuando se piensa en las misiones.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4JgYVxudBHOdDGUgnRD97L/c53f4073bc12f8492e344c8053d3beae/doc-4_5.jpg",
+   "width": 285,
+   "height": 188,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El dinero es casi siempre lo primero que viene a la mente cuando se piensa en las misiones. No debemos evitar el tema, pues es parte del discipulado y la movilización. Si tomáramos en cuenta la proporción de veces que Jesús habló acerca del dinero, nos daríamos cuenta que lo hizo 60 veces más que del bautismo, 10 veces más que de la oración, y 4 veces más que del amor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando hablamos de dinero, se exponen nuestras actitudes y creencias profundas. Detrás de cada comentario, puede manifestarse vergüenza, ignorancia, orgullo, impotencia o materialismo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La ofrenda derivada de una motivación correcta, otorgada generosamente y administrada sabiamente, genera bendición tanto al receptor como al dador y glorifica a Dios”, dijo Jony Marca, pastor en Bolivia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los fondos para misiones están relacionados a un discipulado transformador. Un alto porcentaje de cristianos no son fieles con sus diezmos y ofrendas, y obviamente esto afecta los recursos disponibles para la obra misionera de la iglesia local. El problema no es que haya una falta de recursos, sino que hay una falta de obediencia y una falta de fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En un mundo donde existen tantas ideas equivocadas acerca del dinero, es posible traer esperanza. Tenemos la oportunidad de glorificar a Dios en la forma en que motivamos a Su Iglesia para que participe en la misión, por medio de ofrendar recursos económicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Las iglesias de Macedonia y Acaya, en extrema pobreza y bajo persecuciones, se solidarizan con sus hermanos pobres de Judea. Por más necesitados que estaban y lo nuevos que eran en la fe, no se privaron de cooperar con la causa de Cristo con sacrificio, amor y gozo, en regiones distantes, más allá de sus cuatro paredes. ¡Imitémosles!”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Federico Bertuzzi, pastor y misionero argentino, Exdirector ejecutivo de COMIBAM Internacional",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

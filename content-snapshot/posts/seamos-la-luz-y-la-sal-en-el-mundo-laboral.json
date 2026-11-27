@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:32.929Z\"},\"slug\":\"seamos-la-luz-y-la-sal-en-el-mundo-laboral\",\"title\":\"Seamos la luz y la sal en el mundo laboral\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"“Que la luz de ustedes alumbre delante de todos, para que todos vean sus buenas obras y glorifiquen a su Padre, que está en los cielos.” Mateo 5:16\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/f2kq0iRT4yRGIPhkGPDIV/3a35e3d61bba9685e67145771de74ef5/pexels-lorena-mart__nez-2320244.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:32.929Z"
+  },
+  "slug": "seamos-la-luz-y-la-sal-en-el-mundo-laboral",
+  "title": "Seamos la luz y la sal en el mundo laboral",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "“Que la luz de ustedes alumbre delante de todos, para que todos vean sus buenas obras y glorifiquen a su Padre, que está en los cielos.” Mateo 5:16",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/f2kq0iRT4yRGIPhkGPDIV/3a35e3d61bba9685e67145771de74ef5/pexels-lorena-mart__nez-2320244.jpg",
+   "width": 6000,
+   "height": 4000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No es coincidencia que Jesús basara muchas de sus parábolas e ilustraciones en actividades ocupacionales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Y es que mientras trabajamos tenemos la oportunidad de mostrar la diferencia que Dios hace en nuestras vidas y es a través del cual Dios nos hace más como Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Nuestro testimonio en el trabajo tiene vital importancia. Es difícil que nuestros colegas evalúen nuestra relación con Dios o nuestro servicio en la iglesia, pero sí pueden formarse opiniones en base a nuestra actitud en el trabajo”, dijo Graeme Kent, misionero con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por eso debemos orar por los cristianos que van al trabajo cada día. Y entender que “el trabajo secular no es menos honroso ante Dios que el de un pastor por ejemplo, ya que el ministerio no es la única manera de glorificarlo. De hecho, Dios llama a la mayoría de cristianos a esferas ‘comunes’ de trabajo y al aceptar este llamado podemos cumplir su voluntad”, dijo Andre Yee, ejecutivo de tecnología.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El trabajo debe ser una herramienta para ayudar al resto y no sólo para nuestro propio beneficio y hasta que no lo hagamos, no nos sentiremos realizados. Debemos tener una vocación de sacrificio, servidumbre y desinterés, dijo Timothy Keller, autor y pastor estadounidense.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando sólo trabajamos para conseguir lo que queremos, mostramos que el Evangelio aún no ha cambiado nuestro corazón, ya que el Evangelio nos hace agradecidos, generosos, humildes y nos da paz interior. ¡Dejemos que el Evangelio transforme cada área de nuestra vida!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  }
+ }
+}

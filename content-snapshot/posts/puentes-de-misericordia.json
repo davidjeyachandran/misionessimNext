@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:39.853Z\"},\"slug\":\"puentes-de-misericordia\",\"title\":\"Puentes de misericordia\",\"publishDate\":\"2023-09-01T00:35:00.000Z\",\"description\":\"Equipos de profesionales han servido por más de 16 años entre los no alcanzados en zonas con menos Evangelio en México.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5lKYUBPKIZl1d68RJz68mX/c4f0e22cd890acf02da4e091e1db7532/doc-35_4.jpg\",\"width\":1307,\"height\":656,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:39.853Z"
+  },
+  "slug": "puentes-de-misericordia",
+  "title": "Puentes de misericordia",
+  "publishDate": "2023-09-01T00:35:00.000Z",
+  "description": "Equipos de profesionales han servido por más de 16 años entre los no alcanzados en zonas con menos Evangelio en México.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5lKYUBPKIZl1d68RJz68mX/c4f0e22cd890acf02da4e091e1db7532/doc-35_4.jpg",
+   "width": 1307,
+   "height": 656,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Equipos de profesionales han servido por más de 16 años entre los no alcanzados en zonas con menos Evangelio en México. El médico veterinario Rafael Vázquez moviliza a los profesionales a ser parte de viajes de corto plazo, usando sus habilidades para bendecir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ofrecemos diferentes servicios gratuitos como punta de lanza para acercarnos a comunidades y llevar el Evangelio, entrar y crear puentes”, Rafael dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con donaciones de animales para proyectos domésticos de auto sostenimiento y asesoría veterinaria de Rafael, esta es una de las maneras en que los profesionales usan sus habilidades para alcanzar con amor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los proyectos nos permiten entrar a comunidades donde son intolerantes al Evangelio y presencia de cristianos. Permiten acercarnos a las gentes de las comunidades, y que estos vean que no somos personas malas, que queremos ayudarles en sus necesidades”,",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rafael dijo. En la etnia wixarika, se empezó un comedor hace 5 años. “Fue iniciada en conjunto con dos matrimonios misioneros. Nosotros hemos estado apoyando, movilizando equipos y brigadas a esta etnia”, dijo Rafael. En los viajes misioneros, se detectó por parte de los doctores mucha desnutrición en una comunidad. Se empezó un proyecto de alimentación y a su vez, un estudio bíblico. También se discipula a los más avanzados, y ya se han bautizado 50 personas, incluso ya hay una iglesia. Están investigando cómo apoyar con la siembra de árboles frutales en este lugar donde hay falta de agua. “A pesar de que no querían ayuda porque éramos cristianos, poco a poco se empezó la amistad con la gente del pueblo y se extendió a través de diferentes servicios generando puentes de misericordia”, Rafael dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

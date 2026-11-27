@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:46.582Z\"},\"slug\":\"prevenir-para-no-lamentar\",\"title\":\"Prevenir para no lamentar\",\"publishDate\":\"2012-06-01T00:06:00.000Z\",\"description\":\"Luis y su familia fueron hace más de un año a vivir a una ciudad de Bolivia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1OWCXN2w7IJ6QDfWrDggHv/972c3704fe19e2b5b6c2ffa1a9e82eff/doc-6_3.jpg\",\"width\":402,\"height\":545,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:46.582Z"
+  },
+  "slug": "prevenir-para-no-lamentar",
+  "title": "Prevenir para no lamentar",
+  "publishDate": "2012-06-01T00:06:00.000Z",
+  "description": "Luis y su familia fueron hace más de un año a vivir a una ciudad de Bolivia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1OWCXN2w7IJ6QDfWrDggHv/972c3704fe19e2b5b6c2ffa1a9e82eff/doc-6_3.jpg",
+   "width": 402,
+   "height": 545,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luis y su familia fueron hace más de un año a vivir a una ciudad de Bolivia. Como son de un país vecino, se confiaron y no se informaron lo suficiente sobre temas de salud y posibles riesgos. Al llegar al campo, el clima caluroso los deshidrató, bajaron de peso y estuvieron en riesgo de contraer dengue hemorrágico. Por eso, él dice que es importante que uno vaya bien preparado e investigando temas prácticos de salud.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Necesitamos el asesoramiento de alguien que haya vivido en el lugar y no sólo que haya leído del lugar y haga un informe o alguien que lo haya visitado un par de veces. Gente que sepa y que asesore al misionero. Las condiciones de clima, de lugar, las enfermedades frecuentes, vacunas necesarias, vitaminas, etc. para estar más preparados”, mencionó Luis.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una correcta investigación del lugar al que se va, ayudará a que el misionero pueda prever de mejor manera, enfermedades que podría contraer en el campo. También es necesario que el misionero sea sometido a un examen médico completo y así conocer su estado real de salud. Dorothea Kirkendall, misionera de Wycliffe, entrenadora y promotora de salud entre los misioneros dice: “El misionero debe hacerse un examen físico completo para que sepa cuáles son las debilidades de su cuerpo que deben ser fortalecidas antes de ir al campo. Debe conocer bien la historia clínica de la familia y cómo podría afectar sus propios cuerpos”, dijo Kirkendall.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ir preparado, con una buena investigación sobre las condiciones del país y sobre tu propia salud es muy importante. Sin embargo, no se debe vivir en pánico a la enfermedad y que esto sea una razón para no cumplir con el llamado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mirtha Espino, misionera que sirvió en África sufrió algunas enfermedades de la zona. Aunque sabía de los riesgos del lugar, no por eso dejó de hacer la obra, sino que continuó trabajando con el amor que Dios le dio por los africanos. “Yo humanamente hice lo que tenía que hacer para cuidarme, pero no iba a volverme loca. Si iba a estar pensando que no me diera ninguna enfermedad y que mi cuerpo esté intacto, entonces no habría hecho la obra misionera”, dijo Mirtha.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay que obedecer a Dios sin dejar de hacer tu parte en el cuidado. La prevención es una manera muy sabia de cumplir con el llamado y don especial que has recibido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

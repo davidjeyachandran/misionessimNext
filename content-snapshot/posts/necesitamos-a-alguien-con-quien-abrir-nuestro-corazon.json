@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:03.007Z\"},\"slug\":\"necesitamos-a-alguien-con-quien-abrir-nuestro-corazon\",\"title\":\"Necesitamos a alguien con quien abrir nuestro corazón\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Al estar en el campo, tener a alguien con quien podamos conversar acerca de nuestro caminar diario es fundamental.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1LCGJZbMP2FmwoHYbSrhLX/171a6919b74c6518b620fd504251ac0c/2016-12-VidaEspiritualVAMOS-pdf.png\",\"width\":656,\"height\":478,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:03.007Z"
+  },
+  "slug": "necesitamos-a-alguien-con-quien-abrir-nuestro-corazon",
+  "title": "Necesitamos a alguien con quien abrir nuestro corazón",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Al estar en el campo, tener a alguien con quien podamos conversar acerca de nuestro caminar diario es fundamental.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1LCGJZbMP2FmwoHYbSrhLX/171a6919b74c6518b620fd504251ac0c/2016-12-VidaEspiritualVAMOS-pdf.png",
+   "width": 656,
+   "height": 478,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El trabajo y el esfuerzo del día a día nos agotan y muchas veces terminamos tan cansados que no nos percatamos de las cosas en las que estamos fallando.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para Sergio Galaz, director de ProVisión Chile, la dinámica de rendir cuentas debe ser parte de nuestra formación como misioneros. “Todos nos debemos a todos y es un excelente ejercicio tener a quien rendir cuentas, básicamente para recibir consejos y ayuda en los momentos en que lo necesitamos. Nos hace bien expresarnos abriendo el corazón a quien nos da la absoluta confianza de ser nuestro mentor”, dice.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El rendimiento de cuentas más importante lo hacemos con Dios, cuando confesamos nuestras faltas. “Cuando trabajamos para alguien hay que dar cuentas y en el reino de Dios no debe ser diferente. Esto nos ayudará a mantenernos enfocados en lo que debemos hacer y nos será de motivación a ejercer bien nuestro ministerio”, dice Oscania Soriano, pastora en República Dominicana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Saber que cuentas con una persona es importante. Tener un compañero de oración, una persona que te hace preguntas, cómo está tu vida, cómo caminas. No para exigir, sino alguien que te hace reflexionar sobre eso”, dice Zaza, directora de PMI.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tener a una persona que nos confronte en amor, nos aconseje y con quien nos sintamos cómodos, es un privilegio que nos ayudará en nuestro crecimiento espiritual.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  }
+ }
+}

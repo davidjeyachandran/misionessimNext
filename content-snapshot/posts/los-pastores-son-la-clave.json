@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:35.235Z\"},\"slug\":\"los-pastores-son-la-clave\",\"title\":\"Los pastores son la clave\",\"publishDate\":\"2013-12-01T00:12:00.000Z\",\"description\":\"El rol de del pastor en la movilización es clave y esencial, alguien por ahí dijo que algunos pastores son la etnia más difícil de alcanzar, pero creo que ha si\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"49DqUNSlOQHaxQRyyrDOwd\"},\"slug\":\"/la-movilizacion-misionera\",\"title\":\"La Movilización Misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/70PbTmCV0e3d9M04wGzAgU/572ab7b5bdae50c4c019cb4466c3f45f/doc-12_6.jpg\",\"width\":225,\"height\":159,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:35.235Z"
+  },
+  "slug": "los-pastores-son-la-clave",
+  "title": "Los pastores son la clave",
+  "publishDate": "2013-12-01T00:12:00.000Z",
+  "description": "El rol de del pastor en la movilización es clave y esencial, alguien por ahí dijo que algunos pastores son la etnia más difícil de alcanzar, pero creo que ha si",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/70PbTmCV0e3d9M04wGzAgU/572ab7b5bdae50c4c019cb4466c3f45f/doc-12_6.jpg",
+   "width": 225,
+   "height": 159,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El rol de del pastor en la movilización es clave y esencial, alguien por ahí dijo que algunos pastores son la etnia más difícil de alcanzar, pero creo que ha sido porque en el trabajo que realizaron los primeros misioneros que vinieron a Latinoamérica y plantaron iglesias mas no plantaron la visión misionera. Las misiones eran sólo para americanos o anglosajones, pero no para los mismos latinos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando empezó a ver una demanda de que algunos eran llamados de Dios para salir al campo misionero, le sonó discordante a la iglesia y para los pastores no tenía ningún sentido. Porque se creía que el rol del pastor era la iglesia local y alcanzar a su comunidad pero en ningún caso mirar más allá de su radio de acción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los pastores van entendiendo que la obra de evangelización es una obra simultánea que se da tanto en el ámbito local, como más allá de nuestras fronteras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sergio Galaz de Chile",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-movilizacion-misionera",
+   "title": "La Movilización Misionera"
+  }
+ }
+}

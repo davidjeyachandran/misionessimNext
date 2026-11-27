@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:22.224Z\"},\"slug\":\"la-espera-que-no-desespera\",\"title\":\"La espera que no desespera\",\"publishDate\":\"2010-01-01T00:01:00.000Z\",\"description\":\"A veces los casados miran a los solteros con indiferencia, antipatía o con pena por verlos solos; pero, ser soltero es una gran ventaja y a lo largo de la histo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2UT4eP6qPq5Ot0p9jXBBT3/302552e74d0204463040bda44571c191/doc-1_2.jpg\",\"width\":663,\"height\":561,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:22.224Z"
+  },
+  "slug": "la-espera-que-no-desespera",
+  "title": "La espera que no desespera",
+  "publishDate": "2010-01-01T00:01:00.000Z",
+  "description": "A veces los casados miran a los solteros con indiferencia, antipatía o con pena por verlos solos; pero, ser soltero es una gran ventaja y a lo largo de la histo",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2UT4eP6qPq5Ot0p9jXBBT3/302552e74d0204463040bda44571c191/doc-1_2.jpg",
+   "width": 663,
+   "height": 561,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces los casados miran a los solteros con indiferencia, antipatía o con pena por verlos solos; pero, ser soltero es una gran ventaja y a lo largo de la historia se ha visto la mano de Dios usándolos poderosamente para mostrar Su amor hacia la humanidad, así como Jesús; quién era soltero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los solteros pueden vivir en lugares alejados, ayudando a otras personas sin la preocupación por los hijos, el esposo o esposa. Pueden tener una vida tranquila y feliz, compartiendo del amor de Cristo con otras personas, relacionándose mejor y siendo ejemplo, como un hermano o una hermana mayor para los niños y adolescentes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rocío Silva (Chile), misionera soltera que trabaja en un orfanato para JuCUM en Camerún, África, expresó, “Yo estoy feliz y segura en este estado. Las luchas existen pero yo siento que Dios me usa, y a través de los niños, Él suple la falta de mi familia. Los niños son para mí por ahora todo lo que necesito”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-solteria",
+   "title": "La Solteria"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:42.531Z\"},\"slug\":\"pidamos-al-dueno-de-la-mies-que-envie-obreros\",\"title\":\"Pidamos al Dueño de la mies que envíe obreros\",\"publishDate\":\"2010-06-01T00:03:00.000Z\",\"description\":\"Hay tanta necesidad de obreros, de más personas que lleven paz y esperanza a las naciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7a7VLhQeO5ImwxEhv07gKI/b8c9d9ff80cd724276de0bc130f9de32/doc-3_4.jpg\",\"width\":246,\"height\":184,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:42.531Z"
+  },
+  "slug": "pidamos-al-dueno-de-la-mies-que-envie-obreros",
+  "title": "Pidamos al Dueño de la mies que envíe obreros",
+  "publishDate": "2010-06-01T00:03:00.000Z",
+  "description": "Hay tanta necesidad de obreros, de más personas que lleven paz y esperanza a las naciones.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oracion"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7a7VLhQeO5ImwxEhv07gKI/b8c9d9ff80cd724276de0bc130f9de32/doc-3_4.jpg",
+   "width": 246,
+   "height": 184,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay tanta necesidad de obreros, de más personas que lleven paz y esperanza a las naciones. La iglesia debe unirse en oración porque esto es fundamental sin embargo, hay iglesias donde se ha enfriado la llama de la oración en unidad. Somos hijos de Dios y necesitamos comunicarnos con nuestro Padre, depender de Él y pedirle ayuda en una emergencia o agradecerle por sus múltiples bendiciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Una iglesia que no ora entra a sus luchas sin la ayuda del Señor. No orar, significa que no se necesita de Dios y se ignora su mandamiento que nos dice que debemos orar, según Filipenses 4:6”, nos recuerda, Thomas Carl Hilgeman (Guatemala), misionero y consultor educativo de Misioneros Iberoamericanos Sirviendo en todo el Mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entonces la oración es la demostración de nuestra total dependencia a Dios como nuestro Padre Celestial y la iglesia del Señor Jesucristo está en la obligación de interceder por los misioneros enviados a los pueblos no alcanzados. “Estos obreros están comunicando el mensaje de amor, perdón, salvación y vida eterna en la persona de Jesucristo, ya son miles de misioneros que están afectando muchas etnias del mundo”, resalta Armando Osorio Izaguirre, presidente de la Fraternidad de Apoyo Misionero de Nicaragua “FAMNI”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

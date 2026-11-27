@@ -1,0 +1,457 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:01.517Z\"},\"slug\":\"netflix-convierte-una-maraton-en-un-ministerio\",\"title\":\"Netflix: ¡Convierte una  maratón en un ministerio!\",\"publishDate\":\"2021-04-18T22:00:34.000Z\",\"description\":\"Aparte de los programas obvios para usar para evangelizar, puedes usar cualquier serie o película en una discusión de tu grupo pequeño. Casi siempre hay un mensaje profundo que se presta para un devocional o conversación espiritual. Por ejemplo, tu grupo puede mirar una película juntos o aparte , conversar y compartir un pequeño devocional.\",\"categories\":[\"Discipulado\",\"Iglesia\",\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hbPhABrC77vH81L3rcwn5/d484404bd1cf6a4de1e35a3eb4d81356/netflix-convierte-una-maraton-en-un-ministerio.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:18:01.517Z"
+  },
+  "slug": "netflix-convierte-una-maraton-en-un-ministerio",
+  "title": "Netflix: ¡Convierte una  maratón en un ministerio!",
+  "publishDate": "2021-04-18T22:00:34.000Z",
+  "description": "Aparte de los programas obvios para usar para evangelizar, puedes usar cualquier serie o película en una discusión de tu grupo pequeño. Casi siempre hay un mensaje profundo que se presta para un devocional o conversación espiritual. Por ejemplo, tu grupo puede mirar una película juntos o aparte , conversar y compartir un pequeño devocional.",
+  "categories": [
+   "Discipulado",
+   "Iglesia",
+   "Medios digitales",
+   "Misión Urbana",
+   "Tecnología"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3hbPhABrC77vH81L3rcwn5/d484404bd1cf6a4de1e35a3eb4d81356/netflix-convierte-una-maraton-en-un-ministerio.jpg",
+   "width": 1280,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aparte de los programas obvios para usar para evangelizar, puedes usar cualquier serie o película en una discusión de tu grupo pequeño.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Casi siempre hay un mensaje profundo que se presta para un devocional o conversación espiritual. Por ejemplo, tu grupo puede mirar una película juntos o aparte , conversar y compartir un pequeño devocional.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un ejemplo: “Buscando a Nemo” Preguntas para conocerse:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "-   ¿Sabes nadar? ¿Cómo aprendiste?       ¿Prefieres el mar o una piscina? -   Comenta sobre tu papá, ¿era protector,       demandante, amoroso, gracioso, etc.?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Preguntas sobre la película:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Cuál fue la parte más graciosa? Comenta sobre eso.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Qué personaje te gustó más y por qué?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Nemo tenía una debilidad. Su aleta estaba dañada. ¿Qué debilidad tienes tú? ¿Has aprendido a sobreponerte?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿De qué tenía miedo Marlin? ¿Crees que el miedo es un obstáculo para vivir una vida buena?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Otro pez aconsejó a Marlin: “Si no dejas que nada le pase, entonces nada le pasará”, ¿qué significa?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Haz una lista de las 5 últimas oraciones que les dijiste a tus papás. ¿De qué tipo de cosas hablaron?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Qué actitud tienes con tus papás?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un devocional",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Encontrando a Nemo es la historia de un pez que desobedece a su papá al nadar hacia el mar abierto, donde es capturado por un buceador y colocado muy lejos de casa, en una pecera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ese podría ser el final de la historia, excepto que ese pez tenía un papá, un papá que lo amaba tanto que estaba preparado para nadar el océano entero solo para rescatar a su hijo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios es llamado nuestro Padre 265 veces solo en el Nuevo Testamento. Necesitamos darnos cuenta de que Él es nuestro Padre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La historia de Nemo es la historia de cada uno de nosotros. La biblia podría fácilmente tener un nuevo título: “Encontrando a Nemo” o “Encontrando a Moisés” o “Encontrando a Ana” o “Encontrando a… (tu nombre)”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tenemos un Padre Celestial. Hemos desobedecido y en muchas maneras decidimos nadar fuera de los límites, hacia el mar abierto. Pero cuando reconocemos que hemos desobedecido y queremos que Él sea nuestro Padre, aceptamos a Jesús –quien murió por nosotros-, y nos convertimos en los hijos de Dios, y lo podemos llamar PAPÁ – abba.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Y porque ya somos sus hijos, Dios mandó el Espíritu de su Hijo a nuestros corazones; y el Espíritu clama: «¡Abbá! ¡Padre!» 7 Así pues, tú ya no eres esclavo, sino hijo de Dios; y por ser hijo suyo, es voluntad de Dios que seas también su heredero.” Gálatas 4:6-7",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pregunta para pescar:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cómo has sentido el amor de Dios como tu Padre? ¿Te gustaría sentirlo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Discipulando a los jóvenes por Zoom",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Involucrar a los jóvenes en la iglesia ha sido difícil durante la pandemia, pero los líderes juveniles en América Latina han comenzado a compartir ideas para hacer que el estudio de la Biblia y el compañerismo sean cautivadores nuevamente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Lo mejor es discipular a los jóvenes cara a cara, pero desde que comenzó la pandemia y los confinamientosalgunos líderes no sabían cómo hacer que las reuniones por Zoom fueran interesantes e interactivas. Al escuchar de sus dificultades, comencé a orar para que Dios nos mostrara el camino a seguir”, dijo Cynthia Sundman, asesora del liderazgo de jóvenes con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cynthia también comenzó a investigar y compilar enfoques creativos para ayudar a conectarse con los jóvenes a través de videollamadas. Lo compartió con otros líderes a través de Facebook, y estos lo aplicaron en sus reuniones del ministerio de jóvenes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ahora, grupos de 20 o más líderes de todo el continente se reúnen cada dos meses para intercambiar métodos para mejoran la participación y el aprendizaje.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Nos reunimos para aprender una nueva idea, practicarla en grupos pequeños y compartir otras ideas creativas entre nosotros. También estamos conectados en un grupo de WhatsApp para compartir ideas, orar y animarnos unos a otros todos los días”, agregó Cynthia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las reuniones de Zoom han unido a los líderes de jóvenes en varios países de Latinoamérica, cruzando fronteras geográficas y denominacionales que nunca antes habían considerado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "Gracias al internet y las provisiones creativas de Dios, ahora tenemos múltiples oportunidades para bendecirnos unos a otros. Es fascinante cómo Dios une a las personas para discipularse y servirse. Son tiempos nuevos e innovadores. Dios nos está guiando hacia adelante mostrándonos formas de bendecir a otros y hacer avanzar Su Reino”",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "finalizó Cynthia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

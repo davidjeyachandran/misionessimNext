@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:01.804Z\"},\"slug\":\"ventajas-de-las-obreras-solteras\",\"title\":\"Ventajas de las obreras solteras\",\"publishDate\":\"2015-02-01T00:41:00.000Z\",\"description\":\"La eficacia de las mujeres en misiones en la historia de la Iglesia es un hecho. Se puede decir con confianza que 3 de 4 obreros en el mundo hoy son mujeres.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6UAQWjRft8fCLhykld3cMh/b80a29ba950ab1a460018cab2c4875fe/doc-41_2.png\",\"width\":646,\"height\":471,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:01.804Z"
+  },
+  "slug": "ventajas-de-las-obreras-solteras",
+  "title": "Ventajas de las obreras solteras",
+  "publishDate": "2015-02-01T00:41:00.000Z",
+  "description": "La eficacia de las mujeres en misiones en la historia de la Iglesia es un hecho. Se puede decir con confianza que 3 de 4 obreros en el mundo hoy son mujeres.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6UAQWjRft8fCLhykld3cMh/b80a29ba950ab1a460018cab2c4875fe/doc-41_2.png",
+   "width": 646,
+   "height": 471,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La eficacia de las mujeres en misiones en la historia de la Iglesia es un hecho. Se puede decir con confianza que 3 de 4 obreros en el mundo hoy son mujeres.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las ventajas de ser soltera en el campo son: • Pueden dedicar más tiempo al ministerio. • Tienen más tiempo a solas, lo cual les permiten concentrarse y desarrollar su relación personal con Dios. • Tienen más control sobre su tiempo para estudiar, viajar y visitar. • Sus horarios son más flexibles y les permiten hacer cambios sin afectar los planes de otros. • Con frecuencia construyen fuertes relaciones de amistad con personas del lugar y con otros. • Se fortalecen aprendiendo a realizar muchas cosas por sí misma. De un lado positivo, típicamente, las mujeres solteras tienen más oportunidades de integrarse en la cultura local, de desarrollar amistades con las mujeres del lugar y de aprender el idioma del lugar, privilegios muchas veces envidiados por las mujeres casadas. Con frecuencia pueden llegar a ser consideradas “miembros” de una familia local. Por Jessie Ritchey, sirviendo en Ecuador con la ACyM Ver el tesis completo en http://bit.ly/ObrerasSolteras",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¿Por qué nosotros los musulmanes no podemos saber que nuestros seres queridos están en el paraíso cuando mueren? ¿Por qué es que sólo los seguidores de Jesús saben exactamente a dónde van después de la muerte?”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Omar, un musulmán devoto",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  }
+ }
+}

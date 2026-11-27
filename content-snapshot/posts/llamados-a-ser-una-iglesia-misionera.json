@@ -1,0 +1,161 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.397Z\"},\"slug\":\"llamados-a-ser-una-iglesia-misionera\",\"title\":\"Llamados a ser una iglesia misionera\",\"publishDate\":\"2024-03-16T00:00:00.000Z\",\"description\":\"Una iglesia misionera toma en serio el DISCIPULADO TRANSFORMADOR que fluye a un INVOLUCRAMIENTO PERSONAL en la Misión de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3xgD0YwRpPyYLx77PK3ZIg/71100218575b7200849683bc336b92c9/influencersvamosmar24-pdf.png\",\"width\":713,\"height\":577,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:57.397Z"
+  },
+  "slug": "llamados-a-ser-una-iglesia-misionera",
+  "title": "Llamados a ser una iglesia misionera",
+  "publishDate": "2024-03-16T00:00:00.000Z",
+  "description": "Una iglesia misionera toma en serio el DISCIPULADO TRANSFORMADOR que fluye a un INVOLUCRAMIENTO PERSONAL en la Misión de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3xgD0YwRpPyYLx77PK3ZIg/71100218575b7200849683bc336b92c9/influencersvamosmar24-pdf.png",
+   "width": 713,
+   "height": 577,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La iglesia está llamada a ser misionera, pero en crear un ministerio de misiones, dejarlos a su suerte o que ellos vean por sí mismos y tratarlos solo como \"un ministerio más de la iglesia\". Éste es el error que la mayoría de congregaciones comete.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En Hechos 11:19-30, vemos lo que realmente es una iglesia misionera, ellos tenían las siguientes características:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Era el resultado del trabajo misionero, impulsado por la persecución.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Fueron bien discipulados al principio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Continuaban basándose en la Palabra de Dios. ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No era una iglesia basada en los “super apóstoles”, sino centrada en Cristo y su meta era “hacer discípulos que hicieran discípulos” ellos predicaban la palabra y discipulaban a las personas y eso se convirtió en una cadena. Además, estudiaban fervientemente la Palabra de Dios y sabían cómo presentar defensa de su fe. Estaban enfocados en la oración y la unidad. Traspasaron barreras sociales y comenzaron a predicar el Evangelio a quienes no eran judíos, eran generosos con los demás, sabían que todo lo que tenían era de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No eran perfectos, pero entendieron bien el concepto de lo que Dios quería que hicieran y se dieron a la tarea logrando mover los cimientos del mundo conocido en ese tiempo y trajeron a muchas personas a los pies de Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente: Curso Rumbo a una iglesia misionera",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

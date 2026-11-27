@@ -1,0 +1,205 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:19.462Z\"},\"slug\":\"dale-a-jesus-tu-profesion\",\"title\":\"¡Dale a Jesús tu profesión!\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Somos más globales que nunca. Nuestro trabajo afecta a otros. Nuevamente, comprométete a seguir la misericordia y la justicia en cada punto en el cual tu trabajo y tu organización se intersecten con otras personas alrededor del mundo.\\nDave English\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/NUFsIf9uSBfY7XJBtWK9C/936c613b8fa297031bd3258e3fc8f89d/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":388,\"height\":533,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:19.462Z"
+  },
+  "slug": "dale-a-jesus-tu-profesion",
+  "title": "¡Dale a Jesús tu profesión!",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Somos más globales que nunca. Nuestro trabajo afecta a otros. Nuevamente, comprométete a seguir la misericordia y la justicia en cada punto en el cual tu trabajo y tu organización se intersecten con otras personas alrededor del mundo.\nDave English",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/NUFsIf9uSBfY7XJBtWK9C/936c613b8fa297031bd3258e3fc8f89d/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 388,
+   "height": 533,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Evangeliza a tus colegas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Considera a los creyentes a tu alrededor como ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "personas a alentar y a los no creyentes como personas por las cuales orar para ganarlas para Cristo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Trabaja con Internacionales. ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "¡Qué gran parte del campo misionero Dios ha traído a nuestra puerta! ¡Puedes realizar misiones transculturales sin salir de casa! Aprovecha el hecho de recibir extranjeros en tu trabajo y hazte amigo de ellos para Cristo. Enseña español y empieza un grupo de estudio bíblico evangelístico.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Sé un “enviador” de misioneros",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": ". En esta guerra, tu labor actual es tan importante como cualquier otra que pudieras tener. Al mismo tiempo, asegúrate de mantener las líneas de provisión y comunicación abiertas a nuestros soldados en los frentes más distantes. Ayuda a reclutar y a entrenar más soldados. Contribuye al apoyo de varios misioneros y no cierres la puerta a la posibilidad de también ser llamado a ministar tiempo completo, tal vez tu profesión sea tu carta de presentación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Ora: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Es importante orar por tu jefe, colegas y clientes. Haz que esto sea parte de tu vida\nde oración diaria. ¡La oración es otra forma en la que puedes servir en varios países a la vez! Los misioneros dependen de la oración. Los hacedores de carpas a veces no necesitan apoyo financiero, sino oración y a veces es más difícil reclutar ese apoyo. Pero sin ella no pueden ser efectivos. Para orar específicamente por alguien, necesitas noticias constantes.\n",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Dave English, www.globalopps.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

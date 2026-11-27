@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:05.243Z\"},\"slug\":\"tu-idioma-es-importante\",\"title\":\"Tu idioma es importante\",\"publishDate\":\"2011-11-01T00:04:00.000Z\",\"description\":\"En muchos lugares, la entrada de traductores a las tribus y comunidades indígenas está prohibida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/290yrrqzOvletD2LY16wV1/8c16e99dbc9c450a3b2708bc39bd4094/doc-4_3.png\",\"width\":514,\"height\":402,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:05.243Z"
+  },
+  "slug": "tu-idioma-es-importante",
+  "title": "Tu idioma es importante",
+  "publishDate": "2011-11-01T00:04:00.000Z",
+  "description": "En muchos lugares, la entrada de traductores a las tribus y comunidades indígenas está prohibida.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/290yrrqzOvletD2LY16wV1/8c16e99dbc9c450a3b2708bc39bd4094/doc-4_3.png",
+   "width": 514,
+   "height": 402,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En muchos lugares, la entrada de traductores a las tribus y comunidades indígenas está prohibida. Los gobiernos ven la traducción y alfabetización, como una amenaza a la cultura y a la oralidad de los pueblos, especialmente de aquellos nómades que no han sido influenciados por la sociedad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además de luchar contra el gobierno, se lucha contra las propias ideas de la gente de los pueblos, que a veces no consideran su idioma como algo valioso. Esto dificulta mucho más la tarea del misionero. Alicia, misionera de FEDEMEC, traductora en comunidades indígenas de Brasil, dice que contrario a lo que piensan, la traducción es una muestra de respeto y del deseo de preservar la cultura de los pueblos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Muchos de estos pueblos pierden la lengua porque no hay nada escrito y, habiendo tanta globalización, muchos jóvenes se avergüenzan de su cultura porque no hay gramática o alfabeto, pensando que su lenguaje es un dialecto y que son inferiores. Cuando ellos ven que tienen idioma escrito, tienen alfabeto, cultura, empiezan a respetar su idioma”, comentó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David y Heidi Coombs, misioneros del ILV cuentan que hay sitios donde las iglesias cristianas están acostumbradas a usar solamente el idioma nacional durante los cultos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Aun cuando no lo entiendan muy bien, a veces resisten la idea de traducir la Biblia a su idioma indígena, porque piensan que su propio idioma no vale o no es digno para adorar a Dios,” contaron los Coombs.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este es un desafío que se le presenta a los misioneros y que requiere de la ayuda de Dios y Su gracia para demostrarles que Dios está interesado en que todas lenguas, adoren Su nombre.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/traduccion-de-la-biblia",
+   "title": "Traducción de la Biblia"
+  }
+ }
+}

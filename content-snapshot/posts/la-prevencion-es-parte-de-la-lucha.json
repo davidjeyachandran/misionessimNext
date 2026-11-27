@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:12.927Z\"},\"slug\":\"la-prevencion-es-parte-de-la-lucha\",\"title\":\"La prevención es parte de la lucha\",\"publishDate\":\"2010-12-01T00:06:00.000Z\",\"description\":\"Era un viaje corto de misiones, Marcus había ido a Zimbabwe en una época muy fuerte de la pandemia del SIDA y VIH.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png\",\"width\":454,\"height\":642,\"description\":\"SIDA: 2010 diciembre\"},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:12.927Z"
+  },
+  "slug": "la-prevencion-es-parte-de-la-lucha",
+  "title": "La prevención es parte de la lucha",
+  "publishDate": "2010-12-01T00:06:00.000Z",
+  "description": "Era un viaje corto de misiones, Marcus había ido a Zimbabwe en una época muy fuerte de la pandemia del SIDA y VIH.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png",
+   "width": 454,
+   "height": 642,
+   "description": "SIDA: 2010 diciembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Era un viaje corto de misiones, Marcus había ido a Zimbabwe en una época muy fuerte de la pandemia del SIDA y VIH. El 40% de la población estaba infectada y el dolor rodeaba el lugar. Una pequeña niña, con menos de 12 años, moría a raíz de complicaciones relacionadas con el SIDA. Marcus no podía entender lo injusto de la vida, se encerró y en una sincera oración le dijo a Dios: ¡¿Por qué?!. Con paciencia, Dios le respondió. “Yo quiero que tú seas útil en esta lucha contra el SIDA”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Marcus Beader, junto a su esposa Jeniffer sirven en el programa Esperanza para el SIDA en Burkina Fasso y ha estado trabajando arduamente como asesor técnico, convencido de que la prevención es extremadamente importante en esta lucha. Debe asistir en la parte logística de transporte y distribución de documentos, así como comunicaciones con SIM y los donantes del programa. Uno de los retos más difíciles que enfrenta es tratar de entender la cultura local y luego, implementar esfuerzos de prevención que se adapten a los cambios. Sin embargo, al oír el testimonio de alguien que verdaderamente ha cambiado de comportamiento, ve el gran trabajo de Dios y eso lo inspira a seguir esforzándose.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Algunas veces, la mejor manera de mostrar el amor de Dios es haciendo lo necesario, el trabajo “casi silencioso”. Es la clave si queremos construir una relación significativa con la gente y verlos impactados por el amor de Dios. Esto no puede hacerse a distancia, toma tiempo. Animo a quienes tengan pasión por aquellos que viven infectados con el VIH a buscar a Dios y ver si hay un lugar en que puedan mostrar la compasión de Cristo de una manera práctica. En todas las cosas que hagamos, amemos a toda la gente con humildad como lo hace Cristo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  }
+ }
+}

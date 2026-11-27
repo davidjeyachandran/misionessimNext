@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:45.698Z\"},\"slug\":\"de-regreso-a-casa-de-regreso-a-la-rutina\",\"title\":\"De Regreso a Casa, ¿De Regreso a la Rutina?\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"Un viaje de corto plazo te cambia la vida, al regresar a casa ya no eres el mismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ZvFCwymJG2L4QS4ZOW8YC/d71988a02d0a40277b633fcc4c83548f/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":338,\"height\":271,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:58:45.698Z"
+  },
+  "slug": "de-regreso-a-casa-de-regreso-a-la-rutina",
+  "title": "De Regreso a Casa, ¿De Regreso a la Rutina?",
+  "publishDate": "2014-03-01T00:00:00.000Z",
+  "description": "Un viaje de corto plazo te cambia la vida, al regresar a casa ya no eres el mismo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3ZvFCwymJG2L4QS4ZOW8YC/d71988a02d0a40277b633fcc4c83548f/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
+   "width": 338,
+   "height": 271,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cómo unir toda esa experiencia adquirida con el día a día y no retornar a la rutina?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al llegar a casa, toma un tiempo para reflexionar y escribir todo lo que has vivido en el viaje misionero: aspectos positivos como negativos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Separar este tiempo es vital, porque te permitirá evaluar dónde estabas antes de salir al campo, dónde estás (Relación con Dios y con otros) y hacia dónde quieres ir. Trata de ser intencional en tus preguntas y sincero en tus respuestas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Agradece a Dios por la oportunidad de conocer otra cultura, relacionarte en otro contexto y ser útil en Su obra. Pídele sabiduría para que puedas volcar todas esas experiencias vividas en lecciones de vida para ti y los que te rodean. Se intencional en tu aprendizaje y en tu caminar con Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tal vez, tengas que realizar cambios radicales en algunas áreas de tu vida. No temas. Permite a Dios obrar en ti, como Él quiera hacerlo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tu tiempo de devocional diario buscando la presencia del Señor traerá paz a tu corazón y confirmará todo cambio que tengas que hacer. Con tu experiencia aún de pocos días puedes motivar a muchos a involucrarse activamente en el cumplimiento de la Gran Comisión, por ello, comparte tu experiencia con otros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  }
+ }
+}

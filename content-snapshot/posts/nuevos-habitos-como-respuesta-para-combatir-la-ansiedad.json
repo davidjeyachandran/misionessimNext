@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:28.046Z\"},\"slug\":\"nuevos-habitos-como-respuesta-para-combatir-la-ansiedad\",\"title\":\"Nuevos hábitos como respuesta para combatir la ansiedad\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"Los trastornos de ansiedad se han disparado durante la crisis sanitaria del 2020 y el cómo abordarlos es una consulta recurrente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1a5YAwm9p4S2DDPdLySeQC/4614bddf6af11e3930a700d4292cd9aa/sin_titulo_8.png\",\"width\":581,\"height\":563,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/nuevos-habitos-como-respuesta-para-combatir-la-ansiedad\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:38:28.046Z"
+  },
+  "slug": "nuevos-habitos-como-respuesta-para-combatir-la-ansiedad",
+  "title": "Nuevos hábitos como respuesta para combatir la ansiedad",
+  "publishDate": "2021-02-18T00:00:00.000Z",
+  "description": "Los trastornos de ansiedad se han disparado durante la crisis sanitaria del 2020 y el cómo abordarlos es una consulta recurrente.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1a5YAwm9p4S2DDPdLySeQC/4614bddf6af11e3930a700d4292cd9aa/sin_titulo_8.png",
+   "width": 581,
+   "height": 563,
+   "description": "Hero blog image for <a href=\"/blog/2021-02/nuevos-habitos-como-respuesta-para-combatir-la-ansiedad\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La respuesta inmediata es el cambio de hábitos. Desde lo alimenticio, pasando por las relaciones, los ambientes laborales y de servicio y hasta el ejercicio, una salud mental equilibrada demanda disciplinas que nos permitan descansar y a la vez orientar nuestra energía adecuadamente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Administrar nuestras emociones y pensamientos de forma sabia y reconocer el origen de nuestros temores es también imperativo para no caer en estados patológicos. Las disciplinas espirituales son el mejor recurso que tenemos no solo para lidiar con los trastornos de ansiedad, sino también para prevenirlos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia habla del afán y de la importancia de pasar tiempo en la presencia de Dios y traer nuestras preocupaciones en oración. Una recomendación son los Salmos; una lectura reflexiva llevada a cabo como oración es muy recomendable en tiempos de estrés, miedo, ansiedad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A través de los Salmos podemos ser confortados. Por supuesto, nuevamente la comunidad pasa a tener relevancia en tiempos de estrés y ansiedad. Pero no confundir la koinonía con el activismo en la iglesia, ya que esto último podría solo terminar aumentando los estados ya críticos de salud mental.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Rolando Campos, psicólogo y misionero movilizador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  }
+ }
+}

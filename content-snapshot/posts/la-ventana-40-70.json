@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:58.031Z\"},\"slug\":\"la-ventana-40-70\",\"title\":\"La ventana 40/70\",\"publishDate\":\"2011-09-01T00:04:00.000Z\",\"description\":\"Europa es parte de lo que llamamos la Ventana 40/70, es un área geográfica trazada entre los grados 40 y 70 al norte de la línea ecuatorial.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xDAE45jq2eIhj6p68TKdZ/d32d85d2c84f5ab26cf79901f0bbd81f/doc-4_2.jpg\",\"width\":431,\"height\":179,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:58.031Z"
+  },
+  "slug": "la-ventana-40-70",
+  "title": "La ventana 40/70",
+  "publishDate": "2011-09-01T00:04:00.000Z",
+  "description": "Europa es parte de lo que llamamos la Ventana 40/70, es un área geográfica trazada entre los grados 40 y 70 al norte de la línea ecuatorial.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1xDAE45jq2eIhj6p68TKdZ/d32d85d2c84f5ab26cf79901f0bbd81f/doc-4_2.jpg",
+   "width": 431,
+   "height": 179,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Europa es parte de lo que llamamos la Ventana 40/70, es un área geográfica trazada entre los grados 40 y 70 al norte de la línea ecuatorial. Se extiende del extremo occidental de Irlanda hasta la punta de Siberia. En un lado, el Océano Atlántico pasa por la Bahía de Vizcaya y al otro lado por el Océano Pacífico bordea el Mar de Bering.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la ventana 40/70 se encuentran no sólo Europa, sino también Eurasia, el Mediterráneo del norte, Rusia, Armenia, los Balcanes, Turquía, la llamada Zona Turca, las ciudades de la antigua Unión Soviética, el antiguo Camino de Seda que va de Grecia a China, Mongolia, la Provincia Xinjiang de China, Korea del Norte, la isla Hokkaido de Japón, para nombrar algunas de las regiones geográficas increíblemente importantes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este es el área más grande del cristianismo en letargo hoy día, pues contiene la mayor cantidad de personas que dicen ser “cristianas”, pero que no son salvos que cualquier otra parte del mundo. La Ventana 40/70 también es el corazón del Islam turco que no es árabe. Según el Dr. Fernando Orihuela, Director del Ministerio Kerygma. Sitio web www.kerigma.com",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  }
+ }
+}

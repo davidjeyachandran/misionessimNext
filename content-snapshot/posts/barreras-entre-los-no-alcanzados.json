@@ -1,0 +1,189 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:00.135Z\"},\"slug\":\"barreras-entre-los-no-alcanzados\",\"title\":\"Barreras entre los no alcanzados\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"Hay barreras o paredes que hacen difícil llevar el Evangelio a más de una etnia con un solo esfuerzo. La barrera o pared representa cualquier cosa que impida el flujo del Evangelio entre dos grupos. Por ejemplo:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2jk9vZcVVcmm1liOJ6Qqpd/39b5bf1ea0d8951d7a8739a0b9f246b0/noalcanzadosvamossep23-pdf.png\",\"width\":460,\"height\":561,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:00.135Z"
+  },
+  "slug": "barreras-entre-los-no-alcanzados",
+  "title": "Barreras entre los no alcanzados",
+  "publishDate": "2023-09-01T00:00:00.000Z",
+  "description": "Hay barreras o paredes que hacen difícil llevar el Evangelio a más de una etnia con un solo esfuerzo. La barrera o pared representa cualquier cosa que impida el flujo del Evangelio entre dos grupos. Por ejemplo:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2jk9vZcVVcmm1liOJ6Qqpd/39b5bf1ea0d8951d7a8739a0b9f246b0/noalcanzadosvamossep23-pdf.png",
+   "width": 460,
+   "height": 561,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Barrera lingüística ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "– El idioma y su comprensión. No se comprenden bien entre los grupos. La base de la investigación son los grupos etno-lingüísticos porque esta pared es muy común y difícil. El idioma es una “barrera de comprensión”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Barrera geográfica ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "– Hay impedimentos geográficos que separan o distinguen entre grupos étnicos. Puede ser distancia o dificultad de terreno. Esas barreras físicas a veces llegan a crear identidades étnicas distintas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Barrera política",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " – Existen situaciones políticas que dividen grupos. Pleitos, guerras o partidos políticos pueden causar división entre el grupo étnico suficientemente para que uno no reciba el Evangelio si viene del otro grupo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Barrera cultural",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " – Hay distinciones culturales que separan a un grupo étnico del otro. Las creencias, costumbres, manera de vestir, historia y cientos de detalles más pueden distinguir entre etnias. Cabe mencionar aquí la diferencia entre lo que podemos llamar “grupos etno-lingüísticos” y “grupos etno-culturales”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hay una tendencia en misiones de hablar de grupos étnicos solamente según los idiomas que hablan. Como hemos dicho, el asunto lingüístico es muy importante y forma una barrera considerable, sin embargo, cometeríamos un gran error al pensar que otras distinciones no importan.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En Marruecos, por ejemplo, se hablan siete o más dialectos del árabe (cada uno debe considerarse como idioma distinto). Sin embargo, el número de grupos beréberes es mayor al doble de este número. En este caso, si ignoramos las realidades culturales y nos fijamos sólo en la realidad lingüística, muchos beréberes seguirán sin acceso al Evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Instituto Lingüístico de Verano está haciendo una investigación buenísima, sólo que su lista es únicamente lingüística y no debe usarse como una lista de grupos étnicos. En su lista aparecen varias lenguas extintas. Muchas veces esos idiomas fueron hablados por grupos étnicos que requieren misioneros, aunque su lengua materna ya se perdió.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su cultura o geografía todavía puede señalar una entidad “etno-cultural” aunque ya no se identifican como un grupo etno-lingüístico distinto. En las siguientes páginas, se encuentran ilustraciones de la diferencia entre “grupos etno- lingüísticos” y “grupos etno-culturales”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente: Departamento de Investigación de COMIMEX",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

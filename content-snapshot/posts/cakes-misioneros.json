@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:05.765Z\"},\"slug\":\"cakes-misioneros\",\"title\":\"Cakes misioneros\",\"publishDate\":\"2016-02-01T00:18:00.000Z\",\"description\":\"En el Norte de Londres en el año 1996 tuve la oportunidad de predicar en una pequeña, pero entusiasta y misionera iglesia bautista.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4nVLHGYsdKgtWxyqS7dILi/be9ad4ee1e47196df97132d4173f6a87/doc-18_4.png\",\"width\":1426,\"height\":586,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:05.765Z"
+  },
+  "slug": "cakes-misioneros",
+  "title": "Cakes misioneros",
+  "publishDate": "2016-02-01T00:18:00.000Z",
+  "description": "En el Norte de Londres en el año 1996 tuve la oportunidad de predicar en una pequeña, pero entusiasta y misionera iglesia bautista.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4nVLHGYsdKgtWxyqS7dILi/be9ad4ee1e47196df97132d4173f6a87/doc-18_4.png",
+   "width": 1426,
+   "height": 586,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el Norte de Londres en el año 1996 tuve la oportunidad de predicar en una pequeña, pero entusiasta y misionera iglesia bautista. Después de la predicación se acercó a mí una muy linda y educada abuelita. Ella me dijo que le había encantado el sermón, y que le gustaría ser parte de mi trabajo misionero con algunas ofrendas. Después de comentarlo con el pastor local, decidí darle todos mis datos y le dije que agradecía mucho su colaboración. Siempre pensé que se trataba de una mujer jubilada, que quería usar algo de sus fondos mensuales para ayudarme. Fue hasta cinco años más tarde que me enteré, por el testimonio de uno de los ancianos de esa iglesia, que esa mujer apoyaba económicamente a cuatro misioneros y lo hacía vendiendo cakes de frutas y tortas de manzana. Ella los elaboraba dos veces por semana y salía a venderlos a 12 libras esterlinas para poder reunir el dinero suficiente para enviar a los diferentes proyectos. No supe, sino hasta después de su muerte, que esta comprometida mujer sufría de artritis y que inclusive con el dolor en sus manos, nunca dejó de amasar los cakes para cumplir su parte con la Gran Comisión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

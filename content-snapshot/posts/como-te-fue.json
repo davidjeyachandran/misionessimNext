@@ -1,0 +1,497 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.467Z\"},\"slug\":\"como-te-fue\",\"title\":\"\\\"¿Cómo te fue?\\\"\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Comúnicate bien\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ljwTiehB14L3Bim0mpMBy/582c277d47b0dea71293e96b3ebd8107/regresoacasavamosdic23-pdf.png\",\"width\":781,\"height\":489,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:57.467Z"
+  },
+  "slug": "como-te-fue",
+  "title": "\"¿Cómo te fue?\"",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Comúnicate bien",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ljwTiehB14L3Bim0mpMBy/582c277d47b0dea71293e96b3ebd8107/regresoacasavamosdic23-pdf.png",
+   "width": 781,
+   "height": 489,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La pregunta más común que oirás cuando regreses a casa es, “¿Cómo estuvo tu tiempo allá?” Algunas personas te harán esta pregunta como un saludo formal, otros realmente quieren saber. Una manera de anticipar el nivel de interés de una persona, es teniendo respuestas para los diferentes tamaños de preguntas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La respuesta de 15 segundos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La respuesta de 1 minuto",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La respuesta de 5 minutos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Piensa en cómo vas a responder a esta pregunta de tal manera que invite una conversación y que dé la gloria a Dios. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Cuando Pablo y Bernabé regresaron a su iglesia enviadora al final del primer período de su servicio misionero, ellos “reunieron a la iglesia y narraron las grandes cosas que Dios había hecho con ellos” (Hechos 14:27 y Hechos 15:4).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Contando historias interesantes",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A la gente le gusta escuchar historias bien contadas. Por eso, necesitamos prepararlas intencionalmente:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Deben ser breves (por lo general deben durar unos 3 minutos).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Evita el exceso de detalles (los muchos nombres, lugares, y fechas distraen).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No mientas ni exageres.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Evita los estereotipos o las generalizaciones sobre el país o la cultura donde sirves.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La historia no debe ser un documental de viaje, sino una invitación a tu experiencia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Evita la tentación de improvisar",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con demasiada frecuencia “volamos”, es decir, tú podrías:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Hablar demasiado tiempo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Usar excesivamente muletillas “ummm”, “ah”, “este...” “o sea…”, y otras palabras que hacen que tus oyentes se duerman.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Utilizar generalizaciones vagas acerca de tu experiencia (Ej. “Fue lindo.”).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No mostrar demasiada emoción ni la alegría que quisieras transmitir.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Perder la oportunidad de compartir una gran historia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mis Presentaciones",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué incluir? Haz una lista de historias interesantes, verdades que Dios te enseñó y lo que viste que Dios estuvo haciendo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Quién es tu audiencia? Tu presentación necesitará ser diferente para los niños de la escuela dominical como para los adultos en la academia bíblica. Adapta tu presentación – historias, fotos, música, etc. – de acuerdo con la audiencia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué quieres que tu audiencia recuerde cuando ellos salgan de tu presentación? El mensaje de Dios debe ser el fundamento de tu presentación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cómo quieres que la audiencia responda? Determina que respuesta quieres antes de que hables. ¿Quieres una respuesta más comprometida… en orar, dar o ir?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué ayuda audiovisual usarás? Una imagen vale más que mil palabras, pero algunas no valen la pena mostrarlas. Selecciona unas cuantas fotos de alta calidad sobre tu experiencia misionera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si quieres que las personas escuchen tus historias y presten atención a tu experiencia misionera, necesitas cuidar lo suficiente la preparación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

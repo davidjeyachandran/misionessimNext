@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:19.107Z\"},\"slug\":\"el-movimiento-de-lausanne-habla-de-los-medios\",\"title\":\"El Movimiento de Lausanne habla de los medios\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"¿Por qué los medios de comunicación nos preocupan?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6bqWgKAcNZRC4tbmMVFJae/a0d8297750481637a5bd54e16cd27495/pexels-flo-dahm-699459.jpg\",\"width\":3024,\"height\":4032,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:19.107Z"
+  },
+  "slug": "el-movimiento-de-lausanne-habla-de-los-medios",
+  "title": "El Movimiento de Lausanne habla de los medios",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "¿Por qué los medios de comunicación nos preocupan?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6bqWgKAcNZRC4tbmMVFJae/a0d8297750481637a5bd54e16cd27495/pexels-flo-dahm-699459.jpg",
+   "width": 3024,
+   "height": 4032,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Vivimos en un mundo dirigido por los medios de comunicación. Anuncios y propaganda nos bombardean todos los días. La mayoría de los esfuerzos de comunicación cristiana de hoy se dirigen hacia los cristianos solamente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas comunicaciones cristianas son tan eternas que no se dirige relevantemente a la cultura local de las personas necesitadas. Quizás tenemos que reexaminar nuestros modelos y estrategias de comunicación para un mayor testimonio efectivo de nuestra Fe. La edad de las cruzadas de masas parece estar desapareciendo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La nueva generación es muy personal. Ellos necesitan personas que puedan construir\nrelaciones con ellos y comunicarse claramente. Hay micro y macro tecnologías que están disponibles a un costo relativamente bajo que pueden llegar a la gente globalmente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El impacto de la globalización puede convertirse en un empujón positivo donde líderes cristianos puedan formar alianzas globales y un fondo de recursos para integrar la comunicación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitamos de los medios para llevar el evangelio a los oyentes con una ofensa mínima sin limitar el poder de transformar a los individuos. Necesitamos buscar y expandir nuestros paradigmas de la comunicación del evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitamos comunicar la verdad, relacionarnos culturalmente, desarrollar comunidad a través de la construcción de relaciones, usar la historia, y preocuparnos por los oprimidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tomado de www.lausanne.org/content/lop/lop-48",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

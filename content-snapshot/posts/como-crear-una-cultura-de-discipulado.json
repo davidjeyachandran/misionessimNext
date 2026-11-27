@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:57.166Z\"},\"slug\":\"como-crear-una-cultura-de-discipulado\",\"title\":\"¿Cómo crear una cultura de discipulado?\",\"publishDate\":\"2025-06-01T00:27:00.000Z\",\"description\":\"Aquí tenemos puntos claves a tener en cuenta según cada etapa, escrita por el Pr. Jorge Vasconcelos con más de 25 años en la misión y en el discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tsaVeJ9Yvj6cBICJfZHU9/51a3f7032e3c2ef9e0d20c0c821ca1e2/doc-27_4.jpg\",\"width\":814,\"height\":556,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:57.166Z"
+  },
+  "slug": "como-crear-una-cultura-de-discipulado",
+  "title": "¿Cómo crear una cultura de discipulado?",
+  "publishDate": "2025-06-01T00:27:00.000Z",
+  "description": "Aquí tenemos puntos claves a tener en cuenta según cada etapa, escrita por el Pr. Jorge Vasconcelos con más de 25 años en la misión y en el discipulado.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3tsaVeJ9Yvj6cBICJfZHU9/51a3f7032e3c2ef9e0d20c0c821ca1e2/doc-27_4.jpg",
+   "width": 814,
+   "height": 556,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aquí tenemos puntos claves a tener en cuenta según cada etapa, escrita por el Pr. Jorge Vasconcelos con más de 25 años en la misión y en el discipulado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Crear una cultura de discipulado implica establecer un ambiente en el que cada creyente entienda y abrace el llamado de Jesús a hacer discípulos. Esto requiere intencionalidad en varios aspectos clave: • Enseñanza centrada en la Palabra: La Biblia es la base del discipulado. Jesús mismo enseñó con las Escrituras y nos llama a seguir su ejemplo (Mateo 28:19-20). • Ejemplo de los líderes: Los pastores y líderes deben modelar la vida de un discípulo, demostrando cómo seguir a Cristo en cada aspecto de la vida. • Enseñanza relacional: Jesús discipuló a través de relaciones personales. Es fundamental que la iglesia fomente conexiones significativas entre los creyentes. • Expectativa de multiplicación: El discipulado no es solo para el crecimiento espiritual personal, sino para reproducir discípulos que hagan lo mismo con otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para que la cultura de discipulado brinde frutos, es necesario desarrollar estructuras que la refuercen. Esto implica: • Mentoreo y acompañamiento: Establecer relaciones discipuladoras donde los creyentes más maduros guíen a otros en su caminar con Cristo. • Oportunidades de servicio: Jesús formó a sus discípulos a través de la práctica. La iglesia debe brindar espacios donde los creyentes puedan aplicar su fe sirviendo a otros. • Ritmos de formación espiritual: La oración, el estudio bíblico y la adoración deben ser parte integral de la vida discipular. • Ambiente de rendición de cuentas: La comunidad cristiana debe fomentar la transparencia y el apoyo mutuo para el crecimiento espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mantener una cultura de discipulado requiere perseverancia y adaptación constante. Algunos principios esenciales incluyen: • Oración constante: La intercesión por el crecimiento espiritual de los discípulos y la expansión del Reino de Dios debe ser una prioridad. • Evaluación continua: Es importante revisar periódicamente cómo la iglesia está cumpliendo con su misión discipuladora y ajustar estrategias cuando sea necesario. • Celebración de frutos espirituales: Destacar testimonios de transformación y discipulado en la iglesia motiva a otros a comprometerse con este estilo de vida. • Compromiso con la formación de líderes: Invertir en la capacitación de nuevos líderes asegura la continuidad del discipulado a largo plazo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  }
+ }
+}

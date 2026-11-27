@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:45.506Z\"},\"slug\":\"los-judios-aprendieron-a-trabajar-juntos-con-otras-culturas\",\"title\":\"Los judíos aprendieron a trabajar juntos con otras culturas\",\"publishDate\":\"2023-06-01T00:09:00.000Z\",\"description\":\"Si leemos la historia de Hechos 11:19-20 podemos observar que había un concepto monocultural en los judíos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7he2TMM1lf2Hs3soJjKxD/170fbe8312311187ad5fd1e5783a2468/doc-9_4.jpg\",\"width\":1237,\"height\":1110,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:45.506Z"
+  },
+  "slug": "los-judios-aprendieron-a-trabajar-juntos-con-otras-culturas",
+  "title": "Los judíos aprendieron a trabajar juntos con otras culturas",
+  "publishDate": "2023-06-01T00:09:00.000Z",
+  "description": "Si leemos la historia de Hechos 11:19-20 podemos observar que había un concepto monocultural en los judíos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7he2TMM1lf2Hs3soJjKxD/170fbe8312311187ad5fd1e5783a2468/doc-9_4.jpg",
+   "width": 1237,
+   "height": 1110,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si leemos la historia de Hechos 11:19-20 podemos observar que había un concepto monocultural en los judíos. Les costaba mucho abrirse y compartir con otras culturas. A causa de la persecución, los hombres salieron esparcidos de sus tierras y predicaron el Evangelio, pero solo lo hicieron con los judíos. Sin embargo, en el versículo 20 un cambio ocurrió.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los varones de Chipre y de Cirene empezaron a hablarle a los gentiles y se formó un nuevo tipo de iglesia: La iglesia de Antioquía, una iglesia de diversidad cultural. De esta iglesia salen los primeros misioneros: Pablo y Bernabé.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios trabaja en equipo, esto se refleja en la Trinidad. Nosotros como Sus hijos, también podemos aspirar a seguir Su modelo. Y cuando el mundo vea, que, a pesar de las diferencias, se puede trabajar en unidad, sabrá que es posible por la gracia de Dios que mora en nosotros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Para que todos sean uno; como tú, oh Padre, en mí, y yo en ti, que también ellos sean uno en nosotros; para que el mundo crea que tú me enviaste”. (Jn. 17:21).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

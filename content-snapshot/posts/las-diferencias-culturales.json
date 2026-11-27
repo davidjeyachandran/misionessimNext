@@ -1,0 +1,538 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:20.318Z\"},\"slug\":\"las-diferencias-culturales\",\"title\":\"Las diferencias culturales\",\"publishDate\":\"2020-01-28T17:12:07.000Z\",\"description\":\"Son frecuentemente reveladas en: ¿Qué tipo de asuntos afectarán? ¿Qué puedes hacer? El que habla por su propia cuenta, busca su propia gloria; pero el que busca la gloria del que lo envió, éste es verdadero, y en él no hay injusticia”. Juan 7:18 De un equipo a una familia Jaime, fue el único latino\",\"categories\":[\"Familia\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hsvky3tq7mMu81rwvGKB0/eb10a1a0464cc07f40ef5d3013c0e086/las-diferencias-culturales.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:17:20.318Z"
+  },
+  "slug": "las-diferencias-culturales",
+  "title": "Las diferencias culturales",
+  "publishDate": "2020-01-28T17:12:07.000Z",
+  "description": "Son frecuentemente reveladas en: ¿Qué tipo de asuntos afectarán? ¿Qué puedes hacer? El que habla por su propia cuenta, busca su propia gloria; pero el que busca la gloria del que lo envió, éste es verdadero, y en él no hay injusticia”. Juan 7:18 De un equipo a una familia Jaime, fue el único latino",
+  "categories": [
+   "Familia",
+   "Misiones transculturales"
+  ],
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3hsvky3tq7mMu81rwvGKB0/eb10a1a0464cc07f40ef5d3013c0e086/las-diferencias-culturales.jpg",
+   "width": 1280,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Son frecuentemente reveladas en:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cómo consideramos el poder y la desigualdad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cómo pensamos de los grupos y de los individuos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cómo tomamos decisiones.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué tipo de asuntos afectarán?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las expectativas del “equipo”",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El estilo de comunicación",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Apertura al cambio",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las ideas del comportamiento/educación de los niños",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las expectativas del estilo de vida",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Humor",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las actitudes a la familia extendida",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El estilo de liderazgo en las iglesias",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué puedes hacer?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No generalices",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ten interés en otros",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No asumas, pregunta",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ora antes de hablar",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Incluye a los demás intencionalmente",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Considera a tu prójimo",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Celebra juntos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comunícate de la mejor manera",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "El que habla por su propia cuenta, busca su propia gloria; pero el que busca la gloria del que lo envió, éste es verdadero, y en él no hay injusticia”.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "   Juan 7:18",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "De un equipo a una familia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Jaime, fue el único latino en un equipo multicultural en el Sudeste Asiático. Ésta era su primera vez trabajando con personas que no eran de su propia cultura o similares, y con el pasar del tiempo el escenario se volvió muy denso. “",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estuvimos sirviendo con los musulmanes en el Sudeste Asiático por 2 años. El panorama de trabajo con los locales parecía extraordinario, pero por dentro como equipo parecía desmoronarse. “Nadie entendía el porqué algunos miembros del equipo actuaban de cierta manera, y la comunicación era muy escasa porque no teníamos tiempo para interactuar o conocernos”, dijo Jaime.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por la manera en que trabajaban, la forma de trabajar de cada uno, y la cultura de los miembros del equipo, con el tiempo, cada uno se volvió muy independiente y solo se reunían una vez cada uno o dos meses. “Esperaba que el trabajar con un equipo bajo la cobertura de una agencia misionera me daría una familia de la cual apoyarme y trabajar en conjunto en el campo, pero eso no era lo que pasaba, hasta que le escribí al director de la agencia en mi país.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Él, sorprendido por lo que pasó, habló con nuestro director de campo y nos visitó por unas semanas, esa visita fue lo que cambió todo”, dijo él. La visita del director local de Jaime trajo como resultado una re-inducción para todos los miembros del equipo, que a pesar que todos tenían ya varios meses sirviendo, hicieron como si empezarán desde el día uno.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tuvimos reuniones de oración, tiempo de compartir y conocernos, capacitaciones, ¡estaba sorprendido! llevaba aquí 6 meses, pero sentía que estaba llegando al campo por primera vez. El equipo se volvió más amigable, más abierto, pasamos de ser solo conocidos o colegas a ser un equipo real, una familia.” “Hoy en día, doy gracias a Dios porque nuestro ministerio se fortalece y crece gracias a que Él nos mostró que no prevaleceremos si caminamos solos, sino en unidad, como un solo cuerpo”, añadió Jaime.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  }
+ }
+}

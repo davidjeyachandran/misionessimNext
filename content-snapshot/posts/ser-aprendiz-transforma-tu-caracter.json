@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:37.444Z\"},\"slug\":\"ser-aprendiz-transforma-tu-caracter\",\"title\":\"Ser aprendiz transforma tu carácter\",\"publishDate\":\"2025-09-01T00:14:00.000Z\",\"description\":\"Más que un requisito impuesto por tu agencia o iglesia, la actitud de aprendiz es una decisión personal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5kiKw9dEmFxMFbksLpa1of/1fdc35845bd38355c70f86af3e99baea/doc-14_4.jpg\",\"width\":278,\"height\":393,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:37.444Z"
+  },
+  "slug": "ser-aprendiz-transforma-tu-caracter",
+  "title": "Ser aprendiz transforma tu carácter",
+  "publishDate": "2025-09-01T00:14:00.000Z",
+  "description": "Más que un requisito impuesto por tu agencia o iglesia, la actitud de aprendiz es una decisión personal.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5kiKw9dEmFxMFbksLpa1of/1fdc35845bd38355c70f86af3e99baea/doc-14_4.jpg",
+   "width": 278,
+   "height": 393,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Más que un requisito impuesto por tu agencia o iglesia, la actitud de aprendiz es una decisión personal. Es una convicción que nace del deseo de crecer y servir con integridad en el lugar donde Dios te está llamando.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La preparación nunca termina. Ser aprendiz es una postura que debe acompañarte toda la vida, como un lazo atado al cuello. Aprenderás no solo de quienes admiras y tienen más experiencia, sino también del entorno cotidiano que te rodea.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta formación es integral. Va más allá de lo cultural y toca tu ser: cómo vives tu fe día a día con Dios, con tu familia, con tus compañeros, e incluso con el vecino que te vende el pan. Es una preparación cercana, que se aleja del aula fría y se vive en la sala de casa o en un café, junto a mentores que te aman y te hablan con sinceridad sobre lo que necesitas transformar para parecerte más a Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pensar que al terminar la escuela misionera o el currículo académico has cerrado tu ciclo de aprendizaje es un error. Al hacerlo, consciente o no, cierras la puerta a nuevas enseñanzas que Dios quiere darte. Mantener una actitud de aprendiz será clave para el lugar donde Él te colocará.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  }
+ }
+}

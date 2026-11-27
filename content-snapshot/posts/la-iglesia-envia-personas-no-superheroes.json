@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:04.138Z\"},\"slug\":\"la-iglesia-envia-personas-no-superheroes\",\"title\":\"¡La Iglesia envía personas, no superhéroes!\",\"publishDate\":\"2025-03-01T00:17:00.000Z\",\"description\":\"Muchos misioneros van al campo con expectativas sobre cómo van a ayudar a otras personas a conocer a Jesús mejor, sin pensar que tienen limitaciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ot1vSvMm0cutbSW7avB4d/0e65198ad9295134efe0fa9eaefbecb5/doc-17_4.jpg\",\"width\":481,\"height\":398,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:04.138Z"
+  },
+  "slug": "la-iglesia-envia-personas-no-superheroes",
+  "title": "¡La Iglesia envía personas, no superhéroes!",
+  "publishDate": "2025-03-01T00:17:00.000Z",
+  "description": "Muchos misioneros van al campo con expectativas sobre cómo van a ayudar a otras personas a conocer a Jesús mejor, sin pensar que tienen limitaciones.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ot1vSvMm0cutbSW7avB4d/0e65198ad9295134efe0fa9eaefbecb5/doc-17_4.jpg",
+   "width": 481,
+   "height": 398,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos misioneros van al campo con expectativas sobre cómo van a ayudar a otras personas a conocer a Jesús mejor, sin pensar que tienen limitaciones. Desafortunadamente, no piensan mucho en cómo van a cuidar de ellos mismos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Piensan que van a trabajar 12- 18 horas, 7 días a la semana, 52 semanas al año, sin descansar!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando les preguntas acerca del cuidado integral, siempre piensan en lo que van a recibir de otras personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El autocuidado requiere autodisciplina y es imprescindible para vivir una vida saludable espiritual, física y emocionalmente para que sirva al Señor mejor y de una manera sostenible a largo plazo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un ejemplo que siempre doy es de alguien nadando y luchando por vivir, no va a tener la capacidad de ver las necesidades de otros, ni siquiera de ayudarlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No veo al autocuidado como el de engreírse, más es una forma de equiparse para tener más resistencia y fuerza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios nos manda a cuidarnos a nosotros mismos en los siguientes textos: Éxodo 1:8-11; 1 Timoteo 4:16; Mateo 11:28-30.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ruth Turner, encargada del cuidado integral con Latin Link",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  }
+ }
+}

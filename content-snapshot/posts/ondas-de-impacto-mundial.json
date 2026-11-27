@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:51.563Z\"},\"slug\":\"ondas-de-impacto-mundial\",\"title\":\"Ondas de Impacto Mundial\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Los medios de comunicación como la radio y televisión en el ministerio impacto mundial los hemos usado como plataforma para difundir y dar a conocer misiones. Ayuda mucho el usar nuestra profesión y contactos de amigos estratégicos para llegar a más personas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Mf3ZbhVWmbZihI8qUWWeH/dcbb9dc578372c30972b8fe46b1803bd/2017-08-MediosenMisionVAMOS-pdf.png\",\"width\":620,\"height\":450,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:51.563Z"
+  },
+  "slug": "ondas-de-impacto-mundial",
+  "title": "Ondas de Impacto Mundial",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "Los medios de comunicación como la radio y televisión en el ministerio impacto mundial los hemos usado como plataforma para difundir y dar a conocer misiones. Ayuda mucho el usar nuestra profesión y contactos de amigos estratégicos para llegar a más personas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5Mf3ZbhVWmbZihI8qUWWeH/dcbb9dc578372c30972b8fe46b1803bd/2017-08-MediosenMisionVAMOS-pdf.png",
+   "width": 620,
+   "height": 450,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como coordinadora de medio de medios masivos de Impacto Mundial hemos usado la radio para realizar: entrevistas en vivo sobre que son las misiones, cómo hacer misiones y qué sucede en países de Asia o de difícil acceso al evangelio. Además, hemos realizado cápsulas informativas de misiones de 2 minutos para que se pueda presentar en la radio y además relatos misioneros para guiar a los oyentes de la iglesia local a ser parte de las misiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con respecto a la televisión también hemos usado esta herramienta de comunicación. Se realizó un programa misionero por 30 minutos que se proyectó en provincias, como encargada de escribir los libretos y con el respaldo y apoyo de la directora y el equipo de la organización una vez al mes realizábamos las grabaciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El programa se llama Impacto Mundial que es el mismo nombre de la agencia misionera. En si lo basamos en entrevistas a misioneros, candidatos, capacitación en temas de misiones que la iglesia no aborda y misiones con niños, jóvenes y adultos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Posterior a este proyecto que duró un año y medio a la par usamos nuestro canal de YouTube para hacer un segmento de noticias con el propósito de enseñar la realidad misionera y orar por lo que sucede en el mundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nos ha ayudado mucho el tener amigos en los medios de comunicación y usar ese recurso para compartir de la necesidad de la extensión del reino y de lo que sucede en el mundo; y nos han abierto las puertas de los medios para presentar lo que se hace con los jóvenes en misiones y como se puede ser parte aún con las profesiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ha sido un desafío, pero Dios ha sido bueno que nos ha permitido llegar a la radio, televisión y aun en el diario local de nuestra ciudad para comentar lo que se hace en los viajes exploratorios de corto plazo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Actualmente hemos salido más en la radio, aunque no seguimos en la tv abierta como antes hemos usado más nuestro canal digital en YouTube, subiendo temas de capacitación, campamentos o entrevistas para que nuestros seguidores puedan conocer, animarse y ser parte de lo que Dios hace y quiere hacer en el mundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Noemi Espinoza Impacto Mundial Guayaquil Ecuador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  }
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:40.481Z\"},\"slug\":\"10-mitos-vs-realidad\",\"title\":\"10 mitos vs. realidad\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Conociendo a los refugiados\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6lnuqtC5QgcPAcmnsSs9vL/904539409a62c81c6da139b3444d5417/pexels-ahmed-akacha-6918513.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:40.481Z"
+  },
+  "slug": "10-mitos-vs-realidad",
+  "title": "10 mitos vs. realidad",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "Conociendo a los refugiados",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6lnuqtC5QgcPAcmnsSs9vL/904539409a62c81c6da139b3444d5417/pexels-ahmed-akacha-6918513.jpg",
+   "width": 5472,
+   "height": 3648,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 1:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Hay un montón de países en los que los refugiados pueden encontrar acogida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pocos países están dispuestos a recibir a refugiados. La mayoría de los\npaíses busca formas para disuadir a los refugiados de cruzar sus fronteras.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 2:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " La mayoría de los refugiados del mundo se encuentra en las naciones occidentales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "El 86% de los refugiados en el mundo hoy en día pueden encontrarse en los países en desarrollo. (Fuente: ACNUR tendencias mundiales 2015)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 3: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "La mayoría de los refugiados se reestablecen finalmente en otro país.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Menos del 1% de los refugiados del mundo se reestablece en un año.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 4:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los refugiados deben permanecer tan cerca de casa como sea posible para que después puedan volver más fácilmente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Esto es cierto cuando hay probabilidad de que la situación en sus países mejore. La mayoría de los refugiados reside en países vecinos de sus países de origen. Pero la opción de volver a su patria es incierta y distante.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 5:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los refugiados son peligrosos porque cruzan ilegalmente las fronteras internacionales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los refugiados no son peligrosos. Están en peligro mientras buscan seguridad fuera de su patria. Pocos tienen la opción de obtener documentos de viaje y visados antes de huir de su país. Quedan sin alternativa más que cruzar ilegalmente las fronteras internacionales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 6: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "La mayoría de los refugiados salen de su país por razones económicas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las personas que salen de su país en busca de beneficio económico son migrantes y no refugiados. Por definición, los refugiados son personas que se vieron obligadas a huir de su país debido a guerra o persecución.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 7:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los refugiados ocupan los empleos de los ciudadanos en su país de refugio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Muchos países que acogen a refugiados no ofrecen a los refugiados la opción de trabajar. Esto resulta en que a menudo el público desinformado mira a los refugiados como perezosa, o como “ilegales” cuando trabajan en el mercado negro. En los países de acogida que permiten a los refugiados trabajar, la mayoría de estos toma empleos que pocos ciudadanos están dispuestos a asumir. El número de refugiados recibidos por los países industrializados es muy bajo para tener un impacto significativo sobre el empleo en todo el país.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 8: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los refugiados son personas que necesitan nuestra pena y ayuda.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los refugiados son algunos de los más valientes, flexibles e ingeniosas personas del mundo. Son más que personas necesitadas, son personas que desean dar y hacer una contribución significativa a la sociedad; y no quieren o necesitan nuestra pena. Ellos merecen nuestro respeto y compasión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 9:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " El problema es demasiado grande y lejano – no hay nada que podamos hacer para ayudar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " El problema es grande y complejo, pero no está muy lejos. La ola de refugiados va a través de casi todos los países del planeta. Lo más probable es que encuentres refugiados en tu comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 10:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " La Biblia tiene poco que decir acerca de los refugiados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Realidad:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " La Biblia está llena de historias de desplazados a la fuerza. Claramente, Dios espera que Su pueblo ame al extranjero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente: The Refugee Campaign",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  }
+ }
+}

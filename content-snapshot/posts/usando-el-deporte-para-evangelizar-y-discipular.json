@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:58.804Z\"},\"slug\":\"usando-el-deporte-para-evangelizar-y-discipular\",\"title\":\"Usando el deporte para evangelizar y discipular\",\"publishDate\":\"2025-06-01T00:30:00.000Z\",\"description\":\"Pobreza, conflictos, pandillas, adicción, abuso, relaciones rotas, enfermedades mentales, preguntas sobre su identidad ... y así la lista continúa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5xoUqeGyCvB4YyXH5v60KE/5cfca76eb5e273a15377d980f4eef687/doc-30_3.jpg\",\"width\":1738,\"height\":1117,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:58.804Z"
+  },
+  "slug": "usando-el-deporte-para-evangelizar-y-discipular",
+  "title": "Usando el deporte para evangelizar y discipular",
+  "publishDate": "2025-06-01T00:30:00.000Z",
+  "description": "Pobreza, conflictos, pandillas, adicción, abuso, relaciones rotas, enfermedades mentales, preguntas sobre su identidad ... y así la lista continúa.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5xoUqeGyCvB4YyXH5v60KE/5cfca76eb5e273a15377d980f4eef687/doc-30_3.jpg",
+   "width": 1738,
+   "height": 1117,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pobreza, conflictos, pandillas, adicción, abuso, relaciones rotas, enfermedades mentales, preguntas sobre su identidad ... y así la lista continúa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos jóvenes de todo el mundo se enfrentan a enormes desafíos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creemos que el ministerio deportivo sirve como una herramienta poderosa para que la Iglesia construya relaciones con los jóvenes y comparta con ellos la esperanza del evangelio. Más que simples entrenadores deportivos, son “entrenadores de vida”; están mentoreando y amando a los jóvenes, acompañándolos a través de los desafíos de la vida y ayudándolos a convertirse en discípulos maduros de Jesucristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Por la gracia de Dios, las vidas están siendo impactadas eternamente, se establecen nuevas iglesias y se transforman comunidades enteras!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "(amigos de deportes) • Equipa a iglesias para utilizar el deporte para hacer discípulos de Jesucristo entre los jóvenes, sus familias, y sus comunidades de cuatro maneras claves: • Compartir la visión de que iglesias locales y plantadores de iglesias utilicen el deporte como una herramienta ministerial. • Entrenar a líderes cristianos a iniciar equipos de ministerio deportivo en sus iglesias locales. • Equipar a los entrenadores deportivos para ministerio sostenible. • Desarrollar la capacidad de liderazgo de los coordinadores de ministerios deportivos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.347Z\"},\"slug\":\"una-pelota-reparada-un-sueno-compartido\",\"title\":\"Una pelota reparada, un sueño compartido\",\"publishDate\":\"2026-09-01T00:26:00.000Z\",\"description\":\"Isaac, con tan solo 18 años, tiene una historia marcada por el dolor, la resiliencia y la perseverancia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5DfvcZqPDkYkiQiUHbqMYh/b4fbc2e7d22e99c35b1b1d2f1c0c93b8/doc-26_3.jpg\",\"width\":831,\"height\":764,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.347Z"
+  },
+  "slug": "una-pelota-reparada-un-sueno-compartido",
+  "title": "Una pelota reparada, un sueño compartido",
+  "publishDate": "2026-09-01T00:26:00.000Z",
+  "description": "Isaac, con tan solo 18 años, tiene una historia marcada por el dolor, la resiliencia y la perseverancia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5DfvcZqPDkYkiQiUHbqMYh/b4fbc2e7d22e99c35b1b1d2f1c0c93b8/doc-26_3.jpg",
+   "width": 831,
+   "height": 764,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Isaac, con tan solo 18 años, tiene una historia marcada por el dolor, la resiliencia y la perseverancia. En Sport Friends encontró mucho más que un ministerio deportivo: encontró un refugio, un sentido de pertenencia y una familia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando regresó a su comunidad en la selva, una comunidad humilde y con recursos limitados, decidió enfocarse no en las dificultades, sino en las oportunidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Encontró una pelota dañada, la reparó y comenzó a reunir a los niños de la comunidad a la orilla del río. Juntos recogían botellas de plástico desechadas, las llenaban de arena y las utilizaban como conos para los entrenamientos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con el tiempo, Isaac descubrió que esos momentos valían mucho más que los materiales que lograban conseguir. Él mismo cuenta que una de las formas más significativas en que conectó con los niños fue durante aquellas caminatas en busca de botellas, compartiendo tiempo, conversaciones y experiencias. En medio de una tarea sencilla nacieron amistades genuinas y relaciones de confianza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras el ministerio crecía, también crecía la influencia de Isaac. A pesar de su juventud, la comunidad comenzó a verlo como un líder. A través de pequeños actos de iniciativa, servicio y compromiso, se ganó el cariño de los niños y el respeto de toda la comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo más especial es que los niños no sentían que estaban recibiendo un programa traído desde afuera. Se sentían parte de algo que ellos mismos habían ayudado a construir. El ministerio no era algo que simplemente les habían entregado; era algo que les pertenecía. Y esa diferencia hizo que su compromiso fuera mucho más profundo y auténtico.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sports Friends",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

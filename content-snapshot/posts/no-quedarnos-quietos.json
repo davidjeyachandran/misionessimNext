@@ -1,0 +1,271 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:13.486Z\"},\"slug\":\"no-quedarnos-quietos\",\"title\":\"No quedarnos quietos\",\"publishDate\":\"2020-09-25T23:30:53.000Z\",\"description\":\"Poco después de salir de la universidad y antes de ir al campo misionero, leí algunos libros sobre las misiones médicas que me animaron bastante. Unos libros en particular fueron escritos por una pareja de doctores en Nepal. No diré que fui al campo porque leí esos libros tan cautivantes, pero realmente me animaron a\",\"categories\":[\"Trabajo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7GUx2Tm12e96Y5WHxxgBb5/11fac8e33dc6d6119c50ade5b730a3fa/no-quedarnos-quietos.jpg\",\"width\":1280,\"height\":852,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:18:13.486Z"
+  },
+  "slug": "no-quedarnos-quietos",
+  "title": "No quedarnos quietos",
+  "publishDate": "2020-09-25T23:30:53.000Z",
+  "description": "Poco después de salir de la universidad y antes de ir al campo misionero, leí algunos libros sobre las misiones médicas que me animaron bastante. Unos libros en particular fueron escritos por una pareja de doctores en Nepal. No diré que fui al campo porque leí esos libros tan cautivantes, pero realmente me animaron a",
+  "categories": [
+   "Trabajo"
+  ],
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7GUx2Tm12e96Y5WHxxgBb5/11fac8e33dc6d6119c50ade5b730a3fa/no-quedarnos-quietos.jpg",
+   "width": 1280,
+   "height": 852,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Poco después de salir de la universidad y antes de ir al campo misionero, leí algunos libros sobre las misiones médicas que me animaron bastante.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Unos libros en particular fueron escritos por una pareja de doctores en Nepal. No diré que fui al campo porque leí esos libros tan cautivantes, pero realmente me animaron a convertirme en misionero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En 2009, mientras estaba en un descanso en Estados Unidos, un misionero de Nepal me invitó a su casa a conocer a nada más y nada menos que la pareja autora del libro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡Estaba muy emocionado de conocer a dos de mis héroes de la fe en vivo y en directo!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando llegué, nos sentamos a hablar en la sala y me preguntaron, “¿qué ministerio estás haciendo?”, yo les expliqué cómo estábamos plantando iglesias al rotar por distintos pueblos con la clínica cada mes, con un equipo de pastores liderando estudios bíblicos y servicios de la iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“¡No, eso no es bueno!”, dijo la esposa.“Deberías estar entrenando enfermeras y otros doctores para multiplicar tus esfuerzos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡Una persona no puede hacerlo todo!”. En el camino a casa, mi esposa y yo hablamos y llegamos a una conclusión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No estábamos en Perú por la medicina,sino por el Evangelio, y la medicina es una herramienta para llevar el evangelio a los perdidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestra meta no es ver a gente más saludable irse al infierno, sino ver a gente vivir una vida abundante aquí y ahora.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Dr. Allen George, médico y misionero en Perú",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si hablamos de misiones en el área de la salud, es normal que muchos piensen “yo no estudié nada relacionado con esa área,entonces no podría ayudar de ninguna manera”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero a través de la historia de Cristal Agudelo, descubriremos lo contrario.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cristal es socióloga y su trabajo nunca estuvo ligado con atender pacientes o algo parecido, pero fue cuando estuvo en Grecia, realizando un trabajo con refugiados que entendió que esa era el área a donde Dios la estaba llamando.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "“Dios me dijo, lo que estás haciendo aquí,lo debes hacer en tu país””, comentó Cristal.",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se involucró entonces en la preparación de una brigada médica e inició el proceso para formarla. En Colombia, al igual que en otros países, se estaba llevando a cabo una crisis de migrantes venezolanos, quienes dejaban su país por la precaria situación que enfrentaban y buscaban sobrevivir en nuevas tierras.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue ahí donde Cristal y su equipo vieron la oportunidad para empezar. “Empezamos a movilizar medicamentos hacia la frontera de Colombia con Venezuela y visitamos hospitales también en algunas ciudades del país vecino, así como iglesias”, agregó.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con el tiempo lograron movilizar más equipos médicos y odontológicos hacia ese lugar para dar la asistencia que los migrantes tanto necesitaban.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "Es importante animar a los profesionales dela salud a ver su profesión como la forma deservir en misión. “Solo se necesita entender que no podemos quedarnos quietos mientras las personas necesitan de Jesús a través de nosotros”, finalizó Cristal.",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
+  }
+ }
+}

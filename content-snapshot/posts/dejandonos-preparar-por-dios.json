@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:47.058Z\"},\"slug\":\"dejandonos-preparar-por-dios\",\"title\":\"Dejándonos preparar por Dios\",\"publishDate\":\"2010-07-01T00:02:00.000Z\",\"description\":\"Yola y Julio Sineragua, son misioneros peruanos de JuCUM con 3 hijas: Mayra, Margaret y Mayerlin.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7dbWjaE6lim24wOofdrQVk/03b0e359f7353240241986a67219d150/doc-2_3.jpg\",\"width\":539,\"height\":461,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3uUQZWbUgNZcvAbftshc8w\"},\"slug\":\"/preparacion-misionera\",\"title\":\"Preparacion misionera\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:47.058Z"
+  },
+  "slug": "dejandonos-preparar-por-dios",
+  "title": "Dejándonos preparar por Dios",
+  "publishDate": "2010-07-01T00:02:00.000Z",
+  "description": "Yola y Julio Sineragua, son misioneros peruanos de JuCUM con 3 hijas: Mayra, Margaret y Mayerlin.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/preparacion-misionera",
+   "title": "Preparacion misionera"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7dbWjaE6lim24wOofdrQVk/03b0e359f7353240241986a67219d150/doc-2_3.jpg",
+   "width": 539,
+   "height": 461,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yola y Julio Sineragua, son misioneros peruanos de JuCUM con 3 hijas: Mayra, Margaret y Mayerlin. Desde muy jóvenes viven en Colombia, ahí se conocieron y se casaron. Sirvieron en su iglesia local durante 2 años, y luego se prepararon con JuCUM durante 5 años, tiempo en el cual Dios puso una carga muy grande por las comunidades de la amazonia. Empezaron a trabajar con los grupos de las fronteras de Brasil, Colombia y Perú. Ahora trabajan en Iquitos con comunidades y poblaciones aledañas a los ríos, a través de Impactos evangelísticos, visitas en casas, ayuda en las áreas social y espiritual de la comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La preparación en las misiones es un proceso muy importante ya que uno puede crecer en fe, en madurez, en su experiencia con Dios. Si uno no aprende a ser preparado en su Jerusalén (donde ahora vive), va ser muy difícil servir en otros lugares. Creo que los misioneros o iglesias que no toman en cuenta la preparación no han entendido lo que es el campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si lo entendieran bien: prepararían, enviarían, apoyarían y muchos estarían en misiones. El tipo de preparación depende del lugar al que se va, pero lo que es muy importante es estudiar la Biblia, el texto y el contexto. Además uno debe estar preparado espiritualmente, estar conectado con Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada pueblo tiene su propia situación espiritual, si uno no está preparado puede terminar maldiciendo la comunidad por no entenderla. “Tener pasión por Dios y pasión por las almas nos ayudarán a soportar y entender a los que se sirve”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "He visto a muchos jóvenes en las misiones que se cansan porque quieren todo rápido. Pero deben entender que es un proceso y que hay que dejarse formar por Dios. Dejar que Dios te use a su manera, no a la nuestra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

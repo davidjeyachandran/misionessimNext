@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:30.541Z\"},\"slug\":\"han-creido-las-mentiras-de-satanas\",\"title\":\"Han creído las mentiras de Satanás\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Han creído las mentiras de Satanás\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3bg7otwA9feWqgQfwPRGf8/c07d463ac9dc8668d551fcd0cd3756fb/pexels-ron-lach-8072076.jpg\",\"width\":4303,\"height\":6455,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:30.541Z"
+  },
+  "slug": "han-creido-las-mentiras-de-satanas",
+  "title": "Han creído las mentiras de Satanás",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "Han creído las mentiras de Satanás",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3bg7otwA9feWqgQfwPRGf8/c07d463ac9dc8668d551fcd0cd3756fb/pexels-ron-lach-8072076.jpg",
+   "width": 4303,
+   "height": 6455,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Las mujeres que hemos conocido realizando este ministerio han creído las mentiras de Satanás: Que ellas no tienen valor, que están muy sucias para ser usadas por Dios y que no tienen otra manera para proveer a su familia que vender sus cuerpos”, dicen John y Melisa Camiola, misioneros con SIM en Nigeria y parte de Grace Gardens, un ministerio que lucha contra el tráfico de mujeres.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El proceso de restauración de una persona que ha sido explotada sexualmente es complejo y va más allá del rescate. El rescate sólo es la primera parte, ya que lo siguiente es tratar tanto su salud física como espiritual y emocional. Sólo mediante una asistencia completa ellas lograrán conocer al Dios que las ama, alejarse completamente de ese mundo y reinsertarse en la sociedad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios dijo a Moisés “He escuchado su clamor a causa de sus capataces, pues estoy consciente de sus sufrimientos. Y he descendido para librarlos…” (Éxodo 3:7-8).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Definitivamente, Dios es el mismo hoy cuando ve a 160 mujeres en India entrar en la prostitución diariamente, así como a las que son rescatadas y que eligen regresar al burdel al cumplir 18 años. Ahora es el tiempo para trabajar por la sanidad de los sobrevivientes al tráfico sexual”, dice Adam Hess, misionero con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  }
+ }
+}

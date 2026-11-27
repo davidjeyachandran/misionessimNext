@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:18.564Z\"},\"slug\":\"inicia-en-tu-propio-pais\",\"title\":\"Inicia en tu propio país\",\"publishDate\":\"2022-09-01T00:12:00.000Z\",\"description\":\"Actualmente, existen muchas herramientas que nos facilitan las cosas y una de ellas es el aprendizaje desde nuestro entorno, pero no es del todo ventajoso, sobr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1FpocyAi0UwotSu23Oul6a/5678c0073be0365820f7cc902b5a907e/doc-12_3.jpg\",\"width\":287,\"height\":374,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:18.564Z"
+  },
+  "slug": "inicia-en-tu-propio-pais",
+  "title": "Inicia en tu propio país",
+  "publishDate": "2022-09-01T00:12:00.000Z",
+  "description": "Actualmente, existen muchas herramientas que nos facilitan las cosas y una de ellas es el aprendizaje desde nuestro entorno, pero no es del todo ventajoso, sobr",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1FpocyAi0UwotSu23Oul6a/5678c0073be0365820f7cc902b5a907e/doc-12_3.jpg",
+   "width": 287,
+   "height": 374,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Actualmente, existen muchas herramientas que nos facilitan las cosas y una de ellas es el aprendizaje desde nuestro entorno, pero no es del todo ventajoso, sobre todo si se trata de un idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El idioma se convierte no solo en parte de esa cultura, sino en la llave que esa cultura te puede entregar para entrar en ella y conocerla”, dijo Gunilla Eliasson, misionera en Ecuador de Equmeniakyrkan, las iglesias unidas de Suecia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ella cree que puedes iniciar en tu propio país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sería como encontrar fácilmente la llave, lo cual ayuda mucho, pero el",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "punto es si la usarás bien. Es decir, no es suficiente",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "para profundizar el aprendizaje.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Permanecer en tu país representa una gran desventaja al no estar cerca",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "de la cultura que pretendes impactar y con mucha más razón si hablamos de lo que vas a comunicar”, dijo Gunilla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se aprende más rápido por la necesidad de comprender. Gunilla nos relató su experiencia con el español en Paraguay al recibir una beca de misiones para estudio de idiomas. Estando allá, tuvo el apoyo de un amigo desde Chile con lecciones y diccionarios para una mejor comprensión del idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los latinos hablan muy rápido, pero eso lo aprendí profundizando más en su cultura. El idioma me abrió la puerta al resto de culturas”, ella dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hay que acercarnos para aprender; dejar nuestra comodidad para ir a establecer esos lazos de confianza con aquellos que necesitan recibir el mensaje y cumplir con un propósito”, concluyó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  }
+ }
+}

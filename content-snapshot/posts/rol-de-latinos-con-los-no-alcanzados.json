@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:35.627Z\"},\"slug\":\"rol-de-latinos-con-los-no-alcanzados\",\"title\":\"Rol de latinos con los No Alcanzados\",\"publishDate\":\"2023-09-01T00:17:00.000Z\",\"description\":\"Los latinos tenemos ciertas ventajas, la cultura, el color, la forma de vivir, el enfoque a la familia, a las personas, eso nos identifica con otras culturas no\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1plat7V1UQCiQqRKhiZZ0V/a5b67b44cb61ad59542b3144276ec97d/doc-17_4.jpg\",\"width\":287,\"height\":368,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:35.627Z"
+  },
+  "slug": "rol-de-latinos-con-los-no-alcanzados",
+  "title": "Rol de latinos con los No Alcanzados",
+  "publishDate": "2023-09-01T00:17:00.000Z",
+  "description": "Los latinos tenemos ciertas ventajas, la cultura, el color, la forma de vivir, el enfoque a la familia, a las personas, eso nos identifica con otras culturas no",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1plat7V1UQCiQqRKhiZZ0V/a5b67b44cb61ad59542b3144276ec97d/doc-17_4.jpg",
+   "width": 287,
+   "height": 368,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los latinos tenemos ciertas ventajas, la cultura, el color, la forma de vivir, el enfoque a la familia, a las personas, eso nos identifica con otras culturas no alcanzadas en el mundo. Los latinos ya hemos escuchado el Evangelio de otros hermanos de EE. UU, del Reino Unido, ahora es nuestro momento de llevarlo a esos no alcanzados que no han oído.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora somos conocidos por la música y el deporte para que muchos latinos puedan llegar a otras naciones y conectar con esas culturas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero, nos falta pensar en estudiar inglés antes de ir al campo, vamos a tener menos estrés y podremos aprender un segundo o tercer idioma. La motivación debe surgir de la iglesia, es más difícil aprender en el mismo campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro problema grande en Latinoamérica es la falta de finanzas, la iglesia todavía necesita entender el por qué ser parte del equipo del misionero. Por muchos años han mandado misioneros, apoyándolos en oración, pero es el misionero de la iglesia el que va, queremos ver iglesias yendo con sus misioneros, siendo parte, la Iglesia necesita unirse a esa misión, comprometerse con ese campo y esas finanzas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las agencias se pueden unir con las iglesias para capacitar, conectar, movilizar, trabajar unidos para ver equipos fortalecidos para Latinoamérica. Hay muchos recursos, pero están en diferentes manos, por eso hay que ponerlos en diferentes canastas y estar disponibles para el mundo latino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julieta Murillo, de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1 de cada 7",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  }
+ }
+}

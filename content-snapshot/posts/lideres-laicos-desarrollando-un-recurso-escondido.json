@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:29.757Z\"},\"slug\":\"lideres-laicos-desarrollando-un-recurso-escondido\",\"title\":\"Líderes laicos: desarrollando un recurso escondido\",\"publishDate\":\"2013-11-01T00:10:00.000Z\",\"description\":\"Como muchas asociaciones eclesiales alrededor del mundo, la Iglesia Evangélica de África (IEA) sufre de una falta de pastores entrenados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4YZ0vMWJlZJp8UUY3A7vgT/42c15a8549dd5db39b90111f51964d74/Portadaliderazgo__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:29.757Z"
+  },
+  "slug": "lideres-laicos-desarrollando-un-recurso-escondido",
+  "title": "Líderes laicos: desarrollando un recurso escondido",
+  "publishDate": "2013-11-01T00:10:00.000Z",
+  "description": "Como muchas asociaciones eclesiales alrededor del mundo, la Iglesia Evangélica de África (IEA) sufre de una falta de pastores entrenados.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4YZ0vMWJlZJp8UUY3A7vgT/42c15a8549dd5db39b90111f51964d74/Portadaliderazgo__Medium_.jpg",
+   "width": 543,
+   "height": 768,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como muchas asociaciones eclesiales alrededor del mundo, la Iglesia Evangélica de África (IEA) sufre de una falta de pastores entrenados. Actualmente cerca de 180 congregaciones de la IEA a través de Malawi son lideradas por solo cerca de 50 pastores entrenados. Juntos el SIM Malawi y la IEA están trabajando para vencer esta deficiencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los líderes laicos han sido parte de la vida de la iglesia para la IEA durante muchos años pero, aunque han sido elegidos para esa posición por su congregación, no han recibido una asistencia que los equipe en su desarrollo espiritual para el rol que tienen que cumplir”, dijo Ian Farrimond, Coordinador de Comunicaciones en SIM Malawi.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Comprendimos que era importante trabajar junto a la IEA, porque sentimos que necesitaban tener posesión del entrenamiento”, dijo Steven Wheatley, que tiene experiencia de muchos años de entrenamiento en liderazgo laico.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las cuatro iglesias seleccionadas les dieron una mezcla de áreas rurales y urbanas y también diferentes tamaños de iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque este nuevo proyecto está aún en su infancia, hay un deseo de hacer que tenga éxito, de verlo llegar a ser un requisito para cualquier potencial líder laico, y para mejorar la profundidad de la comprensión bíblica en las iglesias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Esperamos que la gente no solo lo vea como un recuadro que marcar, y diga ‘hemos hecho eso’ y continúe”, “Nuestro deseo es que ellos vean el beneficio de nuestro entrenamiento y que estén mejores equipados para servir a sus congregaciones”, dijo misionera Ruth Guiness.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  }
+ }
+}

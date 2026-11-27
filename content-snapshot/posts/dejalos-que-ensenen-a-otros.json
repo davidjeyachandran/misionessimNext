@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:54.372Z\"},\"slug\":\"dejalos-que-ensenen-a-otros\",\"title\":\"Déjalos que enseñen a otros\",\"publishDate\":\"2023-03-01T00:30:00.000Z\",\"description\":\"Los adultos mayores tienen mucho para enseñar a los jóvenes y a toda la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1dGHHhXuZod7Fg0RP8sa6N/efa7e7113a35b67a1c8a8ccb855811c0/doc-30_3.jpg\",\"width\":280,\"height\":322,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:54.372Z"
+  },
+  "slug": "dejalos-que-ensenen-a-otros",
+  "title": "Déjalos que enseñen a otros",
+  "publishDate": "2023-03-01T00:30:00.000Z",
+  "description": "Los adultos mayores tienen mucho para enseñar a los jóvenes y a toda la iglesia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1dGHHhXuZod7Fg0RP8sa6N/efa7e7113a35b67a1c8a8ccb855811c0/doc-30_3.jpg",
+   "width": 280,
+   "height": 322,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los adultos mayores tienen mucho para enseñar a los jóvenes y a toda la iglesia. Los movilizamos al mostrarles la necesidad y ayudándoles a conocer qué habilidades ya tienen para satisfacerla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Alrededor del mundo, hay una gran urgencia de discípulos de Cristo maduros que se unan a los equipos misioneros para inyectar sabiduría y experiencia, y representar una vida que honre a Cristo en un contexto transcultural”, dijo Paul Akin, de IMB.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces la sociedad hace sentir menos queridos a los mayores, pero los jóvenes de hoy en día, buscan una voz de sabiduría. Su ejemplo, su entrega, hablan mucho.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Te lo prometo, mi generación desesperadamente necesita ser discipulada por hombres y mujeres mayores que quieren morir exhaustos porque saben que tienen una eternidad para descansar”, dijo Grant Skeldon, joven de la Red Iniciativa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la iglesia, tanto como en el campo misionero, se necesitan personas que enseñen a otros; esto, tiene un efecto multiplicador.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Quizás ya no tienen la fuerza para levantar un bloque y construir una casa, pero ofrecen la experiencia para enseñar a 10 jóvenes cómo hacerlo”, dijo Henry Lowman, director de Mercy International en Honduras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La edad te hace maestro de algo, sea de matemáticas, periodismo, albañilería, para criar niños, etc. Un movilizador debe animar a los hermanos mayores a compartir lo que han aprendido en la vida y crear oportunidades para que lo compartan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aun en su vejez darán frutos y se mantendrán sanos y vigorosos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunas agencias e iglesias tendrán sus límites escritos en sus perfiles, pero si la persona se encuentra en buena salud y lleva a cabo las actividades que se requieren, la edad no será la razón para no servir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

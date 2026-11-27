@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:01.019Z\"},\"slug\":\"sincretismo-y-tradicion\",\"title\":\"Sincretismo y tradición\",\"publishDate\":\"2013-07-01T00:04:00.000Z\",\"description\":\"El pasado y la tradición son muy importantes que el cambio es sospechoso. El pasado es lo que es real y a lo que la gente está anclada.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5w08KW09wC9ZDWeaWNTgwJ/989c9af5568e3e977cfcd3ade6b5f2bc/doc-4_3.png\",\"width\":454,\"height\":649,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:01.019Z"
+  },
+  "slug": "sincretismo-y-tradicion",
+  "title": "Sincretismo y tradición",
+  "publishDate": "2013-07-01T00:04:00.000Z",
+  "description": "El pasado y la tradición son muy importantes que el cambio es sospechoso. El pasado es lo que es real y a lo que la gente está anclada.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5w08KW09wC9ZDWeaWNTgwJ/989c9af5568e3e977cfcd3ade6b5f2bc/doc-4_3.png",
+   "width": 454,
+   "height": 649,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El pasado y la tradición son muy importantes que el cambio es sospechoso. El pasado es lo que es real y a lo que la gente está anclada. El cambio no es visto como una cosa positiva. Volverse cristiano es un rechazo a tu herencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Apartarse del animismo (la creencia que todas las cosas tiene espíritu) significa la pérdida de una posición prestigiosa en la familia y en algunos casos en la comunidad. El hombre que abandona esta creencia se vuelve una persona de poca o ninguna importancia en la dirección de la familia o en el liderazgo de la comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El convertido ya no tiene forma de solucionar problemas. Las mujeres tienen menos que perder, así que conforman el 70% de la membresía de muchas iglesias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El animismo da una estructura para explicar las cosas que están más allá de tu control y para solucionar los problemas de la vida. Por eso es que la gente añade el Cristianismo y el Islam como una fachada sobre profundas creencias animistas arraigadas a su cosmovisión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Incluso los que se llaman musulmanes, siguen una mezcla de animismo é Islam.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Alan, sirviendo en Burkina Faso",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

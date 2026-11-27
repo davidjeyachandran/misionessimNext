@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:24.084Z\"},\"slug\":\"no-excluir-a-nadie\",\"title\":\"No excluir a nadie\",\"publishDate\":\"2024-06-01T00:15:00.000Z\",\"description\":\"Fue después de una conferencia misionera que los jóvenes de la iglesia organizaron un viaje para visitar las nuevas iglesias plantadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rugq45ozV92ViBlCx4FBD/150ac508a9d609afe9cbc0ce09bddc51/doc-15_4.jpg\",\"width\":781,\"height\":765,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:24.084Z"
+  },
+  "slug": "no-excluir-a-nadie",
+  "title": "No excluir a nadie",
+  "publishDate": "2024-06-01T00:15:00.000Z",
+  "description": "Fue después de una conferencia misionera que los jóvenes de la iglesia organizaron un viaje para visitar las nuevas iglesias plantadas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1rugq45ozV92ViBlCx4FBD/150ac508a9d609afe9cbc0ce09bddc51/doc-15_4.jpg",
+   "width": 781,
+   "height": 765,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue después de una conferencia misionera que los jóvenes de la iglesia organizaron un viaje para visitar las nuevas iglesias plantadas. Los adolescentes también querían participar, pero, los líderes dijeron que no eran suficientemente maduros para ir. Los chicos quedaron frustrados y decepcionados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¿Por qué la iglesia nos quiere excluir?”, me preguntaron muy tristemente. Al escuchar eso, me puse a orar y pensar en una manera para que participaran.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Había otra iglesia nueva cerca donde habían empezado un grupo de adolescentes. Propusimos que pudiéramos ir un solo día para ayudarles con su ministerio y fue aceptado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nos preparamos y fuimos. Estando allí el grupo se encargó del programa, dándoles oportunidades de ejecutar sus habilidades, algunos por primera vez. Fue todo un éxito para ambos grupos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Y cuáles fueron los resultados? No solo les dieron una oportunidad de experimentar misiones, sino les desafiaron su fe para obedecer a Dios en servirle. Noté un mayor compromiso con los líderes del grupo y más interés en el ministerio en los chicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay que buscar maneras que ellos sirvan, no excluirlos. Los beneficios son múltiples.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cynthia Sundman, asesora del área de jóvenes de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Uno de los principales errores que se cometen es cuando el pastor y el liderazgo deleguen esta actividad a un comité o ministerio de misiones y ellos mismos no se involucran directamente en su planeación, desarrollo y seguimiento”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luís Martí, director de Enfoque Global en Centroamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"La conferencia misionera proveerá educación, inspiración y desafío a fin de lograr los misioneros y el dinero necesario para llevar a todo el mundo el Evangelio de Cristo\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Clyde Taylor, misionero",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

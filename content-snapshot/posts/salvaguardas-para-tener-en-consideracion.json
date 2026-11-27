@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:49.604Z\"},\"slug\":\"salvaguardas-para-tener-en-consideracion\",\"title\":\"Salvaguardas para tener en consideración\",\"publishDate\":\"2013-04-01T00:10:00.000Z\",\"description\":\"Visibilidad • Los adultos deben estar visibles para otros adultos cuando se encuentren trabajando con niños. Mantenga las puertas abiertas cuando sea posible.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Hijos de Misioneros: 2013 abril\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:49.604Z"
+  },
+  "slug": "salvaguardas-para-tener-en-consideracion",
+  "title": "Salvaguardas para tener en consideración",
+  "publishDate": "2013-04-01T00:10:00.000Z",
+  "description": "Visibilidad • Los adultos deben estar visibles para otros adultos cuando se encuentren trabajando con niños. Mantenga las puertas abiertas cuando sea posible.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": "Hijos de Misioneros: 2013 abril"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Visibilidad • Los adultos deben estar visibles para otros adultos cuando se encuentren trabajando con niños. Mantenga las puertas abiertas cuando sea posible. • Siempre rinda cuentas a otros adultos sobre sus interacciones con los niños. • Los padres y/o supervisores deben ser notificados de antemano de todas las actividades a realizarse con los niños, por ejemplo, antes de transportar niños, quedarse con un niño después de la escuela, una actividad de jóvenes, o cuando le dé tutoría a un niño. • Cualquier historia de abuso de un niño debe ser escuchada con calma, con cuidado y debe ser tomada en serio. • Con cuidado y con prudencia señale los comportamientos que pueden ser cuestionables de los adultos o los niños, e intervenga para proteger a aquellos que podrían estar en riesgo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Contacto físico",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debido a que el contacto físico saludable y cuidadoso es valioso para los niños, pero el contacto poco saludable es abusivo, las siguientes directrices se aplican:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El contacto físico será en respuesta a la necesidad del niño y no a la necesidad del adulto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El contacto físico será más bien abierto que secreto. Por ejemplo, un abrazo en el contexto de un grupo es muy diferente a un abrazo a puerta cerrada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El contacto físico será acorde a la edad y generalmente iniciado por el niño y no por el adulto. Será con el permiso del niño, y la resistencia del niño serán respetados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fuente: política de SIM para la seguridad del niño",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/hijos-de-misioneros",
+   "title": "Hijos de Misioneros"
+  }
+ }
+}

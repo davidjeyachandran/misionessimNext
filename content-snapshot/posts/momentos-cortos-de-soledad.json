@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:03.195Z\"},\"slug\":\"momentos-cortos-de-soledad\",\"title\":\"Momentos cortos de soledad\",\"publishDate\":\"2025-03-01T00:16:00.000Z\",\"description\":\"Pasé varios momentos en los que me sentí sola, pero gracias a Dios siempre tuve amigos, tanto compañeros de ministerio como amigas locales; sin embargo, al pasa\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1T5JdCMkQJsPXGgWDT9CBV/e06b040d5f9468720bc1c4c48b93062c/doc-16_5.jpg\",\"width\":429,\"height\":322,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:03.195Z"
+  },
+  "slug": "momentos-cortos-de-soledad",
+  "title": "Momentos cortos de soledad",
+  "publishDate": "2025-03-01T00:16:00.000Z",
+  "description": "Pasé varios momentos en los que me sentí sola, pero gracias a Dios siempre tuve amigos, tanto compañeros de ministerio como amigas locales; sin embargo, al pasa",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1T5JdCMkQJsPXGgWDT9CBV/e06b040d5f9468720bc1c4c48b93062c/doc-16_5.jpg",
+   "width": 429,
+   "height": 322,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pasé varios momentos en los que me sentí sola, pero gracias a Dios siempre tuve amigos, tanto compañeros de ministerio como amigas locales; sin embargo, al pasar tiempos prolongados (3 años) lejos de mi familia y mi país me afectaba, pero eso era por momentos cortos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para superarlo, buscaba intencionalmente la compañía de mis compañeras tanto extranjeras como locales, de los discípulos, y la presencia de Dios que me fortalecía y me animaba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además, siempre he contado con el apoyo espiritual y emocional de hermanos y amigos, tanto de mi iglesia como de otras, he sentido el respaldo de Dios en todo momento porque, aunque la iglesia que me envió tuvo problemas financieros, siempre han orado por mí y lo siguen haciendo. Dios levantó otras personas e iglesias para apoyarme.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Karuna, sirviendo en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El que recibe a un profeta porque es profeta, recibirá igual recompensa que el profeta; y el que recibe a un justo porque es justo, recibirá igual recompensa que el justo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  }
+ }
+}

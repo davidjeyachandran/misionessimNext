@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:01.258Z\"},\"slug\":\"del-campo-sin-agencia-a-servir-acompanada\",\"title\":\"Del campo sin agencia a servir acompañada\",\"publishDate\":\"2025-12-01T00:18:00.000Z\",\"description\":\"Cuando llegué al campo misionero en India por el año 2003, lo hice de manera individual sin ninguna agencia misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Zn8J6X1REWjQ09qd7Slxc/6fdc7f4e2beb82689458f3c1864350d6/doc-18_6.jpg\",\"width\":666,\"height\":603,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:46:01.258Z"
+  },
+  "slug": "del-campo-sin-agencia-a-servir-acompanada",
+  "title": "Del campo sin agencia a servir acompañada",
+  "publishDate": "2025-12-01T00:18:00.000Z",
+  "description": "Cuando llegué al campo misionero en India por el año 2003, lo hice de manera individual sin ninguna agencia misionera.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6Zn8J6X1REWjQ09qd7Slxc/6fdc7f4e2beb82689458f3c1864350d6/doc-18_6.jpg",
+   "width": 666,
+   "height": 603,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando llegué al campo misionero en India por el año 2003, lo hice de manera individual sin ninguna agencia misionera. En ese país conocí una familia misionera sirviendo con SIM, ellos me invitaron a unirme a SIM desde el año 2004.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "SIM proveyó un equipo de trabajo y asesoría en el aprendizaje del idioma. Lo más valioso fue poder aprender de la experiencia de un buen grupo de misioneros latinos con una vasta experiencia en misiones transculturales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con una agencia como SIM, uno recibe capacitaciones, consejería bíblica, mentoreo, seguro médico y asistencia legal cuando es necesario. Me sentí acompañada y protegida. En el campo, donde los retos son reales, contar con un equipo ayuda a mantenerse emocional y espiritualmente saludable.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Posteriormente, a través de SIM, pude acceder a formar parte de los equipos sirviendo en India, Bangladesh y Costa de Marfil. La presencia de SIM en 70 países provee oportunidades de ministerio con equipos establecidos en esos países.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carmen Suárez, peruana, actualmente sirviendo en Costa de Marfil",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

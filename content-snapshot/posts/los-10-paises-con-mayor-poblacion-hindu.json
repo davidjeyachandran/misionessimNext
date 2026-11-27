@@ -1,0 +1,287 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:56.471Z\"},\"slug\":\"los-10-paises-con-mayor-poblacion-hindu\",\"title\":\"Los 10 países con mayor población hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"El hinduismo tiene aproximadamente 1.200 millones de seguidores (15% de la población mundial).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UIaE5dUqDSvOaGpPSravE/cfad15dad5ffae49c9384adebc2ab483/sin_titulo_33.png\",\"width\":800,\"height\":436,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:36:56.471Z"
+  },
+  "slug": "los-10-paises-con-mayor-poblacion-hindu",
+  "title": "Los 10 países con mayor población hindú",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "El hinduismo tiene aproximadamente 1.200 millones de seguidores (15% de la población mundial).",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1UIaE5dUqDSvOaGpPSravE/cfad15dad5ffae49c9384adebc2ab483/sin_titulo_33.png",
+   "width": 800,
+   "height": 436,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El hinduismo tiene aproximadamente 1.200 millones de seguidores (15% de la población mundial). Aunque se concentran mayormente en la India, existe mucha presencia del hinduismo en otras partes del mundo:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "India",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Nepal",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Bangladesh",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Indonesia",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Pakistán",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Sri Lanka",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Estados Unidos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Malasia",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Reino Unido",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Mauricio",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En muchos países, la población hindú es de mucha influencia y continúa siendo portador de un fuerte sentimiento de identidad, por sentirse parte de la gran comunidad hindú internacional. A medida que se adapta al ambiente fuera de su hogar surasiático, la cultura hindú puede volverse compleja. Como en la mayoría de los casos\nde inmigración, emerge una tercera cultura que no es ni enteramente\ntradicional, ni puramente local.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos de ellos se convierten en miembros que armonizan más la sociedad y otros eligen aislarse de la cultura local.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como discípulos de Cristo, debemos pedirle a Dios estrategias para derribar las barreras culturales innecesarias y poder ministrar efectivamente a aquellos que se han aislado de la cultura local y aquellos que han desarrollado múltiples identidades culturales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Dennis, quien sirve en Surinam",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

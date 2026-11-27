@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:50.084Z\"},\"slug\":\"pasos-claves-en-el-discipulado\",\"title\":\"Pasos claves en el discipulado\",\"publishDate\":\"2025-06-01T00:11:00.000Z\",\"description\":\"Hacer discípulos de Cristo es una misión fundamental para los cristianos. Aquí tienes algunos pasos claves para llevar a cabo este proceso: 1.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2fRtYFgrrrTucOg6dJXBfU/d1d0010400908d1d6922ff59971c2579/doc-11_3.jpg\",\"width\":804,\"height\":481,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:50.084Z"
+  },
+  "slug": "pasos-claves-en-el-discipulado",
+  "title": "Pasos claves en el discipulado",
+  "publishDate": "2025-06-01T00:11:00.000Z",
+  "description": "Hacer discípulos de Cristo es una misión fundamental para los cristianos. Aquí tienes algunos pasos claves para llevar a cabo este proceso: 1.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2fRtYFgrrrTucOg6dJXBfU/d1d0010400908d1d6922ff59971c2579/doc-11_3.jpg",
+   "width": 804,
+   "height": 481,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hacer discípulos de Cristo es una misión fundamental para los cristianos. Aquí tienes algunos pasos claves para llevar a cabo este proceso: 1. Vivir como ejemplo: Tu vida debe reflejar los valores y enseñanzas de Jesús. La autenticidad y coherencia en tu fe inspiran a otros. 2. Compartir el Evangelio: Habla sobre Jesús y Su mensaje de salvación con aquellos que aún no lo conocen. Usa tu testimonio personal para mostrar cómo Cristo ha transformado tu vida. 3. Establecer relaciones: Construye relaciones genuinas y significativas con las personas. El discipulado es más efectivo en el contexto de una relación cercana y de confianza. 4. Enseñar la Biblia: Ayuda a los nuevos creyentes a entender y aplicar las Escrituras en sus vidas. Organiza estudios bíblicos y discusiones para profundizar en la Palabra. 5. Orar juntos: La oración es fundamental en el discipulado. Ora con y por aquellos a quienes estás discipulando, pidiendo guía y fortaleza para su crecimiento espiritual. 6. Fomentar la obediencia: Anima a los discípulos a vivir conforme a los mandamientos de Dios y a seguir el ejemplo de Cristo en su vida diaria. 7. Involucrarse en la comunidad: Invita a los nuevos creyentes a participar en la vida de la iglesia y en actividades comunitarias. La comunión con otros cristianos es vital para el crecimiento espiritual. 8. Servir juntos: Encuentra oportunidades para servir a otros en conjunto. El servicio práctico ayuda a los discípulos a vivir su fe de manera tangible. 9. Mentoría continua: El discipulado no es un evento único, sino un proceso continuo. Mantén el contacto y sigue guiando a los discípulos en su caminar con Cristo. 10. Animar a hacer nuevos discípulos: Motiva a los discípulos a compartir su fe y a discipular a otros, multiplicando así el impacto del Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El discipulado es un viaje de crecimiento y transformación que se vive en comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:50.455Z\"},\"slug\":\"que-son-las-misiones-urbanas-0\",\"title\":\"¿Qué son las misiones urbanas?\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"¿Qué son las misiones urbanas?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5HorHJ9iZhSMnG4CuLsm2x\"},\"slug\":\"/misiones-urbanas\",\"title\":\"Misiones Urbanas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1e3kNHXhbKB0ENsRJnRzxY/dba51fecef176f6f6545ef2ac3d82204/crowdedtoronto.jpg\",\"width\":1024,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/content/que-son-las-misiones-urbanas-0\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:50.455Z"
+  },
+  "slug": "que-son-las-misiones-urbanas-0",
+  "title": "¿Qué son las misiones urbanas?",
+  "publishDate": "2019-10-11T00:00:00.000Z",
+  "description": "¿Qué son las misiones urbanas?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1e3kNHXhbKB0ENsRJnRzxY/dba51fecef176f6f6545ef2ac3d82204/crowdedtoronto.jpg",
+   "width": 1024,
+   "height": 768,
+   "description": "Hero blog image for <a href=\"/content/que-son-las-misiones-urbanas-0\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por muchos años las misiones urbanas o misiones en ciudades habían sido definidas mayormente como “tribus urbanas” debido a que culturalmente podíamos observar sub divisiones de grupos o “tribus”, especialmente jóvenes con características similares, a nivel de tendencias o modas, pero sobre todo expresaban similitud en pensamientos críticos y convicciones. Actualmente cuando hablamos de misiones urbanas, debido a los cambios socioculturales, ya no se define el trabajo en función de hacia quién va dirigido, ya que como sociedad hemos sufrido muchos cambios, lo que hace difícil encajar a una generación en una sola definición. Es por eso que las misiones urbanas se empezaron a definir en función a las necesidades reales y perspectivas actuales de las ciudades, volviéndose mucho más relacional, enfocadas en ser parte de soluciones particulares de cada comunidad, enfocándose más estrategias no solo “creativas” sino que reflejan una misión mucho más honesta, que siente en carne propia las reales necesidades de su comunidad y por sobretodo una que ha comprendido que no solo son las estrategias o dinámicas para “entretener”, sino que es una sociedad necesitada del amor de Dios, que no hay tiempo que perder para compartir no sólo las buenas nuevas del hermoso evangelio, sino compartir absolutamente todo lo que tenemos, tiempo, dinero, miedos, muriendo a nosotros mismos, para así poder hacer vivir el evangelio cada día en nuestras comunidades.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "“Si usted está en una ciudad o una comunidad que está dañada, donde la gente está espiritualmente perdida, permanezca todo el tiempo que pueda.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Ps. Timothy Keller",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-urbanas",
+   "title": "Misiones Urbanas"
+  }
+ }
+}

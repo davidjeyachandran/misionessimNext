@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:10.184Z\"},\"slug\":\"no-te-sientas-ofendido\",\"title\":\"No te sientas ofendido\",\"publishDate\":\"2023-12-01T00:27:00.000Z\",\"description\":\"Tal vez piensas que al regresar todas las personas estarán interesadas en escuchar tus experiencias: no te decepciones si no sucede así, pues te encontrarás dif\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RXnuiNdLijKJakAekiFdx/f2a1bf8c4646db39bd3cf6474e968002/doc-27_3.jpg\",\"width\":716,\"height\":457,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:10.184Z"
+  },
+  "slug": "no-te-sientas-ofendido",
+  "title": "No te sientas ofendido",
+  "publishDate": "2023-12-01T00:27:00.000Z",
+  "description": "Tal vez piensas que al regresar todas las personas estarán interesadas en escuchar tus experiencias: no te decepciones si no sucede así, pues te encontrarás dif",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3RXnuiNdLijKJakAekiFdx/f2a1bf8c4646db39bd3cf6474e968002/doc-27_3.jpg",
+   "width": 716,
+   "height": 457,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tal vez piensas que al regresar todas las personas estarán interesadas en escuchar tus experiencias: no te decepciones si no sucede así, pues te encontrarás diferentes tipos de actitudes de las personas. No te sientas ofendido, dolido y no entendido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sobre todo, no te apartes de las personas, al contrario, búscalas. Muestra interés en sus vidas, pregúntales como están, como van las cosas, que han hecho en todo este tiempo que no estuviste, como está la familia. Ámalos y diles cuán bueno es verlos de nuevo (Romanos 12:10).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "minutos y luego regresar a una conversación emocionante sobre cómo le está yendo al equipo de fútbol. Cuando Pablo volvió a casa de su primer periodo de servicio misionero (Hechos 15), la gente de la iglesia decía que sus convertidos no eran salvos. Al final del tercer período de Pablo (Hechos 22) la gente de su denominación estaba emocionada. Sin embargo, cuando fue a la iglesia principal del pueblo, la gente lo oyó educadamente hasta que mencionó su llamado misionero, ahí ellos pidieron por su muerte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tu cultura ha cambiado. Alvin Toffer escribió El Shock del Futuro en donde señala que la cultura ahora cambia tan rápido que la gente que vive en ella apenas puede mantenerse al ritmo. Gente que se fue de su cultura por varios años regresan a una cultura un tanto diferente de la que dejaron. Algo tan simple como caminar en una tienda o comprar algo puede ser abrumante.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "por Ronald L. Kotesky Ver el material completo aquí: https://movilicemos. org/recursos/despues-al-regresar/lo-que-los- misioneros-deben-saber-al-regresar-casa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aurora Garza, socióloga en México",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

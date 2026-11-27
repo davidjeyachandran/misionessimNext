@@ -1,0 +1,199 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:32.870Z\"},\"slug\":\"ya-quiero-volver-casa\",\"title\":\"Ya quiero volver a casa\",\"publishDate\":\"2020-09-23T00:00:00.000Z\",\"description\":\"Cuando las etapas de transiciones son predecibles, uno puede sentirse más en control de su vida. Es importante darle el nombre a cada una de las cinco etapas mientras las estés viviendo:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7fODXrzIPs8fThUZ3j8erZ/40a76d8b5a5338c4e4e4dd7453d4ca5a/ninos.jpg\",\"width\":300,\"height\":467,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/ya-quiero-volver-casa\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:32.870Z"
+  },
+  "slug": "ya-quiero-volver-casa",
+  "title": "Ya quiero volver a casa",
+  "publishDate": "2020-09-23T00:00:00.000Z",
+  "description": "Cuando las etapas de transiciones son predecibles, uno puede sentirse más en control de su vida. Es importante darle el nombre a cada una de las cinco etapas mientras las estés viviendo:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7fODXrzIPs8fThUZ3j8erZ/40a76d8b5a5338c4e4e4dd7453d4ca5a/ninos.jpg",
+   "width": 300,
+   "height": 467,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/ya-quiero-volver-casa\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Arraigo:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Estás adaptado a tu cultura antes de la transición. Perteneces al lugar donde te encuentras, entiendes y participas dentro de su sociedad. Tienes rutinas, responsabilidades académicas o laborales y tienes un grupo de amigos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Desarraigo:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Empiezan las despedidas. Sabes que viene una transición, sueltas cordones emocionales, te distancias de la gente, dejas responsabilidades, tienes cierres. Es una etapa triste donde uno empieza a rechazar y a ser rechazado. Tienes tu mente en el nuevo lugar sin haber viajado. No vives en el presente, sino anticipando el futuro.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Transición:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Esta etapa abarca desde cuando sales físicamente hasta procesar lo que estás viviendo. La caracteriza una palabra: CAOS. Hay pérdidas y duelos profundos, falta de estructura, ambigüedad, exageración de problemas. Para ayudarte en esta etapa, mantén horarios y costumbres. Uno sueña que pronto todo se \"normalizará\" de nuevo, pero esto toma tiempo… más de lo que uno espera.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Asentamiento:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Tienes que ser buen observador y de a pocos aprender tu nueva forma de vida. Esta etapa es de vulnerabilidad e incertidumbre y es necesario obtener ayuda de alguien que conoce de la cultura más que tú. La familia intenta volver a engancharse en una vida \"normal\", pero esto lleva al menos 1 año. Toma otros 6 meses más para que cada miembro de la familia encuentre su lugar (tenga su amigo local, etc.). No esperes sentirte totalmente 'en casa' hasta por lo menos 18 meses a 2 años.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Re-arraigo:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Uno se siente arraigado de nuevo, como en la primera etapa, pero dentro de la cultura nueva.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Adaptación por Laura Shelton, del libro de David Pollack: “Hijos de la Tercera Cultura: La experiencia de crecer entre mundos”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  }
+ }
+}

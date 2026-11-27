@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:06.345Z\"},\"slug\":\"rescatando-a-nansik\",\"title\":\"Rescatando a Nansik\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Mi nombre es Melissa. Mi esposo John y yo vivimos aquí con nuestros hijos, en Jos, Nigeria. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6PouMZxn9oW28heFO2k2IZ/c631613271b2c5e06e6eaa589df90f30/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":905,\"height\":510,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:06.345Z"
+  },
+  "slug": "rescatando-a-nansik",
+  "title": "Rescatando a Nansik",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "Mi nombre es Melissa. Mi esposo John y yo vivimos aquí con nuestros hijos, en Jos, Nigeria. ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6PouMZxn9oW28heFO2k2IZ/c631613271b2c5e06e6eaa589df90f30/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 905,
+   "height": 510,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dirijo un ministerio llamado Jardín de Gracia, que alcanza a prostitutas y prisioneros con el evangelio de Jesucristo. Y dirigimos un albergue para estas mujeres y niños. Una vez conocí una mujer en un burdel al que llamábamos el burdel azul.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ella estaba embarazada y trabajaba como prostituta. Le rogué que nos dejara ayudarla pero ella nos rechazó. Cuando dio a luz a una pequeña bebé, la llamó Nansik y cuando tuvo seis meses, la abandonó. Nunca vimos a su madre de nuevo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hablé con la dueña del burdel y le pedí que me dejara llevarme a la bebé a casa para cuidarla. Ella me preguntó cuánto estaba dispuesta a pagar, le dije que yo no iba a pagar por ella, que no necesitaba a una bebé pero que la llevaría a casa para ayudarla.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ella se negó. La dueña y yo mantuvimos esta conversación muchísimas veces durante un año y cada vez que yo iba al burdel, Nansik estaba peor. Un julio pasado, fuimos al burdel y vimos a Nansik casi muerta. Una vez más, me ofrecí a llevármela pero esta vez le dije que si la bebé moría, la policía vendría y haría preguntas. La dueña me dijo que me la llevara.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La miré y su estado era abrumador. Estaba tendida sobre sus propias heces y cubierta en cerveza. Ese desastre era terrible. La tomamos y nos fuimos rápido antes de que alguien cambe de parecer. La llevamos directo al hospital y nos enteramos que tenía neumonía, estaba severamente desnutrida y estaba ebria. En la siguiente semana se tuvo que quedar en el hospital, recuperándose.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Apenas estuvo mejor la llevamos a casa y la hicimos parte de nuestra familia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:30.796Z\"},\"slug\":\"prisioneros-de-nuestra-propia-cultura\",\"title\":\"Prisioneros de nuestra propia cultura\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Somos prisioneros (consciente e inconscientemente) de nuestra propia cultura.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3GYQqRoF8dKjwgob1fG5dY/07a26352ce7941b1e22771d5e050bf48/pexels-ron-lach-10461508.jpg\",\"width\":5281,\"height\":3521,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:30.796Z"
+  },
+  "slug": "prisioneros-de-nuestra-propia-cultura",
+  "title": "Prisioneros de nuestra propia cultura",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "Somos prisioneros (consciente e inconscientemente) de nuestra propia cultura.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3GYQqRoF8dKjwgob1fG5dY/07a26352ce7941b1e22771d5e050bf48/pexels-ron-lach-10461508.jpg",
+   "width": 5281,
+   "height": 3521,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Algunos misioneros viven su propia costumbre y hablan el idioma de su propia cultura. Viven como estuvieran en sus países natales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“No se esfuerzan por integrarse en la cultura donde están sirviendo. Viven en una burbuja cristiana con su propia costumbre, cultura, idioma, estatus económico, etc.”, dice Lázaro Pascual, sirviendo en España en la plantación de iglesias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No solo se trata de conocer una cultura, sino de entrar y ser parte. “Buscar en todo lo posible la integración a la cultura y no solo la adaptación a la cultura”, dice Lázaro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Nos arrepentimos de la ignorancia que es asumir que nosotros tenemos todas las respuestas y que nuestro único rol es enseñar”, dice el informe de la Convención Lausanne.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hay quienes se han arrepentido de sus formas de presentar la Verdad. “Yo espero que te tome menos tiempo que a mí en darte cuenta que la predicación tradicional desde un púlpito no es efectiva en muchos de los campos aun no alcanzados hoy en día”, dijo George Patterson, autor y teólogo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

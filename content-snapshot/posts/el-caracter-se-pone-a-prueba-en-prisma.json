@@ -1,0 +1,691 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:38.574Z\"},\"slug\":\"el-caracter-se-pone-a-prueba-en-prisma\",\"title\":\"Más allá de la comodidad: latinos formando su carácter para impactar el mundo\",\"publishDate\":\"2025-09-06T19:09:49.000Z\",\"description\":\"PRISMA es un programa de entrenamiento misionero intercultural que MOVIDA desarrolla en Walzenhausen, Suiza. El entrenamiento intercultural más importante sucede fuera del aula. A través del trabajo diario en un predio que contiene huertas, bosques, prados, animales, una casa de huéspedes y una cocina semiprofesional, los alumnos y los voluntarios aprenden a construir, trabajar la\",\"categories\":[\"Capacitación\",\"Carácter\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wiQXZQk0uuRencBRzSq25/b556985eabd5b986960c5bbf0cf2a919/el-caracter-se-pone-a-prueba-en-prisma.jpeg\",\"width\":1600,\"height\":1200,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:15:38.574Z"
+  },
+  "slug": "el-caracter-se-pone-a-prueba-en-prisma",
+  "title": "Más allá de la comodidad: latinos formando su carácter para impactar el mundo",
+  "publishDate": "2025-09-06T19:09:49.000Z",
+  "description": "PRISMA es un programa de entrenamiento misionero intercultural que MOVIDA desarrolla en Walzenhausen, Suiza. El entrenamiento intercultural más importante sucede fuera del aula. A través del trabajo diario en un predio que contiene huertas, bosques, prados, animales, una casa de huéspedes y una cocina semiprofesional, los alumnos y los voluntarios aprenden a construir, trabajar la",
+  "categories": [
+   "Capacitación",
+   "Carácter",
+   "Voluntariado"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2wiQXZQk0uuRencBRzSq25/b556985eabd5b986960c5bbf0cf2a919/el-caracter-se-pone-a-prueba-en-prisma.jpeg",
+   "width": 1600,
+   "height": 1200,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "PRISMA",
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": " es un programa de entrenamiento misionero intercultural que ",
+        "marks": []
+       },
+       {
+        "nodeType": "hyperlink",
+        "data": {
+         "uri": "https://www.instagram.com/movidaint"
+        },
+        "content": [
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "MOVIDA",
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": " desarrolla en Walzenhausen, Suiza.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "El entrenamiento intercultural más importante sucede fuera del aula.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "A través del trabajo diario en un predio que contiene huertas, bosques, prados, animales, una casa de huéspedes y una cocina semiprofesional, los alumnos y los voluntarios aprenden a construir, trabajar la tierra, plantar, regar, cosechar, preparar alimentos típicos de la zona, procesar alimentos para conservar, cuidar y carnear animales, etc.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Al mismo tiempo, con la venida de misioneros y voluntarios de otros países, la visita a iglesias de la zona y de otros países; y una práctica de dos semanas fuera del predio, los alumnos tienen la posibilidad de tener contacto con gente que habla, piensa y vive diferente.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "embedded-asset-block",
+      "data": {
+       "target": {
+        "sys": {
+         "type": "Link",
+         "linkType": "Asset",
+         "id": "5PCEOGZwrlmv1ge5l7KiZK"
+        }
+       }
+      },
+      "content": []
+     },
+     {
+      "nodeType": "embedded-asset-block",
+      "data": {
+       "target": {
+        "sys": {
+         "type": "Link",
+         "linkType": "Asset",
+         "id": "2KN7sGNYS0lRHytIE9rUNh"
+        }
+       }
+      },
+      "content": []
+     },
+     {
+      "nodeType": "embedded-asset-block",
+      "data": {
+       "target": {
+        "sys": {
+         "type": "Link",
+         "linkType": "Asset",
+         "id": "1yJJsQl8TlivDNDTraDBJ6"
+        }
+       }
+      },
+      "content": []
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "El carácter de los participantes se pone a prueba desde que llegan hasta que se van. Algunos de sus desafíos son:",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "unordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Desarrollar disciplina en el uso del tiempo.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Abrir la mente.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Morir a sí mismos y a su cultura.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Intentar aprender otro idioma y usarlo.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Llegar a sus límites físicos y emocionales y descubrir que pueden mucho más.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Aprender a estar alejados de la familia, los amigos y la iglesia y a depender más de Dios.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Desarrollar perseverancia.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Vencer el miedo a hablar con gente diferente.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Aprender a vivir en el silencio.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Perdonar y desarrollar más paciencia con los otros y consigo mismos.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Comer con gusto eso diferente que les ponen en la mesa y no eligieron.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Aprender cada día algo nuevo.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Ser agradecidos con Dios y las personas que están a su alrededor.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "blockquote",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "paragraph",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "En los últimos 7 años, han pasado por PRISMA ",
+          "marks": []
+         },
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "164 alumnos de 16 países latinoamericanos y 4 europeos, y más de 300 personas de todas las edades",
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ]
+         },
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": " de esos países han participado como voluntarios.  ",
+          "marks": []
+         },
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "— Febe Zanetti, coordinadora de PRISMA",
+          "marks": [
+           {
+            "type": "italic"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "La mayoría de ellos ha regresado a su país con una perspectiva nueva sobre la misión transcultural, permitiéndoles tomar decisiones más concretas sobre su llamado. Y casi todos dan testimonio de que su carácter fue probado.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "embedded-asset-block",
+      "data": {
+       "target": {
+        "sys": {
+         "type": "Link",
+         "linkType": "Asset",
+         "id": "5e7xvy5sv0z9V2UyRGuL9Q"
+        }
+       }
+      },
+      "content": []
+     },
+     {
+      "nodeType": "embedded-asset-block",
+      "data": {
+       "target": {
+        "sys": {
+         "type": "Link",
+         "linkType": "Asset",
+         "id": "6McLvdRRgxhRteLMKtGJf6"
+        }
+       }
+      },
+      "content": []
+     },
+     {
+      "nodeType": "blockquote",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "paragraph",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "“Prisma significó rendir mi yo y mi voluntad a Dios. Me ayudó a ejercitar la obediencia en las pequeñas y grandes cosas. Prisma me ayudó muchísimo; fue una herramienta que Dios usó para restaurar áreas de mi vida y dar dirección a mi llamado.”  — ",
+          "marks": []
+         },
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "Zaira Valenzo, 33 años, México – PRISMA 2025 Invierno",
+          "marks": [
+           {
+            "type": "italic"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "blockquote",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "paragraph",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "“Prisma fue para mí un proceso de crecimiento y trato del carácter intensivo. Aprendí y descubrí nuevas cosas y, en especial, la gran necesidad de Dios en otros países y culturas. Estoy muy agradecida con Dios y todos los que hacen que ese lugar sea un espacio para ser desafiados a salir de la comodidad y atreverse a mucho más.”  — ",
+          "marks": []
+         },
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "Julieta, 28 años, Argentina – PRISMA 2025 Primavera",
+          "marks": [
+           {
+            "type": "italic"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Yo misma, siendo una misionera argentina que trabaja en MOVIDA hace 25 años, desde que empezamos a desarrollar este proyecto de entrenamiento intercultural en Suiza, he sido desafiada a adaptarme a una nueva forma de pensar, trabajar y vivir.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Mi carácter también ha sido transformado en humildad y perseverancia. Creer que nada es imposible para Dios, más disciplina, paciencia, amar y perdonar cada día, ser agradecida en todo tiempo y darme la oportunidad de intentar hacer cosas que no creo que soy capaz, son algunas de las cosas que experimento cada día trabajando junto a un equipo intercultural.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Febe Zanetti, coordinadora de PRISMA",
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Más información sobre ",
+        "marks": []
+       },
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "PRISMA",
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": " ",
+        "marks": []
+       },
+       {
+        "nodeType": "hyperlink",
+        "data": {
+         "uri": "https://prisma.movida-net.com"
+        },
+        "content": [
+         {
+          "nodeType": "text",
+          "data": {},
+          "value": "aquí",
+          "marks": []
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": " o escríbeles a infoprisma@movida-net.com",
+        "marks": []
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": [
+      {
+       "sys": {
+        "id": "5PCEOGZwrlmv1ge5l7KiZK"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/5PCEOGZwrlmv1ge5l7KiZK/2463561b5ed2eda1e998b43137e27d04/WhatsApp-Image-2025-02-19-at-11.16.56-1024x768.jpeg",
+       "width": 1024,
+       "height": 768,
+       "title": "imagen",
+       "description": "imagen"
+      },
+      {
+       "sys": {
+        "id": "2KN7sGNYS0lRHytIE9rUNh"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/2KN7sGNYS0lRHytIE9rUNh/88a11040e2009251370361d7a139f9a4/WhatsApp-Image-2025-08-17-at-10.41.27-PM-1024x768.jpeg",
+       "width": 1024,
+       "height": 768,
+       "title": "imagen",
+       "description": "imagen"
+      },
+      {
+       "sys": {
+        "id": "1yJJsQl8TlivDNDTraDBJ6"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/1yJJsQl8TlivDNDTraDBJ6/0b57e47cc802c26bd4ed5f4b0c4585df/480840099_9030135093778470_4434797315885235653_n-2-1024x768.jpg",
+       "width": 1024,
+       "height": 768,
+       "title": "imagen",
+       "description": "imagen"
+      },
+      {
+       "sys": {
+        "id": "5e7xvy5sv0z9V2UyRGuL9Q"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/5e7xvy5sv0z9V2UyRGuL9Q/acdf55d735399e3262e7bed5288808c0/cdfe7fad-862e-4f8e-ba28-e3bd9aa5b59b-2-1024x749.jpg",
+       "width": 1024,
+       "height": 749,
+       "title": "imagen",
+       "description": "imagen"
+      },
+      {
+       "sys": {
+        "id": "6McLvdRRgxhRteLMKtGJf6"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/6McLvdRRgxhRteLMKtGJf6/6144cbf9ce887ac4cdfb0b9c6cb4ae8c/468654183_18363905809184696_1857427952970455508_n-1024x683.jpg",
+       "width": 1024,
+       "height": 683,
+       "title": "imagen",
+       "description": "imagen"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

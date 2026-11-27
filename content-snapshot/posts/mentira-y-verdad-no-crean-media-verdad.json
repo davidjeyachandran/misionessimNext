@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:52.404Z\"},\"slug\":\"mentira-y-verdad-no-crean-media-verdad\",\"title\":\"Mentira y verdad, no crean media verdad\",\"publishDate\":\"2015-02-01T00:23:00.000Z\",\"description\":\"Nos dicen: “Hoy en día la mayoría de latinos no saben que sus antepasados son musulmanes.” “Los navegantes musulmanes encontraron primero América.” Cosas como é\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2qfX49fwwfjro1IihJqvRo/e411313d63cadb0498cb5c30a4b2f3b4/doc-23_2.png\",\"width\":646,\"height\":322,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:52.404Z"
+  },
+  "slug": "mentira-y-verdad-no-crean-media-verdad",
+  "title": "Mentira y verdad, no crean media verdad",
+  "publishDate": "2015-02-01T00:23:00.000Z",
+  "description": "Nos dicen: “Hoy en día la mayoría de latinos no saben que sus antepasados son musulmanes.” “Los navegantes musulmanes encontraron primero América.” Cosas como é",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2qfX49fwwfjro1IihJqvRo/e411313d63cadb0498cb5c30a4b2f3b4/doc-23_2.png",
+   "width": 646,
+   "height": 322,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nos dicen: “Hoy en día la mayoría de latinos no saben que sus antepasados son musulmanes.” “Los navegantes musulmanes encontraron primero América.” Cosas como éstas y más han sido propagadas en los últimos años entre los latinos, haciendo que lleguen a considerarlos verdad, motivo por el cuál muchos se han acercado al Islam. Sin embargo, Latinoamérica no guarda relación con el idioma, la cultura y la religión árabe por los siguientes motivos: • Es cierto que nuestro idioma comparte más de 4000 palabras con raíz árabe, sin embargo, esto no es determinante para señalar que los nuestros orígenes, son árabes. España y el idioma español tienen influencia árabe • porque los árabes los invadieron por más de 700 años. • El español/castellano es una lengua impuesta, más no originaria de América, los idiomas originarios fueron el quechua, maya, náhuatl, guaraní y entre otros, los cuáles no tienen vínculo léxicocultural con el árabe. • Los españoles llegaron a América cuando España se encontraba liberada de los árabes, pero ya poseían cierta influencia mozárabe. • Los diversos dioses creados por las culturas originarias (maya, inca, azteca, etc) no guardan relación con el panteón politeísta árabe (antes de Mahoma), ni con el dios que predica el Islam (después de Mahoma). Podríamos pasar horas hablando sobre este tema y muchos otros temas sensibles, pero los desafiamos como discípulos de Cristo a tomar el reto y estar preparado “para presentar defensa con mansedumbre y reverencia ante todo el que os demande razón de la esperanza que hay en vosotros” (1 Pedro 3:15) no sólo conociendo y viviendo la Biblia, sino conociendo y valorando nuestra cultura e historia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hace falta no sólo obreros, no sólo oración, hace falta una revolución de amor.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Estamos trabajando donde muy pocos están. La historia es profunda, el viaje es emocionante. La gente es cálida y abierta, las oportunidades son ilimitadas. Y el mensaje es eterno y cambia vidas. Jesús ama a nuestros amigos y vecinos musulmanes. Ya sea pasando horas tomando té o café, caminando por zonas montañosas y pueblos distribuyendo literatura cristiana, jugando fútbol con adolescentes y niños, ayudando a las mujeres en situaciones difíciles, o visitando a amigos y vecino durante el Ramadán y participando en sus fiestas, estamos experimentando personalmente cómo el Señor transforma vidas y comunidades musulmanas alrededor del mundo.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "George Verwer, fundador de Operación Movilización",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:09.535Z\"},\"slug\":\"recomendaciones-para-los-misioneros-que-regresan-a-casa\",\"title\":\"Recomendaciones para los misioneros que regresan a casa\",\"publishDate\":\"2023-12-01T00:26:00.000Z\",\"description\":\"• Si tú estás a punto de salir del campo, busca un mentor, tener alguien que te ayude a procesar desde antes de salir como tu llegada a tu país.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30GRerjVVxQrLxL3HY5ElG/29689638ecc4a1bcee003096a99d1876/doc-26_4.jpg\",\"width\":998,\"height\":1118,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:09.535Z"
+  },
+  "slug": "recomendaciones-para-los-misioneros-que-regresan-a-casa",
+  "title": "Recomendaciones para los misioneros que regresan a casa",
+  "publishDate": "2023-12-01T00:26:00.000Z",
+  "description": "• Si tú estás a punto de salir del campo, busca un mentor, tener alguien que te ayude a procesar desde antes de salir como tu llegada a tu país.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/30GRerjVVxQrLxL3HY5ElG/29689638ecc4a1bcee003096a99d1876/doc-26_4.jpg",
+   "width": 998,
+   "height": 1118,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Si tú estás a punto de salir del campo, busca un mentor, tener alguien que te ayude a procesar desde antes de salir como tu llegada a tu país. Es vital que te ayuden a procesarlo, tener tu mentor ahí físicamente-donde vas a llegar- es mucho mejor para que te ayude a procesar ese ajuste y adaptación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una vez en tu país, es importante que pares, no trates de buscar servir en nada, es necesario que te detengas y dejes que el Espíritu Santo, te ayude a procesar el cambio de planes. Eso es sumamente importante porque sabemos que si Él paró es por algo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Seguir buscando al Señor y simplemente esperar hasta que Él te diga sí, te de la luz verde para que empieces a servir en otro lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Saber poner límites, no saturarte con tantas personas o reuniones para compartir, porque vas compartiendo lo mismo, el por qué te regresaste, etc., pero muchas veces ni tú aún lo has procesado 100%.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

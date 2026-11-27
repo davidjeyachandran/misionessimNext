@@ -1,0 +1,141 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:03.461Z\"},\"slug\":\"iniciando-una-estacion-de-radio-o-television\",\"title\":\"Iniciando una estación de radio o televisión\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"La mayoría de los países, ya tiene legislación y regulación del espectro radio electrónico en donde se propagan las ondas de radio y televisión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4D4Dn4hflegh5t2MOwqV35/5e50a5bb3258dc59a2fbcba7ffdc7a3e/pexels-caleb-oquendo-2918590.jpg\",\"width\":3648,\"height\":5472,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:03.461Z"
+  },
+  "slug": "iniciando-una-estacion-de-radio-o-television",
+  "title": "Iniciando una estación de radio o televisión",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "La mayoría de los países, ya tiene legislación y regulación del espectro radio electrónico en donde se propagan las ondas de radio y televisión.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4D4Dn4hflegh5t2MOwqV35/5e50a5bb3258dc59a2fbcba7ffdc7a3e/pexels-caleb-oquendo-2918590.jpg",
+   "width": 3648,
+   "height": 5472,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "En el caso de una radio",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El espectro radio electrónico, tiene un parámetro rígido no se puede cambiar solo se podrá transmitir en una frecuencia, pero para tener esta frecuencia se necesita permiso del gobierno local. Todos hemos escuchado la Radio AM; esta se encuentra comprendidas entre los 535 y 1.705 Kilohertz y los permite llegar a varias ciudades. Por otro lado, la Radios FM que está en 88.000 y 108.000 kHz que puede llegar quizás con mejor calidad, pero a un corto alcance (una ciudad).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, así por así no se puede poner una antena y transmitir, se debe averiguar primero si hay alguna frecuencia disponible, luego habrá que presentar el proyecto de la Emisora, en algunos países como el Perú para que el Estado te de una frecuencia en concesión, por 10 o 20 años, debes de tener ya el proyecto de programación, según el tipo de Radio, comercial, educativa y comunal el tipo de Emisora que se escoja poner afectara dos cosas, el tipo de programas que podrás emitir y el impuesto que pagarás para tener el permiso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "En el caso de la Televisión",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es muy similar, las emisoras de televisión transmiten entre los 30 y 300 Megahertz pero el proceso será el mismo, buscar frecuencias disponibles y luego presentar el proyecto. Algo que también está a favor de nuevas estaciones de radio y televisión es la era digital. Algunos países los más desarrollados ya están migrando a transmisiones digitales de radio y televisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero si miramos el panorama es más amplio, tenemos dos medios mucho más accesibles que es la televisión por cable, en donde es posible que en tu propio local con tu propio equipo, puedas grabar tu programa, editarlo en formato de 30 minutos o una hora y comprar el espacio en la estación de Televisión por cable.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Y el medio más joven de todos, la Web, que ha desarrollado muchas páginas y aplicaciones para móviles en donde cualquier persona o ministerio puede crear su propia página y subir tantos audios como videos, producirlos y publicarlos en las ahora famosas redes sociales en donde no tendrá que hacer pagos exorbitantes como en un Canal de señal abierta, y así, podrá direccionar su presupuesto hacia una mejor presentación de su programa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque muchos de los lugares en donde están las misiones no cuentan con servicio de internet, creo es el medio que ha ayudar a propagar más rápido el evangelio, y aún más en los años que vienen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  }
+ }
+}

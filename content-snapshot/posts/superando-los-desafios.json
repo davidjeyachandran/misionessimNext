@@ -1,0 +1,161 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:44.786Z\"},\"slug\":\"superando-los-desafios\",\"title\":\"Superando los desafíos\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Hay muchos desafíos en la plantación de iglesias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Ey10z8F9j0pvnr9Jet1e6/860600737162e3461be67b9faad3eb0a/superando_los_desafios.jpg\",\"width\":392,\"height\":324,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/superando-los-desafios\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:23:44.786Z"
+  },
+  "slug": "superando-los-desafios",
+  "title": "Superando los desafíos",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "Hay muchos desafíos en la plantación de iglesias.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6Ey10z8F9j0pvnr9Jet1e6/860600737162e3461be67b9faad3eb0a/superando_los_desafios.jpg",
+   "width": 392,
+   "height": 324,
+   "description": "Hero blog image for <a href=\"/blog/2020-02/superando-los-desafios\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los mismos varían de acuerdo al contexto en que nos encontremos. En nuestro caso hemos tenido que enfrentar varios. Enumeraré algunos:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Falta de compromiso de la iglesia actual en su responsabilidad de testificar a los perdidos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Escasez de Biblias y materiales para trabajar con niños, jóvenes y adultos de diferentes edades.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Predicar en un medio pertrechado por un lado por el ateísmo y por el otro la idolatría. Se piensa que 7 de cada 10 cubanos están involucrados en el ocultismo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El denominacionalismo y falta de unidad, lo cual hace que la iglesia parezca muchas veces estar dividida y fraccionada, que ser un ente de comunión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ignorancia acerca del tema concerniente a las misiones, por falta de visión y de enseñanza al respecto.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Ps. Oscar AriasAlianza Misionera Cristo Centro Internacional, Cuba",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

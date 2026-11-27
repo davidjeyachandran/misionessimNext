@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:33.942Z\"},\"slug\":\"terminos-y-definiciones\",\"title\":\"Términos y definiciones\",\"publishDate\":\"2023-09-01T00:05:00.000Z\",\"description\":\"La Ventana 10/40 comprende una vasta región de países en donde el cristianismo aún no puede penetrar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/BhZ3ddllT7XvlEpNPXH2k/bf75e74d4c51154675cb6548e782825c/doc-5_3.jpg\",\"width\":690,\"height\":460,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:33.942Z"
+  },
+  "slug": "terminos-y-definiciones",
+  "title": "Términos y definiciones",
+  "publishDate": "2023-09-01T00:05:00.000Z",
+  "description": "La Ventana 10/40 comprende una vasta región de países en donde el cristianismo aún no puede penetrar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/BhZ3ddllT7XvlEpNPXH2k/bf75e74d4c51154675cb6548e782825c/doc-5_3.jpg",
+   "width": 690,
+   "height": 460,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Ventana 10/40 comprende una vasta región de países en donde el cristianismo aún no puede penetrar. Se le llama “Ventana 10-40” porque el núcleo de la gente todavía no alcanzada en nuestro planeta vive en un espacio rectangular, en forma de ventana, frecuentemente llamado “El Cinturón Resistente” y que se extiende desde el Oeste de África al Este de Asia, desde el grado diez hasta el grado cuarenta al norte del Ecuador. En este espacio geográfico se encuentran los más grandes grupos musulmanes, hindúes, y budistas – billones de almas espiritualmente empobrecidas y que necesitan conocer el Evangelio. https:// misionestransculturales.org/que-es-la-ventana-1040/",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No alcanzado – Joshua Project lo define como una comunidad donde no hay un número adecuado de evangélicos ni recursos (como la Biblia en su idioma). Menos del 2% son evangélicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Menos alcanzado – a veces usan este término como sinónimo para no alcanzado, pero también puede ser que este grupo tiene entre 2 a 5% de evangélicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No contactado – grupos de personas donde aún la iglesia no ha hecho ningún esfuerzo para alcanzarlos. Según peoplegroups.org, hay 3,148 grupos no contactados, no alcanzados en el mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto se puede aplicar a grupos de etnias y también a personas no considerados en nuestros planes como iglesia. El comité Lausanne ha propuesto este término para las personas con habilidades especiales en todo país como uno de estos grupos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora bien, ¿cómo invocarán a aquel en el cual no han creído? ¿Y cómo creerán en aquel de quién no han oído? ¿Y cómo oirán si no hay quién les predique? ¿Y cómo predicarán si no son enviados? Como está escrito: «¡Cuán hermosa es la llegada de los que anuncian la paz, de los que anuncian buenas nuevas!»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Población del mundo: 8.000 mil millones Población no alcanzada: 3.40 mil millones % Población no alcanzado: 42.5% https://joshuaproject.net/",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un grupo se considera “alcanzado” si tiene un movimiento de iglesia vibrante, autóctono y autorreproducible dentro del mismo. Esto incluye iglesias fuertes cuyos pastores son de su propia gente, que adoran en su propio idioma, y que están evangelizando activamente a su propia gente y plantando iglesias hijas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  }
+ }
+}

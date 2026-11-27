@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:56.369Z\"},\"slug\":\"tienen-una-perspectiva-mas-realista-del-mundo\",\"title\":\"Tienen una perspectiva más realista del mundo\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"Tienen una perspectiva más realista del mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/55aW9sy1s3Ts3ULkKIag3w/1e65757123ccc2f03675d7ad01767a0b/familia.jpg\",\"width\":561,\"height\":264,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/tienen-una-perspectiva-mas-realista-del-mundo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:56.369Z"
+  },
+  "slug": "tienen-una-perspectiva-mas-realista-del-mundo",
+  "title": "Tienen una perspectiva más realista del mundo",
+  "publishDate": "2020-09-22T00:00:00.000Z",
+  "description": "Tienen una perspectiva más realista del mundo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/55aW9sy1s3Ts3ULkKIag3w/1e65757123ccc2f03675d7ad01767a0b/familia.jpg",
+   "width": 561,
+   "height": 264,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/tienen-una-perspectiva-mas-realista-del-mundo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ser un HTC significa experimentar el mundo desde una perspectiva diferente a la de una persona 'normal'. Los HTC suelen tener una visión amplia del mundo, son bi o trilingües, comprenden e interactúan con todo tipo depersonas diferentes, y están listos para servir alos demás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los adultos que fueron HTC a menudo expresan gratitud porque su experiencia de vivir otras culturas les dio una perspectiva más realista del mundo. “A menudo abrazan y disfrutan de otras culturas y también son bilingües o multilingües. En algunos casos, han visto a Dios proveer en circunstancias extremas e incluso han sido testigos de milagros. Esas experiencias tienen un profundo impacto en su fe”, dijo Dorothee Reuter, encargada de desarrollo familiar con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

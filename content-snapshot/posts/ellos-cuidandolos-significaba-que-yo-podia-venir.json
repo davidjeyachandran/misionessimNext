@@ -1,0 +1,80 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:38.372Z\"},\"slug\":\"ellos-cuidandolos-significaba-que-yo-podia-venir\",\"title\":\"Ellos cuidándolos significaba que yo podía venir\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Ellos cuidándolos significaba que yo podía venir\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Itf0sybxrlsfLiNa4qLJJ/c0663cbfe22c2da6e5d461d1396a2b34/ellos_cuidandolos_significaba_que_yo_podia_venir.jpg\",\"width\":750,\"height\":501,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ellos-cuidandolos-significaba-que-yo-podia-venir\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:38.372Z"
+  },
+  "slug": "ellos-cuidandolos-significaba-que-yo-podia-venir",
+  "title": "Ellos cuidándolos significaba que yo podía venir",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "Ellos cuidándolos significaba que yo podía venir",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5Itf0sybxrlsfLiNa4qLJJ/c0663cbfe22c2da6e5d461d1396a2b34/ellos_cuidandolos_significaba_que_yo_podia_venir.jpg",
+   "width": 750,
+   "height": 501,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/ellos-cuidandolos-significaba-que-yo-podia-venir\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡El cuidado a la familia del misionero es realmente importante! Ellos cuidando de mis papás significaba que yo podía estar aquí. Si no hubiera habido ayuda para mis papás, no creo que hubiera podido quedarme aquí. De hecho, después de que mi papá sufrió el derrame cerebral, yo estaba convencida de que no iba a venir a Perú, pero mis papás me dijeron NO, debes ir.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero si ellos hubieran estado solos, no hubiera podido estar aquí, y si hubiera estado, estaría muy estresada. Aún con ayuda, yo sentía el estrés de la situación que mis papás estaban pasando. Como misioneros, hay muchas cosas alrededor que siempre están afectándonos. Cuando alguien viene de otro país, hay muchos factores que nos afectan, y tener paz en nuestros corazones y mentes sobre la familia que dejamos, trae un alivio que nos deja enfocarnos, trabajar mejor, nos quita estrés, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Lindsay Geverink de Segura, misionera en Perú ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  }
+ }
+}

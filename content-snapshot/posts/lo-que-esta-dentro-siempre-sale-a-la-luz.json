@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:41.031Z\"},\"slug\":\"lo-que-esta-dentro-siempre-sale-a-la-luz\",\"title\":\"Lo que está dentro, siempre sale a la luz\",\"publishDate\":\"2025-09-01T00:22:00.000Z\",\"description\":\"El fruto del Espíritu nos ofrece una guía clara para evaluar nuestro carácter: amor, paz, paciencia, benignidad, bondad, fe, mansedumbre y dominio propio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/D7tjrf5J4eAmj74duLIwc/3116fd498a40631b439a0641c2081508/doc-22_4.jpg\",\"width\":960,\"height\":655,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:41.031Z"
+  },
+  "slug": "lo-que-esta-dentro-siempre-sale-a-la-luz",
+  "title": "Lo que está dentro, siempre sale a la luz",
+  "publishDate": "2025-09-01T00:22:00.000Z",
+  "description": "El fruto del Espíritu nos ofrece una guía clara para evaluar nuestro carácter: amor, paz, paciencia, benignidad, bondad, fe, mansedumbre y dominio propio.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/D7tjrf5J4eAmj74duLIwc/3116fd498a40631b439a0641c2081508/doc-22_4.jpg",
+   "width": 960,
+   "height": 655,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El fruto del Espíritu nos ofrece una guía clara para evaluar nuestro carácter: amor, paz, paciencia, benignidad, bondad, fe, mansedumbre y dominio propio. Podemos examinar estas áreas a la luz de la Palabra de Dios, pero no basta con marcar casillas y decir “listo”. Necesitamos atravesar situaciones reales que revelen cómo estamos en cada una de ellas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A eso me refiero: a colocarnos intencionalmente, incluso en nuestro propio país, en contextos que despierten emociones",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Como líder joven en el campo misionero, noté que, en cada reunión de la junta, siempre salían los mismos nombres en la conversación, porque siempre había algún problema o drama relacionado con ellos. Recuerdo haber orado para nunca ser ese tipo de carga: un mal eslabón en la cadena o la mala manzana\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Maria, sirviendo en Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "como el enojo, para ver si logramos canalizarlas de manera diferente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por lo general, queremos evitar esos conflictos, pero en el campo misionero no se pueden esquivar. Y cuando llegan, lo que realmente hay dentro de nosotros sale a la luz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por eso, vale la pena prepararse con anticipación, en el país de origen, y aprender a enfrentar estas situaciones antes de vivirlas en el contexto misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

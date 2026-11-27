@@ -1,0 +1,179 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:50.798Z\"},\"slug\":\"consejos-para-aquellos-que-desean-trabajar-con-jovenes-y-adolescentes\",\"title\":\"Consejos para aquellos que Desean Trabajar con Jóvenes y Adolescentes\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"Me gusta el hecho de saber que estoy afectando la vida de un adolescente, que puedo provocar un cambio en su vida espiritual, emocional; que puedo animarlo a creer a través de la Palabra de Dios. Son ellos los que harán proezas en sus colegios, que son ellos los que trasformarán este mundo para la gloria de Dios. Maria Lola Moreno, de Impacto Mundial en Ecuador\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7tdjXRhjS92ufvH9AdvBsq/91ebcdcf394feaf6a7fa07fa136d7355/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":470,\"height\":294,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:59:50.798Z"
+  },
+  "slug": "consejos-para-aquellos-que-desean-trabajar-con-jovenes-y-adolescentes",
+  "title": "Consejos para aquellos que Desean Trabajar con Jóvenes y Adolescentes",
+  "publishDate": "2014-04-01T00:00:00.000Z",
+  "description": "Me gusta el hecho de saber que estoy afectando la vida de un adolescente, que puedo provocar un cambio en su vida espiritual, emocional; que puedo animarlo a creer a través de la Palabra de Dios. Son ellos los que harán proezas en sus colegios, que son ellos los que trasformarán este mundo para la gloria de Dios. Maria Lola Moreno, de Impacto Mundial en Ecuador",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7tdjXRhjS92ufvH9AdvBsq/91ebcdcf394feaf6a7fa07fa136d7355/2014-04-MovilJuventudVAMOS-pdf.png",
+   "width": 470,
+   "height": 294,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ámalos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Respétalos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se auténticos con ellos",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No muestres lo que no son. Ser transparentes logrará que ellos confíen.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Sobre todo se un testimonio vivo y real para impactar sus vidas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Y todo lo que hagas, hazlo con la misma pasión que Jesucristo tuvo al morir por tu vida.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por María Lola Moreno en Ecuador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
+  }
+ }
+}

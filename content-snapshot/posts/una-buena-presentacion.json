@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:12.038Z\"},\"slug\":\"una-buena-presentacion\",\"title\":\"Una buena presentación\",\"publishDate\":\"2011-12-01T00:07:00.000Z\",\"description\":\"1. Respeta el tiempo que te dan para tu presentación. Es mejor que te sobre tiempo a que te falte.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7pM0iprBsYK9jSumSpOZg5/879f75bda9e664517263f8d8217315ae/doc-7_8.jpg\",\"width\":407,\"height\":288,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:12.038Z"
+  },
+  "slug": "una-buena-presentacion",
+  "title": "Una buena presentación",
+  "publishDate": "2011-12-01T00:07:00.000Z",
+  "description": "1. Respeta el tiempo que te dan para tu presentación. Es mejor que te sobre tiempo a que te falte.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7pM0iprBsYK9jSumSpOZg5/879f75bda9e664517263f8d8217315ae/doc-7_8.jpg",
+   "width": 407,
+   "height": 288,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Respeta el tiempo que te dan para tu presentación. Es mejor que te sobre tiempo a que te falte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Ten una buena postura, no te muevas nerviosamente. No te balancees, ni hagas movimientos involuntarios y repetitivos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Nunca leas un guión. Prepara tarjetas de referencia que tienen palabras y frases claves (y posiblemente, apuntes). Pon números en las tarjetas en caso se te caigan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. No te pares en frente de la pantalla que está detrás de ti, ni hables desde ahí. Nunca obstruyas la visión de alguien al ponerte al frente de la pantalla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. Sé entusiasta. Si estás aburrido, tu audiencia también se aburrirá.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. Una buena fórmula: Informa al público sobre lo que vas a hablar, empieza con la presentación. Al final explícales lo que les has dicho.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. Sonríe, sé tú mismo. No te apresures. Sé natural.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "8. Habla con claridad y proyecta la voz cuando sea necesario. Haz pausas en los puntos claves para enfatizar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "9. Observa el lenguaje corporal de la audiencia para saber cuándo cortar un pedazo de la presentación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "10. Disfrútalo. ¡El público está de tu lado y quiere escuchar lo que tienes que decir!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:53:55.791Z\"},\"slug\":\"senor-que-quieres-que-yo-haga\",\"title\":\"Señor, ¿Qué Quieres que yo Haga?\",\"publishDate\":\"2014-09-01T00:00:00.000Z\",\"description\":\"Hagamos la misma pregunta que Saulo hizo en Hechos 9:6\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5HN4Au9IsVBhw6iMjHAj3j/baa8d7cf8d691f6e552502caac710972/2014-09-LlamadoVAMOS-pdf.png\",\"width\":705,\"height\":486,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:53:55.791Z"
+  },
+  "slug": "senor-que-quieres-que-yo-haga",
+  "title": "Señor, ¿Qué Quieres que yo Haga?",
+  "publishDate": "2014-09-01T00:00:00.000Z",
+  "description": "Hagamos la misma pregunta que Saulo hizo en Hechos 9:6",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5HN4Au9IsVBhw6iMjHAj3j/baa8d7cf8d691f6e552502caac710972/2014-09-LlamadoVAMOS-pdf.png",
+   "width": 705,
+   "height": 486,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Toda nuestra vida pertenece a Dios. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestro trabajo es preguntarle qué quiere que hagamos con ella y obedecerle, dijo Angela Brandle, movilizadora con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Dios espera que busquemos Su dirección en las distintas áreas de nuestras vidas – dónde viviremos, con quién nos casaremos, qué estudiaremos, dónde trabajaremos. El servicio que hacemos con Su iglesia, sea que Dios quiera que dejemos nuestra carrera y le sirvamos a tiempo completo, o que nos quedemos en nuestra carrera, dando testimonio de Él allí, para generar ingresos para ayudar a financiar Su obra en el mundo”, dijo Angela. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Normalmente cuando vemos dos opciones o caminos a tomar, no es que uno es muy malo y fácil descartar; ambos pueden parecer buenos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Creo que el área dónde más necesitamos buscar la voluntad de Dios es aprender a discernir entre lo bueno y lo correcto. Muchas veces en el ministerio, en la vida, en las cosas de pareja tenemos muchas opciones. Lo que debemos buscar es cual será lo mejor entre dos cosas buenas”, dijo Vikki de los Santos de Maya misionera en Colombia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios nos da discernimiento para que podamos analizar y evaluar aún mientras estamos abiertos a Su voz y guía.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Primero hicimos una lista de nuestros dones, habilidades y pasión en el ministerio y la vida. Supimos que el lugar donde vamos a servir debería ofrecer un lugar para ejercer estos dones y habilidades”, dijo Pastor Colombiano Nelson Maya.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas veces Dios sólo nos muestra el siguiente paso que necesitamos dar y no todo el camino. Esto nos hace depender en Él. “El camino para buscar a Dios no es fácil. Pero tampoco imposible. Una cosa es cierta, Dios es accesible: Proverbios 8:17 dice: Yo amo a los que me aman, y me hallan los que temprano me buscan. Difícil, sí… pero vale la pena”, dijo el Ps. Adolfo Marroquín de Guatemala, director de la Agencia Misionera de Huehuetenango. (www.amihue.org.gt)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/llamado-y-voluntad-de-dios",
+   "title": "Llamado y Voluntad de Dios"
+  }
+ }
+}

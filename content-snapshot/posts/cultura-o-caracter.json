@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:51.326Z\"},\"slug\":\"cultura-o-caracter\",\"title\":\"¿Cultura o carácter?\",\"publishDate\":\"2023-06-01T00:29:00.000Z\",\"description\":\"Como personas, tenemos nuestro trasfondo cultural, nuestra propia personalidad y carácter.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/jviTmirekV7VkvH9hkkvr/5b0cb91cda6a346db2496121f7e5e1e1/doc-29_4.jpg\",\"width\":962,\"height\":659,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:51.326Z"
+  },
+  "slug": "cultura-o-caracter",
+  "title": "¿Cultura o carácter?",
+  "publishDate": "2023-06-01T00:29:00.000Z",
+  "description": "Como personas, tenemos nuestro trasfondo cultural, nuestra propia personalidad y carácter.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/jviTmirekV7VkvH9hkkvr/5b0cb91cda6a346db2496121f7e5e1e1/doc-29_4.jpg",
+   "width": 962,
+   "height": 659,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como personas, tenemos nuestro trasfondo cultural, nuestra propia personalidad y carácter. Mi experiencia en el campo misionero fue que la personalidad y el carácter de las personas las queremos acomodar como si fueran parte de la cultura de la persona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este fue uno de los retos para mí, porque tristemente mis líderes por alguna razón que no sé con exactitud, no pudieron separar la cultura de las personalidades y del carácter de las personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto a mí me afectó mucho. Personalmente fueron unas experiencias desagradables porque tendían a tomar el carácter de una persona y decir que era la cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por ejemplo, un hombre del equipo de trasfondo mexicano tenía muy mal genio e inmediatamente decían: “es que los mexicanos son así”, y pues yo de primera mano conozco que no todos los mexicanos son así. En otra ocasión, una portuguesa se expresaba bruscamente, y me decían: “es que los europeos son así, dicen las cosas como son”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo que yo pude aprender de esto, es que tenemos que distinguir la cultura de la personalidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como hijos de Cristo, nuestra cultura tiene que ser la de Cristo, el ejemplo que él pone, eso tiene que pasar y sobresalir antes que todo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Compartir con las culturas fuera del propio país considero que es muy importante, ya que así se aprende a conocer la diferencia entre lo que es la cultura y lo que es un carácter o una conducta de personalidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Maria Miller, misionera en Galicia, España",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

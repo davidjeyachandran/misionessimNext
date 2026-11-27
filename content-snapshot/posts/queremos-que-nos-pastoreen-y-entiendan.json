@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:23.594Z\"},\"slug\":\"queremos-que-nos-pastoreen-y-entiendan\",\"title\":\"Queremos que nos pastoreen y entiendan\",\"publishDate\":\"2022-06-02T00:26:00.000Z\",\"description\":\"• Que el enfoque no sea solo la iglesia local. • Que preparen eventos de preparación para los diferentes roles profesionales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1qW9FaAhOkPazgnwtFatkn/320b271e6bd0d00432afd2d9d8a8dd08/doc-26_5.jpg\",\"width\":283,\"height\":459,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:23.594Z"
+  },
+  "slug": "queremos-que-nos-pastoreen-y-entiendan",
+  "title": "Queremos que nos pastoreen y entiendan",
+  "publishDate": "2022-06-02T00:26:00.000Z",
+  "description": "• Que el enfoque no sea solo la iglesia local. • Que preparen eventos de preparación para los diferentes roles profesionales.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1qW9FaAhOkPazgnwtFatkn/320b271e6bd0d00432afd2d9d8a8dd08/doc-26_5.jpg",
+   "width": 283,
+   "height": 459,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Que el enfoque no sea solo la iglesia local. • Que preparen eventos de preparación para los diferentes roles profesionales. • Estar más atentos a ver nuestra área laboral como un gran campo misionero. • Que nos brinden más herramientas para ser buenos evangelizadores en el trabajo. • Que nos brinden llamadas de ánimo y respaldo a los creyentes sin olvidarse con los años. • Que no hagamos caso omiso a los temas seculares como (votar, aborto, ideologías, etc.), sino enseñarnos a dar nuestros puntos de vista con respeto y prudencia. • Entender que como profesionales no siempre podemos estar en toda la agenda planificada, pero eso no quita nuestro amor y servicio a Dios. • Que comprendan que como profesionales también nos podemos desanimar, estresar o cansar. • Que el trabajo requiere tiempo, no solo se trabaja para sustento, muchas veces se hace un pastoreo o discipulado dentro, para así tomar con prudencia el “reclamo” desde el pulpito sobre el compromiso de tiempo en el servicio sin entender el trasfondo y lo que se hace para Dios dentro de nuestros trabajos también.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un profesional en una iglesia a menudo se siente",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comentarios de la encuesta con 130 latinos",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

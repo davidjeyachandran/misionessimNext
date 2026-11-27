@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:57.658Z\"},\"slug\":\"asia-envia-misioneros-tambien\",\"title\":\"Asia envía misioneros también\",\"publishDate\":\"2013-06-01T00:16:00.000Z\",\"description\":\"Latinoamérica no es el único área donde una creciente y apasionada iglesia está enviando misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2B97niv6YWQZJVCeIAGMOf/0a19eb2f40efd09969bc1e477f08758c/doc-16_7.jpg\",\"width\":802,\"height\":394,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:57.658Z"
+  },
+  "slug": "asia-envia-misioneros-tambien",
+  "title": "Asia envía misioneros también",
+  "publishDate": "2013-06-01T00:16:00.000Z",
+  "description": "Latinoamérica no es el único área donde una creciente y apasionada iglesia está enviando misioneros.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2B97niv6YWQZJVCeIAGMOf/0a19eb2f40efd09969bc1e477f08758c/doc-16_7.jpg",
+   "width": 802,
+   "height": 394,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Latinoamérica no es el único área donde una creciente y apasionada iglesia está enviando misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La oficina de envíos SIM en el noreste de la India (SIM NEI) se abrió a inicios del 2008 para reclutar y entrenar a personal nuevo para las misiones mundiales. Laiu y Debbie Fachhai, de la India y Taiwán respectivamente, sirvieron durante años en África cuando aceptaron el desafío de poner en marcha la nueva oficina.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A diferencia de la mayor parte de la India, los estados nororientales están poblados por un alto porcentaje de cristianos. Los seminarios y las iglesias tienen una fuerte visión misionera, y no es inusual que una congregación dedique la mitad de su presupuesto a misiones transculturales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta área es pobre comparada con las grandes ciudades de la India y el Occidente, haciendo su generosidad más ejemplar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Actualmente 21 misioneros de la NEI están sirviendo fuera de India, y 13 candidatos más están en preparación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sabemos que Corea ha estado enviando misioneros durante muchos años, pero estamos viendo crecimiento é interés en Filipinas y en la China para enviar candidatos preparados para la cosecha.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  }
+ }
+}

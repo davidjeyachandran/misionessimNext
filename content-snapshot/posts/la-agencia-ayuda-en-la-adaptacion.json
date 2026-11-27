@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:33.733Z\"},\"slug\":\"la-agencia-ayuda-en-la-adaptacion\",\"title\":\"La agencia ayuda en la adaptación\",\"publishDate\":\"2024-12-01T00:26:00.000Z\",\"description\":\"He dedicado mucho tiempo de mi carrera misionera al apoyo de nuevos obreros, buscando el que duren y sean eficientes y que puedan tener fruto que perdura.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5j1ZntaDy25RtnAVjLFKyN/d629c6efc312bc7b0f622b64a0a72e5f/doc-26_7.jpg\",\"width\":339,\"height\":224,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:33.733Z"
+  },
+  "slug": "la-agencia-ayuda-en-la-adaptacion",
+  "title": "La agencia ayuda en la adaptación",
+  "publishDate": "2024-12-01T00:26:00.000Z",
+  "description": "He dedicado mucho tiempo de mi carrera misionera al apoyo de nuevos obreros, buscando el que duren y sean eficientes y que puedan tener fruto que perdura.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5j1ZntaDy25RtnAVjLFKyN/d629c6efc312bc7b0f622b64a0a72e5f/doc-26_7.jpg",
+   "width": 339,
+   "height": 224,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "He dedicado mucho tiempo de mi carrera misionera al apoyo de nuevos obreros, buscando el que duren y sean eficientes y que puedan tener fruto que perdura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creo que debe haber un trabajo serio en la orientación antes de salir y en el campo mismo que permita dar la oportunidad para que el obrero entienda que va a ser parte de un equipo en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todo en el campo va a ser nuevo y estresante, y el obrero debe ir preparado para enfrentar todo eso con la actitud de sumisión. Debe entender que la tentación de rebelarse, de sentirse malentendido, de querer dejar al equipo va a ser real y fuerte y crear mecanismos para trabajar puntos de tensión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una agencia misionera es un ente especializado en la evaluación, canalización y envío de obreros al campo. Cuando la agencia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Creemos que no es sabio para una iglesia local se lance sola sin el apoyo y consejo de agencias misioneras experimentadas en sobrellevar las complejidades enormes de servicio transcultural.\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La agencia es una entidad que trabaja con la iglesia. Provee orientación, el lugar donde puedes servir, un equipo donde puedes ser parte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "es fuerte y está funcionando saludablemente en el campo en cooperaciones y alianzas estratégicas, la agencia puede dar cuidado pastoral de campo y liderazgo, pues para la Iglesia es muy difícil el poder dar liderazgo y discipulado a larga distancia. El obrero debe tener paciencia en el proceso y confiar en que el liderazgo tiene experiencia y ha pasado por lo mismo antes, por eso se le puede respetar y confiar en el proceso doloroso de adaptación. El proceso de adaptación al equipo de campo lleva tiempo serio de trabajo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio Pineda, director de SIM Latinoamerica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

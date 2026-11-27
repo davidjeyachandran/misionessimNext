@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:31.654Z\"},\"slug\":\"la-mujer-empresaria-de-proverbios-31\",\"title\":\"La mujer empresaria de Proverbios 31\",\"publishDate\":\"2011-05-01T00:02:00.000Z\",\"description\":\"Los empresarios no son ciudadanos de segunda clase en el Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5lHM6bweZfOyoXDcbeqjsz/a2199151ff0a3789bf211043c32da63b/doc-2_3.jpg\",\"width\":254,\"height\":392,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:31.654Z"
+  },
+  "slug": "la-mujer-empresaria-de-proverbios-31",
+  "title": "La mujer empresaria de Proverbios 31",
+  "publishDate": "2011-05-01T00:02:00.000Z",
+  "description": "Los empresarios no son ciudadanos de segunda clase en el Reino de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5lHM6bweZfOyoXDcbeqjsz/a2199151ff0a3789bf211043c32da63b/doc-2_3.jpg",
+   "width": 254,
+   "height": 392,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los empresarios no son ciudadanos de segunda clase en el Reino de Dios. La Biblia habla claramente de negocios y presenta aun a una empresaria como un ejemplo santo y de virtud de cómo servir a otros y satisfacer múltiples necesidades en la sociedad. Veamos algunas de sus características: 1. Hace un estudio de mercado e invierte comprando un terreno. 2. Fuera de sus ganancias ella planta una viña. 3. Obtiene ganancias y reinvierte si ve que aumentarán sus ingresos. 4. Lleva los libros contables y maneja flujo de caja. 5. Hace prendas de vestir de lino y las vende, también suministra de cinturones a los comerciantes. 6. Participa en la fabricación para la venta al por menor. 7. Ha establecido una cadena de abastecimiento. 8. Utiliza parte de las ganancias para el trabajo caritativo, abriendo sus brazos al pobre y extiende su mano al necesitado. 9. Proporciona alimento y el sustento para su casa y también alimenta a sus empleadas. 10. Provee de empleo. 11. Denle la recompensa que ella ha ganado. 12. Su trabajo en los negocios es reconocido, elogiado y ciertamente admirado en la puerta de la ciudad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Extracto del boletín Journey Together de Liz McGregor de la misión SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

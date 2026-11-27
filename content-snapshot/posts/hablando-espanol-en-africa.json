@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:05.019Z\"},\"slug\":\"hablando-espanol-en-africa\",\"title\":\"Hablando español en África\",\"publishDate\":\"2013-07-01T00:14:00.000Z\",\"description\":\"Tomando el pasaje de Romanos 10:14 ¿Y cómo creerán en Aquel de quien no han oído? Pues aquí se habla de Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/I4lnHZas25Ung5mS54KXN/4d3a7e9be5fe4d1755140eb37a349638/doc-14_4.png\",\"width\":788,\"height\":382,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:05.019Z"
+  },
+  "slug": "hablando-espanol-en-africa",
+  "title": "Hablando español en África",
+  "publishDate": "2013-07-01T00:14:00.000Z",
+  "description": "Tomando el pasaje de Romanos 10:14 ¿Y cómo creerán en Aquel de quien no han oído? Pues aquí se habla de Jesús.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/I4lnHZas25Ung5mS54KXN/4d3a7e9be5fe4d1755140eb37a349638/doc-14_4.png",
+   "width": 788,
+   "height": 382,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tomando el pasaje de Romanos 10:14 ¿Y cómo creerán en Aquel de quien no han oído? Pues aquí se habla de Jesús. Es verdad que para saber de algo hay que escuchar de ello.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hubo un congreso misionero en Lima, Perú, de las iglesias de Alianza Cristiana y Misionera cuyo enfoque en este año 2013 fue África.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para mí, África es la gran desconocida por muchos latinos. Yo, como invitado de la conferencia estaba continuamente aclarando dudas y conceptos que se tiene del África, pero me alegre por el enorme interés de los hermanos por la información sobre África, pero ¿cómo conocerán de África si no reciben información al respecto?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "África es un mundo, 54 naciones diferentes, miles de pueblos y aldeas, miles de culturas, otros miles de lenguas y dialectos y todos ellos tremendamente diferentes en sus formas, maneras y pensamientos; África es muy rica, pero todos ellos necesitados de alguien que les diga del amor de Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La idea de la mayoría de los latinos interesados en misiones en África es que deben saber inglés o francés, pero Dios hace todas las cosas perfectas, de modo que para los muchos latinos interesados en misiones en África la noticia es que hay un país cuyo idioma oficial es el español, el país se llama Guinea Ecuatorial. Es pequeño, situado en el Golfo de Guiñes, incrustado entre Camerún y Gabón.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En mi opinión Dios lo decidió así para ser el país de salto para los latinos llamados a hacer misiones en África; desde allí uno puede aprender la cultura de África en lengua hispana y luego salir a su destino definitivo. ¡Que bendición el poder hablar tu español en el corazón de África haciendo misiones! Aquí desde Guinea Ecuatorial hay oportunidad de conocer África hablando en español.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pastor Moisés Enguru, Malabo-Guinea Ecuatorial",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  }
+ }
+}

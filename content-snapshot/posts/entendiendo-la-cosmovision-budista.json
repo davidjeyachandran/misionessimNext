@@ -1,0 +1,147 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:48.875Z\"},\"slug\":\"entendiendo-la-cosmovision-budista\",\"title\":\"Entendiendo la cosmovisión budista\",\"publishDate\":\"2020-10-29T00:00:00.000Z\",\"description\":\"Entendiendo la cosmovisión budista\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3X8biT2GIusELTsZsMxdlD/55f4a75d974255e2f1ed1b093c851708/cosmovision.jpg\",\"width\":1280,\"height\":799,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/entendiendo-la-cosmovision-budista\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:57:48.875Z"
+  },
+  "slug": "entendiendo-la-cosmovision-budista",
+  "title": "Entendiendo la cosmovisión budista",
+  "publishDate": "2020-10-29T00:00:00.000Z",
+  "description": "Entendiendo la cosmovisión budista",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3X8biT2GIusELTsZsMxdlD/55f4a75d974255e2f1ed1b093c851708/cosmovision.jpg",
+   "width": 1280,
+   "height": 799,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/entendiendo-la-cosmovision-budista\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Acerca del budismo:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Lo que tu amigo cree sobre el budismo puede ser resumido en lo que se llama las cuatro verdades nobles.Es importante recordar que Buda nunca se consideró así mismo como un dios o un ser divino de otro tipo. Básicamente se veía como una persona que se ocupaba en \"mostrar a otros el camino\" hacía la iluminación. Ningún budista considera a Buda como un dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Acerca de Dios:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los budistas no creen en el Dios personal y soberano del universo que es revelado en la Biblia. Ni tampoco cree en la Trinidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Acerca de Jesús:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Tu amigo cree que Jesucristo fue un gran maestro, aunque de menos importancia que Buda. Acerca de la Biblia: Como los budistas no creen en un Dios personal, tampoco cree que la Biblia sea inspirada por Dios. Además, rechazan la idea de tener mandatos rígidos dados por Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Acerca de la vida después de la muerte:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los budistas creen en la reencarnación por medio de los ciclos del \"karma\" que es una vida después de la muerte, manejada por la ley de causa y efecto. Esto significa que lo que hacen mientras están en la tierra, sea bueno o sea malo, determina que pasará con ellos en otros cursos de la vida, y por lo tanto seguirá pasando de una vida a otra vida hasta que hayan pasado por suficiente sufrimiento y purificación y por fin alcance el \"nirvana\" (un estado de olvido donde no se siente preocupación, sufrimiento, ni conciencia de la realidad externa).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Acerca de la salvación:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los budistas creen que la salvación es alcanzada solamente por los esfuerzos de uno mismo a través de las \"cuatro verdades nobles\".Recuerda que para ellos la salvación significa una completa extinción cuando muera, o en otras palabras ser librado de los ciclos del karma.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  }
+ }
+}

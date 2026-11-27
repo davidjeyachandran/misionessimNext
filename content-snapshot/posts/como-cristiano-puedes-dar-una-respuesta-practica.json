@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:10.689Z\"},\"slug\":\"como-cristiano-puedes-dar-una-respuesta-practica\",\"title\":\"Como cristiano puedes dar una respuesta práctica\",\"publishDate\":\"2010-12-01T00:03:00.000Z\",\"description\":\"Como cristiano puedes dar una respuesta práctica al problema del SIDA. Sólo debes disponer tu corazón y estar dispuesto a ser útil en las manos de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3EawPPbaNQ2q76FLPO51Td/6e059229887820f1fc3e731b20642a4c/doc-3_3.jpg\",\"width\":323,\"height\":309,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:10.689Z"
+  },
+  "slug": "como-cristiano-puedes-dar-una-respuesta-practica",
+  "title": "Como cristiano puedes dar una respuesta práctica",
+  "publishDate": "2010-12-01T00:03:00.000Z",
+  "description": "Como cristiano puedes dar una respuesta práctica al problema del SIDA. Sólo debes disponer tu corazón y estar dispuesto a ser útil en las manos de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3EawPPbaNQ2q76FLPO51Td/6e059229887820f1fc3e731b20642a4c/doc-3_3.jpg",
+   "width": 323,
+   "height": 309,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como cristiano puedes dar una respuesta práctica al problema del SIDA. Sólo debes disponer tu corazón y estar dispuesto a ser útil en las manos de Dios. • Reconoce la telaraña de estigmas y discriminación alrededor del SIDA y VIH y niégate a ser atrapado por ella. • Haz investigaciones locales y globales sobre el SIDA y ora constantemente por los infectados y afectados. Ora pidiendo sabiduría de Dios para identificar qué puedes hacer como iglesia y como individuo. • Únete a otras asociaciones con experiencia en el tema y trabaja con ellos dando una respuesta práctica. Esto demuestra la unidad del cuerpo de Cristo, fortalece nuestra voz y maximiza los recursos. Juntos podemos: Brindar orientación y educación en temas de prevención del SIDA, brindar consejos y enseñanza sobre una conducta de valores y vida saludable, entrenar equipos de voluntarios dispuestos a ir a las casas de los enfermos y proveerles asistencia médica, ayuda sicológica, consejería, etc., abrir centros de consejería para atender a las personas afectadas y a los que tienen dudas y temores, trabajar con los niños (los huérfanos y los vulnerables) buscando programas o un hogar estable si llegasen a quedarse solos. • Promueve el cuidado a los vulnerables y marginados. Pregunta ¿Quiénes son ellos en nuestro vecindario?, ¿Estamos respondiendo a su necesidad? • Ofrenda a los ministerios que trabajan en el tema del SIDA. Un granito de arena puede ser una gran bendición en la vida de otras personas. • Envía misioneros dispuestos a trabajar en el campo. Esto implica promover sus ministerios, interesarse en estar informado, animar a otros y velar por su apoyo económico. Dios es el que guiará a tu iglesia a dar una respuesta a la problemática del SIDA. No importa si hacen mucho o poco lo importante es que hagan algo al respecto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

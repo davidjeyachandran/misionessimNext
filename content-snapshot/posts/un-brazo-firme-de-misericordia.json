@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:29.014Z\"},\"slug\":\"un-brazo-firme-de-misericordia\",\"title\":\"Un brazo firme de misericordia\",\"publishDate\":\"2022-06-02T00:36:00.000Z\",\"description\":\"Desde muy chico, Dios puso en su corazón un llamado para servir en África y salir pronto para servir a largo plazo con su familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Zakfdb3FhRu2I4nKmXrcY/e769bbbea516e6a803c2cf13ec2f93f7/doc-36_3.jpg\",\"width\":351,\"height\":207,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:29.014Z"
+  },
+  "slug": "un-brazo-firme-de-misericordia",
+  "title": "Un brazo firme de misericordia",
+  "publishDate": "2022-06-02T00:36:00.000Z",
+  "description": "Desde muy chico, Dios puso en su corazón un llamado para servir en África y salir pronto para servir a largo plazo con su familia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/Zakfdb3FhRu2I4nKmXrcY/e769bbbea516e6a803c2cf13ec2f93f7/doc-36_3.jpg",
+   "width": 351,
+   "height": 207,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Desde muy chico, Dios puso en su corazón un llamado para servir en África y salir pronto para servir a largo plazo con su familia. “Aún no estaba en la escuela, pero ya sabía que quería estudiar para ser médico y a través de mi profesión poder llevar atención y alivio a los más necesitados, siempre en mi corazón, el continente africano”, dijo Matías Ramello, médico cirujano, de Argentina. Ha trabajado como médico por 10 años y hace 2 años de especialista en Cirugía General. Tanto en el consultorio privado como en los viajes de corto plazo dentro de Argentina y en sus viajes a África él siembra su profesión para la obra misionera. Los pacientes vienen con dolencias físicas, pero también hay mucha gente con problemas psíquicos y espirituales. “Allí es donde la profesión queda corta para darles una solución, pero podemos presentarles al Médico de médicos, a Jehová Rafa nuestro sanador”, dijo Matías. Es importante que estas personas, que viven en lugares difíciles, puedan sentir que hay personas que están realmente interesados en ellos. “Desde que ingresan al consultorio o desde la primera atención en la guardia siempre los trato con mucho respeto, empatía y amor. Muchos me han dicho: ‘usted tiene un aura distinta’, y es ahí que puedo hablarles de que no es ningún aura distinta, es la presencia del Espíritu Santo en mi vida, la que se refleja en mí”, mencionó Matías. Matías y su familia próximamente se establecerán como misioneros plenos en Sierra Leona, y no es una cultura fácil para la evangelización. Sin embargo, la profesión es una herramienta de misericordia para poder alcanzarlos con el amor de Cristo. “Creemos que la atención médica es un brazo firme de misericordia para alcanzar a aquellos que no tienen esperanza. Además, estaremos comprometidos en el área educativa, con las escuelas primarias y en la educación cristiana, donde podremos bendecir a las nuevas generaciones en Sierra Leona y contribuir a la formación de obreros cristianos”, dijo Matías.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

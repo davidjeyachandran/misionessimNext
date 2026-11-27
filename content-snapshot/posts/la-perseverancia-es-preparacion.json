@@ -1,0 +1,181 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:51.631Z\"},\"slug\":\"la-perseverancia-es-preparacion\",\"title\":\"La perseverancia es preparación\",\"publishDate\":\"2021-12-31T00:00:00.000Z\",\"description\":\"Aunque no parezca, el envío desde Latinoamérica,no es un proceso corto o sencillo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6fviRE9zVoC4bRuqqkIsfP/39b721bd7b98b1e7b41ba19e92692f68/pexels-zakaria-boumliha-2827392.jpg\",\"width\":5184,\"height\":3456,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:51.631Z"
+  },
+  "slug": "la-perseverancia-es-preparacion",
+  "title": "La perseverancia es preparación",
+  "publishDate": "2021-12-31T00:00:00.000Z",
+  "description": "Aunque no parezca, el envío desde Latinoamérica,no es un proceso corto o sencillo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6fviRE9zVoC4bRuqqkIsfP/39b721bd7b98b1e7b41ba19e92692f68/pexels-zakaria-boumliha-2827392.jpg",
+   "width": 5184,
+   "height": 3456,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pueden tomar años para que llegues al campo, dependiendo de tu preparación, pero de una vez que las puertas se abran, te encontrarás pronto en el campo. Así que, la perseverancia es una cualidad que todo creyente debe desarrollar e implica una preparación de alto costo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Es entrar en un proceso de formación práctica e integral con el objetivo de llevar muchos frutos y así glorificar al Padre. Dicho proceso demanda constancia, firmeza, convicción, disciplina, diligencia, flexibilidad y planificación”, dijo Jyoti, misionera en el Sur de Asia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es como elaborar y seguir un proyecto. Todo aquel que está en este proceso conoce los objetivos a alcanzar, los pasos a seguir y costo a pagar por cada paso a dar y es muy flexible en cuanto a la fecha de alcanzar sus metas porque reconoce que los tiempos son del Padre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“A su vez, eres consciente que en este proceso habrá muchas dificultades en el camino, desánimos, temores, frustraciones, etc., que a pesar de ellos tendrás que continuar recordando que el poderoso gigante va delante de ti”, dijo Jyoti.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Prepárate ahora para que estés listo cuando la puerta se abra. Estudia, ora mucho, estate activamente sirviendo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La perseverancia es preparación. Si no tomas en serio todo el proceso, ¿Cómo vas a ser una vez en el campo? Cuando necesitas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Iniciativa para guiarte en ministerio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Depender en Dios sin tener que alguien te tome de mano y te guíe.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Alimentarte espiritualmente cuando no haya una base de apoyo como tu iglesia local.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  }
+ }
+}

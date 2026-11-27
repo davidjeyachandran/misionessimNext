@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:26.431Z\"},\"slug\":\"es-comunicacion-y-tambien-es-ministerio\",\"title\":\"Es comunicación y también es ministerio\",\"publishDate\":\"2022-09-01T00:24:00.000Z\",\"description\":\"Al misionero antropólogo Charles H. Kraft se le preguntó: “Si uno va a trabajar como misionero por dos meses, ¿cuánto tiempo debe dedicar al aprendizaje del idi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2EFbeP6lhCr28rio9yJne0/4cec03f127697fc5a2452d5cc4dc8231/doc-24_3.jpg\",\"width\":700,\"height\":526,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:26.431Z"
+  },
+  "slug": "es-comunicacion-y-tambien-es-ministerio",
+  "title": "Es comunicación y también es ministerio",
+  "publishDate": "2022-09-01T00:24:00.000Z",
+  "description": "Al misionero antropólogo Charles H. Kraft se le preguntó: “Si uno va a trabajar como misionero por dos meses, ¿cuánto tiempo debe dedicar al aprendizaje del idi",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2EFbeP6lhCr28rio9yJne0/4cec03f127697fc5a2452d5cc4dc8231/doc-24_3.jpg",
+   "width": 700,
+   "height": 526,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al misionero antropólogo Charles H. Kraft se le preguntó: “Si uno va a trabajar como misionero por dos meses, ¿cuánto tiempo debe dedicar al aprendizaje del idioma?” Kraft respondió: “dos meses”. […] ¿Y si se queda dos años? “Para comunicarse con eficacia, lo mejor que debe hacer el misionero es pasar esos dos años aprendiendo el idioma”, respondió.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todo misionero debe tener una actitud de aprendiz, siendo ese el mejor acercamiento a la comunicación transcultural. Con la perspectiva de “aprender es comunicar” uno tiene la oportunidad única para apropiarse de conocimientos culturales claves, justamente donde están las oportunidades de ministrar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Christian Missionary Fellowship ha apoyado a su gente en esta clase de acercamiento. Un observador describió las actividades de uno de sus equipos en Kenia así: ¿Qué había en ellos para atraer tanto la atención de la gente? Fue la atención especial que pusieron en el aprendizaje del idioma, no lo aprendieron en clase, sino en un mejor laboratorio: entre la misma gente. Para ellos la adquisición del idioma es una actividad social antes que académica, su deseo era aprender el idioma de manera correcta, así que invirtieron tiempo con la gente y no se preocuparon por estudiar la gramática.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El aprendizaje del idioma y el ministerio se fusionaron en una sola cosa. Pasar tiempo con la gente, cuidarlos, servirles y mostrar interés y aprecio por sus costumbres e idioma, es una estrategia eficaz y viable para la comunicación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si el misionero tiene la perspectiva de que el aprendizaje del idioma es comunicación, es ministerio, su prioridad será la relación que pueda crear dentro de la propia cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El aprendizaje del idioma, ¡es comunicación y es ministerio! Es una perspectiva que podría tener implicaciones significativas para los nuevos candidatos misioneros. Cada agencia debe dar total libertad a los misioneros para relacionarse agresivamente con la gente, conociendo así su idioma y cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tomado del artículo “El aprendizaje del idioma” por Thomas y Elizabeth Brewster",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:25.826Z\"},\"slug\":\"eventos-especiales-durante-la-conferencia\",\"title\":\"Eventos especiales durante la conferencia\",\"publishDate\":\"2024-06-01T00:17:00.000Z\",\"description\":\"Almuerzos o desayunos en la iglesia: Es bueno, para que toda la iglesia tenga contacto personal con los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5zUJmWkqzjlLnmoBny1BkT/94ec56147e5daa6f1367e5c650e66a85/doc-17_5.jpg\",\"width\":535,\"height\":370,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:25.826Z"
+  },
+  "slug": "eventos-especiales-durante-la-conferencia",
+  "title": "Eventos especiales durante la conferencia",
+  "publishDate": "2024-06-01T00:17:00.000Z",
+  "description": "Almuerzos o desayunos en la iglesia: Es bueno, para que toda la iglesia tenga contacto personal con los misioneros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5zUJmWkqzjlLnmoBny1BkT/94ec56147e5daa6f1367e5c650e66a85/doc-17_5.jpg",
+   "width": 535,
+   "height": 370,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Almuerzos o desayunos en la iglesia: Es bueno, para que toda la iglesia tenga contacto personal con los misioneros. Cena internacional: Organiza una cena internacional con platos típicos, y las personas que sirven usando trajes típicos. Cada mesa puede tener una tarjeta con el nombre de un misionero y el lugar donde está trabajando, para que las personas oren por él. Encuentros específicos:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Organiza encuentros de hombres, mujeres, jóvenes, etc. e invita a los misioneros a hablar. Esto da a la iglesia un nivel más profundo de conocimiento. Programa para jóvenes: Es importante que los jóvenes de la iglesia reciban información sobre misiones mundiales y sean desafiados a participar, dentro de su contexto. Es importante fomentar que los jóvenes tengan contacto personal con los misioneros. Encuentros en hogares: Permite que los participantes tengan contacto personal con los misioneros en un ambiente informal. Encuentros en grupos pequeños facilitan y promueven mayor interacción entre personas. Cena de clausura de la conferencia: Esta cena podrá ser la gran fiesta de finalización de la Conferencia. Usa diapositivas, historias, testimonios, entrevistas, premios, banderas, comida típica, música típica, etc. Esto servirá de gran motivación para los miembros de la iglesia. Exposición de agencias y ministerios misioneros: Se pueden colocar stands afuera del local de la conferencia, colocar simplemente unas mesas para cada agencia o ministerio misionero. El propósito es que los miembros de nuestras iglesias puedan tener información, enseñanza, concientización cultural y contacto personal con misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

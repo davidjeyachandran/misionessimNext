@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:02.680Z\"},\"slug\":\"angola\",\"title\":\"Angola\",\"publishDate\":\"2013-07-01T00:07:00.000Z\",\"description\":\"A fines de la guerra civil de Angola en el 2002, el reto es ayudar a satisfacer la necesidad del discipulado y entrenamiento del liderazgo, así como un alivio d\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2vtMKOM69aZm61vyyHyZSc/7ab3be1786bd2c13561944928a310625/doc-7_7.png\",\"width\":698,\"height\":498,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:02.680Z"
+  },
+  "slug": "angola",
+  "title": "Angola",
+  "publishDate": "2013-07-01T00:07:00.000Z",
+  "description": "A fines de la guerra civil de Angola en el 2002, el reto es ayudar a satisfacer la necesidad del discipulado y entrenamiento del liderazgo, así como un alivio d",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2vtMKOM69aZm61vyyHyZSc/7ab3be1786bd2c13561944928a310625/doc-7_7.png",
+   "width": 698,
+   "height": 498,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A fines de la guerra civil de Angola en el 2002, el reto es ayudar a satisfacer la necesidad del discipulado y entrenamiento del liderazgo, así como un alivio del sufrimiento. Es importante construir la unidad entre las iglesias que solían estar en lados opuestos del conflicto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las oportunidades para el evangelio están abiertas ya que las áreas que una vez fueron inaccesibles ahora son alcanzables ¡Y están buscando ayuda! SIM trabaja en el evangelismo de los pueblos no alcanzados, el discipulado, el cuidado médico, la educación teológica, y la plantación de iglesias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La población es amigable, hay mucha similitud con los países de América Latina como en la arquitectura, costo de vida, historia y política.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay muchas oportunidades en el área de salud. También hay oportunidades de ministrar en seminarios e Iglesias en enseñanza y capacitación, especialmente sobre VIH.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otra puerta abierta aquí son los negocios como misión, además de hacedores de tiendas como profesores universitarios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros con un oficio son muy bien recibidos. Hay necesidad de herreros, carpinteros y profesores para trabajar en la universidad. Al igual de carreras técnicas en computación y otras. Luena es un lugar muy amigable, económicamente como Latinoamérica, abiertos y esperando a Latinos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El contexto es un poco como Cuba, pero ahora es muy comercial. Hay oportunidades biocupacionales, en donde los negocios al estilo latino aplicaría muy bien”, dijo Obed.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

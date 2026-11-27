@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:49.131Z\"},\"slug\":\"una-fuerza-discipular\",\"title\":\"Una fuerza discipular\",\"publishDate\":\"2025-06-01T00:09:00.000Z\",\"description\":\"El pastor Jorge Lonzi, sirve en Argentina.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/14aAGYLDmgynngqBb8CtOM/577a6631a7d91e5179d166432458e8af/doc-9_3.jpg\",\"width\":571,\"height\":587,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:49.131Z"
+  },
+  "slug": "una-fuerza-discipular",
+  "title": "Una fuerza discipular",
+  "publishDate": "2025-06-01T00:09:00.000Z",
+  "description": "El pastor Jorge Lonzi, sirve en Argentina.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/14aAGYLDmgynngqBb8CtOM/577a6631a7d91e5179d166432458e8af/doc-9_3.jpg",
+   "width": 571,
+   "height": 587,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El pastor Jorge Lonzi, sirve en Argentina. El Señor le ha permitido un recorrido ministerial ya largo y nos comparte su experiencia y vivencia del discipulado en su ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestro pastor llamado Carlos Carpintiere, nos guió y nos impartió la verdad de Jesucristo de trabajar por las casas, de ir a evangelizar, de discipular personas, de reunirnos con grupos en hogares. A raíz de ese trabajo, hoy en día, algunos están en el ministerio pastoral y otros en misión. Esta fue nuestra primer experiencia y aprendizaje del discipulado, desde lo que hizo Jesús, Él formó relaciones, estuvo cara a cara con sus compañeros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este mismo formato de discipulado lo hemos hecho en Buenos Aires, área urbana y rural, como también en Paraguay y Uruguay. Para nosotros recorrer las casas, sentarnos a la mesa y hablar cara a cara, nos lleva a vivir las enseñanzas de Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo he aprendido sentado a la mesa de mi pastor o recorriendo con él las casas, he aprendido a evangelizar y discipular en las casas, acompañándolo a él cuando iba a visitar a personas. Fue un entramiento práctico, más que teórico, eso me hizo entender que el discipulado no es solamente una trasmisión de conocimiento, sino es una trasmisión de vida. Trasmitimos la vida de Cristo y lo llevamos a todo lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para hacer discípulos hay que ser un discípulo. Ser discípulos haciendo discípulos, multiplicación. Hombres y mujeres que sean capaces e idóneas de enseñar a otros, dice 2 Timoteo. Hay que identificarlos como miembros de una comunidad donde crezcan en un ambiente de discipulado. La iglesia debe convertirse en una fuerza discipular. Busca la santidad, busca tu obediencia para ser y hacer discípulos hasta lo último de la tierra, hasta las últimas condiciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tengo un discípulo que me acompañó a todas las casas de aquí en Buenos Aires, me acompaño a Uruguay, Paraguay y hoy sigue estando con nosotros. Todo lo que él ha aprendido, lo ha aprendido trabajando juntos, estando en la tarea juntos, teniendo muchas charlas privadas, teniendo mucho tiempo a solas y resolviendo muchas cosas de su vida, dejando siempre que la prioridad de toda enseñanza fuera Jesús. A todos aquellos que evangelizamos, tenemos que discipularlos, porque el discipulado para nosotros se convirtió en una manera de vivir. Hoy priorizamos el discipulado, sobre todas las cosas. Trabajamos en el ministerio crecer y en la Fundación de un centro de formación misionero. A través de ello se abrió una puerta a Uganda, África, donde se formaron y entrenaron a pastores y lideres, en diferentes lugares como la frontera de Kenia, de Sudan del Sur y el Congo. A ellos les entregamos un discipulado uno a uno, un discipulado donde alguien me guía a vivir la verdadera fe cristiana y a crecer en el conocimiento del Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Moises Mejia, profesora de SETECA en Guatemala",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

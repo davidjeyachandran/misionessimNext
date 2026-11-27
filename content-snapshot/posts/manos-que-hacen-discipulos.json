@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:02.045Z\"},\"slug\":\"manos-que-hacen-discipulos\",\"title\":\"Manos que Hacen Discípulos\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"¡Cuán hermosas son las manos de los que llevan las buenas nuevas!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7CM4Zco2UzUJ9JS1xXDE97/84a78ad2add7a4388d39b04ef5c60e0f/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":745,\"height\":531,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:02.045Z"
+  },
+  "slug": "manos-que-hacen-discipulos",
+  "title": "Manos que Hacen Discípulos",
+  "publishDate": "2014-11-01T00:00:00.000Z",
+  "description": "¡Cuán hermosas son las manos de los que llevan las buenas nuevas!",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7CM4Zco2UzUJ9JS1xXDE97/84a78ad2add7a4388d39b04ef5c60e0f/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
+   "width": 745,
+   "height": 531,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las personas con discapacidad auditiva pueden ser salvos de la misma manera que las personas oyentes, primero debe de entender ese plan para responder a él. Ellos esperan que alguien, usando su lenguaje y conociendo su mundo, les ayude a entender cómo ser salvos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Estas personas al igual que cualquier otra, necesitan conocer el Evangelio, pues la Palabra dice: “Por cuanto TODOS pecaron…”, la gran comisión nos manda a ir y discipular a las personas con discapacidad auditiva, pues también Cristo murió por ellas, así como se aprende un idioma para llevar el Evangelio a un lugar determinado, también es nuestra tarea enseñar y/o aprender el idioma que usan las personas con discapacidad auditiva, la lengua de señas, para hacerles llegar el mensaje de salvación”, dijo Teresa Pérez, profesora de lenguaje de señas con discapacidad auditiva, sirviendo desde Bolivia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las personas con discapacidad auditiva usan el sentido de la vista para comunicarse a través del lenguaje de señas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

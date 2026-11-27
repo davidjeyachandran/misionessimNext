@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:44.354Z\"},\"slug\":\"las-buenas-nuevas-acerca-de-las-malas-noticias\",\"title\":\"Las buenas nuevas acerca de las malas noticias\",\"publishDate\":\"2014-05-01T00:21:00.000Z\",\"description\":\"En los siglos pasados los obstáculos más grandes al evangelismo eran las grandes distancias, las junglas, y los idiomas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5C90scaNtxPf84x5Fy7Tku/fc74d4550c5de8ab93375fbaf5998087/doc-21_2.jpg\",\"width\":404,\"height\":329,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:44.354Z"
+  },
+  "slug": "las-buenas-nuevas-acerca-de-las-malas-noticias",
+  "title": "Las buenas nuevas acerca de las malas noticias",
+  "publishDate": "2014-05-01T00:21:00.000Z",
+  "description": "En los siglos pasados los obstáculos más grandes al evangelismo eran las grandes distancias, las junglas, y los idiomas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5C90scaNtxPf84x5Fy7Tku/fc74d4550c5de8ab93375fbaf5998087/doc-21_2.jpg",
+   "width": 404,
+   "height": 329,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En los siglos pasados los obstáculos más grandes al evangelismo eran las grandes distancias, las junglas, y los idiomas. Hoy son los gobiernos, las sociedades, o las religiones hostiles que presentan el reto más grande.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En los años 1960, mucho de la obra de La Voz de los Mártires se llevaba a cabo en la Europa Oriental y en Rusia. En aquel entonces los comunistas aterrorizaban a los líderes cristianos. Golpeaban a sus familias, las mataban o las encarcelaban en un sistema de grandes campamentos de trabajo forzado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El comunismo se derrumbó en la U.S.S.R. eso dio la oportunidad a muchas organizaciones misioneras para visitar a esos países. Por esos acontecimientos, mucha de la obra nuestra con cristianos valientes perseguidos se trasladó a varios miles de kilómetros más hacia el sur. Hace como 20 años cambiamos nuestro apoyo hacia el centro del mapa del mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces recibimos cartas de musulmanes, hindúes, rebeldes o comunistas encolerizados. Nos piden salir de su país; “Misionero, llévese consigo su religión y ¡váyase!”. Estas personas queridas no comprenden que la ola del Evangelio se está extendiendo a manos de su propia gente, gracias a un libro que se originó en el mismo Oriente Medio, “La Biblia”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La pasión de los nuevos creyentes es la causa de la mucha persecución conocida en eso sitio. El gozo, la gracia, y el amor de su Salvador Jesucristo, los sorprenden y los inundan, haciéndoles compartirla con otros. Estas son las buenas nuevas acerca de las malas noticias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo motivamos a conocer, orar e identificarse con la iglesia perseguida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Voz de los Mártires",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  }
+ }
+}

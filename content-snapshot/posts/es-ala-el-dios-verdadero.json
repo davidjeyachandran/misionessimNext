@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:48.255Z\"},\"slug\":\"es-ala-el-dios-verdadero\",\"title\":\"¿Es Alá, el Dios verdadero?\",\"publishDate\":\"2015-02-01T00:07:00.000Z\",\"description\":\"Alá tiene 99 nombres como se ve a lo largo del Corán, hay quienes piensan que todas las religiones están enfocados en el mismo Dios pero con distintos nombres, \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/OAeo3JRptJ6YX7sduALer/96882a0c41ca64d88a32e1c1ffefab9d/doc-7_2.png\",\"width\":643,\"height\":423,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:48.255Z"
+  },
+  "slug": "es-ala-el-dios-verdadero",
+  "title": "¿Es Alá, el Dios verdadero?",
+  "publishDate": "2015-02-01T00:07:00.000Z",
+  "description": "Alá tiene 99 nombres como se ve a lo largo del Corán, hay quienes piensan que todas las religiones están enfocados en el mismo Dios pero con distintos nombres, ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/OAeo3JRptJ6YX7sduALer/96882a0c41ca64d88a32e1c1ffefab9d/doc-7_2.png",
+   "width": 643,
+   "height": 423,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Alá tiene 99 nombres como se ve a lo largo del Corán, hay quienes piensan que todas las religiones están enfocados en el mismo Dios pero con distintos nombres, ¿pero es cierto que el Dios del Corán es realmente el Dios de la Biblia?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El “dios” del Corán y el Dios de la Biblia tienen ciertas cualidades iguales en algunos aspectos, pero en otros aspectos son muy diferentes. El problema es que muchos piensan que Alá, el dios de los árabes, es el mismo Dios de la Biblia. Pero no es así. Sobre este punto existe una controversia en cuanto a la utilización del término “Alá” para referirse a nuestro “Dios” en las traducciones de la Biblia para el mundo árabe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Dios en inglés es God.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Dios en español es Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Dios en árabe es Alá.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo que enseña el Corán sobre Alá no es lo mismo que el verdadero Alá (Dios) de la Biblia. Dios en árabe es Alá, no hay duda. Pero no se debe confundir con el Alá presentado en el Corán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conoce más en http://bit.ly/EsAlaDios",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

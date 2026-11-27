@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:18.003Z\"},\"slug\":\"unidos-por-la-mision\",\"title\":\"Unidos por la misión\",\"publishDate\":\"2022-12-01T00:19:00.000Z\",\"description\":\"Roger Vergara, pastor de ACYM Pueblo Libre, nos comparte algunos pasos para formar un grupo como NED Global.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3DQVIaPBuHvHBOV2nNdNM/0e1adccdf40c8b5cffe18c446e03cb54/doc-19_3.jpg\",\"width\":311,\"height\":242,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:18.003Z"
+  },
+  "slug": "unidos-por-la-mision",
+  "title": "Unidos por la misión",
+  "publishDate": "2022-12-01T00:19:00.000Z",
+  "description": "Roger Vergara, pastor de ACYM Pueblo Libre, nos comparte algunos pasos para formar un grupo como NED Global.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3DQVIaPBuHvHBOV2nNdNM/0e1adccdf40c8b5cffe18c446e03cb54/doc-19_3.jpg",
+   "width": 311,
+   "height": 242,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Roger Vergara, pastor de ACYM Pueblo Libre, nos comparte algunos pasos para formar un grupo como NED Global.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Un pastor que tenga la convicción de querer hacer un grupo de iglesias misioneras para enviar misioneros, no es para hacer política de la iglesia, no es para cambiar ningún aspecto de liturgia de la iglesia. Es para enviar misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Compartir la visión con amigos pastores cercanos a él con quienes pueden confiar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Crear las bases para decir: de aquí a un año seleccionemos a alguien de nuestras iglesias para enviar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. Empezar con un proyecto de una iglesia, y después otro, etc. Todos van a hacer un fondo común para que estos proyectos salgan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. Reunirse regularmente para orar, aprender sobre misiones y hacer acuerdos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. Promocionar misiones en todas las iglesias: cultos de oración, cultos de domingo, orar por misioneros, compartir la carga de los misioneros y organizar conferencias misioneras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. Planear un congreso misionero unido anual entre todas las iglesias donde comparten los gastos de traer expositores y unir recursos como videos de testimonios de los misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:41.311Z\"},\"slug\":\"para-el-obrero-latino-es-un-paso-gigante\",\"title\":\"Para el obrero latino es un paso gigante\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"La clave para entender por qué es importante cuidar a los familiares de los misioneros tiene que ver con el concepto de familia, sobre todo en la cultura latina.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/hjihUTGVFPtguL4wwOhlz/c94d7a7998ada408eb3d0e1a779b0d1d/para_el_obrero_latino_es_un_paso_gigante.jpg\",\"width\":500,\"height\":358,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/para-el-obrero-latino-es-un-paso-gigante\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:20:41.311Z"
+  },
+  "slug": "para-el-obrero-latino-es-un-paso-gigante",
+  "title": "Para el obrero latino es un paso gigante",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "La clave para entender por qué es importante cuidar a los familiares de los misioneros tiene que ver con el concepto de familia, sobre todo en la cultura latina.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/hjihUTGVFPtguL4wwOhlz/c94d7a7998ada408eb3d0e1a779b0d1d/para_el_obrero_latino_es_un_paso_gigante.jpg",
+   "width": 500,
+   "height": 358,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/para-el-obrero-latino-es-un-paso-gigante\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Dejar a tus padres en cualquier cultura es difícil, pero la familia latina es más apegada. Generalmente, son más colectivistas y la familia tiene un papel muy importante, incluso la familia extendida”, comenta Jessie Ritchey, consultora de cuidado integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para el obrero latino, dejar atrás a su familia es un paso gigante y quizás una de las cosas más difíciles que le ha tocado hacer en toda su vida. Y esto puede ser aún más difícil dependiendo de la situación particular del misionero: si es hombre o mujer, si es soltero, si es hijo único, si nunca antes ha salido de su casa, entre otros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas veces uno tiene un papel, un rol, y hay expectativas del rol que debería llenar. Ahí se convierte en una lucha.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por ejemplo, si eres la única soltera en la familia y culturalmente creen que tú deberías cuidar a tus padres, pero sientes el llamado del Señor, entonces habrá una lucha interna. No es fácil tomar una decisión, menciona Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En muchos de los casos la salida al campo del obrero es la primera vez que salen de casa, y será difícil tanto para el que sale como para quienes se quedan.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Él sentirá que está abandonando algo, y sus familiares sentirán el vacío. Pero cuando hay otros que se quedan, cuidan de su familia y están ahí para apoyarlos, se siente como un gran regalo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

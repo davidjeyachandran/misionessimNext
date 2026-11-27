@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:25.528Z\"},\"slug\":\"nuestro-verdadero-y-maximo-jefe\",\"title\":\"Nuestro verdadero y máximo Jefe\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"No soy indiferente al desaliento de sentirse menospreciado, pero a través de los años, he encontrado gran ayuda en la exhortación del apóstol Pablo en Colosenses 3:22:\\nUstedes los siervos, obedezcan en todo a sus amos terrenales, no sólo cuando los ven, como si quisieran agradar a sus semejantes, sino con sinceridad de corazón, por temor a Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/r2GBg3XV7aLPDzKHMLix6/4dbb41cb5a0a31f0fda361acf2d84635/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":898,\"height\":503,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:25.528Z"
+  },
+  "slug": "nuestro-verdadero-y-maximo-jefe",
+  "title": "Nuestro verdadero y máximo Jefe",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "No soy indiferente al desaliento de sentirse menospreciado, pero a través de los años, he encontrado gran ayuda en la exhortación del apóstol Pablo en Colosenses 3:22:\nUstedes los siervos, obedezcan en todo a sus amos terrenales, no sólo cuando los ven, como si quisieran agradar a sus semejantes, sino con sinceridad de corazón, por temor a Dios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/r2GBg3XV7aLPDzKHMLix6/4dbb41cb5a0a31f0fda361acf2d84635/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 898,
+   "height": 503,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sólo imagínate a un esclavo cristiano en esos tiempos, laborando día a día en un ambiente de trabajo donde él no sólo podría ser menospreciado por sus contribuciones sino también maltratado. Los días de trabajo eran largos. La labor era servil y la compensación era pequeña. Bajo tales circunstancias, ¿cómo uno resiste el jalón gravitacional de la mediocridad – de sólo hacer lo mínimamente requerido? ¿Qué motivaría a tal siervo a laborar fielmente, seriamente y quizás incluso gozosamente?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La respuesta de Pablo: la promesa de una incomparablemente rica y eterna recompensa que es tan segura como cualquier beneficio presente que él pudiera recibir. Como puedes ver, el antídoto de Pablo para el problema de un ambiente de trabajo duro y posiblemente desalentador no es un discurso “raro” ni de convocar al llamado del deber para perseverar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En cambio, él arrojaluz acerca del generoso corazón de Dios para que sea tanto el Galardonador y el Galardón para todos los que confían en Él.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando considero la promesa de un futuro galardón en Cristo, mi necesidad presente de ser apreciado por otros es eclipsada por la luz ardiente de sus misericordias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entiendo que incluso si nadie reconoce mis labores, puedo encomendarme a Cristo que es mi verdadero y máximo jefe. Él se asegurará de que ninguna obra hecha fielmente para Él quede desconocida, sin recompensa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Andre Yee, ejecutivo de tecnología",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  }
+ }
+}

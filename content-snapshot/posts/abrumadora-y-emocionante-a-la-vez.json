@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:22.990Z\"},\"slug\":\"abrumadora-y-emocionante-a-la-vez\",\"title\":\"Abrumadora y emocionante a la vez\",\"publishDate\":\"2024-12-01T00:02:00.000Z\",\"description\":\"El primer día en una nueva cultura puede ser una experiencia abrumadora y emocionante a la vez.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31uMVhwW2fdKY0VJkjdBY4/6de0b904467f952ac74688e2366da4b7/doc-2_7.jpg\",\"width\":248,\"height\":351,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:22.990Z"
+  },
+  "slug": "abrumadora-y-emocionante-a-la-vez",
+  "title": "Abrumadora y emocionante a la vez",
+  "publishDate": "2024-12-01T00:02:00.000Z",
+  "description": "El primer día en una nueva cultura puede ser una experiencia abrumadora y emocionante a la vez.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/31uMVhwW2fdKY0VJkjdBY4/6de0b904467f952ac74688e2366da4b7/doc-2_7.jpg",
+   "width": 248,
+   "height": 351,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El primer día en una nueva cultura puede ser una experiencia abrumadora y emocionante a la vez. Desde el momento en que llegas, te enfrentas a un entorno completamente diferente, con costumbres, idiomas y formas de vida que pueden ser desconocidos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es un momento lleno de descubrimientos, desde probar nuevos alimentos hasta aprender saludos y gestos locales. La sensación de estar fuera de tu zona de confort es inevitable, pero también es una oportunidad para abrir tu mente y corazón a nuevas experiencias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada interacción, por pequeña que sea, se convierte en una lección valiosa sobre la diversidad y la riqueza cultural del lugar. Es el comienzo de un viaje de adaptación y crecimiento personal que, aunque desafiante, promete ser profundamente enriquecedor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las dificultades y situaciones en el campo misionero van a probar la fidelidad y carácter del que ha sido llamado. Antes de salir al campo, es esencial haber desarrollado un carácter que los mantenga firmes ante cualquier adversidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La preparación integral del obrero no es solo una responsabilidad de la agencia misionera, sino un esfuerzo conjunto con la iglesia local. Así, los futuros misioneros estarán equipados no solo con conocimientos, sino con las herramientas y el carácter necesario para enfrentar los desafíos del campo misionero y llevar el Evangelio a todas las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En esta edición, buscamos empezar la conversación sobre cómo seleccionar, enviar, orientar, cuidar y mentorear a los candidatos y misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Que Dios nos guíe como iglesias enviadoras, agencias misioneras, movilizadores y obreros a aceptar el reto de adaptación, carácter y seguridad misionera para la gloria de Quien nos ha llamado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escríbenos a:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para ofrendar:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

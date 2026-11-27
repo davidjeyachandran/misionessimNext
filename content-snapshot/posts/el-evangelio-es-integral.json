@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.480Z\"},\"slug\":\"el-evangelio-es-integral\",\"title\":\"El Evangelio es integral\",\"publishDate\":\"2026-09-01T00:19:00.000Z\",\"description\":\"Como grupo de jóvenes, Dios habló a nuestras vidas y nos guio a comenzar un trabajo de evangelización en un sector vulnerable.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3vX298QnT4MTJ1ZCPMZdtt/4595db19d77490084631c7c181d29eaa/doc-19_3.jpg\",\"width\":776,\"height\":494,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.480Z"
+  },
+  "slug": "el-evangelio-es-integral",
+  "title": "El Evangelio es integral",
+  "publishDate": "2026-09-01T00:19:00.000Z",
+  "description": "Como grupo de jóvenes, Dios habló a nuestras vidas y nos guio a comenzar un trabajo de evangelización en un sector vulnerable.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3vX298QnT4MTJ1ZCPMZdtt/4595db19d77490084631c7c181d29eaa/doc-19_3.jpg",
+   "width": 776,
+   "height": 494,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como grupo de jóvenes, Dios habló a nuestras vidas y nos guio a comenzar un trabajo de evangelización en un sector vulnerable. Iniciamos con una campaña evangelística de una semana: por las mañanas realizábamos escuela bíblica para niños y por las tardes celebrábamos cultos evangelísticos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después de esa campaña decidimos continuar. Muchos de los que servíamos éramos estudiantes universitarios: futuros ingenieros, profesores, técnicos y jóvenes de distintas áreas. Pensamos en una forma práctica de servir a la comunidad y comenzamos un programa de reforzamiento escolar. Durante el verano instalábamos toldos y mesas plegables los sábados por la mañana; las mamás llevaban a sus hijos para que los ayudáramos con sus tareas y materias más difíciles. Cuando llegó el invierno, adaptamos el trabajo y empezamos a visitar las casas de los niños. Íbamos de dos en dos: uno apoyaba al niño en sus estudios y el otro compartía la Palabra de Dios con la familia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así trabajamos durante mucho tiempo y, por la gracia de Dios, ese esfuerzo dio fruto hasta que finalmente pudimos establecer una iglesia en ese lugar. Esta experiencia nos enseñó que el Evangelio es integral: no se trata solo de predicar con palabras, sino también de demostrar el amor de Cristo atendiendo las necesidades reales de las personas. Cuando servimos de manera práctica y genuina, abrimos puertas para que el mensaje del Evangelio sea recibido con esperanza y transforme vidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

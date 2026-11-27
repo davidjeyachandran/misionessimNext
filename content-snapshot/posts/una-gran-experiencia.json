@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:19.975Z\"},\"slug\":\"una-gran-experiencia\",\"title\":\"Una gran experiencia\",\"publishDate\":\"2011-02-01T00:03:00.000Z\",\"description\":\"David Sassman, de Northeast Bible Church (EFC) es un profesor de matemática en Texas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2sJBkwMvFrc8Hc73sSCAGT/c32dffd818d6a0c66fc5630324c4613a/doc-3_3.jpg\",\"width\":284,\"height\":203,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:19.975Z"
+  },
+  "slug": "una-gran-experiencia",
+  "title": "Una gran experiencia",
+  "publishDate": "2011-02-01T00:03:00.000Z",
+  "description": "David Sassman, de Northeast Bible Church (EFC) es un profesor de matemática en Texas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2sJBkwMvFrc8Hc73sSCAGT/c32dffd818d6a0c66fc5630324c4613a/doc-3_3.jpg",
+   "width": 284,
+   "height": 203,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David Sassman, de Northeast Bible Church (EFC) es un profesor de matemática en Texas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Esta semana ha sido una experiencia maravillosa. Participé en el equipo de talleres sobre abstinencia sexual y en talleres de matemática en la ciudad de Tarma. Las preguntas que los estudiantes nos hicieron en los colegios sobre el sexo, el enamoramiento, y la abstinencia fueron muy sinceras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios proveyó un ambiente para conversar sobre sexualidad abiertamente, para algunos fue la primera vez que trataban el tema. Lo más asombroso fue que no querían irse cuando terminó la hora, querían perder el tiempo de descanso para conversar más del tema.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También pude presentar diferentes métodos para enseñar matemáticas a 25 profesores de matemática de cinco colegios. Nos bendijo el interés y aprecio de los participantes. Pude compartir el mensaje del Evangelio al final. Fue un tiempo maravilloso y recibimos una retro-alimentación muy positiva, tanto como invitaciones para regresar y compartir más capacitaciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En este testimonio dado por David, vemos que se cumplen algunos de los objetivos de las misiones a corto plazo: como es el de colaborar con el crecimiento de las personas y de la comunidad, su ministerio bien planificado abrió nuevas puertas e hizo nuevos contactos que los misioneros continuaron conociendo y compartiendo después de la partida del equipo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

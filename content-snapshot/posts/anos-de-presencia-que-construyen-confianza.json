@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.224Z\"},\"slug\":\"anos-de-presencia-que-construyen-confianza\",\"title\":\"Años de presencia que construyen confianza\",\"publishDate\":\"2026-09-01T00:06:00.000Z\",\"description\":\"Una de las ventajas de vivir varios años en la misma comunidad es que llegamos a conocer a muchas familias y personas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/40MJ6jS0YvLy79kOTP54W7/0389978ea779fbf02f2961307731bd5e/doc-6_4.jpg\",\"width\":670,\"height\":502,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:28.224Z"
+  },
+  "slug": "anos-de-presencia-que-construyen-confianza",
+  "title": "Años de presencia que construyen confianza",
+  "publishDate": "2026-09-01T00:06:00.000Z",
+  "description": "Una de las ventajas de vivir varios años en la misma comunidad es que llegamos a conocer a muchas familias y personas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/40MJ6jS0YvLy79kOTP54W7/0389978ea779fbf02f2961307731bd5e/doc-6_4.jpg",
+   "width": 670,
+   "height": 502,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una de las ventajas de vivir varios años en la misma comunidad es que llegamos a conocer a muchas familias y personas. Nosotros vivimos 10 años en una comunidad musulmana. El doctor de la comunidad era musulmán y nos hicimos amigos. Su clínica estaba en el centro de la colonia, y durante las caminatas de oración muchas veces pasaba por su consultorio; si él no tenía pacientes, paraba y podíamos conversar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un día se nos ocurrió preguntarle si podíamos orar en el nombre de Jesús por la gente que esperaba a ser atendida. Algo parecido a una jornada médica cristiana, pero con un doctor musulmán. Esta idea surgió de la creencia musulmana de que Jesús sanaba enfermos y que sus discípulos tienen poder de sanidad en su nombre y porque era el doctor local de la comunidad, siempre tenia pacientes esperando. Al planteárselo, el doctor dio su visto bueno.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La gente, sorprendida al inicio, nos permitía orar por ellos. Los recibíamos, tomábamos sus nombres y dolencias para informar al doctor antes de que entraran, y les ofrecíamos oración en el nombre de Isa Masih. Todo parecía normal para ellos, así que la respuesta era generalmente afirmativa. Orábamos por sanidad, bendición y sabiduría para el doctor. A veces la gente lloraba, a veces creía, muchas veces se confundía, pero casi todos estaban muy agradecidos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un día la dueña del edificio se enfermó. Ella sabía lo que hacíamos —creo que el doctor se lo comentó— y nos mandó llamar para orar por ella en el tercer piso, donde vivía. La relación con ella creció y, después de un tiempo, nos permitió alquilar un cuarto en su edificio para realizar el primer estudio bíblico con musulmanes en la comunidad… fue emocionante.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamerica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

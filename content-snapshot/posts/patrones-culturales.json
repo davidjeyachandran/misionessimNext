@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:18.369Z\"},\"slug\":\"patrones-culturales\",\"title\":\"Patrones culturales\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"A veces nuestra presentación del evangelio no toma en cuenta el contexto y la cultura donde estamos trabajando.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Q44NXAetci7lEbsn4o8XZ/4251515d254341cabb13ae71834e8ae1/pexels-min-an-1313814.jpg\",\"width\":4177,\"height\":2552,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:18.369Z"
+  },
+  "slug": "patrones-culturales",
+  "title": "Patrones culturales",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "A veces nuestra presentación del evangelio no toma en cuenta el contexto y la cultura donde estamos trabajando.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6Q44NXAetci7lEbsn4o8XZ/4251515d254341cabb13ae71834e8ae1/pexels-min-an-1313814.jpg",
+   "width": 4177,
+   "height": 2552,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Vamos a ver tres patrones culturales que nos ayuda a presentar el evangelio de una forma completa y apropiada. Cada cultura tiene un patrón que resalta como más fuerte, y sabiendo esto podemos contextualizar nuestro mensaje.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por ejemplo, una persona con un fuerte sentido de culpa e inocencia siente la culpabilidad de haber pecado contra Dios y quiere saber que Dios le perdona y le declara inocente. Sin embargo, una gran parte del mundo no vive bajo este paradigma.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Otro paradigma cultural se llama temor y poder donde la persona tiene temor de los demás y siempre busca el poder en una situación. Muchas de estas personas provienen de culturas animistas donde controlar los espíritus y los demonios es lo más importante. La gente bajo este paradigma vive con mucho temor y necesitan saber que el evangelio de Jesucristo nos muestra que Jesús es el más Poderoso, habiendo vencido a la muerte, y cuando somos salvos, ya no vivimos con temor, sino, llenos del poder que viene de Su Espíritu Santo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El último paradigma cultural es el paradigma de honor y vergüenza. Lo más importante para una persona en este paradigma es vivir y actuar de tal forma para mantener el honor y evitar la vergüenza.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En estas culturas, el honor proviene, mayormente, de recibir la aprobación de los demás. La Buena Noticia del Evangelio de Jesús es que aunque el pecado hace que nosotros vivimos con la vergüenza de la separación de Dios, ¡Dios, en Su gran misericordia, mandó a Su Hijo unigénito para llevar nuestra vergüenza y darnos el honor de ser hijos e hijas de Dios!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando presentamos el evangelio a la gente, debemos reconocer que el Evangelio se dirige a cada necesidad sentida por cada cultura. No tenemos que cambiar la verdad, pero deberíamos cambiar nuestra forma de presentar el Evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Ruth, misionera de SIM preparándose para ministerio en el mundo musulmán Para más información visite: http://theancientbridge.com/2015/02/honor-verguenza-\nhumildad-y-destruyendo-el-paradigma/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  }
+ }
+}

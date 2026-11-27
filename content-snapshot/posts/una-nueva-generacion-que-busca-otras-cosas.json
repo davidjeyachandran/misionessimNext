@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:00.886Z\"},\"slug\":\"una-nueva-generacion-que-busca-otras-cosas\",\"title\":\"Una nueva generación que busca otras cosas\",\"publishDate\":\"2011-09-01T00:07:00.000Z\",\"description\":\"Hay una generación de jóvenes europeos que está dejando de lado las cosas que antes fueron muy valoradas, como el modernismo, el cristianismo, etc.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2NdMEBHPABMWkKkZbEpVsR/7fa542ac312c0b7f4a125a2a6a549caf/doc-7_8.jpg\",\"width\":468,\"height\":349,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:00.886Z"
+  },
+  "slug": "una-nueva-generacion-que-busca-otras-cosas",
+  "title": "Una nueva generación que busca otras cosas",
+  "publishDate": "2011-09-01T00:07:00.000Z",
+  "description": "Hay una generación de jóvenes europeos que está dejando de lado las cosas que antes fueron muy valoradas, como el modernismo, el cristianismo, etc.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2NdMEBHPABMWkKkZbEpVsR/7fa542ac312c0b7f4a125a2a6a549caf/doc-7_8.jpg",
+   "width": 468,
+   "height": 349,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay una generación de jóvenes europeos que está dejando de lado las cosas que antes fueron muy valoradas, como el modernismo, el cristianismo, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Andy Kingston, misionero que trabaja con Redcliffe y es parte del movimiento Back to Europe, dice que los jóvenes menores de 30 años en Europa están buscando una espiritualidad, buscan el significado de la vida, tienen preguntas que podemos responder. “Ellos son post-seculares y rechazan el materialismo y el consumismo, porque a ellos eso no los hace felices y quieren algo más”. Según Kingston.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Kingston, también dice que el cristianismo fue dejado de lado hace dos generaciones. “La juventud ve a la iglesia congregacional como algo irrelevante para sus vidas”. agregó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por la falta de quien responda a sus preguntas y entable un diálogo con ellos en las iglesias cristianas tradicionales, están recurriendo al neo paganismo (considera lo creado como divino y rinde culto a la naturaleza), buscando sus propias formas de culto y de alabanza al revivir antiguos rituales paganos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Por eso, los temas importantes para ellos son la justicia y el medio ambiente. Buscan una espiritualidad con poder: oran a los espíritus y a los ángeles”, comentó Kingston.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los jóvenes están buscando una vida genuina y auténtica en los cristianos, no una religión tradicional.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  }
+ }
+}

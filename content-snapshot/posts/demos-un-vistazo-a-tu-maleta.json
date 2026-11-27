@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:36.306Z\"},\"slug\":\"demos-un-vistazo-a-tu-maleta\",\"title\":\"Demos un vistazo a tu maleta\",\"publishDate\":\"2010-05-01T00:01:00.000Z\",\"description\":\"Imagina… vienes pre-empacado y el contenido de tu maleta determina el viaje que vas a hacer: Habilidades para los idiomas, facilidad de adaptarte a otras cultur\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2crk278OGCwPsOTp81dveP/72f004dbe9d2776293e7909afb9c0467/doc-1_3.jpg\",\"width\":203,\"height\":196,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:36.306Z"
+  },
+  "slug": "demos-un-vistazo-a-tu-maleta",
+  "title": "Demos un vistazo a tu maleta",
+  "publishDate": "2010-05-01T00:01:00.000Z",
+  "description": "Imagina… vienes pre-empacado y el contenido de tu maleta determina el viaje que vas a hacer: Habilidades para los idiomas, facilidad de adaptarte a otras cultur",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2crk278OGCwPsOTp81dveP/72f004dbe9d2776293e7909afb9c0467/doc-1_3.jpg",
+   "width": 203,
+   "height": 196,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Imagina… vienes pre-empacado y el contenido de tu maleta determina el viaje que vas a hacer: Habilidades para los idiomas, facilidad de adaptarte a otras culturas, capacidad para organizar, compasión por los enfermos, etc. ¿no será una señal para la misión?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Max Lucado, en su libro “Cura para la Vida Común”, dice que Dios empacó tus maletas intencionalmente con un propósito, para cumplir Su propósito. Demos un vistazo a tu maleta. Buen testimonio: Implica una sana relación con el prójimo, en tu entorno, en tu iglesia, familia. Madurez Espiritual: Capaz de tomar decisiones basadas en las Escrituras. No te dejas confundir por doctrinas erradas y puedes defender tu fe. Madurez Emocionalmente: Capaz de enfrentar las diferentes realidades y cambios que tendrás que atravesar. Estar libre de actitudes negativas, sano de heridas emocionales. No depender emocionalmente de otros, tener correctas relaciones y buen trato con la gente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si por alguna razón tienes heridas o problemas emocionales y piensas que te impedirán servir, habla con un pastor o un consejero que pueda ayudarte y orientarte. Corazón de siervo: Debes ir con una actitud de humildad, dispuesto a servir en vez de imponer tu voluntad. Disciplina y control de uno mismo: Límites para no descuidar tu salud, vida familiar y espiritual. Pasión por ganar almas: Tal vez no tienes el don de evangelista, pero debes tener pasión por ganar almas para Cristo y buscar las formas para hablar sobre Él. Preparación Bíblica: Andrés Tapia, misionero de FEDEMEC en Costa Rica, dice que no ir bien preparado es un acto irresponsable y que pone en juego la vida del obrero, sus compañeros de equipo y de las personas con quienes realizará su trabajo. Comunicación transcultural: El misionero debe ser capaz de adaptarse a una nueva cultura y respetarla. Experiencia en el ministerio: Participar en un ministerio de la iglesia te ayudará a entender lo que es vivir y servir en comunidad. Te enseñará a rendir cuentas, a ser pastoreado y a trabajar en equipo. Desprendido: El misionero debe saber que no siempre vivirá en comodidad. Habrá momentos de crisis y momentos de abundancia y debe saber contentarse cualquiera sea su situación. Intima comunión con Dios: Principalmente, el misionero debe depender absolutamente de Dios y buscarle día a día. Hay que recibir para poder dar y ser canal de bendición.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

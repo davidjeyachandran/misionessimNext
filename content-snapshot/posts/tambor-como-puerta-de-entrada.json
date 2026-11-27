@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:56.492Z\"},\"slug\":\"tambor-como-puerta-de-entrada\",\"title\":\"Tambor como puerta de entrada\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Estaba trabajando en el aprendizaje de la lengua local, de manera que pudiera iniciar el ministerio de enseñanza bíblica, cuando me intrigó un inusual rasgo cultural...\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30lEXNuc3H9di5WxCRgeaA/04f229a988b65b7cfb6e333e0b2f7fbe/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":432,\"height\":510,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:56.492Z"
+  },
+  "slug": "tambor-como-puerta-de-entrada",
+  "title": "Tambor como puerta de entrada",
+  "publishDate": "2016-08-01T00:00:00.000Z",
+  "description": "Estaba trabajando en el aprendizaje de la lengua local, de manera que pudiera iniciar el ministerio de enseñanza bíblica, cuando me intrigó un inusual rasgo cultural...",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/30lEXNuc3H9di5WxCRgeaA/04f229a988b65b7cfb6e333e0b2f7fbe/2016-08-EvangelismoVAMOS-pdf.png",
+   "width": 432,
+   "height": 510,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Me desperté en la oscuridad de la madrugada una mañana con el sonido de un tambor siendo golpeado. El ruido no era musical, pero parecía ser producido como una secuencia de palabras, con pausas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En cuestión de segundos, un lejano tambor desde el otro lado del río respondió, y era evidente que se trataba de un diálogo. Yo había oído de los primeros exploradores referirse a los tambores parlantes, pero al escucharlos esa mañana, tuve la determinación inmediata de entender el lenguaje secreto del tambor y pronto se convirtió en un hobby.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Me senté con uno de los ancianos que era un maestro tamborista y pareció encantado de que yo estuviera interesado. Nuestra amistad se hizo más profunda con el tiempo y comenzó a mirarme como un hijo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esta fascinante expresión artística local fue una puerta eficaz para dejar de ser un extraño y convertirme en un “conocido” en esta nueva cultura.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En cada cultura, hay cosas que definen su identidad, que puede incluir los juegos de los niños, instrumentos musicales locales, canciones, comidas y narración de cuentos. Son estas mismas cosas que pueden ser una ‘puertas de entrada’ eficaces para el Evangelio en el mismo corazón de una comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Gordon Molyneux, sirviendo en el Congo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  }
+ }
+}

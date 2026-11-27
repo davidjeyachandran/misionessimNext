@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:56.321Z\"},\"slug\":\"cuidado-biblico-y-solidario\",\"title\":\"Cuidado bíblico y solidario\",\"publishDate\":\"2025-03-01T00:02:00.000Z\",\"description\":\"La Biblia nos presenta cerca de 100 versículos que específicamente nos hablan de la relación entre creyentes en la iglesia de Cristo; de cómo cuidarnos, amarnos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63AEoSQbKjmhBpHqB3r2pe/81412b6cff7b895039a084c3bdcd0374/doc-2_7.jpg\",\"width\":248,\"height\":351,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:31:56.321Z"
+  },
+  "slug": "cuidado-biblico-y-solidario",
+  "title": "Cuidado bíblico y solidario",
+  "publishDate": "2025-03-01T00:02:00.000Z",
+  "description": "La Biblia nos presenta cerca de 100 versículos que específicamente nos hablan de la relación entre creyentes en la iglesia de Cristo; de cómo cuidarnos, amarnos",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/63AEoSQbKjmhBpHqB3r2pe/81412b6cff7b895039a084c3bdcd0374/doc-2_7.jpg",
+   "width": 248,
+   "height": 351,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Biblia nos presenta cerca de 100 versículos que específicamente nos hablan de la relación entre creyentes en la iglesia de Cristo; de cómo cuidarnos, amarnos y servirnos unos a otros. El misionero es parte de la iglesia, enviado para alcanzar a personas que, sin este esfuerzo, no podrían escuchar del evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El ejemplo de la iglesia en el cuidado de Pablo y su equipo, y viceversa, nos da pautas de cómo esta relación entre iglesia y misionero enviado puede suceder. También contamos con el ejemplo de cómo la iglesia, a través de los siglos, ha enviado y cuidado a misioneros transculturales, lo cual nos ayuda a llevar a cabo esta tarea con excelencia. Realmente, el cuidado misionero es una expresión del amor que los creyentes tienen unos por otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sabemos que el trabajo entre los menos evangelizados del mundo no es sencillo y lleva tiempo, y por eso, SIMLa busca proveer recursos y procesos que crean la oportunidad para que existan obreros enfocados, que duren en el campo y tengan fruto que perdure y se reproduzca.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Reflexionando sobre los 15 años de la revista VAMOS, vemos que una cuarta parte de los temas tiene que ver con el cuidado integral del misionero, además de los más de 150 recursos en línea en movilicemos.org.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así que, además de ofrecerte nuevo material en esta edición, te mostraremos una gran cantidad de recursos donde puedes obtener ayuda más específica en varias áreas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esperamos que esta revista pueda servir como punto de referencia para las iglesias, candidatos y misioneros de campo en su deseo de seguir sirviendo al Señor transculturalmente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escríbenos a:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para ofrendar:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:13.204Z\"},\"slug\":\"sentimiento-de-no-pertenencia\",\"title\":\"Sentimiento de no pertenencia\",\"publishDate\":\"2023-12-01T00:33:00.000Z\",\"description\":\"Te sientes como un espectador queriendo participar de lo que pasa y no puedes. • Sentimiento de soledad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg\",\"width\":768,\"height\":1086,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:13.204Z"
+  },
+  "slug": "sentimiento-de-no-pertenencia",
+  "title": "Sentimiento de no pertenencia",
+  "publishDate": "2023-12-01T00:33:00.000Z",
+  "description": "Te sientes como un espectador queriendo participar de lo que pasa y no puedes. • Sentimiento de soledad.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg",
+   "width": 768,
+   "height": 1086,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Te sientes como un espectador queriendo participar de lo que pasa y no puedes. • Sentimiento de soledad. Te sientes aislado de tus amigos y familiares más cercanos. Te sientes extraño entre ellos porque han cambiado. • Diferentes maneras de reaccionar. Tal vez llores al ver un programa de niños, o te sientas abrumado al tener que escoger entre tantas opciones de películas o programas de televisión. • Sentimientos producidos por comparaciones. Si serviste en un país menos/más desarrollado probablemente la diferencia material con respecto a tu país sea tanta que te sientas abrumado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si no te ajustas pronto, te encontrarás criticando y aislándote de las personas que te rodean que hacen exactamente lo que tú antes hacías. Peor aún, te sentirás enojado y frustrado. El apóstol Pablo quien sirvió en diferentes culturas mencionó con respecto a este tema:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"He aprendido a estar satisfecho en cualquier situación en que me encuentre. Sé lo que es vivir en la pobreza. y lo que es vivir en la abundancia. He aprendido a vivir en todas y cada una de las circunstancias, tanto a quedar saciado como a pasar hambre. A tener de sobra como a sufrir escasez. Todo lo puedo en Cristo que me fortalece\" (Filipenses 4:11-13).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pablo sabía cómo adaptarse en cada circunstancia donde se encontraba. Tú harás bien si sigues este ejemplo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aurora Garza, socióloga en México",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

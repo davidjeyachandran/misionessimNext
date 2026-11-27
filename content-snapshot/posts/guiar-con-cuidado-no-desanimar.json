@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:02.731Z\"},\"slug\":\"guiar-con-cuidado-no-desanimar\",\"title\":\"Guiar con cuidado, no desanimar\",\"publishDate\":\"2025-12-01T00:21:00.000Z\",\"description\":\"Acompañar a quienes están discerniendo su llamado misionero es una tarea delicada y profundamente espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/39xTNcIVI6Wc2ncX81R5c9/1f6d544ce086652d784b03fa078234ef/doc-21_3.jpg\",\"width\":269,\"height\":356,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:46:02.731Z"
+  },
+  "slug": "guiar-con-cuidado-no-desanimar",
+  "title": "Guiar con cuidado, no desanimar",
+  "publishDate": "2025-12-01T00:21:00.000Z",
+  "description": "Acompañar a quienes están discerniendo su llamado misionero es una tarea delicada y profundamente espiritual.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/39xTNcIVI6Wc2ncX81R5c9/1f6d544ce086652d784b03fa078234ef/doc-21_3.jpg",
+   "width": 269,
+   "height": 356,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Acompañar a quienes están discerniendo su llamado misionero es una tarea delicada y profundamente espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las palabras importan. Es tan fácil animar como desanimar. Recordemos que Dios es quien llama y selecciona. Como dice 1 Samuel 16:7, solo Él ve el corazón.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Andrés Corrales, director regional de SIM, dijo: “Es una actividad espiritual, ya que estamos aconsejando y colaborando con la extensión del Evangelio en el mundo. Por eso necesitamos la gracia y guía del Espíritu Santo para tener las palabras apropiadas en todo momento, y así conectar a la gente de Dios con los planes de Dios.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debemos escuchar con atención y buscar las respuestas junto a ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cynthia Sundman, movilizadora de SIM en Perú, dijo: “Aclaremos sus dudas y ayudémoslos a dar un paso más en el cumplimiento de su llamado y participación en las misiones. Para brindar un buen servicio, es importante estudiar e investigar los temas misioneros antes de que te pregunten. Si no sabes la respuesta, en lugar de decir ‘No sé’, es mejor responder: ‘Voy a investigarlo y te respondo luego’.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También podemos desafiarlos a buscar la respuesta por sí mismos y compartirla en la próxima visita. Al asumir responsabilidad, se aprende más.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  }
+ }
+}

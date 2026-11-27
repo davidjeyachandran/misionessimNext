@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:04.823Z\"},\"slug\":\"no-es-solo-cuestion-de-dinero\",\"title\":\"No es sólo cuestión de dinero\",\"publishDate\":\"2016-02-01T00:12:00.000Z\",\"description\":\"Recibimos una carta de un hermano misionero trabajando con las tribus no alcanzadas, que nos decía: “la iglesia que me envió nunca me ha dejado de apoyar moneta\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aEt914zm4n8qSgVp4DfYQ/6a8ca64de091f694457720eddb3c562b/doc-12_4.png\",\"width\":1650,\"height\":1275,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:04.823Z"
+  },
+  "slug": "no-es-solo-cuestion-de-dinero",
+  "title": "No es sólo cuestión de dinero",
+  "publishDate": "2016-02-01T00:12:00.000Z",
+  "description": "Recibimos una carta de un hermano misionero trabajando con las tribus no alcanzadas, que nos decía: “la iglesia que me envió nunca me ha dejado de apoyar moneta",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1aEt914zm4n8qSgVp4DfYQ/6a8ca64de091f694457720eddb3c562b/doc-12_4.png",
+   "width": 1650,
+   "height": 1275,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recibimos una carta de un hermano misionero trabajando con las tribus no alcanzadas, que nos decía: “la iglesia que me envió nunca me ha dejado de apoyar monetariamente, pero sí afectivamente.” Nos comentó que muchas veces sintió desamparo por líderes de su congregación, pero su fortaleza es que Dios siempre está con él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entonces, como dice Gálatas 6:2, debemos llevar las cargas de los otros y cumplir así la ley de Cristo. El apóstol Pablo se refería al área espiritual, emocional y temperamental, no solo la carga física o material (dinero).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada acto de compasión y sacrificio en nombre de nuestros hermanos es una forma de mostrar el amor de Cristo y cumplir así la segunda ley más importante: Amar a tu prójimo. ¿Cómo lo amamos? Llevando sus cargas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recordemos pues que podemos tener fe y esperanza, pero sin amor, nada somos. (2 Corintios 13).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ver la Revista VAMOS acerca de Cuidado Integral para saber más, clic aquí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hay sentido de responsabilidad ya que uno sabe que viene de dinero de la iglesia del Señor por lo cual trato de administrar sabiamente.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

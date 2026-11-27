@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:30.215Z\"},\"slug\":\"la-iglesia-de-tantudji\",\"title\":\"La iglesia de Tantudji\",\"publishDate\":\"2013-11-01T00:11:00.000Z\",\"description\":\"La iglesia de Tantudji en África es de reducida membresía, sus ingresos son bajos y no tienen, culturalmente hablando, el hábito de sostener a un pastor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30gI7Fy1IrqlwO4x8CC7TW/a941185f03ffbdbdb62a94b7932d3a79/doc-11_1.jpg\",\"width\":364,\"height\":284,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:30.215Z"
+  },
+  "slug": "la-iglesia-de-tantudji",
+  "title": "La iglesia de Tantudji",
+  "publishDate": "2013-11-01T00:11:00.000Z",
+  "description": "La iglesia de Tantudji en África es de reducida membresía, sus ingresos son bajos y no tienen, culturalmente hablando, el hábito de sostener a un pastor.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/30gI7Fy1IrqlwO4x8CC7TW/a941185f03ffbdbdb62a94b7932d3a79/doc-11_1.jpg",
+   "width": 364,
+   "height": 284,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La iglesia de Tantudji en África es de reducida membresía, sus ingresos son bajos y no tienen, culturalmente hablando, el hábito de sostener a un pastor. En ellos opera el modelo del contexto musulmán, el Imam, pastor islámico el cual cumplen la función pastoral pero no cobra un salario, solo reciben ofrendas en eventos especiales que participan. Los pastores obtienen su sustento del trabajo secular que realizan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Al inicio la iglesia de Tantudji, contaba con los servicios de un pastor nacional subvencionado por la misión extranjera, pero actualmente ha cambiado la política de apoyo y las agencias animan a que las iglesias locales asuman su propia responsabilidad en la contratación de pastores. Sin embargo las posibilidades reales de la iglesia, están muy lejos de la expectativa de los pastores nacionales que provienen de lugares distantes y diferentes al medio”, añadió Mario A. Méndez líder del ministerio Mali-África.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El ministerio “Mali-África en el Corazón de Cristo” ha llegado a un primer acuerdo con los líderes de Tantudji, y es el de capacitar en el conocimiento bíblico: doctrina básica y enseñanza pastoral. El proceso de formación será permanente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También, se capacitara a jóvenes estudiantes del colegio para fomentar el trabajo ministerial de “estudiantes alcanzando estudiantes”. El deseo es que en el futuro estos jóvenes líderes se conviertan en pastores.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La meta principal de este ministerio, es la formación de obreros nativos plantadores de iglesias, por ser ellos quienes conocen mejor su cultura, recursos, medio ambiente así como de las etnias vecinas, dijo Rosa Isela Merino de Mali-África.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

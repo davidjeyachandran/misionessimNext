@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:41.055Z\"},\"slug\":\"cambiando-el-mundo-con-el-poder-de-la-oracion\",\"title\":\"Cambiando el mundo con el poder de la oración\",\"publishDate\":\"2010-06-01T00:01:00.000Z\",\"description\":\"“Estaba leyendo el periódico en mi trabajo, cuando saltó a mi vista una noticia urgente. Decía que recién habían apresado a un misionero en Marruecos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FbGIa0jaGtdXwBT0NZMJh/fea16c5f433b8d48f02bff48bf34e2a2/doc-1_3.jpg\",\"width\":357,\"height\":244,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:41.055Z"
+  },
+  "slug": "cambiando-el-mundo-con-el-poder-de-la-oracion",
+  "title": "Cambiando el mundo con el poder de la oración",
+  "publishDate": "2010-06-01T00:01:00.000Z",
+  "description": "“Estaba leyendo el periódico en mi trabajo, cuando saltó a mi vista una noticia urgente. Decía que recién habían apresado a un misionero en Marruecos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oracion"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2FbGIa0jaGtdXwBT0NZMJh/fea16c5f433b8d48f02bff48bf34e2a2/doc-1_3.jpg",
+   "width": 357,
+   "height": 244,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Estaba leyendo el periódico en mi trabajo, cuando saltó a mi vista una noticia urgente. Decía que recién habían apresado a un misionero en Marruecos. Me impactó la noticia y comencé a imaginarme todo tipo de circunstancias que este siervo podría estar pasando. Un tiempo atrás había visitado ese país y tenía un mapa de ese lugar, así que fui a mi casa, encendí la chimenea e invité a mi hermana a interceder por este misionero. Identifiqué en donde estaba la cárcel y puse mis manos “calientes” sobre el lugar, pidiendo por paz, seguridad y confianza al Señor... Unos meses después, fui invitado a una reunión informal en mi iglesia, dijeron que habría algo especial, así que fui. Al llegar a la reunión le hacían una entrevista a una familia de misioneros; me quedé atónito al escuchar al hermano contar su historia en una cárcel de Marruecos y cómo había sentido “calor”, paz y confianza. ¡Ese era el hermano por quién había intercedido, no puedo callarlo!, ¡¡Dios contesta las oraciones!! (Obed Cruz, misionero de SIM, actualmente sirve desde Guatemala para América Latina en el envío de Misioneros). A cada instante los misioneros, atraviesan circunstancias muy difíciles y la única manera de acompañarlos y ayudarlos sin ir con ellos, es intercediendo por sus vidas, su familia, su salud, su vida espiritual y por sabiduría. “La oración trasciende el espacio y el tiempo, puede llegar a ser una práctica de comunicación entre Dios y yo en cualquier momento y lugar”, afirma Mauricio Sánchez, director para América Latina del Ministerio EduTecnología. Podemos tener una comunicación abierta con Dios, no sólo a la hora de comer, al levantarnos y al acostarnos. Estar conectados con Él todo el tiempo: “Contándole nuestras vivencias, pidiendo consejo, sabiduría, comentando las circunstancias, entre otras cosas”, nos dice, Obed Cruz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

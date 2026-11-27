@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:54.252Z\"},\"slug\":\"karaoke-para-cristo\",\"title\":\"Karaoke para Cristo\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"En este país vemos lugares de karaoke porque a la gente le encanta la música y le fascina cantar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2MSwrslzqgmxdxHMET8jn7/19d7f2a35fbef4baf7786bca70c99b16/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":1123,\"height\":564,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:54.252Z"
+  },
+  "slug": "karaoke-para-cristo",
+  "title": "Karaoke para Cristo",
+  "publishDate": "2016-08-01T00:00:00.000Z",
+  "description": "En este país vemos lugares de karaoke porque a la gente le encanta la música y le fascina cantar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2MSwrslzqgmxdxHMET8jn7/19d7f2a35fbef4baf7786bca70c99b16/2016-08-EvangelismoVAMOS-pdf.png",
+   "width": 1123,
+   "height": 564,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Vi una oportunidad de usar mi música para construir relaciones con la gente en esta ciudad que normalmente es hostil a los cristianos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Empecé por llevar mi guitarra a las reuniones. Cuando mis amigos vieron que yo podía tocar la guitarra, algunos de ellos me preguntaron si podía enseñar a sus hijos a tocar algunos instrumentos musicales (guitarra, teclado y batería) y me identificaron como profesor de música.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En pocos meses, los alumnos mejoraron en su tocada e hicieron a sus padres tan felices y orgullosos de ellos. Algunos estudiantes universitarios se han unido a mi banda y después de la práctica solemos tener tiempos juntos. Es tiempo de calidad para nosotros ya que escuchamos sobre sus vidas y sus problemas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Oramos con ellos por los alimentos y aun sobre sus situaciones difíciles; durante ese tiempo compartimos los principios y los valores éticos de la Biblia; les preguntamos acerca de sus asuntos familiares y después oramos por ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además, celebramos con ellos cuando es su cumpleaños, y es fácil para nosotros en esas ocasiones abrir y leer la Biblia. Tenemos una reunión cada semana y les pido a tocar los instrumentos musicales. Nuestro programa se llama ‘Alabanza y adoración’, y aunque no sean cristianos les encanta tocar y cantar en nuestros programas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Raúl, misionero de SIM en Asia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  }
+ }
+}

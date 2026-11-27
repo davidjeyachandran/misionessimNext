@@ -1,0 +1,89 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:01.293Z\"},\"slug\":\"el-boliviano-para-misiones\",\"title\":\"El “boliviano” para misiones\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"En base al video: “el puñado de arroz”, se nos ocurrió hacer un proyecto, que se parezca.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3FTa1Lrz0pMTyTBZS6OBGB/0bd7e0bcf5847a3a0dc4b996b398e86a/screenshot_2021-09-17_at_17-44-51_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":228,\"height\":176,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:01.293Z"
+  },
+  "slug": "el-boliviano-para-misiones",
+  "title": "El “boliviano” para misiones",
+  "publishDate": "2021-08-01T00:00:00.000Z",
+  "description": "En base al video: “el puñado de arroz”, se nos ocurrió hacer un proyecto, que se parezca.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3FTa1Lrz0pMTyTBZS6OBGB/0bd7e0bcf5847a3a0dc4b996b398e86a/screenshot_2021-09-17_at_17-44-51_movilizacionesdiscipuladovamosjago21_pdf.png",
+   "width": 228,
+   "height": 176,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el aspecto de dar cada día. Cada vez que las personas o familias comen juntos en Bolivia, ellos ponen un boliviano, o sea, una moneda en una alcancía y a fin de mes, deben entregar las alcancías para el propósito de cubrir los pasajes de los misioneros. Ya sea de vuelta o de ida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En este proyecto se pudo involucrar a los niños también, dándoles a ellos la oportunidad de recoger esta ofrenda de un boliviano por miembro cada domingo, para ayudar en una ofrenda para fin de año, es decir un aguinaldo, para los misioneros. Los niños pueden esperar en la puerta conuna alcancía “El Boliviano para Misiones”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto ha sido muy fácil de cumplir por toda la congregación. Porque también estamos queriendo insinuar que cada persona boliviana, puede ser de bendición, en la Misión de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Job Vargas, director y fundador de VAN (Victoriosos Alcanzando Naciones)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

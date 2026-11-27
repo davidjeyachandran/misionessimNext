@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:25.313Z\"},\"slug\":\"los-que-ministran\",\"title\":\"Los que ministran\",\"publishDate\":\"2024-06-01T00:16:00.000Z\",\"description\":\"Algo muy importante es que los expositores sean personas que puedan transmitir con verdadera pasión su amor por alcanzar a las naciones para Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5wQgvuiUJcWKfWyWcMLnCH/a7d88223716ed91868d428b514225d5a/doc-16_4.jpg\",\"width\":795,\"height\":721,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:25.313Z"
+  },
+  "slug": "los-que-ministran",
+  "title": "Los que ministran",
+  "publishDate": "2024-06-01T00:16:00.000Z",
+  "description": "Algo muy importante es que los expositores sean personas que puedan transmitir con verdadera pasión su amor por alcanzar a las naciones para Cristo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5wQgvuiUJcWKfWyWcMLnCH/a7d88223716ed91868d428b514225d5a/doc-16_4.jpg",
+   "width": 795,
+   "height": 721,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algo muy importante es que los expositores sean personas que puedan transmitir con verdadera pasión su amor por alcanzar a las naciones para Cristo. Esto motivará a la iglesia a involucrarse de alguna forma en la agenda de Dios para las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es un error muy común, que no invitemos a la persona indicada para dar la conferencia, ponemos a un misionero muy bueno, pero que no tiene el don de la predicación y la audiencia se aburre. Si buscamos un buen testimonio de latinos, veremos que hay muchos y muy buenos, eso motiva más”, dijo Antonio Pavón, ex Director de Movilización de COMIBAM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El impacto de una conferencia misionera va a ser directamente proporcional al lugar que el liderazgo le dé al cumplimiento de la misión en los planes de la iglesia. Obviamente, si esto es prioritario para el liderazgo, el impacto de una conferencia misionera será muy significativo”, dijo Luís Martí, director de Enfoque Global en Centroamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La conferencia pone en contacto personal a los misioneros con la iglesia local. Los obreros sostenidos por la iglesia dejan de ser meramente nombres para convertirse en personas reales de carne y hueso que llegan a ser conocidos por la congregación”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cristian Castro, director ejecutivo de COMIBAM, en el Fórum misionero de pastores en Lima Perú",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

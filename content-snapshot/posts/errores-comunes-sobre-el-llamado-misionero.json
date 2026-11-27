@@ -1,0 +1,152 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:53.688Z\"},\"slug\":\"errores-comunes-sobre-el-llamado-misionero\",\"title\":\"Errores comunes sobre el llamado misionero\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Errores comunes sobre el llamado misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6pomj9yC3sBu8UtjEApuw1/aafeb4dd2d4f893f22c20a8ceb03a819/dance-3134828_1920.jpg\",\"width\":1920,\"height\":1280,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/errores-comunes-sobre-el-llamado-misionero\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:53.688Z"
+  },
+  "slug": "errores-comunes-sobre-el-llamado-misionero",
+  "title": "Errores comunes sobre el llamado misionero",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Errores comunes sobre el llamado misionero",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6pomj9yC3sBu8UtjEApuw1/aafeb4dd2d4f893f22c20a8ceb03a819/dance-3134828_1920.jpg",
+   "width": 1920,
+   "height": 1280,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/errores-comunes-sobre-el-llamado-misionero\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Confundir la carga y el llamado. La carga es la pasión y el deseo, mientras el llamado es la convicción de ir.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tomar pasos por emoción y no en el tiempo y la forma de Dios para cumplirlo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tener expectativas no realistas o “románticas”, que, al enfrentarse con la realidad, terminan en desilusión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Confiar en el solo hecho de tener el llamado, sin preocuparse por la correcta preparación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Inferir que nuestro llamado garantiza la provisión divina. Tu pasión por las misiones debe llevar a los demás a apoyarte en lo espiritual y económico.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Brad Walz, sirviendo en la Asambleas de Dios",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  }
+ }
+}

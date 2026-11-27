@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:53.726Z\"},\"slug\":\"ocla-movilizando-y-capacitando\",\"title\":\"OCLA: Movilizando y capacitando\",\"publishDate\":\"2011-08-01T00:07:00.000Z\",\"description\":\"OCLA es la Oficina de Conexión para Latinoamérica de la misión SIM para movilización, y se crea para que aquellos obreros latinos que estén tomando la decisión \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1X14vucPGovq8Z0jMYDiLn/3a58460caf5af8776df1b983c16d78bb/doc-7_8.jpg\",\"width\":829,\"height\":444,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:53.726Z"
+  },
+  "slug": "ocla-movilizando-y-capacitando",
+  "title": "OCLA: Movilizando y capacitando",
+  "publishDate": "2011-08-01T00:07:00.000Z",
+  "description": "OCLA es la Oficina de Conexión para Latinoamérica de la misión SIM para movilización, y se crea para que aquellos obreros latinos que estén tomando la decisión ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1X14vucPGovq8Z0jMYDiLn/3a58460caf5af8776df1b983c16d78bb/doc-7_8.jpg",
+   "width": 829,
+   "height": 444,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "OCLA es la Oficina de Conexión para Latinoamérica de la misión SIM para movilización, y se crea para que aquellos obreros latinos que estén tomando la decisión de salir al campo, puedan hacerlo de forma diferente. “Es decir de una forma más segura para llegar al campo y ser más efectivos en cuanto al estudio de la cultura, y la inmersión local”. Dijo Obed Cruz, misionero de SIM y Director de OCLA",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo que se busca con OCLA, es que cada obrero latino, cuando llegue al campo de misión, tenga una identidad; se sienta como en familia, se sienta como en casa. “En OCLA deseamos estar interconectarnos entre nosotros (oficinas de envió, iglesias, misioneros, equipos receptores en el campo, equipos enviadores etc.). Creando nuestros propios procesos de envío que tengan nuestro sabor latino”. Comentó Cruz",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La movilización radica en el hecho de acercarse a la iglesia y hacerles saber la tarea suprema que tiene en sus manos. La responsabilidad del envío de misioneros no es de la agencia misionera, ni de los misioneros que estén allí; la responsabilidad es de la iglesia. “Estamos recibiendo solicitudes de toda América Latina, de gente que necesita atención. Estamos dando pasos para acercarnos más al obrero, al misionero, a su iglesia local, a su liderazgo”. Continuó Obed Cruz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se está armando un paquete para movilizadores con la meta de conseguir un movilizador por cada país del mundo donde se hable español. “Buscamos gente comprometida con el Señor primero, y que tiene el deseo que la Gran Comisión sea cumplida con los recursos que tenga a su alcance”. Concluyó Obed.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  }
+ }
+}

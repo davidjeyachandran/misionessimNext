@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:35.982Z\"},\"slug\":\"por-que-capacitarme\",\"title\":\"¿Por qué capacitarme?\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"“La ignorancia es uno de nuestros peores enemigos y puede arrojar al suelo años de trabajo, nuestros o de otros.” Nora, sirve en el campo musulmán\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4orIfVuQsGJdKPupRRkerq/83883ba472c0bb59bf8a118cfdb1c6f0/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":789,\"height\":419,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:35.982Z"
+  },
+  "slug": "por-que-capacitarme",
+  "title": "¿Por qué capacitarme?",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "“La ignorancia es uno de nuestros peores enemigos y puede arrojar al suelo años de trabajo, nuestros o de otros.” Nora, sirve en el campo musulmán",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4orIfVuQsGJdKPupRRkerq/83883ba472c0bb59bf8a118cfdb1c6f0/2016-06-CapactiacionVAMOS-pdf.png",
+   "width": 789,
+   "height": 419,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Quizá tienes el llamado para ir de misiones y te sientes preparado… pero aún no has tomado un curso de capacitación misionera y te haces esta pregunta. ¡Aquí te damos muchos motivos!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hicimos una encuesta a varios estudiantes y exestudiantes de centros de capacitación misionera en América Latina, he aquí sus respuestas: “Entendimos que la misión no es una carrera de 200 metros, sino una maratón y para llegar al final debemos conocer a fondo nuestra Biblia y tener herramientas útiles y prácticas para rendir en el campo.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La Capacitacion ha cambiado mi visión del mundo y me ha capacitado para trabajar en equipos multiculturales.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Ha sido una base para medirnos y para descubrir nuestras capacidades adquiridas. Luego de la capacitación pudimos saber que estábamos listos para salir como obreros.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Ha sido un reto para mi vida pues mi anhelo es cumplir la tarea que está en el corazón de Dios (misiones) pero a la vez estoy terminando mis estudios universitarios lo cual ha sido una carga grande de estudio, pero a pesar de ello disfruto cada clase de capacitación y avivo el fuego de las misiones transculturales en mí.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Es para trabajar de la manera integral. Para entender la necesidad de encarnarse con el pueblo con el cual estamos trabajando. Para entender que la multiplicación por el discipulado es más efectivo que sumar gente para edificar una iglesia como a veces se piensa.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Colaboración de: alumnos CCMT, Córdoba, Argentina y un alumno de CEDI, Colombia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  }
+ }
+}

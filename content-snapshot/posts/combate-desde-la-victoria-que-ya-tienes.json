@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:47.683Z\"},\"slug\":\"combate-desde-la-victoria-que-ya-tienes\",\"title\":\"Combate desde la victoria que ya tienes\",\"publishDate\":\"2026-03-01T00:22:00.000Z\",\"description\":\"Comúnmente, la lucha espiritual es principalmente ofensiva, no solo defensiva. Es una participación activa en el avance del Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ll6rkDEFhVmyW0kzsJoJy/fe5ce066d9231c4c4717dc4309128541/doc-22_4.jpg\",\"width\":645,\"height\":913,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:47.683Z"
+  },
+  "slug": "combate-desde-la-victoria-que-ya-tienes",
+  "title": "Combate desde la victoria que ya tienes",
+  "publishDate": "2026-03-01T00:22:00.000Z",
+  "description": "Comúnmente, la lucha espiritual es principalmente ofensiva, no solo defensiva. Es una participación activa en el avance del Reino de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5ll6rkDEFhVmyW0kzsJoJy/fe5ce066d9231c4c4717dc4309128541/doc-22_4.jpg",
+   "width": 645,
+   "height": 913,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comúnmente, la lucha espiritual es principalmente ofensiva, no solo defensiva. Es una participación activa en el avance del Reino de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Declarando la victoria en Cristo – Comprender cómo el triunfo de Jesús capacita a los creyentes para avanzar espiritualmente. 2. El poder de las declaraciones proféticas – Proclamar vida y verdad para desmantelar fortalezas del enemigo. 3. La evangelización como lucha espiritual – Compartir el Evangelio interrumpe la oscuridad y expande el Reino de Dios. 4. Tomando autoridad sobre territorios espirituales – Participar en caminatas de oración e intercesión estratégica para reclamar regiones para Cristo. 5. Rompiendo maldiciones generacionales – Usar principios bíblicos para liberar familias de ataduras espirituales. 6. La adoración como arma – Cómo la alabanza y la adoración cambian atmósferas y expulsan la opresión. 7. Mapeo espiritual y oración estratégica – Identificar fortalezas y orar con precisión para derribarlas. 8. El papel del ayuno en la lucha espiritual – Cómo el ayuno fortalece a los creyentes y debilita la influencia del enemigo. 9. Activando los dones del Espíritu – Usar dones espirituales como para avanzar en el Reino de Dios. 10. Vivir con valentía y autoridad – Animar a los creyentes a caminar con confianza en su poder dado por Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

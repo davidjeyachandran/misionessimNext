@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:09.041Z\"},\"slug\":\"no-queria-dejar-a-las-personas-que-tanto-amo\",\"title\":\"No quería dejar a las personas que tanto amo\",\"publishDate\":\"2023-12-01T00:25:00.000Z\",\"description\":\"Muchas veces, el retorno a casa no es el deseo más profundo de todo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5mGxgYKNxwAjWlHXq9CHbk/721c8848ded258270c04ccf05dbb7049/doc-25_4.jpg\",\"width\":720,\"height\":719,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:09.041Z"
+  },
+  "slug": "no-queria-dejar-a-las-personas-que-tanto-amo",
+  "title": "No quería dejar a las personas que tanto amo",
+  "publishDate": "2023-12-01T00:25:00.000Z",
+  "description": "Muchas veces, el retorno a casa no es el deseo más profundo de todo misionero.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5mGxgYKNxwAjWlHXq9CHbk/721c8848ded258270c04ccf05dbb7049/doc-25_4.jpg",
+   "width": 720,
+   "height": 719,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas veces, el retorno a casa no es el deseo más profundo de todo misionero. Después de varios años de vivir en un lugar, de crear conexiones, conocer y ser parte de una comunidad, amarlos y tener un estilo de vida ya organizado, y que, por aparentemente temas administrativos, burocráticos o similares, deban dejar atrás todo eso, puede ser chocante emocional y mentalmente. Puede llegar a ser causa de alguna crisis interna o aún incluso afectar la salud mental.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rocío Pisano, encargada del área de cuidado integral de Pioneros Mexico, nos cuenta su testimonio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Yo estuve en la Isla de Tierra Bomba, Colombia, sirviendo por varios años, sorpresivamente el 2022 me rechazaron la renovación de la visa… Empezar el proceso (de volver a casa) no fue nada fácil, les confieso fue algo duro para mí despedirme de la gente… toda esa parte emocional fue bastante dura. Yo creo que cuando amas el lugar donde vives, la gente, no estamos preparados para un regreso, pero también a la vez en ese proceso Dios me recordó que sus planes son mejores que mis planes, así que pude descansar en eso”, dijo Rocío.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fueron varias etapas para poder entender 100% por lo que estaba pasando. “Sí estaba contenta de regresar de nuevo con mi familia, pero sí fue duro el hecho de detenerme, de parar, fue un gran reto, porque estaba acostumbrada a estar sirviendo, a estar siempre con actividades, y de repente llegar de nuevo a tu país fue bastante duro procesarlo. Luego de dos meses, Dios abrió una puerta para servir nuevamente en una agencia misionera y creo que me ayudó bastante conectarme nuevamente con gente de misiones, eso me dio mucho, estuve super contenta por eso. Después de unos meses, tomando un curso de coaching y manejo de crisis, me di cuenta que no había procesado en su totalidad el duelo. Tomarte un tiempo, descansar es importante”, dijo ella. Ahora como directora de cuidado integral, Rocío a través de su experiencia apoya a otros misioneros buscando información y entrenamientos, acerca del cuidado al misionero dentro del campo y especialmente al retornar al país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

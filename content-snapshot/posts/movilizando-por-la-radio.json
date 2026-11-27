@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:06.735Z\"},\"slug\":\"movilizando-por-la-radio\",\"title\":\"Movilizando por la radio\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"Hallel radio es un ministerio cristiano en línea, que tiene la finalidad de llevar el Evangelio a todas las Naciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7EPrcQjpUNcFPiFy3LbcZJ/59fdfcd40a80ff0b9f8ce2807cd8173b/screenshot_2021-09-17_at_17-34-14_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":444,\"height\":313,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:06.735Z"
+  },
+  "slug": "movilizando-por-la-radio",
+  "title": "Movilizando por la radio",
+  "publishDate": "2021-08-01T00:00:00.000Z",
+  "description": "Hallel radio es un ministerio cristiano en línea, que tiene la finalidad de llevar el Evangelio a todas las Naciones.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7EPrcQjpUNcFPiFy3LbcZJ/59fdfcd40a80ff0b9f8ce2807cd8173b/screenshot_2021-09-17_at_17-34-14_movilizacionesdiscipuladovamosjago21_pdf.png",
+   "width": 444,
+   "height": 313,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hallel radio es un ministerio cristiano en línea, que tiene la finalidad de \nllevar el Evangelio a todas las Naciones. Como ministerio hemos deseado incorporar programas que estén apegados a las Escrituras.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como iniciativa y observando la necesidadde educar a los oyentes sobre las misiones, fue necesario crear una sección o programa con nombre LUZ A LAS NACIONES, con el propósito de informar de una manera intencional todo tema relacionado con misiones, desde testimonios de creyentes que se encuentran en campo sirviendo, hasta noticias actuales relacionados con la iglesia perseguida y misiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "También creemos que es importante informar al oyente con documentos de procedencia veraz por lo que la Revista VAMOS ha sido una herramienta de mucha ayuda, nos ha proporcionado temas actuales, interesantes y profundos en cuanto a misiones.La radio nos permite difundir esta información con el propósito de edificar y movilizar al cuerpo de Cristo para extender Su Reino.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Maynor E. Rosa, director, Hallel Radio en Honduras",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "http://www.hallelradio.org"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ],
+          "value": "www.hallelradio.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

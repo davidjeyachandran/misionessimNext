@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:53.625Z\"},\"slug\":\"el-mundo-pide-profesionales\",\"title\":\"El mundo pide profesionales\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Las agencias misioneras tienen posiciones para profesionales, el mundo está pidiendo expertos. Los misioneros pueden usar sus habilidades profesionales en todo aspecto del ministerio y usar su profesión para ingresar a un país y servir a otros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53fbRhmRIpx5By6mIvupFC/905ee54df65896cdb8eb77b49ef26e01/pexels-fauxels-3182750.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:53.625Z"
+  },
+  "slug": "el-mundo-pide-profesionales",
+  "title": "El mundo pide profesionales",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Las agencias misioneras tienen posiciones para profesionales, el mundo está pidiendo expertos. Los misioneros pueden usar sus habilidades profesionales en todo aspecto del ministerio y usar su profesión para ingresar a un país y servir a otros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/53fbRhmRIpx5By6mIvupFC/905ee54df65896cdb8eb77b49ef26e01/pexels-fauxels-3182750.jpg",
+   "width": 4000,
+   "height": 6000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El número de bivocacionales sirviendo con SIM está creciendo rápidamente, especialmente en los pasados 4 años, y más de la mitad son en países de acceso restringido. Hasta ahora, los negocios abarcaron idiomas, viaje, tecnología, alimentación, educación, manualidades, agricultura, manufactura, deportes, bienes raíces, impresión, venta al por menor, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ésta es una forma efectiva de ministrar en su contexto y varios la usan como una plataforma para entrar al país. Las metas del ministerio están siendo logradas con mayor satisfacción que las metas de negocios porque hay un desafío de priorizar el ministerio. Varios de los misioneros se esfuerzan en equilibrar el tiempo personal con el tiempo del ministerio o trabajo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Envíennos a cualquiera con habilidades profesionales, y encontraremos un lugar para ellos”, dice el campo de China.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se estima que hay cerca de 100 personas en SIM realizando negocios misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cuál crees que es la habilidad o profesión más común que se necesita en las misiones mundiales? ¿Evangelistas? ¿Doctores? ¿Radiodifusores? Todas estas se necesitan vitalmente pero también hay docenas de profesiones que podrían no venir a la mente cuando uno piensa en misiones, y sin embargo no podría haber misiones sin ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En cada una de las más de 60 naciones donde sirve SIM, se necesitan contadores calificados que puedan administrar eficientemente los dones financieros que Dios nos da.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Sin esta experiencia específica, no sólo fallaríamos en nuestra responsabilidad ante Dios, sino que nuestros ministerios de ‘línea de frente’ no estarían libres de concentrarse en lo que hacen mejor”, afirman en SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además de los roles financieros, SIM tiene posiciones de gerencia administrativa y de personal que necesitan ser ocupadas por profesionales para mantener a nuestros ministerios florecientes. Si tú o alguien que conozcas están entrenado en contabilidad, gerencia de personal o administración, ¡entonces nos encantaría oír de ti!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

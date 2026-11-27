@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:22.515Z\"},\"slug\":\"apoyo-a-que-emprenda\",\"title\":\"Apoyo a que emprenda\",\"publishDate\":\"2022-06-02T00:25:00.000Z\",\"description\":\"Compartiendo Conocimiento es una plataforma digital que nace con el fin de apoyar a personas o grupos en proceso de emprendimiento, guiándolas en el camino de l\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aYG4vl2TbXF0LuG4m3dpj/f8179dbd818a9613d325106e2f2dd3f2/doc-25_4.jpg\",\"width\":243,\"height\":338,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:22.515Z"
+  },
+  "slug": "apoyo-a-que-emprenda",
+  "title": "Apoyo a que emprenda",
+  "publishDate": "2022-06-02T00:25:00.000Z",
+  "description": "Compartiendo Conocimiento es una plataforma digital que nace con el fin de apoyar a personas o grupos en proceso de emprendimiento, guiándolas en el camino de l",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1aYG4vl2TbXF0LuG4m3dpj/f8179dbd818a9613d325106e2f2dd3f2/doc-25_4.jpg",
+   "width": 243,
+   "height": 338,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Compartiendo Conocimiento es una plataforma digital que nace con el fin de apoyar a personas o grupos en proceso de emprendimiento, guiándolas en el camino de la formalización y crecimiento: https://compartiendoconocimiento.net",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "DreamBuilder es una compañía internacional (https://spanish. dreambuilder.org). Su programa es para que las mujeres tengan oportunidades para participar plenamente en el desarrollo económico y así obtener una mejor calidad de vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este programa en línea es totalmente gratuito; creado y orientado al desarrollo de la mujer y ayudarlas a emprender de una manera estable y más segura; que les permita incorporarse a la economía brindando la oportunidad de crear familias y comunidades más fortalecidas a través de la educación. Al finalizar el programa si cumple con los pasos necesarios, puede tener en sus manos un Plan de Negocios con una propuesta de valor, promoción, precio, distribución, ventas, administración y finanzas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el camino a la preparación de mi retiro le pedí al Señor una guía para empezar un negocio que estuviera al alcance de mis posibilidades, que me permitiera no solo tener un aporte económico sino también poder hacer algo que me gusta y, al mismo tiempo, me permitiera bendecir a grupos de jóvenes de nuestra iglesia compartiendo con ellos mis conocimientos. Con el apoyo de Ana Carolina Medina, en su intención de querer apoyar en la parte de emprendimientos a algunas iglesias y poder hacer un aporte a las misiones a través de la creación de su página web: https://compartiendoconocimiento.net; me guío en la participación del programa Dreambuilder para crear mi propio negocio obteniendo una visión global de mi emprendimiento y me ha asesorado en la parte de control de calidad y promoción de mi producto. Actualmente estoy trabajando solo con pedidos y me siento bendecida de todo lo que he avanzado en la construcción de mi nuevo sueño ya hecho realidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Marisol Cisternas, Canadá",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

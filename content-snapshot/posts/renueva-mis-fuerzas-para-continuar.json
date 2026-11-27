@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:05.162Z\"},\"slug\":\"renueva-mis-fuerzas-para-continuar\",\"title\":\"Renueva mis fuerzas para continuar\",\"publishDate\":\"2025-03-01T00:18:00.000Z\",\"description\":\"Cuando enfrento momentos de incertidumbre y desgaste emocional en mi servicio misionero, tengo una mentora con quién puedo conversar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31wtQ2tA05mqIDSEcpsJZy/e01a42bb7e7580f8cfe276359f4fd776/doc-18_4.jpg\",\"width\":415,\"height\":562,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:05.162Z"
+  },
+  "slug": "renueva-mis-fuerzas-para-continuar",
+  "title": "Renueva mis fuerzas para continuar",
+  "publishDate": "2025-03-01T00:18:00.000Z",
+  "description": "Cuando enfrento momentos de incertidumbre y desgaste emocional en mi servicio misionero, tengo una mentora con quién puedo conversar.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/31wtQ2tA05mqIDSEcpsJZy/e01a42bb7e7580f8cfe276359f4fd776/doc-18_4.jpg",
+   "width": 415,
+   "height": 562,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando enfrento momentos de incertidumbre y desgaste emocional en mi servicio misionero, tengo una mentora con quién puedo conversar. Asimismo, cuento con el apoyo de mi iglesia, quien me lo brinda a través de la oración constante y palabras de ánimo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tengo 19 años en el campo y mi iglesia enviadora me ha sostenido cuidadosamente en cada área que lo he requerido entre ellas el área emocional, espiritual y financiera. Cuando sé que soy recordada en oración me siento sumamente fortalecida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Asimismo, cuando recibo palabras de ánimo justo en el momento que lo necesito, me hace recordar que no estoy sola, que soy parte de un cuerpo que me ama y está pendiente de mí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Antes de mi salida al campo me aseguré también de contar con un equipo de más de 100 personas que oran específicamente por mis necesidades. Eso trae un descanso profundo a mi corazón, ya que renueva mis fuerzas para continuar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sara, misionera latina sirviendo en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

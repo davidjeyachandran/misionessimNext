@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:14.834Z\"},\"slug\":\"no-tienes-por-que-caminar-solo-0\",\"title\":\"No tienes por qué caminar solo\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Si vas al campo misionero como soltero, hay posibilidades de que conozcas a la persona idónea, pero mientras llega el momento indicado no tienes por qué caminar solo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LhnmctftZSszjENgRPI1V/4f2920e7c142ff8ea95dc643d991de5d/notienes.jpeg\",\"width\":319,\"height\":189,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:38:14.834Z"
+  },
+  "slug": "no-tienes-por-que-caminar-solo-0",
+  "title": "No tienes por qué caminar solo",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Si vas al campo misionero como soltero, hay posibilidades de que conozcas a la persona idónea, pero mientras llega el momento indicado no tienes por qué caminar solo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4LhnmctftZSszjENgRPI1V/4f2920e7c142ff8ea95dc643d991de5d/notienes.jpeg",
+   "width": 319,
+   "height": 189,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El error que a veces cometen los misioneros solteros es de caminar solos, ya que no quieren interferir o ser carga a las familias misioneras o los misioneros casados, pero mientras más solo nos quedamos más corremos el riesgo de caer en pecado o de sentir un vacío, en especial que como latinos estamos acostumbrados a relacionarnos, dijo Carla, quien sirve en Asia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El servir con una agencia misionera te permite ser parte de una familia en el campo, ya sea local o en comunidad con otros misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En mi experiencia propia y lo que he visto en otros misioneros solteros, los que logran adaptarse bien y servir a largo plazo son los que se acercan y buscan una amistad cercana a una familia, ya sea una familia misionera o una familia local, dijo Dana Wilson, misionera con Ministerio Proclama en Bolivia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al comienzo mi iglesia no consideró enviarme a través de una agencia, sino por la misma iglesia local, pero después de investigar y orar fue una decisión de la cual no me arrepiento. Mi agencia me dio a la familia que me apoyó y hasta el dia de hoy me apoya incluso cuando conocí a quien hoy es mi esposo, dijo Carla.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dana también nos contó de sus 20 años de experiencia como misionera soltera, varias familias me adoptaron y me cuidaron como si fuera su hija. Tener una familia adoptiva llenará el vacío que se siente en los momentos de enfermedad, tristeza, y también en los feriados importantes que son los tiempos más difíciles por estar lejos de la familia, no tener un esposo o familia propia, y te dará el ánimo para seguir adelante, dijo Dana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

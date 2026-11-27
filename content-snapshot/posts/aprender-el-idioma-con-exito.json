@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:22.445Z\"},\"slug\":\"aprender-el-idioma-con-exito\",\"title\":\"Aprender el idioma con éxito\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Ruth y su esposo Esteban tuvieron la meta de aprender algunos idiomas alrededor de ellos en la India hace muchos años, pero lo encontraron difícil por falta de materiales acerca de cómo aprender un segundo idioma.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/46wOl4PzO1UIWnbufnEaVk/882122c5906a01dff83d34681663f591/pexels-tima-miroshnichenko-5428012.jpg\",\"width\":5805,\"height\":3870,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:22.445Z"
+  },
+  "slug": "aprender-el-idioma-con-exito",
+  "title": "Aprender el idioma con éxito",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "Ruth y su esposo Esteban tuvieron la meta de aprender algunos idiomas alrededor de ellos en la India hace muchos años, pero lo encontraron difícil por falta de materiales acerca de cómo aprender un segundo idioma.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/46wOl4PzO1UIWnbufnEaVk/882122c5906a01dff83d34681663f591/pexels-tima-miroshnichenko-5428012.jpg",
+   "width": 5805,
+   "height": 3870,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Realmente no supimos dónde empezar y aprendimos cómo sobrevivir como muchos misioneros. Por eso digo que entendemos las luchas en cuanto al aprendizaje de otro idioma porque lo hicimos dos veces,” dice Ruth.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para sobrevivir, Ruth empezó a buscar ayuda, asistir a conferencias y conversar con expertos. Cuando volvió del campo a Estado Unidos, estudió una maestría en adquisición de segundo idiomas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“En mi corazón sólo quise ser de bendición para ayudar a los misioneros en su proceso de aprender otro idioma.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por varios años viajaba a América Latina para dar conferencias sobre el tema, hasta que empezó el curso Conexiones 10/40 en 2010 en Estados Unidos para capacitar a los obreros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ruth escribió un manual “Guía para el aprendizaje del idioma (Creación de un sistema de estudio)” como herramienta para acompañarles a los misioneros en su lucha con el aprendizaje del idioma y ayudarles a desarrollar un sistema de estudio en su nuevo idioma.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“El libro menciona los componentes necesarios para tener éxito, los tipos de asesores que se debe buscar y cómo organizar su horario con tiempo suficiente para aprender el idioma con éxito,” Ruth comenta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por mayor información acerca de la capacitación o el libro, escribe a info@conexiontraining.org o va a www.conexiontraining.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

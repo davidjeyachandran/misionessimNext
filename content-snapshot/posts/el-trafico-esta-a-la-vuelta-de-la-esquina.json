@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:35.709Z\"},\"slug\":\"el-trafico-esta-a-la-vuelta-de-la-esquina\",\"title\":\"El tráfico está a la vuelta de la esquina\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La esclavitud no es un horror proveniente del pasado; sigue existiendo en todo el mundo, incluso en países desarrollados como Francia y Estados Unidos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1prbfNq73yiRMgJEBdegqN/0aa6329a0f52cbb6491134dab7ce44c8/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":867,\"height\":516,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:35.709Z"
+  },
+  "slug": "el-trafico-esta-a-la-vuelta-de-la-esquina",
+  "title": "El tráfico está a la vuelta de la esquina",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "La esclavitud no es un horror proveniente del pasado; sigue existiendo en todo el mundo, incluso en países desarrollados como Francia y Estados Unidos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1prbfNq73yiRMgJEBdegqN/0aa6329a0f52cbb6491134dab7ce44c8/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 867,
+   "height": 516,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los esclavos en Pakistán pueden haber hecho los zapatos que estás usando y la alfombra donde estás de pie. Los esclavos en el Caribe pueden haber puesto el azúcar en tu cocina y los juguetes en las manos de tus hijos. En la India pueden haber cosido la camisa que lleva puesta y pulido el anillo en tu dedo. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque parezca un tema lejano o solo algo de las películas y noticias, ¡está más cerca de lo que pensamos! En América, más de 1 millón de personas son esclavas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El tráfico humano involucra el reclutamiento, transporte y recepción de personas mediante diferentes formas de engaño o por la fuerza. Y se realiza con diferentes propósitos, como explotación sexual, labor forzada, venta de órganos, matrimonio forzado, venta de personas, explotación de niños, etc. Pero la más común es la explotación sexual de mujeres.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es llamado esclavitud moderna porque una persona tiene el control de otra de tal manera que se le priva su libertad y derechos, obligándola a hacer lo que el otro desea. A pesar de encontrarnos en el siglo XXI, donde la globalización y la tecnología están cada vez más avanzadas, son aproximadamente 40 millones de personas las que se encuentran en esta triste situación, repitiéndose en más de 167 países.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El tráfico humano, tanto para sexo y para trabajos forzosos, es la segunda industria criminal más grande en el mundo hoy (luego del tráfico de drogas), y también la de crecimiento más acelerado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Organización Internacional del Trabajo señala que la totalidad de ganancias obtenidas por el trabajo forzoso en todo el mundo ascendería a 150 mil millones de dólares por año. Según globalslaveryindex.org, la región donde esto es más común es Asia, con casi la mitad de esclavos del mundo. Pero eso no significa que el tráfico humano no esté en Latinoamérica, ¡que no esté en nuestra comunidad! ¿Cuál es nuestra responsabilidad como cristianos? Primero, no ignorar que se trata de un problema real; segundo, informarnos; y tercero, empezar a actuar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  }
+ }
+}

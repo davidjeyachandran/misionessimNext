@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:06.978Z\"},\"slug\":\"tratamiento-de-mariama\",\"title\":\"Tratamiento de Mariama\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El cuidado oncológico de Mariama vienecon la esperanza del evangelio en Nigeria.En Galmi, el enfoque es curar a la personacompleta, no solo el cuerpo.Mariama tiene veinte años. Está casadapero no tiene hijos. Hace seis meses fuediagnosticada con coriocarcinoma, un tipo decáncer en su útero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1mW0GV8SQraBaj2NEJX98q/a5c7a9509ff87a6defcf5a9fdb70032b/mariama.jpg\",\"width\":1065,\"height\":364,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/tratamiento-de-mariama\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:06.978Z"
+  },
+  "slug": "tratamiento-de-mariama",
+  "title": "Tratamiento de Mariama",
+  "publishDate": "2020-09-25T00:00:00.000Z",
+  "description": "El cuidado oncológico de Mariama vienecon la esperanza del evangelio en Nigeria.En Galmi, el enfoque es curar a la personacompleta, no solo el cuerpo.Mariama tiene veinte años. Está casadapero no tiene hijos. Hace seis meses fuediagnosticada con coriocarcinoma, un tipo decáncer en su útero.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1mW0GV8SQraBaj2NEJX98q/a5c7a9509ff87a6defcf5a9fdb70032b/mariama.jpg",
+   "width": 1065,
+   "height": 364,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/tratamiento-de-mariama\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al hospital Galmi de Niger, dirigido por SIM, la quimioterapia es usualmente impagable para nuestros pacientes. El costo de todas las medicinas, los días en el hospital, las pruebas de laboratorio, los gastos de viaje y otros costos se añaden durante varios meses. La mayoría de nuestros pacientes de cáncer vienen de las comunidades granjeras, donde el poco de dinero que hay tiene que alcanzar para grandes familias. Los tratamientos de salud caros están fuera del alcance de la mayoría de ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hace un año, la doctora Anne-Sophie Rowcroft, la jefa del área de obstetricia, regresó a su hogar en Australia por seis meses para enfocarse en el reclutamiento, levantamiento de fondos personales y un poco de descanso y relajación. Pero Anne-Sophie tenía otro objetivo para sutiempo: levantar fondos para ayudar a solventar el alto costo de ciertos tipos de cáncer que eran tratables. Ella logró juntar alrededor de 35 mil euros, un enorme regalo de amor para Mariama y otros pacientes con cáncer. Les proveyeron con la esperanza de la sanación física. Pero este tipo de sanación no puede garantizar que Mariama será liberada de las cicatrices emocionales de su enfermedad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En Galmi, la meta es curar a la persona completa, no solamente el cuerpo. Y mientras nos aferramos a la esperanza de que la quimioterapia curará su cáncer, es improbable que Mariama obtenga un final feliz. En Nigeria, el valor de la mujer está directamente relacionado con su habilidad para tener hijos, y es probable que este cáncer le quite esa habilidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡Pero la esperanza es que Dios cure esas heridas del corazón también! El guardia de la maternidad se reúne mensualmente con Mariama para presentarle a Jesús, el gran médico. Su doctor y enfermeras oran por ella por una recuperación milagrosa, por comodidad y paz.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "*Mariama es un pseudónimo Fuente: SIM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
+  }
+ }
+}

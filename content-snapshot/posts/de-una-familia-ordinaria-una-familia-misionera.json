@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:36.897Z\"},\"slug\":\"de-una-familia-ordinaria-una-familia-misionera\",\"title\":\"De una familia ordinaria a una familia misionera\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"“¿Te bañaste?”, “¿usaste jabón?”, le preguntó Carmen a un niño huérfano mientras asentía la cabeza para decir que sí.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7aFgdpGemj2p8zd3ihmI31/25ba0c5df6977f262facb41d7018d6af/de_una_familia_ordinaria_a_una_familia_misionera.jpg\",\"width\":707,\"height\":398,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/de-una-familia-ordinaria-una-familia-misionera\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:22:36.897Z"
+  },
+  "slug": "de-una-familia-ordinaria-una-familia-misionera",
+  "title": "De una familia ordinaria a una familia misionera",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "“¿Te bañaste?”, “¿usaste jabón?”, le preguntó Carmen a un niño huérfano mientras asentía la cabeza para decir que sí.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7aFgdpGemj2p8zd3ihmI31/25ba0c5df6977f262facb41d7018d6af/de_una_familia_ordinaria_a_una_familia_misionera.jpg",
+   "width": 707,
+   "height": 398,
+   "description": "Hero blog image for <a href=\"/blog/2020-02/de-una-familia-ordinaria-una-familia-misionera\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Carmen Samaniego junto a su esposo Santiago tomaron dos semanas de permiso del trabajo para ser voluntarios con los refugiados sirios en Grecia, pero no sabían lo que les esperaba.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Me di cuenta de que el niño sí se había bañado, pero había salido después de haberse dado un duchazo nada minucioso. Así que tuve que enseñarle a usar el jabón”, dijo Carmen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pasar dos semanas mano a mano con estos niños y familias les permitió crear un vínculo especial y escuchar el llamado que Dios les estaba haciendo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“A medida que pasaron los meses, siempre quisimos regresar, pero por múltiples razones, nunca tuvimos la oportunidad de hacerlo”, agregó ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las cosas de la vida, el trabajo y un nuevo bebé que crecía dentro de ella eran sus excusas. Sin embargo, su deseo de dar a conocer el corazón de Dios a los quebrantados, olvidados, maltratados y vulnerables, creció.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Así que un día junto a mi esposo, decidimos volver, dejarlo todo, adoptar al pequeño Khalil que había marcado tanto mi vida, y empezar nuestra aventura entre los refugiados sirios”, agregó Carmen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque el proceso de pasar de una familia ordinaria a una misionera, fue radical para Carmen y Santiago, ahora caminan junto a su iglesia mientras sirven en Grecia para movilizar a más miembros de su congregración para trabajar con refugiados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  }
+ }
+}

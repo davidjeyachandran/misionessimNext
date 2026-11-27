@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:03.275Z\"},\"slug\":\"a-dios-le-importa-mas-tener-el-100-de-mi-corazon-que-darme-el-100-de-mi\",\"title\":\"A Dios le importa más tener el 100% de mi corazón que darme el 100% de mi sustento\",\"publishDate\":\"2022-12-12T00:00:00.000Z\",\"description\":\"Cuando decidí servir en el ministerio a tiempo completo, renuncié a mi empleo y sueldo fijo. ¡Mi familia pensó que estaba loca!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1vxUd0ZtFxE3ieTnzWSRK7/4e272d12be95754c095b580a261441eb/pexels-ricardo-esquivel-1654698.jpeg\",\"width\":800,\"height\":534,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:09:03.275Z"
+  },
+  "slug": "a-dios-le-importa-mas-tener-el-100-de-mi-corazon-que-darme-el-100-de-mi",
+  "title": "A Dios le importa más tener el 100% de mi corazón que darme el 100% de mi sustento",
+  "publishDate": "2022-12-12T00:00:00.000Z",
+  "description": "Cuando decidí servir en el ministerio a tiempo completo, renuncié a mi empleo y sueldo fijo. ¡Mi familia pensó que estaba loca!",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1vxUd0ZtFxE3ieTnzWSRK7/4e272d12be95754c095b580a261441eb/pexels-ricardo-esquivel-1654698.jpeg",
+   "width": 800,
+   "height": 534,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero estaba tan enamorada de Dios que acepté sin pensarlo dos veces. Nadie me habló de cómo obtener fondos. Trabajando ahí, me di cuenta de que el levantamiento de sustento era como un mal necesario y que muy pocos latinos tenían éxito. Un día, recibí el entrenamiento del SRS. No era la típica charla de una hora donde te dan versículos sobre el dinero. Nos enseñaron a movilizar a la iglesia, involucrarla en lo que Dios está haciendo en las naciones. Aprendí que mi trabajo era invitar a las personas a ser parte de ello, pero llegar al cien por ciento de mi presupuesto siendo latina, parecía improbable. Sin embargo, luego de dedicarle cuarenta horas semanales por seis meses, lo logré. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "En el camino entendí varias cosas. A Dios le importa mucho más tener el cien por ciento de mi corazón que darme el cien por ciento de mi sustento, eso es dependencia. Es un proceso que requiere esfuerzo, recursos, determinación, perseverancia, pero sobre todo seguridad. Tener la convicción de que eso es lo que debemos estar haciendo, que Dios nos llamó y no podemos huir de su voz. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hubo mucha gente que no me contestó el teléfono. Algunos contestaron, pero no quisieron tomarse un café conmigo para escuchar sobre ministerio y otros prometieron hacerlo, pero nunca llegaron. Así aprendí a ser valiente. La batalla más grande para levantar finanzas empieza en el corazón, el dinero es la parte fácil. Aprendí que cada vez que tomaba el teléfono y alguien me respondía, era la provisión de Dios. Cuando tenía conversaciones donde accedían a reunirse conmigo, era Su mano. Entonces, cuando por fin llegaba el día para sentarme a conversar con ellos, para hablarles de mi llamado y mi ministerio, no había absolutamente nada que yo pudiera hacer para convencerlos sobre nada, solo esperar la providencia de Dios una vez más. Dios proveyó personas que me comenzaron a apoyar, personas que entendían la visión a la cual fui llamada. Cada persona que aceptaba apoyarme tenía una historia de cómo mi ministerio era una respuesta a sus oraciones. Luego de seis meses, estaba completamente financiada. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando decidí servir en el ministerio a tiempo completo, renuncié a muchas cosas, pero estaba tan enamorada de Dios que acepté sin pensarlo dos veces y lo volvería a hacer, una y otra vez.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Melissa Román, coordinadora de SRS para Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

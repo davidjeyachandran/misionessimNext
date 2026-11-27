@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:17.980Z\"},\"slug\":\"retando\",\"title\":\"Retando\",\"publishDate\":\"2012-11-01T00:03:00.000Z\",\"description\":\"A la iglesia de Cristo le fue encargada la tarea de hacer resplandecer la gloria de Jesucristo a las naciones, para que muchos ocupen sus lugares en el Reino de\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/79aDIkDhGiDsRYOvscOq1i/d9e31704efa86c7303786d991298a8a3/doc-3_4.jpg\",\"width\":538,\"height\":389,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:17.980Z"
+  },
+  "slug": "retando",
+  "title": "Retando",
+  "publishDate": "2012-11-01T00:03:00.000Z",
+  "description": "A la iglesia de Cristo le fue encargada la tarea de hacer resplandecer la gloria de Jesucristo a las naciones, para que muchos ocupen sus lugares en el Reino de",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/involucrar-tu-iglesia",
+   "title": "Involucrar a tu iglesia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/79aDIkDhGiDsRYOvscOq1i/d9e31704efa86c7303786d991298a8a3/doc-3_4.jpg",
+   "width": 538,
+   "height": 389,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A la iglesia de Cristo le fue encargada la tarea de hacer resplandecer la gloria de Jesucristo a las naciones, para que muchos ocupen sus lugares en el Reino de Dios. Por ello, Dios está levantando alrededor del mundo, iglesias que están enviando a sus mejores miembros como misioneros a los países cerrados al Evangelio. Porque nuestro Dios no reconoce los cerrojos humanos, está desafiando a la iglesia en Latinoamérica a cambiar su forma de pensar y a levantarse en fe, para enviar a sus misioneros también al mundo, y dejar atrás las mentiras que dicen: no sabemos, no tenemos y no podemos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El compromiso del misionero de ir, debe ir acompañado con el compromiso de la iglesia de enviar. Envoy Internacional está dedicado a enfrentar el reto de ayudar a la iglesia local a desarrollar e implementar una estrategia para alcanzar al mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ellos han producido dos seminarios de misiones mundiales (Seminario de Impacto Mundial y Seminario de Consulta para el Liderazgo) que gustosamente llevarán a tu iglesia y ciudad en toda Latinoamérica y el mundo. Hay muchos otros cursos que tratan de QUÉ hacer con respecto a misiones, pero Envoy trata más de CÓMO HACERLO. “Enseñamos lo que la Biblia dice pero también muchos temas prácticos de cómo llevarlo a cabo. No es nada de magia. Compartimos la Palabra y cómo la iglesia se puede involucrar con el plan de Dios”, dijo Wick Jackson, Director para Sudamérica de Envoy.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Pastor Harb de Argentina cont ó: “Como resultado del Seminario Envoy, ahora tengo una familia en nuestra iglesia que está preparándose para salir como misioneros y nuestra iglesia se está preparando para enviarlos”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para coordinar uno de los seminarios de Envoy en tu iglesia, comunícate con ellos en español al mail de Wick:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Wick Jackson wjackson@envoyseminars.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:56.758Z\"},\"slug\":\"construyendo-confianza-y-puentes\",\"title\":\"Construyendo confianza y puentes\",\"publishDate\":\"2013-06-01T00:13:00.000Z\",\"description\":\"Escondido en nuestra sala está un grupo de estudiantes universitarios hablando acerca de la vida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0y1PkeSnFPeJNBiQMfbnd/13072a9bcb5ce2e56752ef7ffca9b995/doc-13_3.jpg\",\"width\":505,\"height\":531,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:56.758Z"
+  },
+  "slug": "construyendo-confianza-y-puentes",
+  "title": "Construyendo confianza y puentes",
+  "publishDate": "2013-06-01T00:13:00.000Z",
+  "description": "Escondido en nuestra sala está un grupo de estudiantes universitarios hablando acerca de la vida.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/0y1PkeSnFPeJNBiQMfbnd/13072a9bcb5ce2e56752ef7ffca9b995/doc-13_3.jpg",
+   "width": 505,
+   "height": 531,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escondido en nuestra sala está un grupo de estudiantes universitarios hablando acerca de la vida. Para muchos de estos estudiantes las reuniones como esta son una rareza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos de estos estudiantes asiáticos crecieron en una cultura que les enseña a guardarse las cosas para sí mismos. Las emociones no han de expresarse, según ese pensar, y siempre debería evitarse el mostrar debilidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi esposa Hannah y yo hemos estado aquí casi tres años y en ese tiempo hemos comprendido mejor los desafíos del ministerio en esta cultura. Uno de los desafíos es ya aparente. En muchas formas el ambiente es altamente supresor y la gente rara vez da a conocer sus luchas personales a otros. Frecuentemente hay poca confianza, incluso entre amigos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Usando una plataforma de consejería y entrenamiento para la vida, damos charlas regulares en nuestro hogar y alrededor de la ciudad acerca de cosas como identidad, relaciones de pareja, y navegando a través de los conflictos cotidianos. Tenemos una política que gobierna todas nuestras acciones. Es directa y funciona. En pocas palabras, abiertamente compartimos nuestras vidas sin esconder cosas de nuestros estudiantes, y les permitimos compartir cosas de sus vidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En una ciudad habitada por miles de estudiantes universitarios, las necesidades pueden ser asombrosas. Ellos están en un punto crítico de sus vidas. Están en un lugar de apertura y receptividad. Aquí pueden apartarse de sus familias profundamente jerárquicas por un momento y responder importantes preguntas de la vida. En una sociedad donde el rendimiento y la fiera competición profesional dominan, los estudiantes universitarios están encadenados a pesadas cargas emocionales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un estudiante de 25 años en nuestro grupo mantiene una apariencia frontal particularmente abrasiva para esconder sus profundos sentimientos de inferioridad. Su historia es típica, la primera vez que lo conoces, él tratará de humillarte. Muchos estudiantes tratan de actuar orgullosamente pero en realidad se sienten muy pequeños. En respuesta a estos asuntos de la sociedad. Muchas universidades están ahora requiriendo que todos los estudiantes de primer año atraviesen una evaluación psicológica antes de enrolarse. Pero aunque muchos estudiantes enfrentan problemas emocionales, tienen miedo de compartirlos con los escasos y pobremente entrenados consejeros escolares por temor de que ello podría influenciar en sus calificaciones. Esperamos ampliar nuestros servicios y convertirlos en una empresa formal de consejería y entrenamiento para la vida, que nos permita tener una plataforma para permanecer en el lugar y extender nuestro alcance. Ya que somos un grupo independiente, la plataforma neutral es ideal para darle a la gente un sentido de confidencialidad. Estamos orando por la adición de consejeros entrenados comprometidos con un servicio a largo plazo. Por favor, únete a nosotros en oración por los estudiantes universitarios de Asia. Ora para que puedan experimentar la redención de Cristo de manera profunda, por medio de simples conversaciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Suzie, Sud-Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

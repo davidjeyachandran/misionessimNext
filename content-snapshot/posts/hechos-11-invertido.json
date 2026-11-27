@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:29.025Z\"},\"slug\":\"hechos-11-invertido\",\"title\":\"Hechos 11 invertido\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"¿Podría ser que en la huida de sus hogares terrenales, encontraran su hogar espiritual?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Zy3sPkS4wrmg2OqE6TREA/26ba6760a50c819cef19ec6657c7d562/2017-02-MigracionyRefugiadosVAMOS-pdf.png\",\"width\":1249,\"height\":334,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:29.025Z"
+  },
+  "slug": "hechos-11-invertido",
+  "title": "Hechos 11 invertido",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "¿Podría ser que en la huida de sus hogares terrenales, encontraran su hogar espiritual?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6Zy3sPkS4wrmg2OqE6TREA/26ba6760a50c819cef19ec6657c7d562/2017-02-MigracionyRefugiadosVAMOS-pdf.png",
+   "width": 1249,
+   "height": 334,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Han sido desplazados de lo familiar a lo extraño, de lo habitual a lo inusual, de su casa a un lugar extraño. Han dejado su tierra de nacimiento por diversas razones. Algunos\nson exiliados de la guerra, otros buscan oportunidades económicas, otros huyen de la persecución. Cualquiera que sea la razón, todas son personas desplazándose.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En Hechos 11 leemos acerca de personas que fueron desplazadas a causa de la persecución religiosa. “Ahora bien, los que habían sido esparcidos a causa de la persecución que hubo con motivo de Esteban, pasaron hasta Fenicia, Chipre y Antioquía, no hablando a nadie la palabra, sino sólo a los judíos. Pero había entre ellos unos varones de Chipre y de Cirene, los cuales, cuando entraron en Antioquía, hablaron también a los griegos, anunciando el evangelio del Señor Jesús. Y la mano del Señor estaba con ellos, y gran número creyó y se convirtió al Señor.” Hechos 11:19-21",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estos fugitivos llevaron consigo la buena noticia que era razón de su persecución. Cruzaron\nlas barreras invisibles de origen étnico y religioso para predicar a los gentiles. La mano del Señor estaba sobre ellos y muchos respondieron a la noticia de esperanza y gracia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hoy está pasando lo inverso. Millones de personas son dispersados por atrocidades, conflictos, pobreza, desastres naturales o abuso. Es posible que los migrantes de la primera iglesia fueran desplazados para llevar las buenas nuevas de la gracia salvadora de Dios a través de barreras. ¿Es también posible que la mano de Dios esté sobre la actual crisis migratoria para traer hombres y mujeres - viejos y jóvenes- a las Buenas Nuevas? ¿Podría ser que están siendo dispersados y desplazados hacia la esperanza? ¿Podría ser que en la huida de sus hogares terrenales, encontraran su hogar espiritual? ¿Cuál es nuestra respuesta a la difícil situación de quienes viven y mueren sin las buenas nuevas de Dios, incluidas las comunidades desplazadas?...",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cumplir la Gran Comisión, hacer discípulos del Señor Jesucristo en las comunidades donde es menos conocido, incluyendo pueblos desplazados, migrantes y refugiados. Aunque hoy en día se llaman extranjeros, exiliados, fugitivos y solicitantes de asilo; pronto pueden ser llamados creyentes, discípulos, redimidos, hijos del Altísimo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Joshua Bogunjoko, Director Internacional de SIM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  }
+ }
+}

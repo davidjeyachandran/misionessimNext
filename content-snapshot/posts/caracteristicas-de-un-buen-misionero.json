@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:11.234Z\"},\"slug\":\"caracteristicas-de-un-buen-misionero\",\"title\":\"Características de un buen misionero\",\"publishDate\":\"2024-12-01T00:18:00.000Z\",\"description\":\"Dependencia de Dios, fiabilidad, persistencia, celo evangelizador y adaptabilidad: las características que comparten los misioneros que ven frutos duraderos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7mTU6AWOADLonuzaRfSEHh/73c0a376c32359394f5d285d63398176/doc-18_3.jpg\",\"width\":500,\"height\":320,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-16T03:19:11.234Z"
+  },
+  "slug": "caracteristicas-de-un-buen-misionero",
+  "title": "Características de un buen misionero",
+  "publishDate": "2024-12-01T00:18:00.000Z",
+  "description": "Dependencia de Dios, fiabilidad, persistencia, celo evangelizador y adaptabilidad: las características que comparten los misioneros que ven frutos duraderos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7mTU6AWOADLonuzaRfSEHh/73c0a376c32359394f5d285d63398176/doc-18_3.jpg",
+   "width": 500,
+   "height": 320,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es importante que aprendamos a depender de Dios y no de nuestros propios recursos, porque de no ser así, cuando lleguen las dificultades vamos a Dependencia retroceder. La mayoría de las personas cuando enfrentan dificultades en la de Dios vida, tratan de resolverlo tomando en cuenta sus propios recursos, sin tener en cuenta a Dios. Fiabilidad Son fiables y dignos de confianza, los demás pueden contar con ellos. Son tenaces a pesar de los desafíos y no se rinden en medio de las Persistencia dificultades. Sentido de Se sienten responsables de las personas a las que sirven y de compartirles las responsabilidad Buenas Nuevas, los motiva un gran sentido de responsabilidad. Exitosos de movimientos son emocionalmente maduros y estables y son Estabilidad capaces de dominar sus emociones de forma útil para interactuar con los emocional demás. Intercesión Oran con regularidad y durante mucho tiempo por las personas a las que ferviente desean alcanzar, para que muchos se salven en un movimiento creciente. Celo Una urgencia apasionada impulsa a los misioneros a ver que el Evangelio es evangelizador predicado a todos los perdidos de su grupo étnico. Ajustan sus comportamientos a las situaciones cambiantes y adaptan sus Adaptabilidad planteamientos a medida que éstas cambian. Se preocupan de verdad por las personas a las que alcanzan; expresan amor y Amor tangible un interés genuino por sus vidas y su bienestar, porque realmente las aman. Aprendizaje Participan activamente en las experiencias, con la expectativa de que en cada perpetuo situación hay algo nuevo que aprender. Comunicación Se expresan de forma articulada y con facilidad y se comunican con eficacia. eficaz Son audaces y valientes para hacer avanzar el Evangelio, incluso frente al Osadía peligro y la amenaza, son valientes para aferrarse a sus convicciones a pesar de las dificultades y la resistencia. Iniciativa Dan el primer paso cuando hay que hacer algo e inician nuevos proyectos. Articulan una visión convincente del futuro, hablan con entusiasmo de lo que Inspirar visión hay que conseguir para ver crecer un movimiento y expresan su confianza en que se alcanzarán los objetivos. Confianza en Creen plenamente en los obreros nacionales que dirigen el movimiento y los locales tienen una gran confianza en ellos. Empoderan y equipan a la población local para ser los actores clave, Empoderar poniendo la responsabilidad y la autoridad en sus manos desde el principio y desarrollando sus dones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  }
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:16.950Z\"},\"slug\":\"tipos-de-judaismo\",\"title\":\"Tipos de Judaísmo\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Para alcanzar a un judío y saber cómo reaccionaría al mundo exterior cambiante necesitamos entender sus principales ramas:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4AXgJNZ5yGgoHI7NuR2JCH/04a63e5d125973a10fb8f7e331c1cb30/j2.png\",\"width\":361,\"height\":253,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/tipos-de-judaismo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:25:16.950Z"
+  },
+  "slug": "tipos-de-judaismo",
+  "title": "Tipos de Judaísmo",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Para alcanzar a un judío y saber cómo reaccionaría al mundo exterior cambiante necesitamos entender sus principales ramas:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4AXgJNZ5yGgoHI7NuR2JCH/04a63e5d125973a10fb8f7e331c1cb30/j2.png",
+   "width": 361,
+   "height": 253,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/tipos-de-judaismo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Judaísmo Ortodoxo:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " La Torá es la unidad inagotable, autoridad vinculante de todos los aspectos de la vida. Gran parte de ellos desconocen al Estado de Israel por ser un estado secular. Y otra parte, se preparan para la era mesiánica.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Judaísmo Reformista:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Comenzó en Alemania a fines del siglo XIX con la idea de cambio del culto, ritual y creencias. Enfatiza la experiencia, la ética de los profetas y la fe. Los hombres y mujeres se sientan juntos en el templo y ellas no se cubren la cabeza. Además de trabajar en el Shabbat.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Judaísmo Conservador:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Surgió frente a las reformas radicales del judaísmo reformista. Permite la adaptación al mundo moderno sin dejar de conservan la legislación bíblica y talmúdica. Conservan el hebreo en la liturgia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Judaísmo Progresista (liberal):",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Desarrollado en Europa y América, incorpora aspectos diferentes en las creencias y en la práctica, es un heredero del judaísmo reformista.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Judaísmo Reconstruccionista:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Enfatiza el judaísmo como una civilización religiosa evolucionada. La filosofía, teología y sociología se combinan desapareciendo el teísmo sobre natural o la Torá como revelación divina e inmutable. La creencia en Dios remite a un sentido de dependencia de los poderes del universo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Judaísmo Mesiánico:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Son aquellos judíos que llegan a la fe en Jesús, a quien llaman Yeshua, tienen esta fe específicamente como judíos y rechazan la asimilación del cristianismo gentil. Es decir, desafían el consenso cristiano recibido de que cuando llegan a la fe dejan de ser judíos y se vuelven cristianos en su lugar.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Diferencias entre el judaísmo y cristianismo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tanto para los cristianos como para los judíos, siempre es útil conocer las raíces comunes de la iglesia y la sinagoga, para comprender lo que compartimos y cómo llegamos a separarnos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {
+       "target": {
+        "sys": {
+         "id": "6Zz6BWkGa4MbmkAi7WoLY0",
+         "type": "Link",
+         "linkType": "Asset"
+        }
+       }
+      },
+      "content": [],
+      "nodeType": "embedded-asset-block"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": [
+      {
+       "sys": {
+        "id": "6Zz6BWkGa4MbmkAi7WoLY0"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/6Zz6BWkGa4MbmkAi7WoLY0/9699bd75f9612cc67d163c7eae0449e6/Tipos-de-Juda__smo-misionessim.png",
+       "width": 967,
+       "height": 211,
+       "title": "Tipos-de-Judaísmo-misionessim",
+       "description": ""
+      }
+     ]
+    }
+   }
+  }
+ }
+}

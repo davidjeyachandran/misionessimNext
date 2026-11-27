@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:12.744Z\"},\"slug\":\"no-separes-tu-vida\",\"title\":\"No separes tu vida\",\"publishDate\":\"2022-06-02T00:08:00.000Z\",\"description\":\"Todo profesional debe aprender a través de la Palabra de Dios, y su vida debe ser modelo de servicio vivencial, es decir, 24 horas del día y los 7 días de la se\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UjwxfDdWhB4TsyYPCGbNB/73c1f561ca4526ed2a22f5088653cab3/doc-8_4.jpg\",\"width\":258,\"height\":323,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:12.744Z"
+  },
+  "slug": "no-separes-tu-vida",
+  "title": "No separes tu vida",
+  "publishDate": "2022-06-02T00:08:00.000Z",
+  "description": "Todo profesional debe aprender a través de la Palabra de Dios, y su vida debe ser modelo de servicio vivencial, es decir, 24 horas del día y los 7 días de la se",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3UjwxfDdWhB4TsyYPCGbNB/73c1f561ca4526ed2a22f5088653cab3/doc-8_4.jpg",
+   "width": 258,
+   "height": 323,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todo profesional debe aprender a través de la Palabra de Dios, y su vida debe ser modelo de servicio vivencial, es decir, 24 horas del día y los 7 días de la semana. Es allí donde se crean oportunidades para que ellos se unan a la Misión de Dios, ya que esto se nos ha encomendado hacer a través de la profesión. Rafael Vázquez es veterinario en una clínica familiar, además fundador y miembro del ministerio Racción (Red de profesionistas en acción), y también organizador de viajes misioneros a corto plazo en grupos étnicos de México y Guatemala. El trabajo y negocio le permiten apoyar el ministerio que desarrolla. “A través de mi trabajo puedo servir al prójimo de distintas maneras, regularmente con ayuda Rafael Vázquez en México económica, haciendo descuentos o evitando cobrar, también compro medicina a bajo costo para ellos, por supuesto, sin esperar nada a cambio”, dijo Rafael. A lo largo de su experiencia ha aprendido que no debe dividir o separar su vida secular de su vida espiritual. “Para dar testimonio en mi trabajo, suelo usar algunas estrategias, en el lugar de trabajo tengo versículos bíblicos, obsequio un calendario anual que tiene versículos bíblicos y al interactuar muestro interés en ellos, también la honestidad es clave”, dijo Rafael. Rafael también dijo, “Lo que Dios me ha permitido ver es que, modelando con mi vida y servicio puedo motivar a otros a querer conocer al Dios que profesamos”. Su influencia en la vida de otros se ha basado en su trato, es allí donde muestra convicciones personales y bíblicas, esto ha sido una puerta para orar por otros. “El consejo que doy es que aprendamos a reconocer la Gracia de Dios, para así servir con todo lo que hay en nuestras vidas y mostrar el amor de Dios a través de las acciones, con el único propósito de glorificar a Dios”, dijo Rafael.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

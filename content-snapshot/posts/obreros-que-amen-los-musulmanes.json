@@ -1,0 +1,147 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:51.442Z\"},\"slug\":\"obreros-que-amen-los-musulmanes\",\"title\":\"Obreros que amen a los musulmanes\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"Perfil de obrero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2AvbLDfkEY3yr8gIAb4Zly/54fa8ad1f0e553f62f338a8276719bb6/musulman.jpg\",\"width\":159,\"height\":300,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/obreros-que-amen-los-musulmanes\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:54:51.442Z"
+  },
+  "slug": "obreros-que-amen-los-musulmanes",
+  "title": "Obreros que amen a los musulmanes",
+  "publishDate": "2020-09-27T00:00:00.000Z",
+  "description": "Perfil de obrero",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2AvbLDfkEY3yr8gIAb4Zly/54fa8ad1f0e553f62f338a8276719bb6/musulman.jpg",
+   "width": 159,
+   "height": 300,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/obreros-que-amen-los-musulmanes\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Sabe por dónde empezar:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " No asume, sino aprende la cultura a dónde es enviado. Trata de comunicarse claro. Sabe su identidad: Pertenece a Cristo, y hace que su amigo musulmán salga aprendiendo más de Jesús en cada conversación y no de una denominación en particular (Is. 43.1).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Es amoroso:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Ama a sus amigos musulmanes y los respeta. No importa el rechazo, persecución, porque es el amor de Dios que lo llena para dar amor (Lucas 10:27).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Es amistoso:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Promueves un ambiente de confianza donde sus amigos musulmanes pueden hacer cualquier pregunta y serán respondidos en amor (Proverbios 17:17).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Construye puentes:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Es diligente para construir puentes. Esto le demandará moverse más allá de sus expectativas, para así guiar a su amigo musulmán a la Verdad que es Jesús (Génesis 12:1).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Es un ejemplo:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Vive una vida que va más allá de lo que los musulmanes miran en TV. Su integridad es un mensaje silencioso; sobre todo su carácter (1 Timoteo 4:12).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  }
+ }
+}

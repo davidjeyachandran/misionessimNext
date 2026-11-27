@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.316Z\"},\"slug\":\"una-iglesia-relevante-conecta-fe-y-vida-cotidiana\",\"title\":\"Una iglesia relevante conecta fe y vida cotidiana\",\"publishDate\":\"2026-09-01T00:04:00.000Z\",\"description\":\"Cuando la iglesia no es relevante es porque las personas sienten que no se les considera, cuando esta solo cubre la parte espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76xGS4h9ruGLKA2mLVKEPE/cec9690f95b835f5be1dcf3fd9a8aefd/doc-4_4.jpg\",\"width\":1027,\"height\":896,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:28.316Z"
+  },
+  "slug": "una-iglesia-relevante-conecta-fe-y-vida-cotidiana",
+  "title": "Una iglesia relevante conecta fe y vida cotidiana",
+  "publishDate": "2026-09-01T00:04:00.000Z",
+  "description": "Cuando la iglesia no es relevante es porque las personas sienten que no se les considera, cuando esta solo cubre la parte espiritual.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/76xGS4h9ruGLKA2mLVKEPE/cec9690f95b835f5be1dcf3fd9a8aefd/doc-4_4.jpg",
+   "width": 1027,
+   "height": 896,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando la iglesia no es relevante es porque las personas sienten que no se les considera, cuando esta solo cubre la parte espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Una iglesia relevante no solamente escucha la Palabra de Dios, sino que también pone interés en otras áreas que no parecen tan espirituales en la vida diaria de las personas”, dijo Natán, misionero de SIM en el Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estar constantemente en la comunidad, no solamente es para hacer propaganda cristiana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“A veces no hacemos evangelismo, sino propaganda de la iglesia. El evangelismo es llegar y transformar a la comunidad con las Buenas Nuevas de salvación. No es solo una actividad, es algo constante”, dijo Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces queremos alcanzar a las personas de la comunidad solo para que vengan a la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Debemos alcanzarlas para mostrarles el amor de Jesús, no como un acto de propaganda de decirles ‘ven a mi iglesia’”, añadió Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conocer los problemas que tienen ayuda a darles soluciones, y siempre debemos ser pacientes para mostrar amor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No comenzamos con un plan perfecto ni con todas las respuestas. Empezamos con lo que teníamos: un espacio abierto y el deseo sincero de honrarle. Y Él hizo el resto. Abrió puertas que no buscábamos, nos conectó con personas que jamás imaginamos”, dijeron Martín Yépez y Karol Roots del Colectivo Creamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

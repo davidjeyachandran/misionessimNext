@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:56.881Z\"},\"slug\":\"incluso-pablo-necesitaba-el-cuidado-integral\",\"title\":\"Incluso Pablo necesitaba el cuidado integral\",\"publishDate\":\"2025-03-01T00:04:00.000Z\",\"description\":\"El apóstol Pablo, aún con todos sus logros en la misión, también necesitó cuidado integral.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1siaoAw7iUSFHQ3CIrggtv/22abf0b8e3e56d1aa5d8db72ebe2c421/doc-4_3.jpg\",\"width\":512,\"height\":512,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:31:56.881Z"
+  },
+  "slug": "incluso-pablo-necesitaba-el-cuidado-integral",
+  "title": "Incluso Pablo necesitaba el cuidado integral",
+  "publishDate": "2025-03-01T00:04:00.000Z",
+  "description": "El apóstol Pablo, aún con todos sus logros en la misión, también necesitó cuidado integral.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1siaoAw7iUSFHQ3CIrggtv/22abf0b8e3e56d1aa5d8db72ebe2c421/doc-4_3.jpg",
+   "width": 512,
+   "height": 512,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El apóstol Pablo, aún con todos sus logros en la misión, también necesitó cuidado integral. A veces Pablo enfatizaba su independencia, pero no era un llanero solitario. Llevaba compañeros con él en sus viajes misioneros y buscaba en otros el ánimo y el consuelo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando Pablo finalmente se reunió con los apóstoles en Jerusalén, Bernabé lo ayudó siendo su defensor, avalando su dedicación a Jesús. Más tarde, Bernabé buscó a Pablo para que lo ayudara a trabajar con la iglesia en Antioquía, y ambos fueron enviados por la iglesia en el primer viaje misionero de Pablo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras estaba prisionero, Pablo escribió sus cartas del Nuevo Testamento, mencionando a menudo a aquellos que lo animaban y oraban por él, refrescando su espíritu.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras estaba bajo arresto domiciliario en Roma, Pablo escribió a Filemón: “Hermano, tenemos gran gozo y consolación en tu amor, porque por ti han sido reconfortados los corazones de los santos. (Filemón 7)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aún prisionero, Pablo escribió a los Colosenses y a los Filipenses. Les dijo a los de Colosas que Aristarco, Marcos y Jesús (llamado Justo) eran los únicos cristianos judíos que todavía trabajaban con él, diciendo “ellos han sido un consuelo para mí.” (Colosenses 4:11) Y a los cristianos en Filipos, les contó sus planes de enviarles a Epafrodito, a quien describió como “mi hermano, colaborador y compañero de lucha, y su mensajero y ministro para mí en mi necesidad” (Filipenses 2:25).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Incluso Pablo necesitaba cuidado de los miembros de la iglesia. O tal vez deberíamos decir, dadas las dificultades que enfrentó,",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

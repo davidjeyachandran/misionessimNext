@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.489Z\"},\"slug\":\"ayudando-a-los-que-rescatan\",\"title\":\"Ayudando a los que rescatan\",\"publishDate\":\"2013-03-01T00:06:00.000Z\",\"description\":\"En un pueblo en India, Brad vio a unos cuantos pequeños corriendo y se preguntaba por qué no veía a ninguna niña.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZXuHjsyA4bA9SH6z7KKGu/1c7566d52617ab4871feeef7a0a3f34f/doc-6_2.jpg\",\"width\":346,\"height\":534,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.489Z"
+  },
+  "slug": "ayudando-a-los-que-rescatan",
+  "title": "Ayudando a los que rescatan",
+  "publishDate": "2013-03-01T00:06:00.000Z",
+  "description": "En un pueblo en India, Brad vio a unos cuantos pequeños corriendo y se preguntaba por qué no veía a ninguna niña.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5ZXuHjsyA4bA9SH6z7KKGu/1c7566d52617ab4871feeef7a0a3f34f/doc-6_2.jpg",
+   "width": 346,
+   "height": 534,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En un pueblo en India, Brad vio a unos cuantos pequeños corriendo y se preguntaba por qué no veía a ninguna niña. Uno del pueblo le dijo al grupo que las niñas eran asesinadas poco después de nacer porque las familias querían tener hijos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cerca, una mujer de 21 años estaba parada sosteniendo a su bebita recién nacida. Le dijeron a Brad que esta madre era la doceava hija de su familia y que sus padres habían matado a todas las once hermanas anteriores a ella cuando nacieron. Acababa de tener una bebita pero todavía no le había puesto nombre. Sabiendo que era una práctica difundida que nombrar a un hijo frecuentemente “legitimizaba” su nacimiento, Brad y su grupo le ofrecieron a la mamá de la bebé 200 rupias hindús como regalo ($4) para nombrar a la bebita. Ella estuvo de acuerdo. Brad se asombró de cómo tan pequeña ayuda podía ayudar a salvar la vida de una niñita. Él se preguntaba qué más podía hacer para detener este problema.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Poco después, Brad y su esposa Jill fundaron el Proyecto para la Niñas Invisibles para aumentarla capacidad de las organizaciones hindús que combaten el generocidio, rescatan y cuidan a las niñitas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los socios del proyecto rescatan a niñitas del infanticidio y a las niñitas que son abandonadas y vulnerables al tráfico de sexo. Los socios en la India son responsables del cuidado y el apoyo para más de 560 niñas hindús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro socio busca justicia para las niñitas cuyas vidas han sido tomadas, ya que matar pequeñas no es una ley que tenga que cumplirse. Otro socio trabajador social ayuda a cuidar a las madres embarazadas y a educarlas acerca del valor de las niñas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

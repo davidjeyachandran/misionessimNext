@@ -1,0 +1,105 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:31.864Z\"},\"slug\":\"estamos-llenos-de-mitos\",\"title\":\"Estamos llenos de mitos\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"Sobre la soltería, como muchas otras cosas, también se han creado ciertos mitos que se transmiten de generación en generación, teniendo un impacto negativo en la vida de quienes viven esta etapa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ErrEapPNrIYnpbTLwNOij/b893357eca357df7b8099a873fc99846/2016-04-SolteriaVAMOS-pdf.png\",\"width\":739,\"height\":494,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:58:31.864Z"
+  },
+  "slug": "estamos-llenos-de-mitos",
+  "title": "Estamos llenos de mitos",
+  "publishDate": "2016-04-01T00:00:00.000Z",
+  "description": "Sobre la soltería, como muchas otras cosas, también se han creado ciertos mitos que se transmiten de generación en generación, teniendo un impacto negativo en la vida de quienes viven esta etapa.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5ErrEapPNrIYnpbTLwNOij/b893357eca357df7b8099a873fc99846/2016-04-SolteriaVAMOS-pdf.png",
+   "width": 739,
+   "height": 494,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 1: Existe un don de soltería.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dicen que existe un “don de continencia” o de “soltería”, pero no hay nada probado, por lo que no deberíamos dar por cierto que existe. El hecho de que estés soltero no significa que lo tengas, ya que no sabes cuánto tiempo durará tu soltería.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Mito 2: Hay que arreglar a los solteros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No hay nada malo en ser soltero y no necesitamos que nos “reparen”. En vez de intentar arreglarnos, anímennos en ser lo que Dios quiere que seamos, a buscar su voluntad en esta etapa de nuestra vida. Recuerda: “Ser soltero no es un problema para resolver, sino una oportunidad para crecer en tu fe y servir en tu comunidad.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mito 3: Si no estás casado es porque eres\nantipático o estás mal en alguna manera.\nDebes saber que si no estás casado es porque esa es\nla voluntad de Dios. Muchas personas de mal carácter o\nque no son consideradas “bonitas” por los estándares de\nbelleza, están casadas, así que no depende de eso.\nMito 4: Tenemos más tiempo.\nLos casados suelen decir que los solteros tienen más\ntiempo, sin embargo, todos tenemos 24 horas en un día,\nla diferencia está en cómo lo administramos.\nMito 5: Tienes que tener esposo/esposa, para\nservir a Dios.\nEn la Biblia, el estado civil no importa mucho. Vemos\na muchos hombres y mujeres que fueron usados por\nDios sin importar si estaban casados o no. Algunos\nversículos malentendidos son 1 Timoteo 3:2 y Tito 1:6,\npues mencionan “que tenga una sola esposa” como un\nrequerimiento para el servicio, pero no significa que debe\ntener esposa, sino que si tiene, debe ser solo UNA.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-solteria-un-regalo",
+   "title": "La soltería, un regalo"
+  }
+ }
+}

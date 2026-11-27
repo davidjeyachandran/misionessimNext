@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:22.880Z\"},\"slug\":\"levantar-sustento-es-un-asunto-de-dios\",\"title\":\"Levantar sustento es un asunto de Dios\",\"publishDate\":\"2022-12-01T00:27:00.000Z\",\"description\":\"El curso basado en el libro \\\"Pedido Divino\\\" nos ha sido de mucha utilidad ya que hemos descubierto bases bíblicas para sostener lo que Dios ha confirmado en nue\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5O821Q4g0doCmbC05f9ZhI/c393169a0c5f3edc679287af50510156/doc-27_3.jpg\",\"width\":278,\"height\":169,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:22.880Z"
+  },
+  "slug": "levantar-sustento-es-un-asunto-de-dios",
+  "title": "Levantar sustento es un asunto de Dios",
+  "publishDate": "2022-12-01T00:27:00.000Z",
+  "description": "El curso basado en el libro \"Pedido Divino\" nos ha sido de mucha utilidad ya que hemos descubierto bases bíblicas para sostener lo que Dios ha confirmado en nue",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5O821Q4g0doCmbC05f9ZhI/c393169a0c5f3edc679287af50510156/doc-27_3.jpg",
+   "width": 278,
+   "height": 169,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El curso basado en el libro \"Pedido Divino\" nos ha sido de mucha utilidad ya que hemos descubierto bases bíblicas para sostener lo que Dios ha confirmado en nuestras vidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue fascinante ver a la luz de la Biblia, y a lo largo del Nuevo y Antiguo Testamento, como la mano de Dios sostenía a los que Él llamaba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El más grande ejemplo, nuestro Señor Jesucristo, el Soberano, el Omnipotente Dios Creador, Dueño de todo, eligió una dependencia simultánea en Dios y en quienes lo rodeaban, enseñándoles también a sus discípulos a vivir de esta manera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sabemos lo importante que es ser parte de la movilización para llevar la Misión de Dios de manera global y que las demandas que esto implica no están siendo ajenas a un plan divino, sin duda el levantar sustento es un asunto de Dios, enfocarnos y convencernos que Dios se basta para equipar al 100%, a todos los llamados que entendemos que nuestras vidas siempre estuvieron y estarán sostenidas en Él, por lo que nosotros haremos nuestra parte, extendiendo la invitación a otros a unirse a lo que Dios está haciendo y Dios mismo se encargará de sorprendernos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El curso nos ha provisto de herramientas y nos ha permitido reconocer el completo control de Dios en nuestras vidas y las vidas de quienes están sosteniendo la tarea de Dios en nosotros, en nuestro trabajo misionero, en fe, para seguir dándole la Gloria a Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

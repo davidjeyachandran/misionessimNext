@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-17T07:52:07.342Z\"},\"slug\":\"semillas-de-amor\",\"title\":\"Semillas de amor\",\"publishDate\":\"2024-03-10T00:00:00.000Z\",\"description\":\"Elkin Useche, Misionero en Madrid- España, acompañando a la iglesia a través de la consejería, mentoría, predicación, formación de lideres y, asesoría organizacional. También brinda algunas clases de consejería en YouTube [https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY](https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY)\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Yx7Co8YdDGX9gWj5kIQAy/e9f1d0b1b17a13243419b3676c19df96/influencersvamosmar24-pdf.png\",\"width\":544,\"height\":364,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-17T07:52:07.342Z"
+  },
+  "slug": "semillas-de-amor",
+  "title": "Semillas de amor",
+  "publishDate": "2024-03-10T00:00:00.000Z",
+  "description": "Elkin Useche, Misionero en Madrid- España, acompañando a la iglesia a través de la consejería, mentoría, predicación, formación de lideres y, asesoría organizacional. También brinda algunas clases de consejería en YouTube [https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY](https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY)",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2Yx7Co8YdDGX9gWj5kIQAy/e9f1d0b1b17a13243419b3676c19df96/influencersvamosmar24-pdf.png",
+   "width": 544,
+   "height": 364,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Señor nos ha hecho y nos está haciendo partícipes de la Gran Comisión, a través de pequeños actos que, van sembrando semillas, llenas de amor, cargadas de aroma celestial en los corazones de las personas que nos rodean.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esta idea la vemos con claridad en dos parábolas, la del grano de mostaza y la levadura (Mateo 13: 31-33), en las que el énfasis se da en elementos pequeños –una semilla y un poco de levadura– los cuales transforman e influencian positivamente su entorno.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por lo tanto, cuando decidimos dar lo pequeño que tenemos al servicio del prójimo, ya sea tiempo, servicio por medio de dones y recursos, nos hacemos partícipes de Su obra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por ejemplo, en mi caso, Dios me ha dado la habilidad de escuchar a las personas y crear lazos fraternos por medio de conversaciones casuales, que se van tornando en discipulados, evangelismo, exhortación y consolación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En resumen, en pequeños espacios de consejería cristiana –en medio de un café, en el pasillo de algún lugar, entre muchos otros–, donde he podido dar a conocer o recordar a otros lo que indica la Palabra de Dios, orar por ellos y, desafiarlos a que inicien o afirmen su relación con Jesucristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto me ha llevado a dar algunas clases de consejería en diferentes espacios, las cuales algunas están en You Tube, esta es una de mis semillas de amor que sigue transformando. ¿Cuál es tu semilla de amor que transforma? ¡Recuerda que lo pequeño en las manos de Dios tiene un gran poder transformador!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

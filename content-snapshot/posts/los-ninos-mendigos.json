@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:09.741Z\"},\"slug\":\"los-ninos-mendigos\",\"title\":\"Los Niños Mendigos\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"La Obligación de NO Darles Dinero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65wfvinozNbslgzaFmnZCg/0a0f483739a94c2755a17580974fca18/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":305,\"height\":496,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:43:09.741Z"
+  },
+  "slug": "los-ninos-mendigos",
+  "title": "Los Niños Mendigos",
+  "publishDate": "2014-02-01T00:00:00.000Z",
+  "description": "La Obligación de NO Darles Dinero",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/65wfvinozNbslgzaFmnZCg/0a0f483739a94c2755a17580974fca18/2014-02-DesarollocomunitarioVAMOS-pdf.png",
+   "width": 305,
+   "height": 496,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es difícil decirle no a un niño que pide limosna. Es normal sentir compasión hacia ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como seres humanos nos preocupamos por la seguridad de los niños, lo que nos lleva a darles dinero, a modo de hacerlos sentirse bien con nuestra ayuda.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero hay personas que utilizan a los niños para sus propios intereses (por ese imán de generar más dinero que un adulto).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No hay que ser genios para saber que un niño no irá a la calle en busca de dinero, cuando debería de estar en la escuela estudiando o jugando con sus amiguitos en casa. Casi siempre hay alguien dándole indicaciones al niño de lo que tiene que hacer.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estos niños deberían estar en el colegio, pero están en la calle, expuestos a todos los peligros de ahí afuera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ya que los niños mendigos discapacitados reciben más dinero que los sanos, los grupos criminales frecuentemente aumentan sus ganancias sacándoles los ojos a los niños o amputándoles un brazo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando los niños traficados ya son demasiado mayores para mendigar, frecuentemente incursionan en la prostitución forzada, el mercado negro de comercio de órganos, u otros terribles destinos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El impulso de compartir nuestras bendiciones con las personas que encontramos alrededor del mundo es una cosa maravillosa y compasiva. Pero hay formas mejores de dar. Aun los gobiernos locales ponen letreros que dicen: “Tu dinero los condena a la mendicidad.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dar dinero a una ONG seria y responsable o a una iglesia que no sólo busque una foto muy interesante para Facebook, puede ser una mejor manera en que podemos administrar nuestra ayuda.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Asimismo, cuando veamos un niño en la calle podemos ayudarlo de muchas maneras, sin tener que darle dinero. Por ejemplo, puedes sentarte con ellos y compartir un desayuno y presentarles el Evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  }
+ }
+}

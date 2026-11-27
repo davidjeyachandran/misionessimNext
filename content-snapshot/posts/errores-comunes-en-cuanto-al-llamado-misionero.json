@@ -1,0 +1,149 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:37.575Z\"},\"slug\":\"errores-comunes-en-cuanto-al-llamado-misionero\",\"title\":\"Errores comunes en cuanto al llamado misionero\",\"publishDate\":\"2020-12-16T00:00:00.000Z\",\"description\":\"Errores comunes en cuanto al llamado misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2qtKBZURketIeuXv2OeaLF\"},\"slug\":\"/envio-responsable\",\"title\":\"Envío responsable \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6fygjriMffdfhVe6XFnye5/d016242a95da28fc6a661a28a746a2c5/guiare.png\",\"width\":895,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-12/errores-comunes-en-cuanto-al-llamado-misionero\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:56:37.575Z"
+  },
+  "slug": "errores-comunes-en-cuanto-al-llamado-misionero",
+  "title": "Errores comunes en cuanto al llamado misionero",
+  "publishDate": "2020-12-16T00:00:00.000Z",
+  "description": "Errores comunes en cuanto al llamado misionero",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/envio-responsable",
+   "title": "Envío responsable "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6fygjriMffdfhVe6XFnye5/d016242a95da28fc6a661a28a746a2c5/guiare.png",
+   "width": 895,
+   "height": 798,
+   "description": "Hero blog image for <a href=\"/blog/2020-12/errores-comunes-en-cuanto-al-llamado-misionero\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Confundir la carga y el llamado. La carga es la pasión, mientras el llamado es la convicción de ir.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tomar pasos por emoción y no en el tiempo y la manera de Dios para cumplirlo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tener expectativas no realistas o “románticas”, que, al enfrentarse con la realidad, terminan en desilusión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Confiar en el solo hecho de tener el llamado, sin preocuparse por la correcta preparación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Inferir en que nuestro llamado garantiza la provisión divina. Tu pasión por las misiones debe llevar a los demás a apoyarte en lo espiritual y económico.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Brad Walz, director de misiones “Este llamado que me movilizó, se impregnó y caló en mi corazón profundamente e hizo que inmediatamente me comprometiera a orar y dar pasos de fe y obediencia, empecé a compartir con las iglesias sobre lo que Dios estaba haciendo en mí”.Karmi, sirviendo entre los musulmanes",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

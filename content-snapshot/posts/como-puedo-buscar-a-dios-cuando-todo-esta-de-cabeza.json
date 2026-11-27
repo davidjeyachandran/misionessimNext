@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:53.637Z\"},\"slug\":\"como-puedo-buscar-a-dios-cuando-todo-esta-de-cabeza\",\"title\":\"¿Cómo puedo buscar a Dios cuando todo está de cabeza?\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Al estar lejos de la familia o los amigos, aún las situaciones más pequeñas, se vuelven más difíciles de afrontar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NC00puZmRazRmv9ODWaEe/bb55da3b40d6b69feb5e8a0bcfb272e5/2016-12-VidaEspiritualVAMOS-pdf.png\",\"width\":527,\"height\":317,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:53.637Z"
+  },
+  "slug": "como-puedo-buscar-a-dios-cuando-todo-esta-de-cabeza",
+  "title": "¿Cómo puedo buscar a Dios cuando todo está de cabeza?",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Al estar lejos de la familia o los amigos, aún las situaciones más pequeñas, se vuelven más difíciles de afrontar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5NC00puZmRazRmv9ODWaEe/bb55da3b40d6b69feb5e8a0bcfb272e5/2016-12-VidaEspiritualVAMOS-pdf.png",
+   "width": 527,
+   "height": 317,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sentir que nadie los entiende y que no tienen a quién recurrir es común en los misioneros que atraviesan momentos difíciles. El ministerio no va bien y los resultados que se esperaban son muy diferentes de la realidad. “¿Cómo puedo buscar a Dios cuando todo está de cabeza?”, se preguntan. Sin embargo, esos momentos son clave en su relación con el Señor.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Samuel Escobar, autor y profesor de seminario, menciona que al igual que Jonás, quien estaba abrumado por todo lo que le sucedía y se dio cuenta de que al Único que podía recurrir era a Dios, nosotros debemos hacer lo mismo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Cuando te sientas abrumado, regresa a las bases de tu relación con Dios. Que tu identidad como un siervo de Dios sea la fuente de tu gozo, y no tus victorias o tus éxitos”, agrega.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es cierto, llegaron al campo con muchas expectativas que al final se convirtieron en un desastre, pero si el enfoque vuelve a Dios, será posible encontrar gozo en medio de la tempestad, sabiendo que el Gran Creador calmará la tormenta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  }
+ }
+}

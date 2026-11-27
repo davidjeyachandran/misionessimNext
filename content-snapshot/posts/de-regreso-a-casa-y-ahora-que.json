@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:21.012Z\"},\"slug\":\"de-regreso-a-casa-y-ahora-que\",\"title\":\"De regreso a casa. ¿Y ahora qué?\",\"publishDate\":\"2011-02-01T00:04:00.000Z\",\"description\":\"El viaje de regreso a casa estará lleno de emociones y sentimientos mezclados.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3xKCPfoFfsD4bYd9Iufctk/5cd944bf05f6f3a13a073784f0d6fdb6/doc-4_4.jpg\",\"width\":309,\"height\":222,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:21.012Z"
+  },
+  "slug": "de-regreso-a-casa-y-ahora-que",
+  "title": "De regreso a casa. ¿Y ahora qué?",
+  "publishDate": "2011-02-01T00:04:00.000Z",
+  "description": "El viaje de regreso a casa estará lleno de emociones y sentimientos mezclados.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3xKCPfoFfsD4bYd9Iufctk/5cd944bf05f6f3a13a073784f0d6fdb6/doc-4_4.jpg",
+   "width": 309,
+   "height": 222,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El viaje de regreso a casa estará lleno de emociones y sentimientos mezclados. Vas a querer compartir tus experiencias con todos sin importar si te quieren escuchar o no. Al mismo tiempo, puede que te sientas triste al pensar que regresarás a tu rutina diaria.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tan pronto llegues a casa, toma tiempo para meditar en tu viaje misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hazte preguntas y escríbelas junto con las respuestas en tu diario. Eso te ayudará a procesar todo lo que ha experimentado: • ¿Qué fue lo más importante durante tu viaje? • ¿Cuáles fueron los propósitos del viaje? • ¿Qué crees que Dios quería para ti? ¿Cómo creciste espiritualmente? • ¿Y ahora qué puedo hacer? • ¿Qué aprendiste acerca de la obra misionera y la situación mundial? • ¿Cómo Dios te cambió? • Y ahora...¿Es posible que Dios te esté llamando a servirle tiempo completo?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Elabora un breve testimonio de tu viaje para compartir con otros. Dales la oportunidad de aprender acerca de otra cultura y de lo que Dios está haciendo allí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Permíteles ver lo que Dios ha hecho en tu vida. Al escuchar tu testimonio, otros pueden sentir el llamado a servir como misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Qué gran bendición poder impactar la vida de muchos para la obra misionera!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Extracto de la Guia Basica para los Viajes Misioneros, de la Junta de Misiones Internacional",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

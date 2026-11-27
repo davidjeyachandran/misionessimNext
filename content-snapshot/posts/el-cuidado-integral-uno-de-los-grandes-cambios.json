@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:25.551Z\"},\"slug\":\"el-cuidado-integral-uno-de-los-grandes-cambios\",\"title\":\"El cuidado integral, uno de los grandes cambios\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“El involucramiento de toda la iglesia es clave en el cuidado del obrero. Se debe informar a la iglesia sobre las necesidades específicas del obrero y, si es posible, nombrar un coordinador de cuidado integral, todo bajo la tutela y supervisión del pastor.”\\nDecio de Carvalho, director ejecutivo de COMIBAM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rDl5y2JHconVqYxGrkoR1/8ad44ac92929304ddf14da1d77471cbc/pexels-karolina-grabowska-4386467.jpg\",\"width\":4235,\"height\":6352,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:25.551Z"
+  },
+  "slug": "el-cuidado-integral-uno-de-los-grandes-cambios",
+  "title": "El cuidado integral, uno de los grandes cambios",
+  "publishDate": "2021-12-01T00:00:00.000Z",
+  "description": "“El involucramiento de toda la iglesia es clave en el cuidado del obrero. Se debe informar a la iglesia sobre las necesidades específicas del obrero y, si es posible, nombrar un coordinador de cuidado integral, todo bajo la tutela y supervisión del pastor.”\nDecio de Carvalho, director ejecutivo de COMIBAM",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1rDl5y2JHconVqYxGrkoR1/8ad44ac92929304ddf14da1d77471cbc/pexels-karolina-grabowska-4386467.jpg",
+   "width": 4235,
+   "height": 6352,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Uno de los grandes cambios que se ha dado dentro del movimiento latino hoy en día, es la necesidad del cuidado integral del obrero. Anteriormente los obreros eran enviados y al poco tiempo eran olvidados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No había consciencia de la importancia de que ellos recibieran algún tipo de cuidado, y mucho menos de que ese cuidado fuera de manera integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Actualmente, existen convenios que se firman entre las iglesias que envían a los obreros, el obrero mismo, la agencia misionera, y la agencia receptora en el campo. Estos convenios incluyen, entre otras cosas, que el obrero reciba cuidado integral, tanto por parte de un mentor o un equipo de mentores designado por la iglesia, como también por parte de equipos de cuidado integral de la agencia misionera y de la agencia receptora.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cabe decir que, en el principio, estos convenios tenían la deficiencia de que no establecían con claridad sobre quién caía la responsabilidad primaria de cuidar al obrero. Había una confusión en el obrero acerca de con quién se debía comunicar o reportar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, hoy por hoy, está quedando más claro que es la iglesia que envía al obrero la que tiene la responsabilidad primaria de cuidar a sus obreros, y que la agencia misionera y la agencia receptora están para dar apoyo logístico y de monitoreo a las iglesias en esta área; con la salvedad de que no necesariamente son los pastores los que deben tomar el rol de mentor de los misioneros, sino que ellos pueden delegar esta responsabilidad a un equipo que se capacite y se encargue de cuidar a los obreros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Abel Bonilla, del equipo de cuidado integral con SIM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

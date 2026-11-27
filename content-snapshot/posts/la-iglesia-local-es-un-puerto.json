@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:06.036Z\"},\"slug\":\"la-iglesia-local-es-un-puerto\",\"title\":\"La Iglesia local es un puerto\",\"publishDate\":\"2023-12-01T00:11:00.000Z\",\"description\":\"Una iglesia local debe ser un puerto donde los misioneros puedan zarpar hacia sus viajes al extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UuH5GN1tW4vKgDGPVryWB/1fa7340d5b14218c45ad5e779519d1ae/doc-11_3.jpg\",\"width\":696,\"height\":464,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:06.036Z"
+  },
+  "slug": "la-iglesia-local-es-un-puerto",
+  "title": "La Iglesia local es un puerto",
+  "publishDate": "2023-12-01T00:11:00.000Z",
+  "description": "Una iglesia local debe ser un puerto donde los misioneros puedan zarpar hacia sus viajes al extranjero.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4UuH5GN1tW4vKgDGPVryWB/1fa7340d5b14218c45ad5e779519d1ae/doc-11_3.jpg",
+   "width": 696,
+   "height": 464,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una iglesia local debe ser un puerto donde los misioneros puedan zarpar hacia sus viajes al extranjero. Con el propósito que la iglesia local sea el principal remitente y sustentador de sus misioneros. Una iglesia local también está destinada a ser un puerto seguro donde los misioneros puedan regresar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La falta de curiosidad para hacer preguntas profundas y escuchar de verdad puede parecer indiferente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creo que el paso más significativo para representar un puerto es tomar conciencia compasiva de la necesidad. Los misioneros retornados \"han salido por amor del nombre\" (3 Juan 7). Harás bien en honrarlos tomando interés por sus viajes. Si no puedes hacer otra cosa, invita a los misioneros a comer, pídeles que cuenten su historia y escúchalos con atención.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yo animaría a tu iglesia a ir más allá. Reúna a un equipo de personas para ofrecer las tres cosas que más necesitan los misioneros retornados: planificación, presencia y provisión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "PLANIFICACIÓN - Preparar las formas donde la iglesia puede ayudar antes del regreso de los misioneros (alojamiento, cuidado de los niños, transporte, apoyo financiero, etc.).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "PRESENCIA - Estar con ellos, relacionarse con ellos a través del reporte. (procesar verbalmente sus experiencias y emociones).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "PROVISIÓN – Atiende a sus necesidades en la medida de sus posibilidades. Estas son las características de la hospitalidad de un puerto seguro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

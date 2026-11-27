@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:00.805Z\"},\"slug\":\"jesus-tambien-dio-su-vida-por-ellos\",\"title\":\"Jesús también dio su vida por ellos\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"El mundo musulmán es un lugar donde Cristo no ha sido predicado. “Los musulmanes son un pueblo sediento de Dios, pero que busca en un camino incorrecto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/69Sdqu4oJtPvpP6z8P9egb/320105b0d59102608ab3352c0f8273f3/pexels-janko-ferlic-590491_1.jpg\",\"width\":3069,\"height\":2048,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesus-tambien-dio-su-vida-por-ellos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:57:00.805Z"
+  },
+  "slug": "jesus-tambien-dio-su-vida-por-ellos",
+  "title": "Jesús también dio su vida por ellos",
+  "publishDate": "2020-09-26T00:00:00.000Z",
+  "description": "El mundo musulmán es un lugar donde Cristo no ha sido predicado. “Los musulmanes son un pueblo sediento de Dios, pero que busca en un camino incorrecto.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/69Sdqu4oJtPvpP6z8P9egb/320105b0d59102608ab3352c0f8273f3/pexels-janko-ferlic-590491_1.jpg",
+   "width": 3069,
+   "height": 2048,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/jesus-tambien-dio-su-vida-por-ellos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios ama a los musulmanes tanto como a los cristianos, es por eso que debemos alcanzarlos (Mt. 28:19)”, dijo Pedro, sirviendo en Chile.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La forma de alcanzarlos varía en estrategia pero no en su contenido. En nuestras sociedades occidentales ponemos mucho énfasis a la “oración de confesión” o hacemos que “levante su mano” o “pase adelante” para orar. “Queremos resultados inmediatos. Pero en el contexto musulmán, no ocurre de esa manera, esta es la razón por la cual la persona que está acostumbrada a los resultados inmediatos se desanima con el tiempo y quiere renunciar. Debemos dejar que Dios se ocupe de cuándo exactamente nuestro amigo musulmán entrará en Su reino, y más bien enfocarnos en animarlo a mantenerse en Cristo”, dijo Jonathan Ritchey, sirviendo con la ACyM Ecuador.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como hijos de Dios, discípulos de Cristo, es nuestra labor testificar. Nuestras palabras deben reflejar nuestras acciones diciendo: “No podemos dejar de decir lo que hemos visto y oído (Hechos 4:20)”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "60% de los más pobres del mundo son musulmanes",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "80% de los refugiados del mundo son musulmanes",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "86% de los musulmanes nunca han conocido a un seguidor de Jesús.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

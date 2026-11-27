@@ -1,0 +1,189 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:25.303Z\"},\"slug\":\"abolicionista-de-la-florida\",\"title\":\"Abolicionista de la Florida\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"En Florida (EE.UU.), miles de chicas son reclutadas y transportadas por allí a diario.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lC1NZez5WLUWDBY70I1Jz/3a5ca4e9e8da2d3fac130af66e30c799/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":641,\"height\":461,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:25.303Z"
+  },
+  "slug": "abolicionista-de-la-florida",
+  "title": "Abolicionista de la Florida",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "En Florida (EE.UU.), miles de chicas son reclutadas y transportadas por allí a diario.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7lC1NZez5WLUWDBY70I1Jz/3a5ca4e9e8da2d3fac130af66e30c799/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 641,
+   "height": 461,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Abolicionista de la Florida es una organización que lucha contra el tráfico y se basa en principios cristianos. Integra y facilita soluciones preventivas y restauradoras para acabar de esclavitud moderna, a través de la movilización y colaboración con otras agencias, organizaciones de gobierno y públicas, y personas civiles. Ha realizado un plan sustentado por la oración, caminatas de oración y vigilias comunitarias que consiste en:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Protección: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "A aquellos quienes son identificados como víctimas de tráfico sexual y de mano de obra o de servidumbre.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Procesamiento: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Abogacía/ defensoría de las víctimas que han decidido declarar contra su traficante/tratante.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Prevención y concientización:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Educar, equipar y capacitar a todo miembro de la comunidad para crear comunidades saludables para contrarrestar y actuar en situaciones de riesgo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Pacto: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Desarrollar alianzas colaborativas y grupos de trabajo con organizaciones gubernamentales y no gubernamentales de los EE.UU para encaminar tiempo, talento, recursos y finanzas hacia la meta.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " http://floridaabolitionist.org/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

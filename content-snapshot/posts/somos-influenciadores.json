@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:04.675Z\"},\"slug\":\"somos-influenciadores\",\"title\":\"Somos influenciadores\",\"publishDate\":\"2024-03-01T00:05:00.000Z\",\"description\":\"Vivimos en una época en donde la palabra “influencer” está de moda y la mayoría de los jóvenes sueña con tener un canal en alguna red social para poder llegar a\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18LHMg9mK7kWbmakuWKhOx/b490c06946196d75abe305d6cef7a88d/doc-5_10.png\",\"width\":369,\"height\":339,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:04.675Z"
+  },
+  "slug": "somos-influenciadores",
+  "title": "Somos influenciadores",
+  "publishDate": "2024-03-01T00:05:00.000Z",
+  "description": "Vivimos en una época en donde la palabra “influencer” está de moda y la mayoría de los jóvenes sueña con tener un canal en alguna red social para poder llegar a",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/18LHMg9mK7kWbmakuWKhOx/b490c06946196d75abe305d6cef7a88d/doc-5_10.png",
+   "width": 369,
+   "height": 339,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vivimos en una época en donde la palabra “influencer” está de moda y la mayoría de los jóvenes sueña con tener un canal en alguna red social para poder llegar a muchas personas, ser conocido y ganar dinero. Se podría pensar un poco más allá de este concepto y entender que hay muchas áreas en las que podemos ser de influencia, muchas veces sin decir ni siquiera una palabra, solo con nuestro testimonio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos influenciar en nuestra familia siendo buenos hijos, padres, hermanos o esposos y ser un testimonio de lo que Dios ha hecho por nosotros entre las personas que más nos conocen.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos ser de influencia en nuestro trabajo mostrando un testimonio de Cristo, haciendo nuestro trabajo como para Dios y no para los hombres, de esa forma podremos construir relaciones con nuestros compañeros de trabajo y hablarles de Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos ser de influencia en nuestra iglesia, guiándolos por el camino de lo que verdaderamente es hacer misiones y moviéndolos para que se vuelvan una iglesia misionera y de esa forma cumplir con la gran comisión en unidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Incluso podemos ser influenciadores con pequeños detalles, marcando la diferencia, no siguiendo lo que los demás siguen, no comprometiéndonos a modas pasajeras, sino siguiendo lo que la Biblia dice: peleando por la sana doctrina, luchando por nuestra fe, apoyando a los misioneros alrededor del mundo, entre otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos personajes en la Biblia como Daniel, Pablo e incluso el Señor Jesús fueron de influencia en su entorno, entonces, nosotros deberíamos seguir su ejemplo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Debemos ser intencionales en nuestro actuar, viviendo los principios del Reino de Dios en nuestro comportamiento, palabras y desempeño laboral, con el fin de marcar la diferencia en medio de una sociedad donde vale hacer trampa, donde ser deshonesto significa ser astuto. Si amamos nuestra profesión y somos apasionados por lo que hacemos, seremos excelentes trabajadores y nuestro buen testimonio será la puerta abierta para compartir nuestra fe. Si somos mediocres en nuestro trabajo, lo único que lograremos será cerrar la puerta para testificar de Cristo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comentario de un estudiante del curso: “Usando tu trabajo en el Reino”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"La popularidad suele generar confianza, y esta a su vez más popularidad. Los influencers se han convertido incluso en celebridades. Su perseverancia, mensajes y estilo de vida, los llevaron a conquistar mentes y corazones de personas que están de acuerdo con sus filosofías y sus testimonios\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

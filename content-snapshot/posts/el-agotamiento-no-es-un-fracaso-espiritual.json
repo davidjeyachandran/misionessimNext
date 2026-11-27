@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:53.214Z\"},\"slug\":\"el-agotamiento-no-es-un-fracaso-espiritual\",\"title\":\"El agotamiento no es un fracaso espiritual\",\"publishDate\":\"2012-07-01T00:09:00.000Z\",\"description\":\"Si estás sufriendo de agotamiento o estás muy cerca de caer en él, no sientas que eres menos espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RQElZuL9VcV9QmrmilLE3/0554f54606c485785cc724ec133cc266/doc-9_2.jpg\",\"width\":806,\"height\":460,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:53.214Z"
+  },
+  "slug": "el-agotamiento-no-es-un-fracaso-espiritual",
+  "title": "El agotamiento no es un fracaso espiritual",
+  "publishDate": "2012-07-01T00:09:00.000Z",
+  "description": "Si estás sufriendo de agotamiento o estás muy cerca de caer en él, no sientas que eres menos espiritual.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6RQElZuL9VcV9QmrmilLE3/0554f54606c485785cc724ec133cc266/doc-9_2.jpg",
+   "width": 806,
+   "height": 460,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si estás sufriendo de agotamiento o estás muy cerca de caer en él, no sientas que eres menos espiritual. Al contrario, este mal puede sucederle incluso a grandes siervos de Dios, bien intencionados en gastarse por amor a los otros. El Dr. Archibald D. Hant en su artículo “Agotamiento: Su Cura y Prevención” dice: “Si no fuera por los recursos del Evangelio, la tarea del ministerio sería imposible de lograr. No es una reflexión en la ineficacia del Evangelio cuando un pastor sucumbe al agotamiento. Simplemente es un reconocimiento de que la gloria del Evangelio, se encuentra en unas vasijas muy humanas. No te sorprendas si de vez en cuando tienden a mostrar señales de debilidad”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En lugar de sentir culpa o vergüenza, empieza por admitir el problema y busca soluciones. Ora para que Dios te de sabiduría y el valor para tomar acciones directas e indirectas para el cambio, y míralo como una oportunidad que Dios te da para cuidarte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Personalmente, yo lo veo como a un sistema de protección muy importante; la señal de advertencia que nos dice que hemos perdido el control de nuestras vidas”, dijo Archibald.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

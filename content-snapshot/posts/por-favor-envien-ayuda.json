@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:53.577Z\"},\"slug\":\"por-favor-envien-ayuda\",\"title\":\"¡Por favor, envíen ayuda!\",\"publishDate\":\"2013-06-01T00:06:00.000Z\",\"description\":\"“¡Por favor, envíen ayuda!”, fue el clamor de una pareja china en una reunión de liderazgo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3dkV2fSTyMnbP6sRx2qwMF/5007ed92746979d099ca0f8d6f1ef238/doc-6_3.jpg\",\"width\":423,\"height\":400,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:53.577Z"
+  },
+  "slug": "por-favor-envien-ayuda",
+  "title": "¡Por favor, envíen ayuda!",
+  "publishDate": "2013-06-01T00:06:00.000Z",
+  "description": "“¡Por favor, envíen ayuda!”, fue el clamor de una pareja china en una reunión de liderazgo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3dkV2fSTyMnbP6sRx2qwMF/5007ed92746979d099ca0f8d6f1ef238/doc-6_3.jpg",
+   "width": 423,
+   "height": 400,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¡Por favor, envíen ayuda!”, fue el clamor de una pareja china en una reunión de liderazgo. “No nos interesa de que nación vengan los obreros, pero necesitamos trabajo en equipo, amor, aliento y más personas para continuar esta obra”, dijeron.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta pareja sirve a Jesús fielmente entre un grupo minoritario no alcanzado, en una región montañosa. Asombrosamente, hay millones de personas en este grupo con 17 lenguajes únicos, y casi no tienen ningún testimonio cristiano. Entre ellos, también vive un grupo más pequeño con más de un millón de individuos – y sin acceso al Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estas personas hablan un lenguaje completamente distinto –inteligible para otro lenguaje y sin forma escrita. No tienen audio Biblia ni tampoco la película de Jesús. No hay una iglesia activa entre ellos, y hasta los últimos meses, ninguna agencia misionera se ha dedicado a alcanzarlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora el liderazgo misionero en China ha sentido la firme guía de Dios dirigiéndolos a asociarse con los chinos Han para alcanzarlos. Esperan ver una expresión vibrante y viviente del cuerpo de Cristo entre estos no alcanzados. Hoy, un nuevo proyecto para alcanzar a este grupo se ha iniciado, y un líder comprometido con una década de experiencia ha sido elegido para liderar esta nueva obra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡SIM está buscando hombres y mujeres de Cristo que compartan esta carga por los alcanzados para unirse al equipo!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta obra de SIM está continuamente creciendo y cambiando para satisfacer las necesidades del mundo. En este nuevo esfuerzo de divulgación, no solo estamos respondiendo a la necesidad de estas personas no alcanzadas por el Evangelio, sino también a las necesidades de nuestros compañeros de trabajo en la cosecha. Tenemos la esperanza de que este nuevo equipo proveerá la unidad, amor y aliento que los misioneros chinos Han necesitan tan desesperadamente en un campo aislado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

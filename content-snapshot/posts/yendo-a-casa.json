@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:08.501Z\"},\"slug\":\"yendo-a-casa\",\"title\":\"Yendo a «casa»\",\"publishDate\":\"2023-12-01T00:21:00.000Z\",\"description\":\"Después de haber vivido y servido en otra cultura, tu regreso a casa debe ser alegre, pero como con cualquier transición, lo mejor es estar preparado para ello.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41NjXicphKyZIRgujKwVC1/46ac6048bba1da6c625b1477e5ac910c/doc-21_5.jpg\",\"width\":416,\"height\":680,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:08.501Z"
+  },
+  "slug": "yendo-a-casa",
+  "title": "Yendo a «casa»",
+  "publishDate": "2023-12-01T00:21:00.000Z",
+  "description": "Después de haber vivido y servido en otra cultura, tu regreso a casa debe ser alegre, pero como con cualquier transición, lo mejor es estar preparado para ello.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/41NjXicphKyZIRgujKwVC1/46ac6048bba1da6c625b1477e5ac910c/doc-21_5.jpg",
+   "width": 416,
+   "height": 680,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después de haber vivido y servido en otra cultura, tu regreso a casa debe ser alegre, pero como con cualquier transición, lo mejor es estar preparado para ello.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Incluso en más maneras de las que tú puedas reconocer, habrás cambiado durante este tiempo de servicio. Mientras tanto, tu cultura de origen no parecerá haber cambiado mucho y tu gente esperará que seas la misma persona. Si ha pasado mucho tiempo desde que has estado en casa, todo puede parecer diferente: edificios donde antes había una casa pequeña, tu restaurante favorito cerrado y ahora hay un centro comercial allí, el edificio de tu iglesia ahora tiene dos pisos más, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A la mayoría de las personas esto les resulta mucho más estresante que servir en sus países de trabajo (campo misionero) y desean estar de vuelta en sus países de trabajo (campo misionero), donde se puede sentir más como en casa ahora.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por supuesto, es difícil para la gente en tu país de origen entender cómo es que tu hogar se puede encontrar en algún otro lugar. Como resultado, ellos no pueden ofrecer mucho apoyo. Se pueden sentir rechazados, y podrías sentirte marginado de tus amigos y familiares que simplemente no pueden entender por qué quieres dejarlos de nuevo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

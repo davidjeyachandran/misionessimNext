@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:05.343Z\"},\"slug\":\"trabajar-en-equipo-involucrar-todos\",\"title\":\"Trabajar en equipo = involucrar a todos\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"“El techo de tu iglesia está goteando, ven y arréglalo, por favor”, fue el mensaje enviado a un grupo de jóvenes que realizaron un viaje de corto plazo a Guyana, en Sudamérica, donde construyeron una iglesia en tres semanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6F5L2nIUtEtiXjCYD7G3Ue/bd883761721416e4a7bc08a4564a5690/ni.png\",\"width\":422,\"height\":163,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/trabajar-en-equipo-involucrar-todos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:05.343Z"
+  },
+  "slug": "trabajar-en-equipo-involucrar-todos",
+  "title": "Trabajar en equipo = involucrar a todos",
+  "publishDate": "2020-01-23T00:00:00.000Z",
+  "description": "“El techo de tu iglesia está goteando, ven y arréglalo, por favor”, fue el mensaje enviado a un grupo de jóvenes que realizaron un viaje de corto plazo a Guyana, en Sudamérica, donde construyeron una iglesia en tres semanas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6F5L2nIUtEtiXjCYD7G3Ue/bd883761721416e4a7bc08a4564a5690/ni.png",
+   "width": 422,
+   "height": 163,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/trabajar-en-equipo-involucrar-todos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Glenn Schawartz de la Asociación Misión Mundial usa esta ilustración para mostrar un problema para evitar. El grupo de corto plazo, con gozo presentó el edificio nuevo a la gente del lugar y regresaron a casa. Ellos no trabajaron en equipo, no involucraron a sus anfitriones y por ello, sus anfitriones no se identificaron con los avances que realizaron a su favor. “Un gran problema es que muchas veces el grupo visitante viene con sus programas, sus regalos, sus buenas intenciones, pero cerrados a escuchar a los anfitriones, aunque sus intenciones sean buenas”, dijo Midiam Adeney, autora del libro “Hijas del Islam: Construyendo Puentes con Mujeres Musulmanas”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es importante que el grupo de misiones a corto plazo, no incluya como parte del programa a la iglesia anfitriona, sino que juntos elaboren el programa, como un solo equipo. Al hacer misiones transculturales acerquemos a las personas, fomentemos el amor, el trabajo en equipo y el discipulado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No eres más, ni ellos menos; ni viceversa. Todos somos uno, y debemos trabajar como equipo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para qué estamos aquí?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“En uno de los primeros viajes misioneros en el que participé, recuerdo haber tenido la incomodidad de no saber para qué estaba allí, sabía que para servir, pero no sabía muy bien cómo y dónde hacerlo, esta sensación la compartía con otros jóvenes. Finalmente, para nosotros este viaje fue más parecido a un viaje de turismo que uno de misiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El error fue no conocer bien nuestros roles, pero por parte del liderazgo creo que el problema radicaba en no conocer muy bien a su equipo y en el potencial de cada miembro”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

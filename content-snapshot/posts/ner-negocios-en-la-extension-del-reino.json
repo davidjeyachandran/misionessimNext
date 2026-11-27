@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:33.848Z\"},\"slug\":\"ner-negocios-en-la-extension-del-reino\",\"title\":\"NER: Negocios en la Extensión del Reino\",\"publishDate\":\"2022-06-02T00:43:00.000Z\",\"description\":\"El ministerio NER tiene por objetivo servir a la iglesia del Señor y a sus organizaciones especialistas en la misión transcultural (agencias misioneras y centro\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27ZSIJdBvFXo9sJv2v9tX6/86684f89523cedbbb1123acf3808ecac/doc-43_5.jpg\",\"width\":282,\"height\":195,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:33.848Z"
+  },
+  "slug": "ner-negocios-en-la-extension-del-reino",
+  "title": "NER: Negocios en la Extensión del Reino",
+  "publishDate": "2022-06-02T00:43:00.000Z",
+  "description": "El ministerio NER tiene por objetivo servir a la iglesia del Señor y a sus organizaciones especialistas en la misión transcultural (agencias misioneras y centro",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/27ZSIJdBvFXo9sJv2v9tX6/86684f89523cedbbb1123acf3808ecac/doc-43_5.jpg",
+   "width": 282,
+   "height": 195,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El ministerio NER tiene por objetivo servir a la iglesia del Señor y a sus organizaciones especialistas en la misión transcultural (agencias misioneras y centros educativos) para que conozcan, adopten, desarrollen y aprovechen todo el potencial que tiene el trabajo rentado (erróneamente descrito como secular) y las empresas para que el Reino de los Cielos avance entre las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En NER trabajamos a través de reuniones on-line y presenciales, talleres y la producción de material para que los objetivos se alcancen. Al mismo tiempo, estamos recolectando información de campo, en forma histórica y contemporánea para mejorar, ajustar y ser más efectivos en los objetivos que Dios nos ha asignado: que el evangelio sea escuchado entre las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "www.facebook.com/Ner-Ner-528140734011648",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tradicionalmente se afirma: “misiones se hacen con la oración, ofrendando y yendo”. Hoy, por causa de la pandemia, Dios nos ha abierto una nueva puerta y afirmamos: “misiones se hacen orando, ofrendando y HACIENDO a la DISTANCIA, luego viajando por un corto plazo y largo plazo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Súmate HOY a un proyecto de ayuda misionera desde la comodidad de tu trabajo y casa!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si eres experto y/o tienes una vasta experiencia,",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡te estamos buscando HOY!! • desarrollador/programador frontend y backend • diseño gráfico, diseño web, UX/UI • actores de voz: femenino, masculino, cualquier edad • editor de audio para audio historias • escritor de cuentos, narrador de historias • administrador de redes sociales • inversor en startups de alto potencial • administrador de empresas, liderazgo de equipos de trabajo • contador • historiador, investigador histórico • fotógrafo, productor de videos • traductor español a inglés y a portugués",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

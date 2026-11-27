@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:21.925Z\"},\"slug\":\"la-historia-de-los-medios-y-el-evangelio\",\"title\":\"La historia de los medios y el evangelio\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Cada generación de la iglesia en cada escenario tiene la responsabilidad\\nde comunicar el evangelio en términos comprensibles, teniendo en cuenta el\\nlenguaje y las formas de pensamiento de ese entorno.\\nFrancis Schaeffer. Teólogo Norteamericano\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JmJluymzASZw7sHHSSVBO/cf83921a22b5dd78d0fb15ef7622d32b/pexels-miguel-__-padri____n-3391934.jpg\",\"width\":6016,\"height\":4000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:21.925Z"
+  },
+  "slug": "la-historia-de-los-medios-y-el-evangelio",
+  "title": "La historia de los medios y el evangelio",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "Cada generación de la iglesia en cada escenario tiene la responsabilidad\nde comunicar el evangelio en términos comprensibles, teniendo en cuenta el\nlenguaje y las formas de pensamiento de ese entorno.\nFrancis Schaeffer. Teólogo Norteamericano",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2JmJluymzASZw7sHHSSVBO/cf83921a22b5dd78d0fb15ef7622d32b/pexels-miguel-__-padri____n-3391934.jpg",
+   "width": 6016,
+   "height": 4000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A través de la historia del evangelio podemos ver diferentes medios para transmitir su mensaje santo. En un primer momento, las imágenes y figuras visuales de la Biblia fueron realmente importantes e ilustrativas para las audiencias de su tiempo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las historias y parábolas del antiguo y nuevo testamento eran la forma más efectiva de trasmitir ideas y hacer que la historia de familias, pueblo y reinos se mantengan vivas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desde el tiempo de los apóstoles, la transmisión oral fue la forma más usada para transmitir el evangelio. Luego, se tendría que esperar mucho tiempo para contar finalmente con una copia de las cartas de Pablo, Pedro o Juan.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, obtener una copia de la Biblia sería muy difícil ya que solo eran producidas en latín y la educación y lectura estaba reservada para muy pocos privilegiados, haciendo casi imposible que se conozca las buenas nuevas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero gracias a un rebelde cura que tenía hambre de conocer la palabra y la voluntad de Dios, se conocería la primera Biblia en un idioma distinto al latín, en alemán. Treinta años más tarde, el curioso invento de otro alemán permitiría producir libros de forma más rápida y en serie, la imprenta de Gutenberg. Es así que la Biblia empezó a traducirse a los demás idiomas europeos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pasaría mucho tiempo hasta que llegaran nuevas tecnologías, como la radio, televisión e\ninternet. Estas nuevas tecnologías trajeron nuevos retos, al inicio no fue fácil para aceptar estos nuevos medios; tardaron mucho en entenderlos, redimirlos y empezar a usarlos efectivamente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hoy en día, eso está cambiando y finalmente se está haciendo un uso adecuado de los recursos, orientándolos para cumplir con la Gran Comisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  }
+ }
+}

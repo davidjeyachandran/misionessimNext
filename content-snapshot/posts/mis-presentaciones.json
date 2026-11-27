@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:13.691Z\"},\"slug\":\"mis-presentaciones\",\"title\":\"Mis Presentaciones\",\"publishDate\":\"2023-12-01T00:34:00.000Z\",\"description\":\"Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5xjoHl8eQhM03CffScCyMQ/982452ab8b139405c8ebcf2d89bb0087/doc-34_3.jpg\",\"width\":824,\"height\":554,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:13.691Z"
+  },
+  "slug": "mis-presentaciones",
+  "title": "Mis Presentaciones",
+  "publishDate": "2023-12-01T00:34:00.000Z",
+  "description": "Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5xjoHl8eQhM03CffScCyMQ/982452ab8b139405c8ebcf2d89bb0087/doc-34_3.jpg",
+   "width": 824,
+   "height": 554,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué incluir? Haz una lista de historias interesantes, verdades que Dios te enseñó y lo que viste que Dios estuvo haciendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Quién es tu audiencia? Tu presentación necesitará ser diferente para los niños de la escuela dominical como para los adultos en la academia bíblica. Adapta tu presentación – historias, fotos, música, etc. – de acuerdo con la audiencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué quieres que tu audiencia recuerde cuando ellos salgan de tu presentación? El mensaje de Dios debe ser el fundamento de tu presentación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo quieres que la audiencia responda? Determina que respuesta quieres antes de que hables. ¿Quieres una respuesta más comprometida… en orar, dar o ir?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué ayuda audiovisual usarás? Una imagen vale más que mil palabras, pero algunas no valen la pena mostrarlas. Selecciona unas cuantas fotos de alta calidad sobre tu experiencia misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si quieres que las personas escuchen tus historias y presten atención a tu experiencia misionera, necesitas cuidar lo suficiente la preparación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

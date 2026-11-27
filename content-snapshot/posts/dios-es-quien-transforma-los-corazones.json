@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:56.291Z\"},\"slug\":\"dios-es-quien-transforma-los-corazones\",\"title\":\"Dios es quien transforma los corazones\",\"publishDate\":\"2013-06-01T00:12:00.000Z\",\"description\":\"Carla, de Ecuador, ya con dos años en India, se encuentra en el proceso de aprender urdu, el idioma que hablan los musulmanes, para poder plantar iglesias entre\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1A5AWjbOzc5WOIE6I6BhsY/9d165afbfc58e24196e1f1c0cd3b82b6/doc-12_2.jpg\",\"width\":841,\"height\":516,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:56.291Z"
+  },
+  "slug": "dios-es-quien-transforma-los-corazones",
+  "title": "Dios es quien transforma los corazones",
+  "publishDate": "2013-06-01T00:12:00.000Z",
+  "description": "Carla, de Ecuador, ya con dos años en India, se encuentra en el proceso de aprender urdu, el idioma que hablan los musulmanes, para poder plantar iglesias entre",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1A5AWjbOzc5WOIE6I6BhsY/9d165afbfc58e24196e1f1c0cd3b82b6/doc-12_2.jpg",
+   "width": 841,
+   "height": 516,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carla, de Ecuador, ya con dos años en India, se encuentra en el proceso de aprender urdu, el idioma que hablan los musulmanes, para poder plantar iglesias entre ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carla fue a un campamento de jóvenes en Chile en el año 1998. “Recuerdo que la última noche fue bastante especial. Ahí, Dios me llamó a comprometerme en las misiones. Debo de confesar que mi corazón se resistía a la idea; tenía temor de lo que pudiera pasar”, dijo Carla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La India fue el país que cargó su corazón, y poco a poco Él fue sembrando en ella un amor por los musulmanes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El ver la ansiedad y afán de los musulmanes en oración, en una búsqueda constante del perdón y aceptación antes su dios llamado Ala, fue lo que conmovió mi corazón y vio la oportunidad para guiar a otros hacia Aquel que puede satisfacer sus necesidades, Jesús el Mesías”, añadió Carla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carla dice que las estrategias más efectivas que se están usando para llegar a la gente incluye: identificarse con las personas, en vestimenta, idioma y comida, respetar su costumbre y religión, establecer relaciones y orar por las necesidades de las personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ten presente que Dios es quien transforma los corazones de las personas. Animo, solo somos un instrumento en sus manos”, dijo Carla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  }
+ }
+}

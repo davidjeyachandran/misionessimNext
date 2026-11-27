@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:43.741Z\"},\"slug\":\"somos-equipo-para-ser-mas-efectivos\",\"title\":\"Somos equipo para ser más efectivos\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Somos equipo para ser más efectivos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3AKi1SdBoisLebkpstcLkO/b619573b06d9687fc7595b6a7eeb7594/mi27.png\",\"width\":337,\"height\":189,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/somos-equipo-para-ser-mas-efectivos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:25:43.741Z"
+  },
+  "slug": "somos-equipo-para-ser-mas-efectivos",
+  "title": "Somos equipo para ser más efectivos",
+  "publishDate": "2020-01-23T00:00:00.000Z",
+  "description": "Somos equipo para ser más efectivos",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3AKi1SdBoisLebkpstcLkO/b619573b06d9687fc7595b6a7eeb7594/mi27.png",
+   "width": 337,
+   "height": 189,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/somos-equipo-para-ser-mas-efectivos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los equipos han tomado gran protagonismo a lo largo de nuestra historia en cada una de las culturas. A nivel bíblico, la Iglesia primitiva buscó tener un equipo de líderes para cuidar del rebaño, preocupándose por las necesidades y animándose los unos a los otros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se ve un equipo en acción en las visitas a las casas, los viajes misioneros, cada uno con una función para guiar a la Iglesia. En Efesios 4:11-12 leemos: \"Ahora bien, Cristo dio los siguientes dones a la Iglesia: los apóstoles, los profetas, los evangelistas, y los pastores y maestros. Ellos tienen la responsabilidad de preparar al pueblo de Dios para que lleve a cabo la obra de Dios y edifique la iglesia, es decir, el cuerpo de Cristo\".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Palabra nos está hablando en plural \"pastores...\" rompe la idea de solo uno, generando el principio de levantar un liderazgo compartido para ser más efectivos en la misión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  }
+ }
+}

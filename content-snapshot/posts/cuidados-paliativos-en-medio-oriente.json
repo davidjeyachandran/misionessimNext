@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:50.529Z\"},\"slug\":\"cuidados-paliativos-en-medio-oriente\",\"title\":\"Cuidados paliativos en Medio Oriente\",\"publishDate\":\"2026-06-01T00:24:00.000Z\",\"description\":\"Les invitamos a terapistas físicas, psicólogos, asistentes sociales y anestesiólogos para manejo del dolor a considerar ser parte de un proyecto pionero que pue\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5vu7hDKCZwoaY1itpPgrpk/24956c4b03ddaec7c109a7e306926c9d/doc-24_5.jpg\",\"width\":816,\"height\":427,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-22T10:27:50.529Z"
+  },
+  "slug": "cuidados-paliativos-en-medio-oriente",
+  "title": "Cuidados paliativos en Medio Oriente",
+  "publishDate": "2026-06-01T00:24:00.000Z",
+  "description": "Les invitamos a terapistas físicas, psicólogos, asistentes sociales y anestesiólogos para manejo del dolor a considerar ser parte de un proyecto pionero que pue",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5vu7hDKCZwoaY1itpPgrpk/24956c4b03ddaec7c109a7e306926c9d/doc-24_5.jpg",
+   "width": 816,
+   "height": 427,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Les invitamos a terapistas físicas, psicólogos, asistentes sociales y anestesiólogos para manejo del dolor a considerar ser parte de un proyecto pionero que puede impactar a más de 4 millones de personas, en el centro del Medio Oriente, en un contexto \"complejo\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Soy oncólogo médico. Junto a mi familia, desde hace 5 años servimos en la región del Medio Oriente. Hace un año hemos sido movidos a poder realizar este trabajo pionero de enseñar, capacitar y equipar al personal de salud.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los hospicios son lugares dedicados a cuidar a personas con dolor y a quienes se encontraban en sus últimos días. La esencia de este servicio de compasión se refleja en la parábola del buen samaritano (Lucas 10:25-37). Este gesto revela, como señala Santiago, que la verdadera religión es cuidar al vulnerable, al que sufre (Santiago 1:27).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los cuidados paliativos no solo representan un avance médico, sino también la expresión profunda de nuestra fe en Dios, que transforma vidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto requiere el esfuerzo de muchos, pero entendemos que Dios ha puesto esta responsabilidad, lo cual ayuda a abrir puertas para otros con este mismo sentir, además de acompañar vidas y compartir la esperanza. Que todo lo que hagamos sea para que Él sea exaltado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  }
+ }
+}

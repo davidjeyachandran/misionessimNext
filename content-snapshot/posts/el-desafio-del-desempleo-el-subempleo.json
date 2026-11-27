@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:41.392Z\"},\"slug\":\"el-desafio-del-desempleo-el-subempleo\",\"title\":\"El desafío del desempleo, el subempleo\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Según algunas estadísticas, hay un déficit de 1.8 mil millones de empleos a nivel mundial, que va en aumento, sobre todo entre los jóvenes en el mundo árabe y Asia. No es suficiente pensar sólo en términos de creación de puestos de trabajo. Tampoco es suficiente pensar sólo en términos de plantadores de iglesias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gx9F0kKIc4ODeXa3eMYZI/611a2cbc75f94c8e1dabb3176df21eeb/2015-10-BAMVAMOS-pdf.png\",\"width\":763,\"height\":514,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:41.392Z"
+  },
+  "slug": "el-desafio-del-desempleo-el-subempleo",
+  "title": "El desafío del desempleo, el subempleo",
+  "publishDate": "2015-10-01T00:00:00.000Z",
+  "description": "Según algunas estadísticas, hay un déficit de 1.8 mil millones de empleos a nivel mundial, que va en aumento, sobre todo entre los jóvenes en el mundo árabe y Asia. No es suficiente pensar sólo en términos de creación de puestos de trabajo. Tampoco es suficiente pensar sólo en términos de plantadores de iglesias.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2gx9F0kKIc4ODeXa3eMYZI/611a2cbc75f94c8e1dabb3176df21eeb/2015-10-BAMVAMOS-pdf.png",
+   "width": 763,
+   "height": 514,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Uno de los mayores desafíos que enfrentamos es el desempleo, el subempleo y la falta de puestos de trabajo con dignidad. Esto va más allá de la creación de empleo, la mafia también crea puestos de trabajo, lo mismo ocurre con la industria del sexo. Se trata de la creación de puestos de trabajo, con dignidad humana, que honren a Dios y sean buenos para las personas y la sociedad”, dijo Mats Tunehag, co-Presidente de BAMGlobal.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un ejemplo de contribución a un trabajo digno y significativo, es lo que viene realizando Belay Empresas, una organización no lucrativa basada en la fe. Ellos crean empresas para emplear y ayudar a reconstruir las vidas de personas que estuvieron sumergidas en la adicción, que no cuentan con empleo y vivienda, además por haber estado en la cárcel.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“De hecho, ahora, tal vez más que nunca, los líderes de negocios cristianos tienen la oportunidad de jugar un papel fundamental en la transformación de la sociedad y la difusión del evangelio”, dijo Michael R. Baer, empresario, autor de ‘Negocios Como Misión’. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En las zonas creativas donde las necesidades espirituales, económicas y sociales son extremas, los Negocios Como Misión revelan el Evangelio a la comunidad de manera práctica y glorifican a Dios en y a través de los negocios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  }
+ }
+}

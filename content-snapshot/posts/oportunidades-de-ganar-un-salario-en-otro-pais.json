@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:26.987Z\"},\"slug\":\"oportunidades-de-ganar-un-salario-en-otro-pais\",\"title\":\"Oportunidades de ganar un salario en otro país\",\"publishDate\":\"2022-06-02T00:32:00.000Z\",\"description\":\"Actualmente aproximadamente unos 100 médicos están sirviendo con SIM, pero casi todos levantan apoyo para servir en lugares de mucha necesidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/HurWO0cEDxST6bsMOZULF/1220e2d253d1c27edf5f464c96f1d7a7/doc-32_4.jpg\",\"width\":307,\"height\":255,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:26.987Z"
+  },
+  "slug": "oportunidades-de-ganar-un-salario-en-otro-pais",
+  "title": "Oportunidades de ganar un salario en otro país",
+  "publishDate": "2022-06-02T00:32:00.000Z",
+  "description": "Actualmente aproximadamente unos 100 médicos están sirviendo con SIM, pero casi todos levantan apoyo para servir en lugares de mucha necesidad.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/HurWO0cEDxST6bsMOZULF/1220e2d253d1c27edf5f464c96f1d7a7/doc-32_4.jpg",
+   "width": 307,
+   "height": 255,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Actualmente aproximadamente unos 100 médicos están sirviendo con SIM, pero casi todos levantan apoyo para servir en lugares de mucha necesidad. A su vez, hay más oportunidades que nunca para recibir un salario completo o parcial en lugares no alcanzados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero no solo es cuestión de pago, hay varias cosas a considerar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por ejemplo, para profesores de español en Asia, hay que ver bien las opciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Opción A: Hay salario completo, pero esperan que trabajes 65 horas a la semana y es prohibido compartir tu fe ni conversar con los estudiantes fuera del aula.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Opción B: Recibes 70 % de tu presupuesto y no puedes compartir tu fe en el aula, pero puedes visitar a los estudiantes en sus casas y conocer a sus familias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Opción C: Solo cubre tu hospedaje y tus almuerzos, pero tendrás libertad de compartir tu fe con los adultos y empezar estudios bíblicos. ¿Ahora ves? El pago no es el único beneficio, sino la apertura de compartir tu fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Christina Conti, movilizadora con SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

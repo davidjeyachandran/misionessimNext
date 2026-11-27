@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.315Z\"},\"slug\":\"contextualizar-la-mision-cuando-el-manual-no-alcanza\",\"title\":\"Contextualizar la misión: cuando el manual no alcanza\",\"publishDate\":\"2026-09-01T00:27:00.000Z\",\"description\":\"En algunas comunidades de la selva no existe la palabra pelota, ni las palabras izquierda o derecha, y su forma de aprender es distinta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/19Ew7lkWHC3p4kU8ohsBZI/66f38ac70df7c63bd31ad877ba8df0c6/conectando-con-la-comunidad-portada.jpg\",\"width\":768,\"height\":1087,\"description\":\"Portada de la edición «Conectando con la comunidad» de la Revista VAMOS.\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.315Z"
+  },
+  "slug": "contextualizar-la-mision-cuando-el-manual-no-alcanza",
+  "title": "Contextualizar la misión: cuando el manual no alcanza",
+  "publishDate": "2026-09-01T00:27:00.000Z",
+  "description": "En algunas comunidades de la selva no existe la palabra pelota, ni las palabras izquierda o derecha, y su forma de aprender es distinta.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/19Ew7lkWHC3p4kU8ohsBZI/66f38ac70df7c63bd31ad877ba8df0c6/conectando-con-la-comunidad-portada.jpg",
+   "width": 768,
+   "height": 1087,
+   "description": "Portada de la edición «Conectando con la comunidad» de la Revista VAMOS."
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En algunas comunidades de la selva no existe la palabra pelota, ni las palabras izquierda o derecha, y su forma de aprender es distinta. La capacitación normalmente dura un año, pero tomó cuatro años, en parte por el idioma y en parte por el contexto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Nos hemos dado cuenta de que era una barrera llevar un manual o una presentación escrita. No era relevante para ellos, pero cuando nos sentábamos con ellos en el tiempo del almuerzo y conversábamos, eso era más relevante”, dijo Sports Friends Perú director Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sabiamente, la organización con la que Sports Friends trabaja les dijo: “Los hermanos no están entendiendo; mejor siéntense con ellos, vayan con ellos a la comunidad”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Natán comentó que fue una buena decisión no solo hacer una capacitación de tres días, sino pasar ocho días más para interesarse en la vida de ellos y ser recibidos como parte de su comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El año pasado, al escuchar al líder de la comunidad, me dijo: ‘Yo los considero a ustedes mis amigos’. Eso me marcó y pensé: valió la pena viajar tantas horas”, dijo Natán. “A veces nos enfocamos tanto en abarcar la misión que tenemos, en lo que vamos a hacer, que nos olvidamos de las personas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mostrar más interés, no para que haya más ministerios de Sports Friends, sino para demostrar interés primero en ellos como personas, como líderes y en la comunidad, y que ellos puedan alcanzar más comunidades también.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los locales pueden hacer el ministerio de una forma muy buena, incluso mejor que nosotros o que una persona con diez años en un instituto bíblico, porque nadie va a entender mejor el mundo que alguien que haya nacido en ese contexto. Van a ser más relevantes con su propia comunidad”, dijo Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

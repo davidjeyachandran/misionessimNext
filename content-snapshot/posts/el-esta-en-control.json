@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:47.030Z\"},\"slug\":\"el-esta-en-control\",\"title\":\"Él está en control\",\"publishDate\":\"2012-06-01T00:07:00.000Z\",\"description\":\"“Cuando el cáncer atacó a mi padre, me di cuenta que él no era Superman, que el hecho de que dedicara su vida a servir a Dios no garantizaba que no pueda pasar \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xh1SCndzfio90ajodqCbh/24212e01e545da38227c5ccb60d21476/portadasaludf_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Salud Física: 2012 junio\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:47.030Z"
+  },
+  "slug": "el-esta-en-control",
+  "title": "Él está en control",
+  "publishDate": "2012-06-01T00:07:00.000Z",
+  "description": "“Cuando el cáncer atacó a mi padre, me di cuenta que él no era Superman, que el hecho de que dedicara su vida a servir a Dios no garantizaba que no pueda pasar ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1xh1SCndzfio90ajodqCbh/24212e01e545da38227c5ccb60d21476/portadasaludf_large.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": "Salud Física: 2012 junio"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Cuando el cáncer atacó a mi padre, me di cuenta que él no era Superman, que el hecho de que dedicara su vida a servir a Dios no garantizaba que no pueda pasar por alguna enfermedad. Dios nos había dado tanto que no podríamos reclamarle nada, así que sólo rogamos por misericordia. Mi padre fue operado y la operación resultó exitosa, las oraciones de muchos se unieron, sin importar si lo conocían o no, gente de diferentes denominaciones y países estaban orando por él; algo muy fuerte nos unía, un lazo de amor fraternal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En medio de la enfermedad, Dios también se manifestó, permitió que otros vean cómo Él tiene cuidado de sus hijos. Los médicos, enfermeros y gente del hospital pudieron ser testigos de lo que es la fe en Cristo. Mi familia fue fortalecida, la iglesia fue edificada y hubo mucho testimonio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi padre aún sigue en tratamientos y revisiones; los doctores no decretan a los pacientes de cáncer totalmente sanos, pero nosotros sabemos que todo está en control de Dios. Mi papá debe seguir cuidando su salud, hay otros males que atentan contra su cuerpo, debe aprender a reposar, hacer ejercicios y cuidarse de ciertas comidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hemos aprendido que una enfermedad no nos puede quitar el gozo de la salvación y el privilegio de servir a Dios. Tal vez la enfermedad puede limitar nuestro accionar, pero el corazón de alguien que ama a Dios no puede ser limitado”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hija de Pastor",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:14.664Z\"},\"slug\":\"dios-da-hijos-especiales-a-padres-especiales\",\"title\":\"¡Dios Da Hijos Especiales, a Padres Especiales!\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"Empezó con un pequeño grupo de participantes y hoy suman 30, los integrantes del ministerio Nuevas Fuerzas, en el Sur de Perú. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2su4P6dZMY865WYhXOeVlx/eff972d78dec58049ab17cd4ba0f7e24/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":778,\"height\":482,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:14.664Z"
+  },
+  "slug": "dios-da-hijos-especiales-a-padres-especiales",
+  "title": "¡Dios Da Hijos Especiales, a Padres Especiales!",
+  "publishDate": "2014-11-01T00:00:00.000Z",
+  "description": "Empezó con un pequeño grupo de participantes y hoy suman 30, los integrantes del ministerio Nuevas Fuerzas, en el Sur de Perú. ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2su4P6dZMY865WYhXOeVlx/eff972d78dec58049ab17cd4ba0f7e24/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
+   "width": 778,
+   "height": 482,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un esfuerzo nacido en el corazón de Ruth y Pablo Turner, misioneros de Latin Link, y que hoy continúa impactando en la vida de jóvenes con Síndrome de Down y retardo mental, en Arequipa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La misión: mostrar a Cristo y su Reino en la vida de jóvenes con habilidades especiales, y en el proceso, integrar a sus familiares y amigos. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Trabajar en la comunicación del Evangelio a personas con corazones y mentes especiales, requiere: entrega, paciencia sobreabundante, amor constante y un gran deseo por aprender de ellos y con ellos acerca de Jesucristo. “He aprendido que ellos dan mucho amor pero también NECESITAN sentirse amados” comparte Betsaida Díaz Martínez, parte de Nuevas Fuerzas sirviendo desde Cuba.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al ver a nuevos jóvenes unirse al ministerio, y a sus padres involucrarse junto con ellos, Betsaida les hace recordar que “Dios les dio hijos especiales, porque ellos son padres especiales” animándoles así a seguir el proceso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El equipo de trabajo abrió las puertas en un aula contigua a la iglesia en la que el esposo de Betsaida sirve como pastor, dos veces por semana, se vive un Evangelio en acción.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La ayuda siempre está presente y hace falta, aún, descubrir el método más acorde para predicarles.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El equipo siempre está dispuesto a recibir nuevos colaboradores, en especial a aquellos que quieran apoyarnos en orientarles en temas precisos para jóvenes y ayudarnos con recursos para discipularles, finaliza Betsaida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

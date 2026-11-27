@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:28.817Z\"},\"slug\":\"donde-no-podemos-ir-personalmente-podemos-ir-virtualmente\",\"title\":\"Donde no podemos  ir personalmente,  podemos ir  virtualmente\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Piensa en esto: 100 páginas webs, 26 lenguajes, más de 1.5 mil millones de presentaciones del Evangelio hechas… y se siguen sumando. ¿Quién habría pensado que el internet podría ayudar con el cumplimiento de la Gran Comisión?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ScSGiYcEC9gFcRHaBs3FK/e4082ac0839b33ea4bef5f3c6ece363e/sin_titulo_28.png\",\"width\":520,\"height\":557,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/donde-no-podemos-ir-personalmente-podemos-ir-virtualmente\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:57:28.817Z"
+  },
+  "slug": "donde-no-podemos-ir-personalmente-podemos-ir-virtualmente",
+  "title": "Donde no podemos  ir personalmente,  podemos ir  virtualmente",
+  "publishDate": "2021-04-18T00:00:00.000Z",
+  "description": "Piensa en esto: 100 páginas webs, 26 lenguajes, más de 1.5 mil millones de presentaciones del Evangelio hechas… y se siguen sumando. ¿Quién habría pensado que el internet podría ayudar con el cumplimiento de la Gran Comisión?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ScSGiYcEC9gFcRHaBs3FK/e4082ac0839b33ea4bef5f3c6ece363e/sin_titulo_28.png",
+   "width": 520,
+   "height": 557,
+   "description": "Hero blog image for <a href=\"/blog/2021-04/donde-no-podemos-ir-personalmente-podemos-ir-virtualmente\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con el 91% de la población global viviendo cerca de una torre celular, ahora tenemos la oportunidad de compartir de Dios con el mundo entero. ¿Y adivina qué? Donde no podemos ir personalmente, podemos ir virtualmente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Son 3 formas en las que Global Media Outreach está presente virtualmente para compartir de Jesús",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "1. Compartiendo de Jesús en línea: Compartimos de Jesús con el mundo en 26 lenguajes al atraer tráfico a nuestros sitios web a través de los buscadores y usando el poder de la optimización de búsqueda (SEO). Encontramos a la gente que está buscando respuestas por tan solo 5 centavos por presentación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "2. Haciendo que la gente crezca en fe: Después de que el Evangelio es presentado, mucha gente decide seguir a Jesús. Cuando lo hacen, los conectamos con uno de nuestros más de 5 mil misioneros en línea. Juntos empiezan un viaje de crecimiento con el nuevo creyente mientras construye una relación personal con Jesucristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "3. Conectando a la tierra: Cuando los misioneros en línea se conectan con personas ansiosas por crecer en su fe, ellos los ayudan a encontrar una comunidad cristiana local. Nuestro equipo ha unido esfuerzos con ministerios alrededor del mundo para asegurar que tengamos iglesias y comunidades listas para conectar a la gente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Global Media Outreach",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:53.900Z\"},\"slug\":\"retos-en-el-equipo\",\"title\":\"Retos en el equipo\",\"publishDate\":\"2023-06-01T00:35:00.000Z\",\"description\":\"Gio del equipo de liderazgo de SIM Latinoamérica relata los retos y aprendizajes de su esfuerzo en los trabajos con equipos multiculturales:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UE7clzuI0JIrK109ObhH9/036a2221fa75be862d6a1a191b78322c/doc-35_4.jpg\",\"width\":1116,\"height\":701,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:53.900Z"
+  },
+  "slug": "retos-en-el-equipo",
+  "title": "Retos en el equipo",
+  "publishDate": "2023-06-01T00:35:00.000Z",
+  "description": "Gio del equipo de liderazgo de SIM Latinoamérica relata los retos y aprendizajes de su esfuerzo en los trabajos con equipos multiculturales:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1UE7clzuI0JIrK109ObhH9/036a2221fa75be862d6a1a191b78322c/doc-35_4.jpg",
+   "width": 1116,
+   "height": 701,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio del equipo de liderazgo de SIM Latinoamérica relata los retos y aprendizajes de su esfuerzo en los trabajos con equipos multiculturales:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. A pesar de que las culturas en Latinoamérica son distintas, en general tenemos mucho en común al enfrentarnos a las realidades de culturas de otras regiones como a las extranjeras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. La presión del campo trae estrés a la relación de trabajo y a la comunión de los obreros, si no estás listo, el diablo utiliza todo eso para dividir y regresar a los obreros del campo con mucha frustración y decepción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Es demasiado fácil bajo el estrés de la adaptación en el campo que los obreros nuevos digan las palabras “el líder no me entiende porque no habla mi idioma natal o porque no entiende mi cultura” y el obrero termina perdiendo el nivel de confianza, respeto, comunicación con su líder de campo y termina aislándose. Esto termina normalmente en una prematura pérdida del equipo o dejar el campo completamente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. Es necesario crear algún mecanismo de inducción al equipo multicultural. Latinoamérica es una fuerza mono lingüista y debe dársele el tiempo de preparación y trabajo al llegar al campo con la perspectiva de alcanzar a ser un equipo fuerte con obreros que perduran y que son efectivos en llevar fruto que permanece en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

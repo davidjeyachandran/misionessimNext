@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:06.720Z\"},\"slug\":\"se-interesaba-por-nuestro-bienestar\",\"title\":\"Se interesaba por nuestro bienestar\",\"publishDate\":\"2025-03-01T00:19:00.000Z\",\"description\":\"Una pastora de una iglesia que nos apoya constantemente se comunicaba con nosotros para saber cómo estábamos y conocer con interés las implicaciones de servir e\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bykUrFepNhMGLxaAVkql9/dc23027b2734c8c3ef2c564a60a3c157/doc-19_3.jpg\",\"width\":408,\"height\":345,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:06.720Z"
+  },
+  "slug": "se-interesaba-por-nuestro-bienestar",
+  "title": "Se interesaba por nuestro bienestar",
+  "publishDate": "2025-03-01T00:19:00.000Z",
+  "description": "Una pastora de una iglesia que nos apoya constantemente se comunicaba con nosotros para saber cómo estábamos y conocer con interés las implicaciones de servir e",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5bykUrFepNhMGLxaAVkql9/dc23027b2734c8c3ef2c564a60a3c157/doc-19_3.jpg",
+   "width": 408,
+   "height": 345,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una pastora de una iglesia que nos apoya constantemente se comunicaba con nosotros para saber cómo estábamos y conocer con interés las implicaciones de servir en el Amazonas específicamente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No se interesaba tanto por los logros o frutos del trabajo sino por nuestro bienestar y ánimo para continuar sirviendo en esta área geográfica tan complicada cultural y económicamente. Eso nos daba alivio y oportunidades para compartir nuestras ansiedades y necesidades con confianza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El tener personas interesadas en cuidar de nosotros como personas es una muestra clara de cuidado integral. Los misioneros somos personas con las mismas necesidades y limitaciones que cualquier creyente u obrero en el ministerio, solo que en un contexto transcultural.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tener personas que te animen e inviten a compartir tus ansiedades, miedos, debilidades y necesidades contribuye al alivio y equilibrio emocional, así como también a la búsqueda de soluciones y salidas a las situaciones que comúnmente atravesamos en el campo misionero y no atendemos conscientemente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luis y Luz Lara, misioneros con WEC en el Amazonas de Brasil",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

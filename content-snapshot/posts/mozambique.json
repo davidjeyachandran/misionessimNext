@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.964Z\"},\"slug\":\"mozambique\",\"title\":\"Mozambique\",\"publishDate\":\"2013-07-01T00:07:00.000Z\",\"description\":\"Mozambique ha disfrutado de paz y libertad religiosa desde que terminó la guerra en 1992.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ya3b0mSCyi0wX6R5ZPXe0/f20f7c3ec2e78c8fa894db5ebdecaf92/doc-7_6.jpg\",\"width\":697,\"height\":546,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.964Z"
+  },
+  "slug": "mozambique",
+  "title": "Mozambique",
+  "publishDate": "2013-07-01T00:07:00.000Z",
+  "description": "Mozambique ha disfrutado de paz y libertad religiosa desde que terminó la guerra en 1992.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/ya3b0mSCyi0wX6R5ZPXe0/f20f7c3ec2e78c8fa894db5ebdecaf92/doc-7_6.jpg",
+   "width": 697,
+   "height": 546,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mozambique ha disfrutado de paz y libertad religiosa desde que terminó la guerra en 1992. Ha sido llamado el país más pobre del mundo debido a la explotación colonial por 470 años, seguida de 30 años de brutal lucha de guerrillas y muchos años de opresión política. La infraestructura fue devastada, pero ahora está siendo lentamente reconstruida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es un país encantador, pero con mucha necesidad espiritual. La gente es muy receptiva y muchos lugares están abiertos al Evangelio, así que los misioneros son bienvenidos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El enfoque de ministerio es plantar iglesias entre los musulmanes y animistas. Formar líderes y crear ministerios de apoyo para el desarrollo firme de la iglesia es algo urgente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También es necesario trabajar con niños y adolescentes, enseñándoles oficios y entrenándolos en deportes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hace falta habilidades ocupacionales que son requeridas para ayudar en el desarrollo comunitario, existen ministerios en los hospitales y clínicas también.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Entrega, perseverancia y paciencia son necesarias aquí”, dijo Obed.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

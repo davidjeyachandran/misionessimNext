@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:16.245Z\"},\"slug\":\"la-narracion-en-diez-pasos\",\"title\":\"La narración en diez pasos\",\"publishDate\":\"2013-09-01T00:12:00.000Z\",\"description\":\"1. Seleccione un principio bíblico, y asegúrese de que sea claro y simple.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ZLpecEqdKM7OwQGclxhEx/b66be24865f98468b1a11c53eff0dca4/oralidadportada_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Alcanzando a los Aprendices de Orales: 2013 septiembre\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:16.245Z"
+  },
+  "slug": "la-narracion-en-diez-pasos",
+  "title": "La narración en diez pasos",
+  "publishDate": "2013-09-01T00:12:00.000Z",
+  "description": "1. Seleccione un principio bíblico, y asegúrese de que sea claro y simple.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2ZLpecEqdKM7OwQGclxhEx/b66be24865f98468b1a11c53eff0dca4/oralidadportada_large.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": "Alcanzando a los Aprendices de Orales: 2013 septiembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Seleccione un principio bíblico, y asegúrese de que sea claro y simple. 2. Considere las cuestiones de cosmovisión de un grupo elegido de gente de modo que sepamos cómo elegir las historias correctas y cómo contar esas historias. 3. Identifique los puentes pertinentes, las barreras y las lagunas en la cosmovisión de aquél grupo elegido de gente de modo que sepamos cómo dirigirnos a ellos. 4. Seleccione las historias bíblicas que necesitan ser comunicadas para transmitir este principio o concepto a la cosmovisión de ellos. 5. Elabore la historia y planee el diálogo que va a seguir a la historia de modo que aprendan como esta historia bíblica se dirige a una cuestión crítica de la cosmovisión que ellos tienen. 6. Cuente la historia de forma apropiada a la cultura (incluyendo narrativa, baile, canto o lecciones de valores. 7. Facilite el diálogo que los ayudará a descubrir las verdades y las aplicaciones, usualmente haciendo preguntas. 8. Guíe al grupo para obedecer el principio bíblico de modo que pueda ser vivido en sus vidas de manera práctica. 9. Establezca responsabilidad dentro del grupo para ayudarse mutuamente a obedecer el principio bíblico. 10. Anime al grupo a reproducir todo esto modelando el principio en sus propias vidas y luego contando las historias a otras personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

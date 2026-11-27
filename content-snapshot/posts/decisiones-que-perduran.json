@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:48.311Z\"},\"slug\":\"decisiones-que-perduran\",\"title\":\"Decisiones que Perduran\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"No importa cuando lo hagas o el tiempo que inviertas en enseñar a los niños, ellos nunca olvidarán lo que aprendieron. Si lo hacemos, habremos formado una profunda compasión y mentalidad por las misiones que se quedaran con ellos hasta la edad adulta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5hORTq9e9rNrqVhVOT8slZ/f96c427df4091de279576dfb7645fdfd/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":431,\"height\":577,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:59:48.311Z"
+  },
+  "slug": "decisiones-que-perduran",
+  "title": "Decisiones que Perduran",
+  "publishDate": "2014-04-01T00:00:00.000Z",
+  "description": "No importa cuando lo hagas o el tiempo que inviertas en enseñar a los niños, ellos nunca olvidarán lo que aprendieron. Si lo hacemos, habremos formado una profunda compasión y mentalidad por las misiones que se quedaran con ellos hasta la edad adulta.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5hORTq9e9rNrqVhVOT8slZ/f96c427df4091de279576dfb7645fdfd/2014-04-MovilJuventudVAMOS-pdf.png",
+   "width": 431,
+   "height": 577,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Gabriela, quien ya es adulta, respondió a su llamado misionero a los 12 años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Respondí al llamado misionero luego de leer cinco veces consecutivas un libro de inspiración de una misionera argentina que trabajó en comunidades indígenas”, dijo Gabriela Montiel de Argentina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A partir de ese momento se involucró en el trabajo en la iglesia, con niños, obra misionera, música y todo en lo que pudiera servir a Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después de estudiar junto a su esposo en el instituto bíblico y Dios los llevó al mismo lugar donde había servido la misionera que tanto la había inspirado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Trabajaron allí 15 años, en trabajo social y en la capacitación a los líderes de las iglesias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después, desde hace 6 años, se encarga de enviar misioneros como parte de la Agencia Misionera Internacional, y movilizar a las iglesias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Dios me ha bendecido ricamente en todo mi servicio a Él en Su obra, ya que he tenido el privilegio de ver como muchos de los niños en los cuales sembré la pasión misionera hoy están en el campo sirviendo en África, Inglaterra y Argentina”, dijo Gabriela. Ella lleva más de 3 décadas sirviendo al Señor.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Actualmente, da talleres de movilización a las misiones en la niñez, a las iglesias que lo solicitan y capacita a maestros que trabajan en el ministerio de la niñez en sus congregaciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“No solo Dios me ha permitido inspirar a niños y jóvenes de su pueblo sino primeramente a mis propios hijos. ¡Bendito sea su Nombre!” dijo Gabriela.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
+  }
+ }
+}

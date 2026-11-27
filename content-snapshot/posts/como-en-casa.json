@@ -1,0 +1,193 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:31.741Z\"},\"slug\":\"como-en-casa\",\"title\":\"Como en casa\",\"publishDate\":\"2013-01-01T00:08:00.000Z\",\"description\":\"La adaptación al campo es un proceso largo, por eso es bueno que lleves contigo algunas cosas que te hagan sentir en casa, que aunque estés a miles de kilómetro\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SDPbNo6udYyFd21ozJVml/6f830fcebd379abd017b6b72eac9ceea/doc-8_3.jpg\",\"width\":530,\"height\":361,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:31.741Z"
+  },
+  "slug": "como-en-casa",
+  "title": "Como en casa",
+  "publishDate": "2013-01-01T00:08:00.000Z",
+  "description": "La adaptación al campo es un proceso largo, por eso es bueno que lleves contigo algunas cosas que te hagan sentir en casa, que aunque estés a miles de kilómetro",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1SDPbNo6udYyFd21ozJVml/6f830fcebd379abd017b6b72eac9ceea/doc-8_3.jpg",
+   "width": 530,
+   "height": 361,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La adaptación al campo es un proceso largo, por eso es bueno que lleves contigo algunas cosas que te hagan sentir en casa, que aunque estés a miles de kilómetros de tu casa, amigos e iglesia, te ayuden a asimilar el cambio y te fortalezcan anímicamente. La misionera Julieta Murillo nos dio algunas sugerencias:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una foto familiar, foto de amigos y foto de tu iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una Biblia de estudio o tu Biblia favorita.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Café o té de tu país para tomar en ocasiones especiales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una bandera pequeña de tu país para decorar tu cuarto o para eventos especiales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Un CD con alabanzas cristianas, preferible una grabación del ministerio de alabanza de tu propia iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Un CD de música folclórica típica de tu país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Tu ropa de dormir (pijama) favorita.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Recetas de 2 ó 3 platos típicos de tu país, con el fin de cocinar para otras personas de tu equipo de campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una o dos películas en tu idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una agenda pequeña de contactos escritos en clave, de tu país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una funda especial de almohada que te recuerde a tu casa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Personaliza esta lista de acuerdo a las cosas que para ti, serían las que te harán recordar a tu hogar y a tus amigos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

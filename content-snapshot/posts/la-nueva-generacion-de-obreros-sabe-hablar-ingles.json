@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:17.294Z\"},\"slug\":\"la-nueva-generacion-de-obreros-sabe-hablar-ingles\",\"title\":\"La nueva generación de obreros sabe hablar inglés\",\"publishDate\":\"2022-09-01T00:11:00.000Z\",\"description\":\"Quiero compartir con ustedes sobre la importancia de invertir en los obreros, en su aprendizaje del idioma que necesitan para el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/01soRDh50fBRrxkgBUq07M/7e3d39d25e9cca1e1c3233ff2685530b/doc-11_5.jpg\",\"width\":290,\"height\":377,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:17.294Z"
+  },
+  "slug": "la-nueva-generacion-de-obreros-sabe-hablar-ingles",
+  "title": "La nueva generación de obreros sabe hablar inglés",
+  "publishDate": "2022-09-01T00:11:00.000Z",
+  "description": "Quiero compartir con ustedes sobre la importancia de invertir en los obreros, en su aprendizaje del idioma que necesitan para el campo misionero.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/01soRDh50fBRrxkgBUq07M/7e3d39d25e9cca1e1c3233ff2685530b/doc-11_5.jpg",
+   "width": 290,
+   "height": 377,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Quiero compartir con ustedes sobre la importancia de invertir en los obreros, en su aprendizaje del idioma que necesitan para el campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la mayoría de los equipos hay un lenguaje compartido que es el inglés, con el cual se desenvuelven en su trabajo, se desempeñan en el campo y se relacionan con otros obreros del equipo. Pero también hay otros idiomas que se deben aprender, idiomas locales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La nueva generación de obreros tiene la capacidad de adaptarse a los cambios del mundo. Eso también significa la capacidad de asimilar los idiomas, las herramientas que tienen (apps, cursos virtuales, academias de educación, etc.), lo que permite al obrero acceder más rápido a prepararse para un idioma como el inglés, francés, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nosotros como pastores debemos entender que el obrero necesita tiempo y recursos para esta preparación. Tiempo antes de salir al campo y durante el campo. Al llegar al campo, nosotros lo que hacemos normalmente es dar un periodo de adaptación a la cultura, pero de aprendizaje del nuevo idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así que espero que podamos tener paciencia con los obreros que están saliendo. Muchos ya tienen el inglés, pero necesitan adquirir un nuevo idioma y esto va a tomar en promedio de 2 a 3 años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así que pastores, tenemos que ser pacientes. La Iglesia debe aprender a esperar a que los obreros tomen bien las herramientas para poder hacer un trabajo efectivo en el campo. No hay nada peor que compartir el mensaje del Evangelio de forma distorsionada con un mal idioma aprendido y generar confusiones en el oyente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Iván Bonilla, director nacional de misiones para la Alianza de Colombia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

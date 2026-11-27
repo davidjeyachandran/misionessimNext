@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.496Z\"},\"slug\":\"gratuito-porque-cristo-ya-pago-el-precio\",\"title\":\"Gratuito porque Cristo ya pagó el precio\",\"publishDate\":\"2026-09-01T00:18:00.000Z\",\"description\":\"Como familia servimos localmente en el sur de Chile, en la región de La Araucanía.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/S4diUvOLRR3vJpKSBHSOs/d3162e2a72f3e7d50bbe12c042d499c5/doc-18_3.jpg\",\"width\":676,\"height\":753,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.496Z"
+  },
+  "slug": "gratuito-porque-cristo-ya-pago-el-precio",
+  "title": "Gratuito porque Cristo ya pagó el precio",
+  "publishDate": "2026-09-01T00:18:00.000Z",
+  "description": "Como familia servimos localmente en el sur de Chile, en la región de La Araucanía.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/S4diUvOLRR3vJpKSBHSOs/d3162e2a72f3e7d50bbe12c042d499c5/doc-18_3.jpg",
+   "width": 676,
+   "height": 753,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como familia servimos localmente en el sur de Chile, en la región de La Araucanía. Nuestra iglesia ha levantado un Departamento de Misiones con diecisiete años de trayectoria, al que hemos llamado “Misiones Araucanía”. Durante este tiempo hemos desarrollado distintas actividades para impactar a la comunidad y llevar el mensaje del Evangelio con nuevas estrategias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para dar contexto: La Araucanía es una de las regiones más rezagadas en varios indicadores, especialmente en lo socioeconómico. Por eso, cualquier iniciativa que aporte a cubrir necesidades es muy valorada. Dentro de la región existe una comuna que limita con Argentina, extensa en territorio, pero poco habitada y con escaso acceso a prestaciones médicas. Allí, en la comunidad indígena Mallín del Treile, hemos organizado al menos tres operativos médicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La acogida ha sido muy positiva. Los vecinos agradecen la presencia de profesionales que se presentan como cristianos, y han podido experimentar de manera tangible el amor de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se ofrecieron atenciones en salud general, fonoaudiología, kinesiología, psicología, odontología, podología, entre otras; además de servicios sociales como peluquería, orientación sobre programas estatales e incluso asesorías y reparaciones menores de automóviles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Económicamente, estas prestaciones suelen tener costos elevados, y algunos beneficiarios dudaban de que fueran gratuitas. Para aclararlo, el equipo diseñó volantes con la frase: “Esta prestación es gratuita. Nuestro Señor Jesucristo pagó el precio.” Esa declaración provocaba reflexión y abría la oportunidad de compartir las Buenas Nuevas de Salvación. Finalmente, se invitaba a los asistentes a pasar por la “Estación de Oración”, donde podían presentar sus motivos y recibir oración de hermanos y hermanas preparados para acompañarlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Alexis y Yomally, misioneros chilenos trabajando en la capacitación y movilización de la iglesia local aunque sea un vaso de agua fría, por tratarse de un discípulo, no perderá su recompensa.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La vida cotidiana se convierte en un acto de fe y adoración. “Y todo lo que hagan, sea de palabra o de obra, háganlo en el nombre del Señor Jesús, dando gracias a Dios Padre por medio de él.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

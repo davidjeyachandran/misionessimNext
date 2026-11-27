@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:29.019Z\"},\"slug\":\"listo\",\"title\":\"¿Listo?\",\"publishDate\":\"2024-12-01T00:17:00.000Z\",\"description\":\"Los candidatos misioneros llenan aplicaciones, se esfuerzan mucho y parecen estar listos para servir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gxZcFdiJvG1Ep8jnu9X45/922a5e20f1b0df5a7921edfd4afcd4eb/doc-17_4.jpg\",\"width\":536,\"height\":357,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:29.019Z"
+  },
+  "slug": "listo",
+  "title": "¿Listo?",
+  "publishDate": "2024-12-01T00:17:00.000Z",
+  "description": "Los candidatos misioneros llenan aplicaciones, se esfuerzan mucho y parecen estar listos para servir.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2gxZcFdiJvG1Ep8jnu9X45/922a5e20f1b0df5a7921edfd4afcd4eb/doc-17_4.jpg",
+   "width": 536,
+   "height": 357,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los candidatos misioneros llenan aplicaciones, se esfuerzan mucho y parecen estar listos para servir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Pero la realidad es que nunca se está totalmente preparado para todos los retos al carácter que se presentan al llegar al campo. De repente, uno se encuentra sin entender el idioma y costumbres. La presión puede crecer y exprimir reacciones de frustración, enojo y desanimo”, dijo Gio Pineda, director de SIM Latinoamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La famosa curva de adaptación es real y es normal. La meta del nuevo obrero es poder experimentarla en la llenura del Espíritu Santo hasta llegar a una estabilidad emocional, física y espiritual en el campo.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es con el poder de Dios que haya una transformación, pero también nos toca a nosotros entregarnos y hacer ejercicios espirituales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mejorar el carácter no es de la noche a la mañana. Es un proceso de experiencias, aprendiendo de errores y entregándonos al Señor y Su poder.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cuáles son algunos ejercicios espirituales que nos lleva más cerca a Dios y nos hace más como Jesús?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No es si te equivocas, es tu actitud frente a las fallas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

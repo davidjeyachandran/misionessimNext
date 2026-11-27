@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:30.695Z\"},\"slug\":\"como-un-equipo-en-campo-de-juego\",\"title\":\"Como un equipo en campo de juego\",\"publishDate\":\"2024-05-29T16:50:52.000Z\",\"description\":\"Antes de venir al campo transcultural, ayuda mucho haber sido parte o haber liderado un equipo en casa (no necesariamente transcultural). La importancia de saber trabajar en un equipo es clave para sumar efectivamente en un equipo en el campo.Es una gran bendición tener un equipo en el campo, muchos no lo tienen, pasan años\",\"categories\":[\"Cuidado integral\",\"Oración\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Dhyl7OnMc4sBr3EGnEHRj/1964f888e4bd4d88f9ade42dccad1284/como-un-equipo-en-campo-de-juego.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:14:30.695Z"
+  },
+  "slug": "como-un-equipo-en-campo-de-juego",
+  "title": "Como un equipo en campo de juego",
+  "publishDate": "2024-05-29T16:50:52.000Z",
+  "description": "Antes de venir al campo transcultural, ayuda mucho haber sido parte o haber liderado un equipo en casa (no necesariamente transcultural). La importancia de saber trabajar en un equipo es clave para sumar efectivamente en un equipo en el campo.Es una gran bendición tener un equipo en el campo, muchos no lo tienen, pasan años",
+  "categories": [
+   "Cuidado integral",
+   "Oración",
+   "Trabajo en equipo"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4Dhyl7OnMc4sBr3EGnEHRj/1964f888e4bd4d88f9ade42dccad1284/como-un-equipo-en-campo-de-juego.jpg",
+   "width": 1279,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Antes de venir al campo transcultural, ayuda mucho haber sido parte o haber liderado un equipo en casa (no necesariamente transcultural). La importancia de saber trabajar en un equipo es clave para sumar efectivamente en un equipo en el campo.Es una gran bendición tener un equipo en el campo, muchos no lo tienen, pasan años para encontrar un equipo donde encajar y que te acepten. Asimismo, cuesta mucho formar un equipo de trabajo en el campo.Ser llanero solitario en el campo no es estratégico para el trabajo efectivo y fructífero.Es una tremenda necesidad tener un equipo en el campo para meter los goles, derribar el arco y las fortalezas de las tinieblas. Si alguien desea salir o cambiar de equipo es muy saludable, sin embargo, como obreros del Señor debemos salir por la puerta, agradecidos y bendiciendo al resto del equipo; arreglando las diferencias y malentendidos bajo los marcos bíblicos.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Roshni, sirviendo al sur de Asia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Orando en unidad",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al entender la importancia de la oración por las mujeres del islam, Cristina Gumbs de Panamá, Romina Manzini de Argentina, y Adriana Salcedo de Colombia, decidieron empezar a orar, por lo que abrieron el grupo llamado, Detrás del Velo, en septiembre del año 2020.Este equipo multicultural se formó para orar por las peticiones de Visión 5.9 (Ministerio de alcance a las etnias y pueblos musulmanes).“En la experiencia en el campo misionero, uno aprende a respetar esto, a darse cuenta que entre más personas lleguen a tu equipo, trae riqueza. Tú solo no vas a avanzar. No se trata de ser protagonista, de llevar un nombre, aparte del nombre de Jesucristo,” dijo Adriana.Al trabajar juntas, vieron que todas tenían ganas de servir y ser responsables, aunque el ministerio es virtual.“Nos estamos moviendo, estamos a miles de kilómetros de distancia, pero en Dios no hay distancia, en unidad, como cuerpo, buscando Su voluntad, en Su propósito, a lo que Él quiere hacer”, dijo Romina.El equipo dice que Dios les unió con el mismo propósito y llamado.“Dios juntó mujeres que estaban a tiempo completo en la obra y pueden identificar los principios espirituales de cómo se maneja la obra de Dios. Esto lo hizo Dios, escogió las personas idóneas, en ministerios de trayectoria”, concluyó Cristina.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Los movilizadores SIM del equipo Venezuela apoyaron con las entrevistas",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

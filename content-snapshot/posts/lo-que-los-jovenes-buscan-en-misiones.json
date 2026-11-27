@@ -1,0 +1,217 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:46.029Z\"},\"slug\":\"lo-que-los-jovenes-buscan-en-misiones\",\"title\":\"Lo que los jóvenes buscan en misiones\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Lo que los jóvenes buscan en misiones\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/GL2Zzs5Vvt5k4IvYQ8rX8/a624520765d3f8f509b2d7c680606b97/lo_que_los_jovenes_buscan_en_misiones.jpg\",\"width\":559,\"height\":421,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/lo-que-los-jovenes-buscan-en-misiones\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:46.029Z"
+  },
+  "slug": "lo-que-los-jovenes-buscan-en-misiones",
+  "title": "Lo que los jóvenes buscan en misiones",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Lo que los jóvenes buscan en misiones",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/GL2Zzs5Vvt5k4IvYQ8rX8/a624520765d3f8f509b2d7c680606b97/lo_que_los_jovenes_buscan_en_misiones.jpg",
+   "width": 559,
+   "height": 421,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/lo-que-los-jovenes-buscan-en-misiones\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Poner más énfasis a las causas que a las organizaciones y jerarquías.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Redefinir y profundizar los conceptos tradicionales.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ser parte de algo importante.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Experimentar las cosas con los cinco sentidos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Aprender haciendo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Usar herramientas tanto físicas como virtuales.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Mirar al mundo sin límites ni barreras.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Trabajar en la justicia social.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Participar en el cuidado del medio ambiente",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

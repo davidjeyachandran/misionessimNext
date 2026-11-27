@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:30.946Z\"},\"slug\":\"abriendo-puertas\",\"title\":\"Abriendo puertas\",\"publishDate\":\"2011-05-01T00:02:00.000Z\",\"description\":\"David Bronkema, Director del Programa Internacional de Desarrollo de la Universidad de Eastern.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MkENV7RVnqhwocOBqYBug/f0624a64aecb3e6de555e2bea8e36f0b/doc-2_5.jpg\",\"width\":203,\"height\":135,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:30.946Z"
+  },
+  "slug": "abriendo-puertas",
+  "title": "Abriendo puertas",
+  "publishDate": "2011-05-01T00:02:00.000Z",
+  "description": "David Bronkema, Director del Programa Internacional de Desarrollo de la Universidad de Eastern.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4MkENV7RVnqhwocOBqYBug/f0624a64aecb3e6de555e2bea8e36f0b/doc-2_5.jpg",
+   "width": 203,
+   "height": 135,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David Bronkema, Director del Programa Internacional de Desarrollo de la Universidad de Eastern.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "BAM explica y justifica al sector empresarial como un sector de trabajo para los misioneros cristianos. Todo el mundo está bajo el dominio de Cristo y es nuestra responsabilidad hacer efectivo ese dominio. Por la forma en que está estructurado responde a los dos mandamientos que son amar a Dios y el segundo amar al prójimo yendo más allá de sólo dar empleo, sino también ir involucrándonos en las estructuras de la sociedad y ser sal en cuanto a la justicia y en cuanto a la pobreza. Y cumple el segundo mandamiento al hacer discípulos a todas las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "BAM abre la puerta para que se dé testimonio del poder del Evangelio en donde las dos fuerzas en constante lucha (los empresarios y la sociedad civil) se puedan unir, con la finalidad de que haya un entendimiento de que los negocios son de Dios y es algo que Él ha bendecido. Siempre y cuando los empresarios de BAM estén siguiendo los principios bíblicos para hacer negocios, y allí hay un gran potencial para que el movimiento misionero mundial aproveche las áreas de acción de BAM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.404Z\"},\"slug\":\"tienes-un-plan\",\"title\":\"¿Tienes un plan?\",\"publishDate\":\"2013-02-01T00:06:00.000Z\",\"description\":\"Planifica y conversa cómo manejarás situaciones de emergencia, si habrá un presupuesto en estos casos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1r70sfPbobIgrgY0DbAnC4/45aa00b69f1f76033798b4ce95afce0b/doc-6_2.jpg\",\"width\":256,\"height\":386,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.404Z"
+  },
+  "slug": "tienes-un-plan",
+  "title": "¿Tienes un plan?",
+  "publishDate": "2013-02-01T00:06:00.000Z",
+  "description": "Planifica y conversa cómo manejarás situaciones de emergencia, si habrá un presupuesto en estos casos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1r70sfPbobIgrgY0DbAnC4/45aa00b69f1f76033798b4ce95afce0b/doc-6_2.jpg",
+   "width": 256,
+   "height": 386,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Planifica y conversa cómo manejarás situaciones de emergencia, si habrá un presupuesto en estos casos. Si requerirás de personas en tu país enviador que tengan una carta poder, etc.:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Robo (ya sea en calle o que entren a tu casa). Manejo de situación, con quién podrías contactarte, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Un accidente grave que te haga permanecer en el hospital (a ti o a tus familiares). Pagos de hospital, transporte en caso de estar en lugares remotos, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• En caso de caer enfermo de gravedad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Accidentes que te dejen inhabilitado (a ti o a tus familiares).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• En caso de muerte, alguien de tu familia estando en el campo o uno de tus familiares mientras te encuentras lejos de tu país. Trámites de entierro, poderes legales, con quién dejar a los hijos si los padres mueren, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Secuestro, situación de rehén.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Abuso sexual, acoso, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Un desastre natural",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Expulsión del país donde estás sirviendo. ¿A quién acudir?, ¿quién decide dónde vas?, ¿cómo se cubrirán los gastos de viaje?, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Otros",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/seguridad-en-el-campo",
+   "title": "Seguridad en el campo"
+  }
+ }
+}

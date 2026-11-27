@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:55.048Z\"},\"slug\":\"la-meta-es-ver-fruto\",\"title\":\"La meta es ver fruto\",\"publishDate\":\"2025-12-01T00:05:00.000Z\",\"description\":\"SIM Latinoamérica es una entidad reconocida de SIM Internacional que trabaja en cooperación con el movimiento misionero latino para llevar el evangelio a los me\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2CdvQti9rFsvCdn0QL4Pgd/751db4e4a5423cd0adabbe6d88ec3cc9/doc-5_5.jpg\",\"width\":883,\"height\":589,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:55.048Z"
+  },
+  "slug": "la-meta-es-ver-fruto",
+  "title": "La meta es ver fruto",
+  "publishDate": "2025-12-01T00:05:00.000Z",
+  "description": "SIM Latinoamérica es una entidad reconocida de SIM Internacional que trabaja en cooperación con el movimiento misionero latino para llevar el evangelio a los me",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2CdvQti9rFsvCdn0QL4Pgd/751db4e4a5423cd0adabbe6d88ec3cc9/doc-5_5.jpg",
+   "width": 883,
+   "height": 589,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "SIM Latinoamérica es una entidad reconocida de SIM Internacional que trabaja en cooperación con el movimiento misionero latino para llevar el evangelio a los menos alcanzados en los 80 países donde SIM tiene presencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "SIMLa busca cooperar con iglesias y agencias locales, y caminar con el candidato en un proceso específico que vela por una conexión óptima entre el candidato y el campo, para desarrollar y fortalecer ministerios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tomamos en cuenta las necesidades ministeriales del campo y el perfil del obrero para asegurar que el servicio produzca fruto que permanece y se multiplica en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creemos firmemente que la meta es ver personas llegando a los pies de Cristo y que, a su vez, se reproduzcan en nuevos discípulos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIMLa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sé intencional. Dirígete hacia Su voluntad. Empieza a prepararte y capacitarte. Comienza a dar pasos de fe, y Él te guiará.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Si hay intención sincera y persistimos en ella, nuestra mente empieza a trabajar, pensamos, sentimos, actuamos, nuestros hábitos y carácter son transformados, y todo esto si persistimos en la intención que Dios nos dio”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

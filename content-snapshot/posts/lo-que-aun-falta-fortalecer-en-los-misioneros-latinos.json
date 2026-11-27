@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:34.310Z\"},\"slug\":\"lo-que-aun-falta-fortalecer-en-los-misioneros-latinos\",\"title\":\"Lo que aún falta fortalecer en los misioneros latinos\",\"publishDate\":\"2025-09-01T00:06:00.000Z\",\"description\":\"Los líderes de campos misioneros reconocen muchas cualidades valiosas en los obreros latinos: pasión, cercanía cultural y entrega.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5oqUPERE7wUiJK17iiGN4t/156298b8b05236d528818413b7375c3d/doc-6_4.jpg\",\"width\":281,\"height\":407,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:34.310Z"
+  },
+  "slug": "lo-que-aun-falta-fortalecer-en-los-misioneros-latinos",
+  "title": "Lo que aún falta fortalecer en los misioneros latinos",
+  "publishDate": "2025-09-01T00:06:00.000Z",
+  "description": "Los líderes de campos misioneros reconocen muchas cualidades valiosas en los obreros latinos: pasión, cercanía cultural y entrega.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5oqUPERE7wUiJK17iiGN4t/156298b8b05236d528818413b7375c3d/doc-6_4.jpg",
+   "width": 281,
+   "height": 407,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los líderes de campos misioneros reconocen muchas cualidades valiosas en los obreros latinos: pasión, cercanía cultural y entrega. Sin embargo, también han señalado áreas donde es necesario crecer, especialmente en aspectos del carácter y la actitud.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El 80% de los líderes nacionales consultados afirman que nuestros obreros enfrentan dificultades al gestionar conflictos de manera saludable.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para el 61% de los líderes encuestados, el estilo de vida de los obreros iberoamericanos resulta poco adecuado para el contexto local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se observa la necesidad de mejorar la disposición para cooperar y someterse tanto al equipo como a los líderes nacionales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aprender a depender de otros y permitir que otros también dependan de ellos, es clave para una dinámica misionera saludable.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La resiliencia implica la capacidad de perseverar ante las dificultades del ministerio y de la vida personal, sin perder el enfoque ni la esperanza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "-----------------------------------------",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lee el informe de Levi De Carvalho, sirviendo con el área de investigación de COMIBAM completo aquí:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  }
+ }
+}

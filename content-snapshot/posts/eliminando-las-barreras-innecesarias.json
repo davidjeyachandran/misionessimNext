@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:24.497Z\"},\"slug\":\"eliminando-las-barreras-innecesarias\",\"title\":\"Eliminando las barreras innecesarias\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"A pesar de la existencia del cristianismo en la India desde la llegada del apóstol Tomás, los cristianos todavía representan solo una pequeña minoría de la población (2.3%).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5fAdVV0TwqpY5ZZLvjA3Jv/cbc6600bd2ef0aa72bdbe950067ff489/sin_titulo_49.png\",\"width\":719,\"height\":549,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:36:24.497Z"
+  },
+  "slug": "eliminando-las-barreras-innecesarias",
+  "title": "Eliminando las barreras innecesarias",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "A pesar de la existencia del cristianismo en la India desde la llegada del apóstol Tomás, los cristianos todavía representan solo una pequeña minoría de la población (2.3%).",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5fAdVV0TwqpY5ZZLvjA3Jv/cbc6600bd2ef0aa72bdbe950067ff489/sin_titulo_49.png",
+   "width": 719,
+   "height": 549,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una razón es que, históricamente, muchas barreras culturales han acompañado la presentación del Evangelio a los pueblos hindúes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tradicionalmente, los cristianos que viven entre los pueblos hindúes han rechazado incluso los símbolos de matrimonio que muchas mujeres hindúes casadas aplican en sus frentes como no permitidos para los seguidores de Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, muchos ahora se están alejando de ese legalismo abierto, buscando eliminar las barreras innecesarias para la comunicación y la comprensión del Evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La situación en el mundo hindú es paralela a los problemas entre judíos y gentiles representados en Hechos 13-15 y Gálatas. Hechos 15:28-29 revela que el cambio de comunidad (en ese caso, que los gentiles fueran circuncidados y se adhirieran a la cultura judía) no era necesario, sino más bien el arrepentimiento del pecado y el abandono de los ídolos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por razones como esta y más, la contextualización en la presentación del Evangelio es necesaria. A medida que la Iglesia está aprendiendo y aplicando la lección sobre la eliminación de barreras innecesarias, muchos más hindúes, atraídos por el Espíritu Santo,\ncomprenden y aceptan las Buenas Nuevas y están dedicando sus vidas a seguir a Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Julián y Johanna, quienes sirven en Asia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

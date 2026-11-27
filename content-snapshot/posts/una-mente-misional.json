@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:30.566Z\"},\"slug\":\"una-mente-misional\",\"title\":\"Una mente misional\",\"publishDate\":\"2022-06-02T00:39:00.000Z\",\"description\":\"Hace algunos años R. C. Sproul decía que “cualquier vocación que responde a las necesidades del mundo que Dios creó se puede considerar un llamado divino”, y no\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4dGLHujDGlnQZHBzydC1sL/8b466c45de02a7f72d7a04509e66b099/doc-39_5.jpg\",\"width\":128,\"height\":168,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:30.566Z"
+  },
+  "slug": "una-mente-misional",
+  "title": "Una mente misional",
+  "publishDate": "2022-06-02T00:39:00.000Z",
+  "description": "Hace algunos años R. C. Sproul decía que “cualquier vocación que responde a las necesidades del mundo que Dios creó se puede considerar un llamado divino”, y no",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4dGLHujDGlnQZHBzydC1sL/8b466c45de02a7f72d7a04509e66b099/doc-39_5.jpg",
+   "width": 128,
+   "height": 168,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hace algunos años R. C. Sproul decía que “cualquier vocación que responde a las necesidades del mundo que Dios creó se puede considerar un llamado divino”, y no pudo estar más en lo cierto. Hoy en día, el coronavirus nos ha vuelto a plantear la misma pregunta entorno al trabajo de las misiones. ¿Cómo puede servir un profesional en misiones? La pregunta se torna más desafiante si el campo de acción son los lugares menos alcanzados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta fue la misma pregunta que me hice cuando obtuve una beca para estudiar una maestría en gestión de proyectos sociales en Australia. “Dios, ¿cómo se vincula Australia con la carga misionera que has puesto en mi corazón por Asia?”, le pregunté. Su respuesta en ese momento fue “confía en mí y ten una mente misional”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue precisamente el carácter de esta mentalidad, lo que me permitió entender que no es el oficio per-se lo que abría o cerraba una puerta para servir en Asia, sino la intencionalidad del corazón para saber que lo que tenemos (o queremos tener), puede ser usado por Dios de formas inimaginables.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue así como trabajé como consultor de proyectos en Asia, mientras el corazón se llenaba de convicción al ver a otras personas que le habían dicho “sí” a Dios sin saber el “para qué”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

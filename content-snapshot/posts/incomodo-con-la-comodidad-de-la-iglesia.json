@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:19.431Z\"},\"slug\":\"incomodo-con-la-comodidad-de-la-iglesia\",\"title\":\"Incómodo con la comodidad de la iglesia\",\"publishDate\":\"2009-12-01T00:03:00.000Z\",\"description\":\"Llegué al campo misionero luego de un proceso de servicio dentro de mi iglesia local y muchos años de formación como profesor de escuela dominical, haciendo est\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vMt6qpiu6mQ7jmLp3Y6ay/875afbf09fc2611342f83e2ab8d33f1c/doc-3_2.png\",\"width\":654,\"height\":407,\"description\":null},\"revista\":{\"sys\":{\"id\":\"34xtrme3zYlnKQjSGMKD4S\"},\"slug\":\"/iglesia-y-misiones\",\"title\":\"Iglesia y Misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:19.431Z"
+  },
+  "slug": "incomodo-con-la-comodidad-de-la-iglesia",
+  "title": "Incómodo con la comodidad de la iglesia",
+  "publishDate": "2009-12-01T00:03:00.000Z",
+  "description": "Llegué al campo misionero luego de un proceso de servicio dentro de mi iglesia local y muchos años de formación como profesor de escuela dominical, haciendo est",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6vMt6qpiu6mQ7jmLp3Y6ay/875afbf09fc2611342f83e2ab8d33f1c/doc-3_2.png",
+   "width": 654,
+   "height": 407,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Llegué al campo misionero luego de un proceso de servicio dentro de mi iglesia local y muchos años de formación como profesor de escuela dominical, haciendo estudios de discipulado en las casas, visitando a los miembros de la congregación, tiempo de oración y búsqueda del rostro de Dios. Todo esto sumó a la hora de recibir un llamado específico al campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por primera vez escuché a un misionero extranjero hablar de la Ventana 10-40, en esas conferencias donde se mostraban la necesidad de llevar el Evangelio a lugares donde el nombre de Cristo no había sido ni siquiera mencionado. Esto tocó mi corazón a tal punto que comencé a sentirme incómodo en la comodidad de mi iglesia local. Es así que estoy en las misiones desde hace 20 años y los últimos 10 años han sido de servicio con los grupos étnicos de mi país (Mexico), un tiempo en Cuba y otro en Bolivia sirviendo y capacitándome junamtenet con mi esposa para luego capacitar a otros. Así decidí comprometerme a tiempo completo al Llamado junto con mi esposa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Colombia hemos servido en Capacitación misionera y hemos sido consejeros de candidatos a misioneros como también misioneros de campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para el próximo año planeamos salir a España como misioneros y servir entre la población española en un movimiento de plantación de iglesias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/iglesia-y-misiones",
+   "title": "Iglesia y Misiones"
+  }
+ }
+}

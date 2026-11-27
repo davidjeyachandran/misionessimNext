@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:05.178Z\"},\"slug\":\"quien-es-un-influencer\",\"title\":\"¿Quién es un influencer?\",\"publishDate\":\"2024-03-01T00:06:00.000Z\",\"description\":\"Un influencer o influenciador es una persona activa en redes sociales que, por su estilo de vida, valores o creencias, tiene un peso directo en un cierto número\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/34OAAqV6OmzAlNivb7bjbI/55a3a675c15cbd3221a61f8297ae726d/doc-6_4.jpg\",\"width\":427,\"height\":566,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:05.178Z"
+  },
+  "slug": "quien-es-un-influencer",
+  "title": "¿Quién es un influencer?",
+  "publishDate": "2024-03-01T00:06:00.000Z",
+  "description": "Un influencer o influenciador es una persona activa en redes sociales que, por su estilo de vida, valores o creencias, tiene un peso directo en un cierto número",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/34OAAqV6OmzAlNivb7bjbI/55a3a675c15cbd3221a61f8297ae726d/doc-6_4.jpg",
+   "width": 427,
+   "height": 566,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un influencer o influenciador es una persona activa en redes sociales que, por su estilo de vida, valores o creencias, tiene un peso directo en un cierto número de seguidores y usuarios. Usa esta influencia para promocionar productos, servicios o ideas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En general, las redes sociales pueden ser adictivas y muchos jóvenes pasan horas navegando, teniendo esto un impacto negativo en su salud mental.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aún más se puede caer en comparaciones o tener una distorsión de la realidad vs mundo virtual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estos detalles mencionados en la actualidad en la que vivimos pueden impactar la identidad y autoestima de los que miran los contenidos de esos influencers, y además pueden crear niveles altos de depresión y ansiedad hasta volverse una situación grave.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Hay muchos cristianos influencers que han descubierto cómo utilizar las nuevas herramientas tecnológicas, pero traen la mentalidad heredada de sus padres y sus iglesias anteriores a un nuevo mundo digital. Si van a ser los principales influyentes sobre el estado del cristianismo digital, entonces deberíamos mirar hacia adelante al menos 10 años, y dar un salto a un tiempo esperanzador en el que algunos nativos digitales descubran una manera de seguir a Dios en la nueva realidad\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Andrew Jones, cibermisionero y nómada global",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

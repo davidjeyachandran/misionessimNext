@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.823Z\"},\"slug\":\"un-gimnasio-que-abrio-corazones-y-hogares\",\"title\":\"Un gimnasio que abrió corazones y hogares\",\"publishDate\":\"2026-09-01T00:11:00.000Z\",\"description\":\"Uno de los emprendimientos de conexión con la comunidad fue la participación en el gimnasio para mujeres musulmanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/218cRBHKqFwa3kyfI4AmAE/9f643782fa42ccd9b03db7c309a76189/doc-11_4.jpg\",\"width\":684,\"height\":440,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.823Z"
+  },
+  "slug": "un-gimnasio-que-abrio-corazones-y-hogares",
+  "title": "Un gimnasio que abrió corazones y hogares",
+  "publishDate": "2026-09-01T00:11:00.000Z",
+  "description": "Uno de los emprendimientos de conexión con la comunidad fue la participación en el gimnasio para mujeres musulmanas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/218cRBHKqFwa3kyfI4AmAE/9f643782fa42ccd9b03db7c309a76189/doc-11_4.jpg",
+   "width": 684,
+   "height": 440,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Uno de los emprendimientos de conexión con la comunidad fue la participación en el gimnasio para mujeres musulmanas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Varias integrantes del equipo de obreros se unieron al liderazgo y esfuerzo de Lily y su familia, quienes invirtieron en alquilar un local, instalar el equipo y contratar a un par de musulmanas para apoyar en la administración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El grupo se involucró en oración, participando en los ejercicios y en clases de zumba, entre otras actividades. Karuna, de El Salvador, comentó que las obreras lograron entablar amistades profundas con mujeres de clase media.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Algo que me llamaba la atención era que, mientras estaban en el gimnasio, se les veía más alegres, más ‘libres’ para expresar entusiasmo. En cambio, en la calle sentían la necesidad de mantener una expresión de seriedad debido a su cultura”, dijo Karuna.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las clientas musulmanas abrieron sus casas y sus corazones. “El gimnasio resultó ser una excelente manera de relacionarnos y tener conversaciones espirituales con ellas, ya fuera mientras hacíamos ejercicio o al visitarlas en sus hogares.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La participación de Gio, ahora director de SIM Latinoamérica, consistió en levantar oración el ministerio y junto con el esposo de Lily, dar mantenimiento al gimnasio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Este emprendimiento generó muchísimo contacto con familias de la comunidad. Dios abrió oportunidades para compartir el mensaje del Señor, obsequiar Biblias y orar por muchas necesidades. Sembrando, sembrando, sembrando”, expresó Gio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

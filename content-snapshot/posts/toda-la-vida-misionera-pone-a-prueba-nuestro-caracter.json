@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:28.047Z\"},\"slug\":\"toda-la-vida-misionera-pone-a-prueba-nuestro-caracter\",\"title\":\"Toda la vida misionera pone a prueba nuestro carácter\",\"publishDate\":\"2024-12-01T00:15:00.000Z\",\"description\":\"Como hijos de Dios tenemos un modelo de carácter maduro a seguir: el de Jesucristo, quien supo enfrentar cada situación de la vida de una forma madura y sabia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5MJtzIxH96YLaZpgmV0KYL/843f39494b7887cb07067054fe3be37c/doc-15_4.jpg\",\"width\":501,\"height\":450,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:28.047Z"
+  },
+  "slug": "toda-la-vida-misionera-pone-a-prueba-nuestro-caracter",
+  "title": "Toda la vida misionera pone a prueba nuestro carácter",
+  "publishDate": "2024-12-01T00:15:00.000Z",
+  "description": "Como hijos de Dios tenemos un modelo de carácter maduro a seguir: el de Jesucristo, quien supo enfrentar cada situación de la vida de una forma madura y sabia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5MJtzIxH96YLaZpgmV0KYL/843f39494b7887cb07067054fe3be37c/doc-15_4.jpg",
+   "width": 501,
+   "height": 450,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como hijos de Dios tenemos un modelo de carácter maduro a seguir: el de Jesucristo, quien supo enfrentar cada situación de la vida de una forma madura y sabia. Las presiones propias del día a día, se verán incrementadas en el campo misionero. Por eso es muy importante que podamos desarrollar nuestro carácter con la ayuda del Espíritu Santo en comunión y dependencia constante.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio Pineda, director de la oficina de envío de SIM Latinoamérica nos cuenta: “Todo en el campo va a ser nuevo y puede ser estresante, entonces el obrero debe ir preparado para enfrentar todo eso con la actitud de sumisión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debe entender que la tentación de rebelarse, de sentirse malentendido, de querer dejar al equipo va a ser real y fuerte, esto crea mecanismos para trabajar puntos de tensión. Sin embargo, el proceso de adaptación en el campo, tanto a la vida local, como a la vida de equipo tiene un ritmo y es real. Lleva tiempo y debemos tener paciencia, confiar que el liderazgo tiene experiencia y ha pasado por lo mismo antes, por esa razón se le puede respetar y confiar en el proceso doloroso de la adaptación”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No escuchar a los líderes de campo es un problema recurrente en nuestros misioneros”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Osvaldo, líder de una agencia misionera",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

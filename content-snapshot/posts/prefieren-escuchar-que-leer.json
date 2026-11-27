@@ -1,0 +1,251 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:28.779Z\"},\"slug\":\"prefieren-escuchar-que-leer\",\"title\":\"Prefieren escuchar que leer\",\"publishDate\":\"2020-11-02T00:00:00.000Z\",\"description\":\"Hay diversas formas de hacer una traducción, pero el proceso será el mismo, los pasos pueden ser más específicos, pero aquí los principales:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3AH08KIHkX9cEIKXDCtsMs\"},\"slug\":\"/traduccion-bibilica\",\"title\":\"Traducción Biblica\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4KvvgRrwW8pNekk9MGzXjj/5f8003631856dd401f432c3dc74321f1/palabras_de_vida.jpg\",\"width\":1281,\"height\":800,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-11/prefieren-escuchar-que-leer\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:56:28.779Z"
+  },
+  "slug": "prefieren-escuchar-que-leer",
+  "title": "Prefieren escuchar que leer",
+  "publishDate": "2020-11-02T00:00:00.000Z",
+  "description": "Hay diversas formas de hacer una traducción, pero el proceso será el mismo, los pasos pueden ser más específicos, pero aquí los principales:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4KvvgRrwW8pNekk9MGzXjj/5f8003631856dd401f432c3dc74321f1/palabras_de_vida.jpg",
+   "width": 1281,
+   "height": 800,
+   "description": "Hero blog image for <a href=\"/blog/2020-11/prefieren-escuchar-que-leer\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Janeth Clemente y Jenner Valdivia, misioneros traductores con ILV",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Capacitación en principios de traducción, Paratext (que es el programa que se usa para la traducción, usos y costumbre de la cultura judía, castellano, entre otros).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Hacer el primer borrador, previo a esto hay que estudiar y leer el pasaje que vamos a traducir.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Revisar en grupo lo que se tradujo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Revisar con el consultor a través de una retrotraducción.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comprobación en la comunidad, para saber si la gente entiende la traducción y el mensaje es sencillo y claro. Si hay sugerencias, se discute en el equipo de traducción y se hace los cambios necesarios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Revisar la ortografía, puntuación, vocablos bíblicos, lista de palabras, pasajes paralelos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Aprobación del consultor. Cuando todo está bien y no hay más cambios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Diagramación. Es como la última revisada, por ejemplo, para ver si la puntuación es correcta, también aquí se escoge si el texto irá en dos columnas, el color de la pasta, qué dibujos usaremos, mapas, glosario, etc.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Impresión. Cuando todo está listo, el texto está limpio, se envía normalmente a Corea para la impresión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Mientras está en marcha la traducción, en este último tiempo hemos empezado a imprimir los libros que ya se terminaron y se aprobaron por el consultor, es una versión preliminar, pero queremos que esté disponible para las personas. Esto se realiza versículo a versículo. En cada proceso se revisa la exégesis, la naturalidad, la claridad y la fidelidad a los textos copia de los originales que han llegado hasta nuestros días. El resto del tiempo, se duerme y se come.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/traduccion-bibilica",
+   "title": "Traducción Biblica"
+  }
+ }
+}

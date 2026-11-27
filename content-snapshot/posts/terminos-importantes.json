@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:04.193Z\"},\"slug\":\"terminos-importantes\",\"title\":\"Términos importantes\",\"publishDate\":\"2023-12-01T00:05:00.000Z\",\"description\":\"¿Qué término usan las agencias para el tiempo de regreso de un misionero?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4BTYeiIT2KXfrGgo1QRL2F/4ebb62c54361ee2cfe1f2796d2c4f09f/doc-5_4.jpg\",\"width\":910,\"height\":607,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:04.193Z"
+  },
+  "slug": "terminos-importantes",
+  "title": "Términos importantes",
+  "publishDate": "2023-12-01T00:05:00.000Z",
+  "description": "¿Qué término usan las agencias para el tiempo de regreso de un misionero?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4BTYeiIT2KXfrGgo1QRL2F/4ebb62c54361ee2cfe1f2796d2c4f09f/doc-5_4.jpg",
+   "width": 910,
+   "height": 607,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué término usan las agencias para el tiempo de regreso de un misionero?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tiempo de descanso y visita a las iglesias Retorno o visita a casa Renovación de apoyo misionero Licencia Reingreso Sabático Asignación a casa Vacaciones o tiempo de descanso Furlough",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Usamos el término licencia para el tiempo de regreso de un misionero. Pensamos que sería más entendible para todos. El problema con esta palabra es que sugiere que es tiempo de vacaciones, ¡mientras no lo es! Creo que tendremos que repensarlo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ruth Turner, cuidado integral de Latin Link",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué termino usa tu agencia para el tiempo de “debrief” en español?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Evaluación, reportar, procesar desahogo, Debrief – casi todos usan Un tiempo de fortalecimiento emocional y espiritual Retroalimentación con escuchar activamente Tiempo de desahogo, y de procesar la experiencia misionera",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No estamos evaluando al misionero en un debrief, ya que es un espacio donde ellos pueden procesar, reflexionar, desahogarse y proyectar para el futuro”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ruth Turner, cuidado integral de Latin Link",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

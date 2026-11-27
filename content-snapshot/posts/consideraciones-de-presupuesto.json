@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:23.355Z\"},\"slug\":\"consideraciones-de-presupuesto\",\"title\":\"Consideraciones de presupuesto\",\"publishDate\":\"2022-12-01T00:28:00.000Z\",\"description\":\"Velamos por un fondo previsional de pensiones, de la salud y de un seguro de vida para el misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2NafA4Xk1yaJeONd4yJAZW/ee7c0cc95668287b8d66de3c0d7f3860/doc-28_6.jpg\",\"width\":174,\"height\":240,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:23.355Z"
+  },
+  "slug": "consideraciones-de-presupuesto",
+  "title": "Consideraciones de presupuesto",
+  "publishDate": "2022-12-01T00:28:00.000Z",
+  "description": "Velamos por un fondo previsional de pensiones, de la salud y de un seguro de vida para el misionero.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2NafA4Xk1yaJeONd4yJAZW/ee7c0cc95668287b8d66de3c0d7f3860/doc-28_6.jpg",
+   "width": 174,
+   "height": 240,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Velamos por un fondo previsional de pensiones, de la salud y de un seguro de vida para el misionero. Así el misionero va al campo con toda tranquilidad, y al volver tendrá su fondo provisional mientras cambia de ministerio, luego tendrá su pensión o será beneficiario en la vejez según sea la cobertura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto contribuye a una movilización responsable en el envío de misioneros. Necesitamos apoyar al misionero de una manera comprometida y constante. Buscar que reciban un salario adecuado y beneficios sociales como cualquier otro trabajador, porque ellos son trabajadores del Reino de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sergio Galaz, pastor y miembro de ProVisión Chile",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las agencias trabajan con presupuestos completos considerando todas las necesidades de los misioneros, eso incluye: gastos como seguro médico, jubilación, gastos administrativos, evacuación y capacitaciones. Su deseo es proveer para todas las necesidades del misionero para que sirva a largo plazo sin tomar riesgos o atajos. Los gastos en el presupuesto son resultado de la investigación y experiencia en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

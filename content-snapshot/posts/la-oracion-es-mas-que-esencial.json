@@ -1,0 +1,129 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:33.302Z\"},\"slug\":\"la-oracion-es-mas-que-esencial\",\"title\":\"La oración es más que esencial\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"La oración es más que esencial\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7CquIGV2IMpZuVnt7JOSsJ/f3f80514d1ca54963b2c6d5946b1c9b4/la_oracion_es_mas_que_esencial.jpg\",\"width\":602,\"height\":485,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-oracion-es-mas-que-esencial\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:33.302Z"
+  },
+  "slug": "la-oracion-es-mas-que-esencial",
+  "title": "La oración es más que esencial",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "La oración es más que esencial",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7CquIGV2IMpZuVnt7JOSsJ/f3f80514d1ca54963b2c6d5946b1c9b4/la_oracion_es_mas_que_esencial.jpg",
+   "width": 602,
+   "height": 485,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/la-oracion-es-mas-que-esencial\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia nos insta a no estar afanados por nada (Filipenses 4:6), sino muy por el contrario a descansar en nuestro Señor y en Sus promesas a través de la oración.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Sea que quieras confirmar tu llamado, te estés preparando o ya estés en el campo, no debemos dejar de orar. Es el Señor quien debe tomar cada uno de nuestros pasos, y sin oración eso no es posible”, dijo Andrés León, misionero venezolano.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La oración es el respirar de los hijos de Dios, y si lo vemos desde la perspectiva misionera, Jesús nos instó a orar para que haya más obreros en el campo (Lc. 10:2)“El llamado es divino. Y si vas al campo y si escuchamos que más obreros están siendo enviados es porque el pueblo de Dios está orando”, dijo Andrés",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Conoce sobre la oración en esta ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://www.misionessim.org/revistavamos"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "revista",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para Reflexionar",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para jóvenes: ¿Cuánto tiempo le dedicas a la oración?, ¿pones todos tus planes en la mano de Dios?Para líderes: ¿Ora para que Dios levante jóvenes con llamado en la iglesia local? ¿Cómo anima a sus jóvenes a perseverar en su vida de oración?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

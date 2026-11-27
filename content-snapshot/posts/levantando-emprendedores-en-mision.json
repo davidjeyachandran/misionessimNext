@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:15.923Z\"},\"slug\":\"levantando-emprendedores-en-mision\",\"title\":\"Levantando emprendedores en misión\",\"publishDate\":\"2022-06-02T00:14:00.000Z\",\"description\":\"Los profesionales pueden ser un nexo para llegar a otros con el mensaje más poderoso del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Otuymy24r10pcZs3818TN/7eefdcb489de7b9c11b8e6a9ea0e9901/doc-14_5.jpg\",\"width\":288,\"height\":181,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:15.923Z"
+  },
+  "slug": "levantando-emprendedores-en-mision",
+  "title": "Levantando emprendedores en misión",
+  "publishDate": "2022-06-02T00:14:00.000Z",
+  "description": "Los profesionales pueden ser un nexo para llegar a otros con el mensaje más poderoso del mundo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2Otuymy24r10pcZs3818TN/7eefdcb489de7b9c11b8e6a9ea0e9901/doc-14_5.jpg",
+   "width": 288,
+   "height": 181,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los profesionales pueden ser un nexo para llegar a otros con el mensaje más poderoso del mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos misioneros pueden desarrollar ministerios a través de su negocio, y a la vez, auto sustentarse. El trabajo da credibilidad e identidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Se pueden echar raíces a través de empresas, y cuando podemos conectar con empresas bien establecidas, uno se convierte en una persona de bendición para esta empresa”, dijo Pedro Sifontes, de EmprendiMision en Panamá.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Emprendemision se creó para levantar emprendedores en misión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Creo que la generación que estamos viendo es la más emprendedora. Hay mucha creatividad, muchas ganas de cambiar el mundo, y nosotros necesitamos realmente crear plataformas para que ellos puedan desarrollarse”, dijo Pedro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También le gusta plantar o desarrollar empresas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Si tienes una idea, te ayudamos a que se haga realidad, que la conviertas en una empresa o en un negocio rentable que impacte el reino, para ello desarrollamos nuestra escuela de Emprendedores”, dijo Pedro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ver más sobre Emprendimision en: www.facebook.com/",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "EmprendiMision",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

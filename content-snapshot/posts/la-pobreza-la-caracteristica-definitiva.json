@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:33.199Z\"},\"slug\":\"la-pobreza-la-caracteristica-definitiva\",\"title\":\"La pobreza, la característica definitiva\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Ser mujer, joven y con un bajo nivel de educación son tres rasgos principales de las víctimas de tráfico humano.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2oTSIs4vyQVxQg1YnJPF5C/951a4e05658a5317cc383bcd7cf002b7/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":468,\"height\":514,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:33.199Z"
+  },
+  "slug": "la-pobreza-la-caracteristica-definitiva",
+  "title": "La pobreza, la característica definitiva",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "Ser mujer, joven y con un bajo nivel de educación son tres rasgos principales de las víctimas de tráfico humano.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2oTSIs4vyQVxQg1YnJPF5C/951a4e05658a5317cc383bcd7cf002b7/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 468,
+   "height": 514,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Lo que hace a una persona más vulnerable al tráfico es la pobreza. “Hay dos tipos de pobreza: Pobreza material y pobreza del alma.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ambas hacen a una persona vulnerable para el tráfico”, dice Elise Hilton, autora del libro Un mundo vulnerable: El alto precio del tráfico humano.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ella cuenta que una persona que no tiene los medios necesarios para mantener a su familia, podría caer fácilmente en las promesas de los traficantes de conseguirle un trabajo en otro país y que terminará explotándola.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por otro lado, una chica que piensa que nadie la ama tiene pobreza del alma. Puede que su papá ya no viva con ella o que tenga problemas de drogas o alcohol; puede que su mamá le dé muchas responsabilidades y que por eso no pueda estudiar, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La pobreza del alma hará que una persona joven busque amor y aceptación de un traficante. El traficante hará que ella piensa que es la persona que la amará y se aprovecharán de eso”, afirma Elise.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

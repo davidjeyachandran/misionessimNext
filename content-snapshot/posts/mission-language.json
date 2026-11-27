@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:21.257Z\"},\"slug\":\"mission-language\",\"title\":\"Mission Language\",\"publishDate\":\"2022-09-01T00:17:00.000Z\",\"description\":\"La inspiración es expandir el Reino de Dios usando el idioma inglés como herramienta, esto ayuda a la necesidad de muchos misioneros que se ven en la necesidad \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3l1T4YkATcCWU5B9SBH386/eb49b1f4e20024fc0ca7287f8e0035e9/doc-17_4.jpg\",\"width\":887,\"height\":318,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:21.257Z"
+  },
+  "slug": "mission-language",
+  "title": "Mission Language",
+  "publishDate": "2022-09-01T00:17:00.000Z",
+  "description": "La inspiración es expandir el Reino de Dios usando el idioma inglés como herramienta, esto ayuda a la necesidad de muchos misioneros que se ven en la necesidad ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3l1T4YkATcCWU5B9SBH386/eb49b1f4e20024fc0ca7287f8e0035e9/doc-17_4.jpg",
+   "width": 887,
+   "height": 318,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La inspiración es expandir el Reino de Dios usando el idioma inglés como herramienta, esto ayuda a la necesidad de muchos misioneros que se ven en la necesidad de aprender el idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El inglés es importante, porque es el idioma que se puede utilizar para extender el Reino de Dios en cualquier otro país del mundo”, dijo Maribel Vallejos, profesora en la Academia Mission Language.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las clases son basadas en la Biblia, pero cualquier persona sea cristiana o no, puede inscribirse a la Academia, inician nuevos módulos cada principio de mes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Gracias a Dios ya hemos tenido misioneros que han salido a su país de llamado, y han regresado también, ellos indican que el inglés aprendido en la Academia les sirvió de muchísimo en el campo misionero, es por eso por lo que continúan aprendiendo”, dijo Maribel.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es una comunidad creada para la formación de idiomas, en apoyo al ámbito de las misiones y la sociedad en general. Además, tiene como objetivo ver comunidades apasionadas de seguidores de Jesús en todo el mundo interconectadas a través de los idiomas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gracias a la plataforma de aprendizaje con el contenido de clases, videos y ejercicios, puedes acceder a los cursos de inglés desde cualquier lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Junto con mis amigos Kattya Rodríguez y Daniel Lima, teniamos el sueño de ayudar a misioneros con su necesidad de aprender otros idiomas, pero los propósitos de Dios son más grandes y nos envió un representante de OM para reactivar el área de lenguas, la cual no solo constaba de inglés sino de otros idiomas como el árabe y el mandarín, y cubrir esa necesidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos estuvimos en el mismo sentir de ser flexibles, sensibilizarnos con la necesidad y priorizar la ayuda, dando de gracia lo que de gracia recibimos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creo que más que un instituto, somos una familia en Cristo, con el corazón dispuesto para darnos la mano siempre.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Maribel Vallejos, profesora de ML",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Institutos de idioma",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  }
+ }
+}

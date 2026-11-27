@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:43.418Z\"},\"slug\":\"enfrentamos-oposicion-invisible\",\"title\":\"Enfrentamos oposición invisible\",\"publishDate\":\"2026-03-01T00:14:00.000Z\",\"description\":\"La obra misionera no solo enfrenta desafíos visibles; también se libra una batalla espiritual que busca frenar el avance del Reino.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/35gexkQtAEuMXbgTs4S3iR/0553e892ffbe1968ab576c1938e19b84/doc-14_5.jpg\",\"width\":802,\"height\":1058,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:43.418Z"
+  },
+  "slug": "enfrentamos-oposicion-invisible",
+  "title": "Enfrentamos oposición invisible",
+  "publishDate": "2026-03-01T00:14:00.000Z",
+  "description": "La obra misionera no solo enfrenta desafíos visibles; también se libra una batalla espiritual que busca frenar el avance del Reino.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/35gexkQtAEuMXbgTs4S3iR/0553e892ffbe1968ab576c1938e19b84/doc-14_5.jpg",
+   "width": 802,
+   "height": 1058,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La obra misionera no solo enfrenta desafíos visibles; también se libra una batalla espiritual que busca frenar el avance del Reino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando sirvió en el campo misionero con un equipo multicultural, José Cruz, ahora profesor en el Seminario Teológico de Dallas, nos cuenta de una ruptura por decisiones impuestas sin diálogo que fue un ataque espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Me molestó bastante, al punto que, después de un tiempo, el equipo ya no siguió funcionando y tuvimos que separarnos. Si hubiéramos tenido un mayor acercamiento, un tiempo de oración, transparencia para poder hablar claramente quizás hubiera sido mucho mejor”, dijo José.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Advierte que no todo conflicto es necesariamente espiritual, pero cuando la misión se ve paralizada, es vital discernir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hay quienes le echan la culpa al diablo por todo, y otros que lo ignoran por completo. A veces fallamos por nuestra carne o por el sistema del mundo. Pero también hay oposición real que busca frenar el avance del Evangelio”, dijo José.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

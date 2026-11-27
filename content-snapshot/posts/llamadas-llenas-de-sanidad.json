@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:28.564Z\"},\"slug\":\"llamadas-llenas-de-sanidad\",\"title\":\"Llamadas llenas de sanidad\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"¿Qué debes hacer para responder a las necesidades de las familias de los misioneros?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/61ZAEdW2vqk8Xnejiqvzkv/e0e3d661b1482ad2482444a7fb630623/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":990,\"height\":575,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:28.564Z"
+  },
+  "slug": "llamadas-llenas-de-sanidad",
+  "title": "Llamadas llenas de sanidad",
+  "publishDate": "2015-12-01T00:00:00.000Z",
+  "description": "¿Qué debes hacer para responder a las necesidades de las familias de los misioneros?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/61ZAEdW2vqk8Xnejiqvzkv/e0e3d661b1482ad2482444a7fb630623/2015-12-CuidadoIntegralVAMOS-pdf.png",
+   "width": 990,
+   "height": 575,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El grupo Madres de Impacto (las mamás de nuestros candidatos y misioneros en el campo) se empezó en 2012. Luego de la primera reunión quedamos en hacerlo una vez por mes, pero la verdad no fue posible. Desde ahí me quedé con eso en el corazón y con pena pues cuando nos queríamos reunir, no podían.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entonces pensé, “si no podemos reunirnos, buscaré otra manera de hacerlo”. Pedí que por favor me envíen fecha de nacimiento, el nombre de su mamá, número de teléfono y el nombre de cada uno de los chicos que ya estaban involucrados en el llamado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A través de una llamada me ponía a las órdenes de cada una de ellas y me identificaba. Hasta ahora lo hago y eso me ha permitido conocer sus inquietudes, temores, tristezas y alguna cosa que les esté robando la paz. La confianza ha ido creciendo en cada llamada y de esa manera Dios me ha abierto la puerta para tener ese tiempo con ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con cada llamada, el Señor me dice “continúa, lo que te he enviado a hacer no es en vano”, y sé que Él está con nosotros. En mayo tuve la oportunidad de conocer a los padres de nuestros hermanos que fueron al viaje exploratorio a Cuba.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Les acompañé al aeropuerto, compartimos ese momento de emociones y pude conocerlos, tratarlos y animarlos. Seguiré haciéndolo porque Dios así lo demanda, ya que siendo madre de hijos que tienen el llamado, sé lo que ellas sienten.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Eva Briones, coordinadora del departamento de Madres de Impacto Mundial en Ecuador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

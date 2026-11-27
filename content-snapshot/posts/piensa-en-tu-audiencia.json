@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.419Z\"},\"slug\":\"piensa-en-tu-audiencia\",\"title\":\"Piensa en tu audiencia\",\"publishDate\":\"2013-09-01T00:11:00.000Z\",\"description\":\"Los predicadores y los productores de los medios deben pensar en su audiencia, quienes mayormente prefieren aprender por formas orales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/672ogFpbk8DChSIXC1EZLr/8f91c9e5af9cdb17f4a333605a060976/doc-11_3.jpg\",\"width\":908,\"height\":568,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:59:46.419Z"
+  },
+  "slug": "piensa-en-tu-audiencia",
+  "title": "Piensa en tu audiencia",
+  "publishDate": "2013-09-01T00:11:00.000Z",
+  "description": "Los predicadores y los productores de los medios deben pensar en su audiencia, quienes mayormente prefieren aprender por formas orales.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/672ogFpbk8DChSIXC1EZLr/8f91c9e5af9cdb17f4a333605a060976/doc-11_3.jpg",
+   "width": 908,
+   "height": 568,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los predicadores y los productores de los medios deben pensar en su audiencia, quienes mayormente prefieren aprender por formas orales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si los cristianos toman en serio comunicarse con los perdidos, discipular a creyentes que se reproduzcan espiritualmente, entonces la Oralidad debería reemplazar a los enfoques de alfabetización no efectivos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto requerirá un nuevo enfoque diferente del que se nos ha enseñado:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El sermón querido de “tres puntos y un chiste” no funciona; ¡que viva mucho la narrativa cronológica!” dicen muchos proponentes de la narración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Simplemente poner las cosas por escrito no es suficiente. Una grabación de audio desarrollada para alfabetizados es diferente de una grabación de audio desarrollada para un aprendiz oral. Para hacer la distinción, la palabra “oral” se usa cuando las historias son elaboradas para los de culturas orales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Oralidad apela no solo al no-alfabetizado, sino también a los funcionalmente analfabetos, a los post alfabetizados e incluso a los postmodernos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las aplicaciones a la vida real surgen en el contexto oral. Frecuentemente los predicadores se quejan acerca de la desconexión entre lo que ellos predican y el estilo de vida de los miembros de la iglesia. La narración se basa en principios bíblicos que tratan con la teología, y los asuntos prácticos de la vida cotidiana, muchos de los cuales son barreras para la fe y la vida correcta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La narración también puede reforzar los puentes positivos para la aceptación y aplicación del Evangelio. El diálogo, la discusión, la repetición, el drama o cantar las historias ayudan en la retención y en la re-narración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fuente: http://chronologicalbiblestorying.com",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  }
+ }
+}

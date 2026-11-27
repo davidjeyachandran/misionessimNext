@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:29.175Z\"},\"slug\":\"apoyados-y-aprobados-por-la-familia\",\"title\":\"Apoyados y aprobados por la familia\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"En Latinoamérica, el apoyo de la familia es fundamental, ya que sin su apoyo seríamos como un soldado que va solo al campo de batalla, dice Belkis Talbott, hondureña, candidata misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6asfUaUVJZBijbd6NRFqeG/abc23d0b57bec617a0f9c530c675e711/pexels-pixabay-39691.jpg\",\"width\":3669,\"height\":2446,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:29.175Z"
+  },
+  "slug": "apoyados-y-aprobados-por-la-familia",
+  "title": "Apoyados y aprobados por la familia",
+  "publishDate": "2021-12-01T00:00:00.000Z",
+  "description": "En Latinoamérica, el apoyo de la familia es fundamental, ya que sin su apoyo seríamos como un soldado que va solo al campo de batalla, dice Belkis Talbott, hondureña, candidata misionera.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6asfUaUVJZBijbd6NRFqeG/abc23d0b57bec617a0f9c530c675e711/pexels-pixabay-39691.jpg",
+   "width": 3669,
+   "height": 2446,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Su apoyo es parte importante en este proceso para cumplir la Gran Comisión”, dijo ella. Cecilia quién sirve en el Medio Oriente dice que es vital contar con la cobertura de tu familia. Desde sus inicios, ella siempre buscó la cobertura de sus padres, y hoy ve la bendición de caminar en obediencia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Aún en las circunstancias más desafiantes con nuestros padres, Dios nos pide someternos en amor a ellos. Nada sale de Su voluntad, y todas las circunstancias, ya sean buenas malas, son usadas para trabajar nuestros corazones”, dijo ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si somos intencionales, llegarías a movilizar a tu familia a las misiones. “Cuando empecé el ministerio, a mis padres les costaba aceptarlo. No fue hasta que invité a los indígenas con los que sirvo a casa de mis padres, que ellos vieron la obra de Dios en sus vidas. Desde ahí, me empezaron a apoyar, haciendo así la carga más ligera”, dijo Edixon Díaz, misionero en Colombia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es muy importante sí, el apoyo espiritual y emocional de tu familia, pero si no lo tienes es Dios quien les va a dar la certeza para que ellos de una u otra manera te den su bendición.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si eres padre, recuerda que los hijos son prestados. No temas a que tomen este paso de fe. Que tu hijo decida consagrar su vida a Cristo es la mejor decisión que alguna vez hará.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como padre, no tendrás mayor legado que el tener a tu hijo impactando la eternidad. “Pese al fuerte lazo familiar que nos caracteriza a los latinos, mi familia me ha apoyado y aprobado cada vez que he ido al campo, ellos saben que es Dios quien me ha llamado y no pueden hacer nada para evitarlo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por el contrario, tratan de unir fuerzas conmigo lo cual me llena de paz al momento de tomar decisiones en cuanto al ministerio”, dijo Yurani Suárez, colombiana, misionera con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  }
+ }
+}

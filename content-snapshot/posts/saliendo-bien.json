@@ -1,0 +1,141 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:42.707Z\"},\"slug\":\"saliendo-bien\",\"title\":\"Saliendo bien\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Ahora “te sientes en casa” en tu país de acogida. Mientras planeas regresar a tu país de origen, empiezas a vivir en “dos mundos”. Por supuesto, todavía estás en tu país de acogida, pero los pensamientos de tu país de origen se vuelven más frecuentes. Sería una tentación no enfocarse en completar tu trabajo allí.\\nTerminar bien es una señal de un cristiano maduro y es un buen testimonio para la obra de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1lhjJqXK6m6pdDEZtJhZbu/e6042a9677e2f37d7f22dfc45269f563/regresoacasavamosdic23-pdf.png\",\"width\":651,\"height\":510,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:39:42.707Z"
+  },
+  "slug": "saliendo-bien",
+  "title": "Saliendo bien",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Ahora “te sientes en casa” en tu país de acogida. Mientras planeas regresar a tu país de origen, empiezas a vivir en “dos mundos”. Por supuesto, todavía estás en tu país de acogida, pero los pensamientos de tu país de origen se vuelven más frecuentes. Sería una tentación no enfocarse en completar tu trabajo allí.\nTerminar bien es una señal de un cristiano maduro y es un buen testimonio para la obra de Dios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1lhjJqXK6m6pdDEZtJhZbu/e6042a9677e2f37d7f22dfc45269f563/regresoacasavamosdic23-pdf.png",
+   "width": 651,
+   "height": 510,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué tareas necesitarás terminar en tus últimos meses en tu país de trabajo (campo misionero)?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Durante la etapa de salida, la tensión aumenta. Necesitas hacer preparativos para tu regreso a tu cultura de origen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitas tomarte tiempo para pensar y preparar tu historia y organizar fotos y videos para compartir con otros cuando llegues a casa. Y al mismo tiempo tienes que luchar con las emociones de dejar a las personas y proyectos atrás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esta etapa está llena de sentimientos conflictivos. Estás feliz a medida que anticipas verte con tus seres queridos, pero triste a medida que le dices adiós a tus amigos. El proceso de duelo empieza cuando empiezas a llorar por la pérdida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como tus colegas asumen algunos de los roles de tu ministerio, podrías sentirte culpable por añadirles más trabajo a sus cargas ya pesadas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Todo el mundo se siente de esta manera durante la etapa de salida. Pensar en el cómo salir bien te ayudará en esta transición.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Diciendo adiós:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Decir adiós a las personas en una manera culturalmente apropiada para darle cierre a sus tiempos juntos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

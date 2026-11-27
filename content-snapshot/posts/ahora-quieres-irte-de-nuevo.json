@@ -1,0 +1,104 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:28.944Z\"},\"slug\":\"ahora-quieres-irte-de-nuevo\",\"title\":\"¿Ahora quieres irte de nuevo?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Ahora quieres irte de nuevo?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/320Og7fOmKSqIbkVFU7WH4/cda5cff79a2eb11896c7c0c1c8980514/ahora_quieres_irte.jpg\",\"width\":614,\"height\":411,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ahora-quieres-irte-de-nuevo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:28.944Z"
+  },
+  "slug": "ahora-quieres-irte-de-nuevo",
+  "title": "¿Ahora quieres irte de nuevo?",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "¿Ahora quieres irte de nuevo?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/320Og7fOmKSqIbkVFU7WH4/cda5cff79a2eb11896c7c0c1c8980514/ahora_quieres_irte.jpg",
+   "width": 614,
+   "height": 411,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/ahora-quieres-irte-de-nuevo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La primera vez que salí al campo fue a la selva en mi país. Obviamente dejé a mi familia, mi madre y mis hermanos. Creo que no les afectó mucho.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Antes de salir al campo, Dios ya me estaba preparando en un seminario, en donde estuve estudiando ahí mismo (internada) y solo regresaba a casa los fines de semana para poder servir en mi Iglesia. Los tres años los pasé prácticamente fuera de casa, así que, creo que no fue tan difícil para mí y para mi familia desprendernos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero, recuerdo la vez que le dije a mi mamá que Dios me estaba llamando a la selva. Ella dijo: “Has estado 3 años fuera de casa, ¿y ahora quieres irte de nuevo?”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después ella recordó una oración que hizo cuando yo había nacido. Mi mamá le pidió a Dios que levantara de su generación pastores y misioneros, y bueno, ella dijo: “Dios ha contestado mi oración, así que no puedo retenerte, tienes que obedecer e ir dónde Dios te está llamando”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Rosa, misionera en Asia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

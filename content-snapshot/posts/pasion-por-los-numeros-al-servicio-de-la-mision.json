@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:59.775Z\"},\"slug\":\"pasion-por-los-numeros-al-servicio-de-la-mision\",\"title\":\"Pasión por los números al servicio de la misión\",\"publishDate\":\"2025-12-01T00:16:00.000Z\",\"description\":\"Tengo una gran pasión por los números, la contabilidad, los balances, la administración, las finanzas, el orden.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62cgnUBImZvOeSypacni11/5e3ec7c588527cea11fd51b09caf95b3/doc-16_5.jpg\",\"width\":271,\"height\":363,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:59.775Z"
+  },
+  "slug": "pasion-por-los-numeros-al-servicio-de-la-mision",
+  "title": "Pasión por los números al servicio de la misión",
+  "publishDate": "2025-12-01T00:16:00.000Z",
+  "description": "Tengo una gran pasión por los números, la contabilidad, los balances, la administración, las finanzas, el orden.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/62cgnUBImZvOeSypacni11/5e3ec7c588527cea11fd51b09caf95b3/doc-16_5.jpg",
+   "width": 271,
+   "height": 363,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tengo una gran pasión por los números, la contabilidad, los balances, la administración, las finanzas, el orden. Disfruto de hacer este trabajo, todo es servicio a Dios. Me pongo muy contento cuando los balances están conciliados, cuando todo está al día y bien organizado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Trabajar para la SIM me ha dado la oportunidad de conocer cómo se manejan las finanzas en otros países y es algo que me apasiona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Que gran oportunidad de servicio y confirmación de parte de Dios, que la profesión es un gran canal, herramienta a disposición para poder extender Su Reino. Hace muchos años atrás no veía a mi profesión así. Es más, pensaba que no tenía relación alguna con el mundo espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora trabajar en equipo y servir en este ámbito se transforma en una gran oportunidad de presentar día a día, mi profesión y trabajo como ofrenda y adoración a Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nicolás Marcico, argentino, voluntario financiero SIMLa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

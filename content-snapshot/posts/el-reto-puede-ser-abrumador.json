@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:36.577Z\"},\"slug\":\"el-reto-puede-ser-abrumador\",\"title\":\"El reto puede ser abrumador\",\"publishDate\":\"2023-09-01T00:20:00.000Z\",\"description\":\"Hay demasiada información que puede abrumarnos. Lo que debemos hacer cuando leamos alguna noticia, es buscar y investigar más acerca de esos pueblos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4JuBVPJSxSejbluosVbBJt/63203e1de65a5034982da17e6462b0eb/doc-20_3.jpg\",\"width\":544,\"height\":463,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:36.577Z"
+  },
+  "slug": "el-reto-puede-ser-abrumador",
+  "title": "El reto puede ser abrumador",
+  "publishDate": "2023-09-01T00:20:00.000Z",
+  "description": "Hay demasiada información que puede abrumarnos. Lo que debemos hacer cuando leamos alguna noticia, es buscar y investigar más acerca de esos pueblos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4JuBVPJSxSejbluosVbBJt/63203e1de65a5034982da17e6462b0eb/doc-20_3.jpg",
+   "width": 544,
+   "height": 463,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay demasiada información que puede abrumarnos. Lo que debemos hacer cuando leamos alguna noticia, es buscar y investigar más acerca de esos pueblos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En vez de quedarnos de brazos cruzados, hay iniciativas que podemos tomar para poner nuestro granito de arena en la evangelización de estos grupos no alcanzados”, dijo Julio Moromisato, director ejecutivo de COMHINA (COMIBAM en EE. UU.)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay muchas organizaciones que presentan información de esos pueblos, como el Joshua Project. Hay tantas organizaciones que tienen proyectos misioneros que debemos empezar por conocer quiénes son, dónde están y llegar a ellos y preguntarles cómo les podemos ayudar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Debemos orar y pedirle a Dios que nos use, pues cuanto más tiempo pasemos en oración, entonces Dios nos va a poner una carga tan grande que no nos va a dejar varados”, dijo Julio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jesús vivió tres años en el ministerio, y Él pudo haber dicho: “Estoy atrasado, pues la obra es grande y hay demasiado que hacer”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Pero Jesús nunca estuvo apurado ni desesperado. Pues la obra de Dios no está atrasada. Los animo, aunque sean un montón, aunque sean tantos pueblos No Alcanzados, a alcanzar una persona, cinco o diez, pero hagamos algo que sea relevante y que no nos detenga y que el hecho de que sea algo grande no nos detenga”, Julio dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  }
+ }
+}

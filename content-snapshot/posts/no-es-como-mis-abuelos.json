@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:19.956Z\"},\"slug\":\"no-es-como-mis-abuelos\",\"title\":\"No es como mis abuelos\",\"publishDate\":\"2022-06-02T00:21:00.000Z\",\"description\":\"Empezar una horita feliz, evangelizar de casa en casa, hacer evangelismo al aire libre y luego plantar una iglesia. Así fue la estrategia que aprendió.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6usd8GDMOgnhwWPOMpyfYl/e70a95a0abcf1bec750ac9adc1341718/doc-21_4.jpg\",\"width\":269,\"height\":245,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:19.956Z"
+  },
+  "slug": "no-es-como-mis-abuelos",
+  "title": "No es como mis abuelos",
+  "publishDate": "2022-06-02T00:21:00.000Z",
+  "description": "Empezar una horita feliz, evangelizar de casa en casa, hacer evangelismo al aire libre y luego plantar una iglesia. Así fue la estrategia que aprendió.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6usd8GDMOgnhwWPOMpyfYl/e70a95a0abcf1bec750ac9adc1341718/doc-21_4.jpg",
+   "width": 269,
+   "height": 245,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Empezar una horita feliz, evangelizar de casa en casa, hacer evangelismo al aire libre y luego plantar una iglesia. Así fue la estrategia que aprendió.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero al considerar cómo alcanzar a los menos alcanzados, Jonathan Steele, director de OPENBOLIVIA, vio que Dios quería romper la cosmovisión y los paradigmas en él, como 4ta generación misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En la Biblia descubrí que podemos y debemos servir a Dios las 24 horas del día”, Jonathan dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Encontró que es emprendedor por naturaleza, y buscó servir a Dios con su negocio. En un mundo de pecado y corrupción, no es fácil ser sal y luz en este ambiente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La meta es que podamos proveer un ambiente donde otros puedan aprender a trabajar y tengan autoestima y valor”, Jonathan dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jesús ha sido su modelo de cómo hacer un ministerio integral.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Él no solo se preocupaba de la necesidad espiritual pero también del físico del hombre. Al paralítico no solo le perdonó sus pecados, pero también le dijo: ‘Camina’. Yo quiero ser como Jesús y hacer un ministerio íntegro que ayuda a toda la persona”, dijo Jonathan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

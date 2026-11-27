@@ -1,0 +1,205 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:17.689Z\"},\"slug\":\"clasificando-los-conflictos\",\"title\":\"Clasificando los conflictos\",\"publishDate\":\"2012-01-01T00:05:00.000Z\",\"description\":\"La siguiente lista es del libro Building Teams, Building People. De acuerdo al orden decreciente de dificultad por resolver.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1sInTO6JXouzaSQGf6JeUt/96a8f85a02b303e61ed23980946076e1/doc-5_3.jpg\",\"width\":516,\"height\":369,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:17.689Z"
+  },
+  "slug": "clasificando-los-conflictos",
+  "title": "Clasificando los conflictos",
+  "publishDate": "2012-01-01T00:05:00.000Z",
+  "description": "La siguiente lista es del libro Building Teams, Building People. De acuerdo al orden decreciente de dificultad por resolver.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1sInTO6JXouzaSQGf6JeUt/96a8f85a02b303e61ed23980946076e1/doc-5_3.jpg",
+   "width": 516,
+   "height": 369,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La siguiente lista es del libro Building Teams, Building People. De acuerdo al orden decreciente de dificultad por resolver.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conflictos de Valores: Luchas de las creencias o principios que están profundamente arraigados en uno. Por ejemplo: la actitud frente al dinero y posesiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conflictos Interpersonales: Estos son los que aparecen como resultado de un conflicto anterior y que generan disgusto hacia otra persona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conflictos de Límite: Son muy comunes y surgen cuando alguien toma la iniciativa o decisiones en lo que consideras “tu territorio”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conflictos de Percepción: Surgen de un malentendido mutuo y son los más fáciles de resolver. Sin embargo evolucionan por una falla en la comunicación o por falta de una adecuada información.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“90% de las controversias serias de la vida resultan de la falta de entendimiento.” - Louis D. Brandeis, juez americano",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros entrevistados describen algunas características del misionero potencialmente conflictivo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Alguien que cree que su conocimiento, experiencia y forma de hacer las cosas es la mejor fórmula para el trabajo, sintiéndose superior a los demás. Que no está dispuesto a hacer o seguir una visión de equipo sino que quiere hacer la suya propia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una persona con problemas de autoestima que se valora por lo que hace y por los elogios de sus obras, ya que en el campo muchas veces no se reciben muchos elogios y este misionero puede desanimarse y culpar a los otros de no tener suficiente atención.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El que tiene prejuicios con otras culturas que no son la suya.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Alguien que no acepta la opinión de los demás y rápidamente se pone a la defensiva, toma todo personalmente o se resiente ante cualquier crítica o sugerencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Una persona muy crítica con los demás y que está más enfocada en mirar el defecto del otro que el propio (ver la paja en el ojo ajeno sin mirar la viga que tiene).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Alguien que viene con problemas del pasado y que cree que en el campo puede huir de esas realidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todos podrían encajar en este perfil en algún momento, por eso es necesario pedirle a Dios y a su Espíritu Santo que nos ayude a dominarnos y que forme en nosotros un carácter como el de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

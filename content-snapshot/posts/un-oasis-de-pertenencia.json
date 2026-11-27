@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.465Z\"},\"slug\":\"un-oasis-de-pertenencia\",\"title\":\"Un oasis de pertenencia\",\"publishDate\":\"2026-09-01T00:19:00.000Z\",\"description\":\"En un radio de 10 km no hay iglesia, y el transporte es escaso, lo que limita el acceso a una congregación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aBMRXZFPI5oC5LIU4qQpf/c300237ce540f78640f76bf8a6409c41/doc-19_4.jpg\",\"width\":793,\"height\":438,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.465Z"
+  },
+  "slug": "un-oasis-de-pertenencia",
+  "title": "Un oasis de pertenencia",
+  "publishDate": "2026-09-01T00:19:00.000Z",
+  "description": "En un radio de 10 km no hay iglesia, y el transporte es escaso, lo que limita el acceso a una congregación.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1aBMRXZFPI5oC5LIU4qQpf/c300237ce540f78640f76bf8a6409c41/doc-19_4.jpg",
+   "width": 793,
+   "height": 438,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En un radio de 10 km no hay iglesia, y el transporte es escaso, lo que limita el acceso a una congregación. En el sureste de Uruguay comenzó un estudio bíblico semanal en el campamento Cuchilla Alta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es un lugar en donde muchas personas han encontrado pertenencia, una comunidad de fe a la cual pueden unirse”, dijo Jonathan Marroquín, sirviendo con SIM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Uno de los testimonios más impactantes es el de una señora de más de 80 años. Al mudarse a esta zona no tenía dónde congregarse, pues es la única creyente en su familia. Al encontrar este grupo lo recibió como un verdadero regalo de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ella siempre dice que aquí puede tener comunión con otros creyentes, crecer, sentir el amor de Dios reflejado en las relaciones y recargar energías para su día a día”, comentó Jonathan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este grupo de estudio bíblico se ha convertido en su iglesia, donde puede expresarse con otros creyentes y siempre muestra gratitud.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es reconfortante tener un lugar donde otros compartan la misma fe. Muchas personas viven solas, sin alguien con quien compartir. Este grupo se ha convertido en un oasis para quienes viven situaciones similares”, añadió Jonathan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Pero sean hacedores de la palabra, y no tan solo oidores, engañándose a ustedes mismos.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

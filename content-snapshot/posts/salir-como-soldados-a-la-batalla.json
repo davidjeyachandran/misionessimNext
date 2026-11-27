@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:23.109Z\"},\"slug\":\"salir-como-soldados-a-la-batalla\",\"title\":\"Salir como soldados a la batalla\",\"publishDate\":\"2022-06-02T00:26:00.000Z\",\"description\":\"Luis y Liss Rodas, matrimonio de empresarios, recuerdan que antes de entrar en los negocios era algo visto como mundano, que no tenía que ver con el servir al S\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7HlG9RTsNRKoViRGuvXVrT/dadd698f8f88644ed7a427203f24ebc4/doc-26_6.jpg\",\"width\":229,\"height\":168,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:23.109Z"
+  },
+  "slug": "salir-como-soldados-a-la-batalla",
+  "title": "Salir como soldados a la batalla",
+  "publishDate": "2022-06-02T00:26:00.000Z",
+  "description": "Luis y Liss Rodas, matrimonio de empresarios, recuerdan que antes de entrar en los negocios era algo visto como mundano, que no tenía que ver con el servir al S",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7HlG9RTsNRKoViRGuvXVrT/dadd698f8f88644ed7a427203f24ebc4/doc-26_6.jpg",
+   "width": 229,
+   "height": 168,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luis y Liss Rodas, matrimonio de empresarios, recuerdan que antes de entrar en los negocios era algo visto como mundano, que no tenía que ver con el servir al Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Esa forma de pensar ha hecho mucho daño, impidiendo que mucha gente haga presencia y sea de influencia en segmentos como las artes, la política, el área empresarial, donde se necesita que las lámparas del Señor sean puestas en alto y entrar a muchos”, dijo Luis.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Él quiere animar a los pastores a recordar que su rol es capacitar a los Santos para la obra del ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¡Capaciten a su gente y envíenlos al mundo a que se mezclen en el mundo! ¡Que se mezclen en las artes, en los negocios, en la política y que vayan bien equipados para no sucumbir ante tanta tentación!”, agregó Luis.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En 33 años en la iglesia, nadie me ha pedido que haga más que dar dinero y enseñar en la escuela dominical\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También los mismos profesionales tienen que ser proactivos en sus propias iglesias y no siempre esperar a que el pastor los llame a hacer algo con sus profesiones, sino más bien implementar esas ideas ellos mismos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

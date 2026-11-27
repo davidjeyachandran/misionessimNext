@@ -1,0 +1,153 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:50.563Z\"},\"slug\":\"los-buscadores-espirituales-pueden-conocer-la-belleza-de-cristo\",\"title\":\"Los buscadores espirituales pueden conocer la belleza de Cristo\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Los ashrams son fundados por maestros espirituales que congregan a un conjunto de personas para hacer una “búsqueda espiritual”. José empezó un ashram para evangelizar. Este ashram sirve como un espacio para compartir el amor de Jesús con los “buscadores” que llegan.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pOv49U9t1Pa7JrDBdVuRX/5d84448de826452ae5c96d92ff71b36f/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":708,\"height\":514,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:50.563Z"
+  },
+  "slug": "los-buscadores-espirituales-pueden-conocer-la-belleza-de-cristo",
+  "title": "Los buscadores espirituales pueden conocer la belleza de Cristo",
+  "publishDate": "2016-08-01T00:00:00.000Z",
+  "description": "Los ashrams son fundados por maestros espirituales que congregan a un conjunto de personas para hacer una “búsqueda espiritual”. José empezó un ashram para evangelizar. Este ashram sirve como un espacio para compartir el amor de Jesús con los “buscadores” que llegan.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5pOv49U9t1Pa7JrDBdVuRX/5d84448de826452ae5c96d92ff71b36f/2016-08-EvangelismoVAMOS-pdf.png",
+   "width": 708,
+   "height": 514,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Crees que las artes son importantes a los buscadores espirituales?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los buscadores espirituales que vienen a menudo son hippies, fotógrafos, escritores, diseñadores de interiores, poetas, pensadores libres, músicos a tiempo completos, artistas de circo, pintores, escultores y más, que buscan ‘encontrarse’ en todas las áreas de la vida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto implica a menudo la expresión creativa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Cómo describiría el lugar de artes en tu ministerio en el ashram?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los artes son la tela principal de un ashram. Veo que Dios ha tejido la belleza en los ritmos cotidianos de la naturaleza. Veo que Él desea mostrarnos su hermosura. No fue necesario, fue su elección.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Vemos la belleza de Cristo, en cómo vivió, la hermosura de Dios encarnada en un mundo\nsufriente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cultivamos jardines y hacemos lugares para que personas se sientan y mediten.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ofrecemos conciertos por creyentes y hacemos meditaciones cristianas usando los instrumentos indios, como el sitar y tanpura. Ofrecemos noches de expresión libre, para que todos compartan su música, poesía, bailes, etc. Estas noches son buenos momentos de intimidad y comunidad para poder compartir de Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por estos artes, no solo alabamos a Jesus aquí, sino hay muchas oportunidades para conectar de manera profunda con los buscadores espirituales quienes quieren usar su arte para ver un mundo más bello.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  }
+ }
+}

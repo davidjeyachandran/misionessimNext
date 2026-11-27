@@ -1,0 +1,89 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:56.445Z\"},\"slug\":\"test-inventario-de-las-disciplinas-espirituales\",\"title\":\"Test: Inventario de las disciplinas espirituales\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Aunque existe un riesgo de caer en el legalismo (asociar la espiritualidad con una lista que debemos mantener o compararnos a nosotros mismos con otros), es importante que nuestra búsqueda de Dios sea seria.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/24uYMAkg9Ec03T5IijxAfn/aea06669682cba231f53d66a84abac11/pexels-rdne-stock-project-7092394.jpg\",\"width\":6720,\"height\":4480,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:56.445Z"
+  },
+  "slug": "test-inventario-de-las-disciplinas-espirituales",
+  "title": "Test: Inventario de las disciplinas espirituales",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Aunque existe un riesgo de caer en el legalismo (asociar la espiritualidad con una lista que debemos mantener o compararnos a nosotros mismos con otros), es importante que nuestra búsqueda de Dios sea seria.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/24uYMAkg9Ec03T5IijxAfn/aea06669682cba231f53d66a84abac11/pexels-rdne-stock-project-7092394.jpg",
+   "width": 6720,
+   "height": 4480,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Debemos convertirnos en seguidores de Dios, discípulos de la Palabra, gente de oración y disciplina; creciendo, compartiendo nuestra fe y ayudando a otros a crecer. Debemos convertirnos en líderes espirituales de nuestros hogares. Debemos saber dónde estamos y a dónde necesitamos ir.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Haz una evaluación completamente honesta de tus prácticas actuales (no los planes para el futuro o la historia pasada). Evalúa cómo estuvieron tus disciplinas espirituales durante el mes pasado (Bajo = 1, Alto= 10):\n___ 1. Leer la Palabra de Dios (cuándo, dónde, por cuánto tiempo, cuán regularmente)\n___ 2. Estudiar la Palabra de Dios (cuándo, dónde, por cuánto tiempo, qué métodos estás usando, cuán regular eres)\n___ 3. Memorizar la Palabra de Dios (cuándo, cómo, qué versículos específicos en los últimos 3 meses)\n___ 4. Vida de oración (cuándo, dónde, por cuánto tiempo, con quién, peticiones de oración generales)\n___ 5. Uso de un diario espiritual (cuán seguido, qué método usas)\n___ 6. Adoración en familia (si eres casado)\n___ 7. Dar a la obra del Señor (si es para la iglesia, qué porcentajes)\n___ 8. Compartir tu fe (compartir tu testimonio, sobre qué áreas compartes, tienes un grupo de estudio bíblico)\n___ 9. Hacer discípulos (ayudar a otra persona a crecer espiritualmente de manera intencional)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Ahora, ¿qué hago?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desarrolla tu propio plan de crecimiento espiritual. Empieza con la pregunta uno, piensa cómo mejorar y continúa revisando la lista en las próximas semanas, incorporando cada aspecto de las disciplinas espirituales a tu plan. Haz que tus metas sean posibles y medibles, y considera compartirlas con alguien más.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  }
+ }
+}

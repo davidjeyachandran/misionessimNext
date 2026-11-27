@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:04.229Z\"},\"slug\":\"los-quechuas-del-huallaga\",\"title\":\"Los quechuas del Huallaga\",\"publishDate\":\"2011-11-01T00:03:00.000Z\",\"description\":\"Los quechuas de Huallaga, Perú no habían tenido la Biblia en su propio idioma, sólo la habían podido escuchar en castellano, por eso han tenido un entendimiento\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1JDaWb1B6356vAnAhWTvnO/13ab1f042b65bf010a1c13fa6bc51ae8/doc-3_4.png\",\"width\":388,\"height\":479,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:04.229Z"
+  },
+  "slug": "los-quechuas-del-huallaga",
+  "title": "Los quechuas del Huallaga",
+  "publishDate": "2011-11-01T00:03:00.000Z",
+  "description": "Los quechuas de Huallaga, Perú no habían tenido la Biblia en su propio idioma, sólo la habían podido escuchar en castellano, por eso han tenido un entendimiento",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/traduccion-de-la-biblia",
+   "title": "Traducción de la Biblia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1JDaWb1B6356vAnAhWTvnO/13ab1f042b65bf010a1c13fa6bc51ae8/doc-3_4.png",
+   "width": 388,
+   "height": 479,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los quechuas de Huallaga, Perú no habían tenido la Biblia en su propio idioma, sólo la habían podido escuchar en castellano, por eso han tenido un entendimiento limitado del Evangelio. Mucha gente de la iglesia no ha llegado a comprender la gracia de Dios, la salvación por fe, el arrepentimiento, etc. Es como si hubieran adoptado una nueva religión sin experimentar el verdadero nacimiento, queriendo ganarlo por obras y esfuerzo humano. Actualmente, la Biblia en el quechua del Huallaga ya se tradujo. Es una tremenda bendición para los pobladores quechuas. Adolfo y Lilly Betancourt, misioneros de la Alianza Cristiana y Misionera en asociación con Wycliffe, que están trabajando con los quechuas del Huallaga dicen: “Creemos que cuando ellos tengan la Palabra de Dios en su idioma, y hayan pastores que la prediquen y enseñen, la iglesia realmente podrá entender el mensaje de salvación, podrán conocer verdaderamente al Señor y podrán experimentar el gozo de la salvación y la seguridad que tienen vida eterna”. La problemática de no traducir la Biblia afecta no sólo a los pueblos no alcanzados sino incluso a las iglesias que intentan funcionar con una Biblia en un idioma que no es el suyo. Por eso, la iglesia y muchos pobladores celebraron con gozo el que la Biblia haya sido traducida a su propio idioma y pueda ser entendible para todos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

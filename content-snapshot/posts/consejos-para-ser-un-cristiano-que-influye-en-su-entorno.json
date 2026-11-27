@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:13.819Z\"},\"slug\":\"consejos-para-ser-un-cristiano-que-influye-en-su-entorno\",\"title\":\"Consejos para ser un cristiano que influye en su entorno\",\"publishDate\":\"2024-03-01T00:40:00.000Z\",\"description\":\"Invierte en conversaciones profundas: Los nuevos medios digitales presentan gloriosas oportunidades para conectar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ShkbF9vYL8wbp4J5vAQVt/064bccbce8eb680054914b46e70183b3/SoyInfluencerVAMOSportada1__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:13.819Z"
+  },
+  "slug": "consejos-para-ser-un-cristiano-que-influye-en-su-entorno",
+  "title": "Consejos para ser un cristiano que influye en su entorno",
+  "publishDate": "2024-03-01T00:40:00.000Z",
+  "description": "Invierte en conversaciones profundas: Los nuevos medios digitales presentan gloriosas oportunidades para conectar.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4ShkbF9vYL8wbp4J5vAQVt/064bccbce8eb680054914b46e70183b3/SoyInfluencerVAMOSportada1__Medium_.jpg",
+   "width": 543,
+   "height": 768,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Invierte en conversaciones profundas: Los nuevos medios digitales presentan gloriosas oportunidades para conectar. No descartes la idea de generar conversaciones intencionales con las personas. No menosprecies las comunidades o amistades online como de segunda clase: La posibilidad que tenemos de conectarnos con las personas de manera online es enriquecedora, de hecho muchas de estas amistades no las podremos hacer en nuestra iglesia local. Expande tu burbuja en redes sociales: Una de las cosas que debería hacer el cristiano que desea influir y conectar es que nuestra lista de amigos en redes sociales sea un lista abierta, agrega a personas que no conoces pero que sabes podrías conectar. Lee comentarios, quizá ahí podrías encontrar a esa persona que necesita de Jesús. No consumas solo contenido centrado en tu fe: Creo que es correcto que consumamos contenido cristiano, de hecho deberíamos hacerlo, pero también creo que debemos ir más allá del algoritmo de las redes sociales que solo nos encierra en nuestros gustos personales. El algoritmo está pensando justamente en eso, en que cada vez veamos solo contenido que nos guste, pero el cristiano que desea influir debe romper eso para poder llegar a más personas a través de las redes sociales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jessica Bastidas,",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

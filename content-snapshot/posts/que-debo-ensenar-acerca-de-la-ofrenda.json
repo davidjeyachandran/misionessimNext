@@ -1,0 +1,127 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:57.450Z\"},\"slug\":\"que-debo-ensenar-acerca-de-la-ofrenda\",\"title\":\"Qué debo enseñar acerca de la ofrenda\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"Muéstrale a tu iglesia que lo importante no es cuánto den, sino el deseo de participar en la obra de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rFH1dt1lvZ2HDNFsLF23k/fc83e27f7890364be503bfe752fd36c3/2016-02-FondosVAMOS-pdf.png\",\"width\":717,\"height\":508,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:57.450Z"
+  },
+  "slug": "que-debo-ensenar-acerca-de-la-ofrenda",
+  "title": "Qué debo enseñar acerca de la ofrenda",
+  "publishDate": "2016-02-01T00:00:00.000Z",
+  "description": "Muéstrale a tu iglesia que lo importante no es cuánto den, sino el deseo de participar en la obra de Dios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6rFH1dt1lvZ2HDNFsLF23k/fc83e27f7890364be503bfe752fd36c3/2016-02-FondosVAMOS-pdf.png",
+   "width": 717,
+   "height": 508,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Enséñales que la actitud del corazón es importante. Dios conoce los corazones y ama al dador alegre.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Enséñales que su compromiso debe ser constante, no basta con una vez. Ellos están cuidando de la vida de un misionero o de toda una familia misionera y dejar de ofrendar sería dejarlos sin comida o abrigo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Muéstrales que apoyar a un misionero es justo y bíblico. Que Dios dice que quien predica el Evangelio debe vivir del ministerio y esto no es una tarea deshonrosa. (1 Corintios 9:14)",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Desafíalos a ser sacrificados y creativos para dar. Que las dificultades económicas no sean una excusa sino una oportunidad para dar a las misiones con la ayuda de Dios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  }
+ }
+}

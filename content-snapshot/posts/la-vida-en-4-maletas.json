@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:42.522Z\"},\"slug\":\"la-vida-en-4-maletas\",\"title\":\"La vida en 4 maletas\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Anoche soñé que nuestro papeleo de visa llegó y cuando desperté por la mañana, el pánico también llegó.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6HD6xcnyrEYXdpLuKJqTIY/7bf58a29e739a7a07c45e4d89c57350f/la_vida_en_4_maletas.jpg\",\"width\":545,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/la-vida-en-4-maletas\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:22:42.522Z"
+  },
+  "slug": "la-vida-en-4-maletas",
+  "title": "La vida en 4 maletas",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "Anoche soñé que nuestro papeleo de visa llegó y cuando desperté por la mañana, el pánico también llegó.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6HD6xcnyrEYXdpLuKJqTIY/7bf58a29e739a7a07c45e4d89c57350f/la_vida_en_4_maletas.jpg",
+   "width": 545,
+   "height": 450,
+   "description": "Hero blog image for <a href=\"/blog/2020-02/la-vida-en-4-maletas\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Imagina conmigo: tienes que descubrir cómo encajar tu vida actual y 5 años de la vida futura de tu familia en 4 maletas de 22 kilos cada una.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Por qué no compramos lo que necesitamos cuando llegamos allí? Porque en nuestra casa en el extranjero, los zapatos para hombres son 38 y mi esposo es un 44. Los pantalones, por ejemplo, él puede ser talla mediana, pero en el otro país es un XXL. Quizás tampoco hay ropa interior de niños, libros en español, lociones corporales o medicina para las alergias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La vida cambia en otro continente. Tenía listas de ropa para niños, útiles escolares, abarrotes, chocolates, decoración para cumpleaños, regalos, estacionamiento, hojas, medicamentos y utensilios para animales hasta que una amiga misionera me dijo: “Intenta estar contenta con lo que tienes, si no puedes traerlo o encontrarlo aquí, entonces realmente no lo necesitas\".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ella estaba en lo correcto. Puedo estar contenta incluso si no tengo todo lo que está en mi lista. Una sartén de Jakarta pueden no ser mi favorita, pero estará bien. Las galletas de azúcar también funcionarán, incluso si prefiero comer las que tienen chispas de chocolate.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin lugar a duda, la actitud que traigo gana sobre cualquier cantidad de elementos esenciales que pueda olvidar o que no pueda traer. Puedo empacar la satisfacción junto con todo lo demás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Anisha Hopkinson, misionera chilena sirviendo junto a su familia en Indonesia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  }
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:39.094Z\"},\"slug\":\"que-esta-en-juego\",\"title\":\"¿Qué está en juego?\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Alrededor del mundo, millones de dólares son anualmente invertidos en formar y sostener escuelas teológicas. Sin embargo, si la educación orientada en brindar información produce estudiantes graduados que están mal equipados para discipular creyentes porque la información que adquirieron (y casi siempre olvidaron) no cambió sus corazones, debemos hacerlo mejor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2aYQKtHatIDVMxk1r1kCM5/3c660b2010294b154265fbfdb659da6c/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":496,\"height\":328,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:39.094Z"
+  },
+  "slug": "que-esta-en-juego",
+  "title": "¿Qué está en juego?",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "Alrededor del mundo, millones de dólares son anualmente invertidos en formar y sostener escuelas teológicas. Sin embargo, si la educación orientada en brindar información produce estudiantes graduados que están mal equipados para discipular creyentes porque la información que adquirieron (y casi siempre olvidaron) no cambió sus corazones, debemos hacerlo mejor.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2aYQKtHatIDVMxk1r1kCM5/3c660b2010294b154265fbfdb659da6c/2016-06-CapactiacionVAMOS-pdf.png",
+   "width": 496,
+   "height": 328,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Dos cosas están en juego:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "La formación de tus estudiantes. ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Dios no te los ha confiado para que tú llenes sus cabezas y dejes sus corazones sin ningún cambio. Cuando nuestras vidas se alinean con la de Cristo y eso se transmite a nuestros estudiantes, es cuando la educación en el ministerio se convierte en educación transformadora.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "La salud y testimonio de la Iglesia en tu contexto y a nivel global.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Hasta que toda la iglesia sea movilizada, el mundo no será alcanzado. Hasta que los líderes de la iglesia sean capaces de enseñar y moldear la verdad de Dios en maneras que transformen las vidas de los cristianos, la iglesia no será movilizada. ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hasta que los líderes de la iglesia en entrenamiento vean la verdad de Dios transformando las vidas y ministerios de sus maestros y transformando sus propias vidas a través de nuestra enseñanza, ellos no estarán equipados para replicar esa transformación en sus propios ministerios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto no sucederá sin intencionalidad y esfuerzo. Depende de cada maestro y facultad el examinar las metas hacia las que apuntan y los pasos necesarios para darse cuenta de su llamado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Robert Ferris, misionero de SEND Internacional y profesor de seminario. Resumido de su artículo en Evangelical Missions Quarterly, Enero 2016",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

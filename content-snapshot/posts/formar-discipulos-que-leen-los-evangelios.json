@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:08.348Z\"},\"slug\":\"formar-discipulos-que-leen-los-evangelios\",\"title\":\"Formar discípulos que leen los Evangelios\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"La preocupación que Jesús quiere que tengamos en nuestra vida es clara: los no alcanzados, aquellas personas que no han tenido la posibilidad de saber que Cristo es el único Señor y Salvador.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/VhkiV4X4bs6Rc1uGtlod8/633bc51265c06fa94c27d42a1c2e8164/noalcanzadosvamossep23-pdf.png\",\"width\":354,\"height\":527,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:08.348Z"
+  },
+  "slug": "formar-discipulos-que-leen-los-evangelios",
+  "title": "Formar discípulos que leen los Evangelios",
+  "publishDate": "2023-09-01T00:00:00.000Z",
+  "description": "La preocupación que Jesús quiere que tengamos en nuestra vida es clara: los no alcanzados, aquellas personas que no han tenido la posibilidad de saber que Cristo es el único Señor y Salvador.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/VhkiV4X4bs6Rc1uGtlod8/633bc51265c06fa94c27d42a1c2e8164/noalcanzadosvamossep23-pdf.png",
+   "width": 354,
+   "height": 527,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esta preocupación es tal, que podríamos decir que cualquier actividad que hagamos como iglesia y no tenga como fin prioritario los no alcanzados, es de importancia secundaria.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La iglesia tiene que regresar a la lectura profunda de los Evangelio s. Estamos haciendo buenos cristianos, buenas personas, pero no estamos formando discípulos”, dijo David Markham, quien coordina el trabajo de las páginas https://etnopedia.org/ y https://alcanceunaetnia.org/.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La movilización y el discipulado tienen que hacerse en consonancia con los Evangelios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Debemos romper paradigmas. La lectura exhaustiva, desde niños y muy jóvenes, de los Evangelios nos tiene que servir para salir de la vida religiosa cómoda, de la vida cristiana conveniente. Los jóvenes no leen sus Biblias. Tenemos muchas reuniones, mucha música, muchas actividades, pero no leemos nuestras Biblias”, dijo David.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los no alcanzados claman, sin saberlo, por la necesidad del único y suficiente Salvador, y ustedes y yo tenemos mucho por hacer.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Daniel Castoldi, colaborador con VAMOS",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

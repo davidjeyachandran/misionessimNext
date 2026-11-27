@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:55.155Z\"},\"slug\":\"adultos-mayores-en-las-misiones\",\"title\":\"Adultos mayores en las misiones\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"La experiencia vivencial de los adultos mayores aplicada contextualmente al momento actual, puede ser una enorme contribución al quehacer misionero de la iglesia contemporánea.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Anr5kgDjqRvGiwkrp0YC/8d17054c833d679a28c3bee009e6767e/adulto_mayor.jpg\",\"width\":662,\"height\":483,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/adultos-mayores-en-las-misiones\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:54:55.155Z"
+  },
+  "slug": "adultos-mayores-en-las-misiones",
+  "title": "Adultos mayores en las misiones",
+  "publishDate": "2020-09-27T00:00:00.000Z",
+  "description": "La experiencia vivencial de los adultos mayores aplicada contextualmente al momento actual, puede ser una enorme contribución al quehacer misionero de la iglesia contemporánea.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3Anr5kgDjqRvGiwkrp0YC/8d17054c833d679a28c3bee009e6767e/adulto_mayor.jpg",
+   "width": 662,
+   "height": 483,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/adultos-mayores-en-las-misiones\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el equipo de misiones de la iglesia local en la cual ministro, dos son adultos mayores (con 63 y 67 años de edad).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al involucrar a adultos mayores en la praxis misionera de la iglesia, adquiere una dimensión y beneficio recíproco. Primero, la praxis misionera de la iglesia local se beneficia sobremanera al contar con la participación activa y significativa de este grupo de discípulos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos adultos mayores al no tener mayores responsabilidades para con los hijos, negocio, trabajo, entre otros, se predisponen con entusiasmo a las responsabilidades asignadas. Segundo, los adultos mayores de las iglesias locales al tener participación activa en el ministerio, concretamente en la obra misionera, se saben y sienten motivados, desafiados y sobretodos útiles, aún con sus limitaciones de carácter físico.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por tanto, las personas de la tercera edad pueden aportar notoriamente en la empresa misionera. Por ejemplo, participando en la organización y planificación de eventos como conferencias y cultos misioneros, contribuciones financieras, oración y otras disciplinas espirituales, experiencias de corto plazo, decorado de ambientes, manualidades, entre otros; todo respecto a la obra misionera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Pastor Johnny Marca en Bolivia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  }
+ }
+}

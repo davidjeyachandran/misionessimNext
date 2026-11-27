@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:38.996Z\"},\"slug\":\"usando-software-original-correo-seguro-y-ciberseguridad\",\"title\":\"Usando software original, correo seguro y ciberseguridad\",\"publishDate\":\"2024-12-01T00:37:00.000Z\",\"description\":\"Consideraciones éticas: El software pirata es esencialmente robado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2hBWff0nBS6ib8khFRZWor/dccb982ee600ccdcfa244dae193bc3bb/doc-37_3.jpg\",\"width\":619,\"height\":479,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:38.996Z"
+  },
+  "slug": "usando-software-original-correo-seguro-y-ciberseguridad",
+  "title": "Usando software original, correo seguro y ciberseguridad",
+  "publishDate": "2024-12-01T00:37:00.000Z",
+  "description": "Consideraciones éticas: El software pirata es esencialmente robado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2hBWff0nBS6ib8khFRZWor/dccb982ee600ccdcfa244dae193bc3bb/doc-37_3.jpg",
+   "width": 619,
+   "height": 479,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Usar software original es esencial por varias razones:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Consideraciones éticas: El software pirata es esencialmente robado. La persona que lo vende no pagó por la licencia, lo que hace que el usuario final sea igualmente culpable de robo. Como cristianos, es importante honrar al Señor en todo lo que hacemos, incluyendo respetar la propiedad intelectual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Riesgos de seguridad: El software pirata puede contener malware, permitiendo a los hackers acceder y explotar dispositivos de manera maliciosa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es vital para proteger la información sensible. Algunos servicios proporcionan encriptación de extremo a extremo. Esto significa que ningún intento de ataque de intermediario puede interceptar los datos transferidos a través del túnel encriptado seguro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dado que se espera que las amenazas de IA aumenten, es crucial continuar educando a los obreros sobre las buenas prácticas para validar la autenticidad de los correos electrónicos. Si hay alguna duda sobre un mensaje, los obreros deben contactar directamente al remitente para verificar su legitimidad. Además, hay que ser cauteloso con los correos electrónicos inesperados que contienen clips de audio o video, ya que estos podrían ser intentos de engañar a los usuarios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tomando estas precauciones y manteniéndose informados sobre las mejores prácticas de ciberseguridad, los obreros misioneros pueden protegerse a sí mismos y su trabajo de posibles amenazas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Terry Brewer, equipo técnico de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El software pirateado a menudo omite actualizaciones importantes de seguridad, lo que deja a los usuarios más vulnerables a nuevos ataques. El software con licencia se actualiza continuamente para responder a las vulnerabilidades recién descubiertas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Shalvin Muchelule, parte del equipo de tecnología de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El correo electrónico sigue siendo la vía más utilizada para los ciberataques, por lo que es fundamental utilizar un proveedor de correo electrónico seguro y cifrado. Esto garantiza que la información confidencial permanezca protegida durante la transmisión y evita el acceso no autorizado”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Shalvin Muchelule, parte del equipo de tecnología de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

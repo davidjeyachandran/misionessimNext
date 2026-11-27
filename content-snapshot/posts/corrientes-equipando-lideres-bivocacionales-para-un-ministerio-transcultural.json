@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:48.891Z\"},\"slug\":\"corrientes-equipando-lideres-bivocacionales-para-un-ministerio-transcultural\",\"title\":\"CORRIENTES: Equipando líderes bivocacionales para un ministerio transcultural\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Corrientes—un nombre que significa movimiento, esperanza y visión—es una coalición estratégica entre HCJB Global, iglesias locales, organizaciones misioneras y centros de entrenamiento\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/w0CzSbdMRHBffH0GnaWzy/80f83f721cf18e50bd03b23d1b985917/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":395,\"height\":496,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:48.891Z"
+  },
+  "slug": "corrientes-equipando-lideres-bivocacionales-para-un-ministerio-transcultural",
+  "title": "CORRIENTES: Equipando líderes bivocacionales para un ministerio transcultural",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Corrientes—un nombre que significa movimiento, esperanza y visión—es una coalición estratégica entre HCJB Global, iglesias locales, organizaciones misioneras y centros de entrenamiento",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/w0CzSbdMRHBffH0GnaWzy/80f83f721cf18e50bd03b23d1b985917/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 395,
+   "height": 496,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Creada el 2009 como un proyecto histórico para movilizar y fortalecer el dinámico movimiento misionero latinoamericano. Su enfoque es preparar obreros cristianos bivocacionales para el servicio misionero transcultural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Corrientes provee a los participantes, capacitación especializada en campos de salud, desarrollo comunitario, y medios de comunicación. Además tiene un programa de mentoría en crecimiento espiritual, relaciones transculturales, preparación teológica, aprendizaje de la nueva lengua y otros elementos vitales para un servicio misionero efectivo y que servirán como puente de evangelismo a la comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tenemos el caso de dos jóvenes que desean servir a Dios con sus profesiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ruth, boliviana, es doctora y tiene llamado a ir al pueblo musulmán. Como parte de Corrientes, recibe mentoría directa de una misionera con 11 años de experiencia en el mundo musulmán. Además, participó como interna de orientación bivocacional en una clínica comunitaria. Y al regresar del primer día de entrenamiento, dijo: “Esto es exactamente lo que quería experimentar, ver doctores, enfermeras y dentistas cristianos tratando y compartiendo la Palabra de Dios con sus pacientes”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La otra joven es Daniela, ecuatoriana, diseñadora gráfica que dejó su trabajo con el fin de prepararse en misiones. Decidió entonces participar en Corrientes donde actualmente está aprendiendo más sobre cómo usar las habilidades y la profesión que ya tiene en el desarrollo de nuevos medios evangelísticos y programas de discipulado para alcanzar a la juventud.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Corrientes está siendo visto por las iglesias como un aliado para la formación integral de los misioneros enviados al campo. Su trabajo podría resumirse en las palabras de Ruth: “Dios está mostrándome diferentes cosas que realmente necesitaba ver y experimentar en este entrenamiento misionero bivocacional, Corrientes, para seguir adelante con el llamado de Dios”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Para más información se puede contactar a: http://corrientesmisioneras.org/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  }
+ }
+}

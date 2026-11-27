@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:29.131Z\"},\"slug\":\"barreras-en-la-comunicacion\",\"title\":\"Barreras en la comunicación\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"“Conocer su propia cultura: herramienta que se ha descuidado en el ministerio transcultural” Evangelical Missions Quarterly, A. Atkins\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2kyVszY0i1TF9L1i9z0Vzu/7d6c88dcc0cff062b274e6f68f6707b0/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":731,\"height\":532,\"description\":\"Fuente: Puentes y barreras por Michael R. Webb\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:29.131Z"
+  },
+  "slug": "barreras-en-la-comunicacion",
+  "title": "Barreras en la comunicación",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "“Conocer su propia cultura: herramienta que se ha descuidado en el ministerio transcultural” Evangelical Missions Quarterly, A. Atkins",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2kyVszY0i1TF9L1i9z0Vzu/7d6c88dcc0cff062b274e6f68f6707b0/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 731,
+   "height": 532,
+   "description": "Fuente: Puentes y barreras por Michael R. Webb"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una de las principales barreras para los equipos multiculturales es la comunicación, tanto en relación con el lenguaje como con el estilo. Los miembros que trabajan en un segundo idioma a menudo se sienten excluidos porque no pueden articular sus pensamientos lo suficientemente rápido en el entorno del equipo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tenemos la tendencia a juzgar al otro cuando no llegamos a entender su comportamiento, pero en lugar de concentrar tus energías en criticar, concéntrate en ser un excelente miembro del equipo. Reconociendo que tú también estás en un proceso. Con la ayuda de Dios, puedes sobrellevar las diferencias en amor y cumplir la preciosa obra de ser un colaborador de Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Llegamos al campo y no comprendemos quiénes somos culturalmente, ni cómo afectará nuestra presencia a la cultura que nos recibe, ni cuáles son los cambios que debemos hacer en nosotros mismos. Debemos desarrollar un conjunto de métodos, ideas, literatura, y formas de comunicación diseñadas para asegurarnos que antes de salir al campo comprendamos la cultura que dejamos atrás, pero que a la vez la llevamos con nosotros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:20.165Z\"},\"slug\":\"ubuntu-yo-soy-lo-que-nosotros-somos\",\"title\":\"“Ubuntu” Yo soy lo que nosotros somos\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Ubuntu es una ética clásica africana que, en esencia, declara y cree: “Yo soy quien soy debido a quienes somos todos”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/58UVfDhgoUzLL9hHTuAGXB/a273f2c4bb79f0c0a8c68cdbb98d1242/mi24.png\",\"width\":417,\"height\":271,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ubuntu-yo-soy-lo-que-nosotros-somos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:20:20.165Z"
+  },
+  "slug": "ubuntu-yo-soy-lo-que-nosotros-somos",
+  "title": "“Ubuntu” Yo soy lo que nosotros somos",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "Ubuntu es una ética clásica africana que, en esencia, declara y cree: “Yo soy quien soy debido a quienes somos todos”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/58UVfDhgoUzLL9hHTuAGXB/a273f2c4bb79f0c0a8c68cdbb98d1242/mi24.png",
+   "width": 417,
+   "height": 271,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/ubuntu-yo-soy-lo-que-nosotros-somos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "O, en otras palabras, mi sentido de identidad está directamente conectado y relacionado con la comunidad (o equipo) de la cual soy parte. Yendo en contra de las modernas ideas del rudo individualismo, ubuntu desafía al individuo a otorgar valor profundo a la fuerza y la importancia de la comunidad. Desmond Tutu, obispo anglicano retirado de la Ciudad del Cabo, Sudáfrica, esbozó una explicación del ubuntu en su libro: “Una persona con ubuntu está abierta y disponible para otros, convalida a otros, no se siente amenazada porque los demás sean capaces y buenos, pues tiene un nivel de confianza en sí mismo apropiado, que proviene del saber que pertenece a una totalidad mayor, y que ésta es menoscabada cuando otros son humillados o desvalorizados, cuando otros son torturados u oprimidos, como si fueran menos de lo que son”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "El equipo de misiones \"Emanuel Castilla\" en Quinchía, Colombia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [],
+      "nodeType": "hr"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "“Los equipos con motivaciones honestas y claras, se convierten en soportes, en mentores, en multiplicadores de formación. Con un equipo se llega más lejos y a más personas. Los equipos también se convierten en formadores y espejos para tu bienestar”. ",
+          "nodeType": "text"
+         },
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "italic"
+           }
+          ],
+          "value": "Cristal Agudelo, misionera, Colombia",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "“Dos son mejor que uno, porque sacan más provecho de sus afanes. Si uno de ellos se tropieza, el otro lo levanta. ¡Pero ay de aquel que tropieza y no hay quien lo levante! Si dos se acuestan juntos, mutuamente se calientan; pero uno solo no puede calentarse. Uno solo puede ser vencido, pero dos presentan resistencia. El cordón de tres hilos no se rompe fácilmente”.",
+          "nodeType": "text"
+         },
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "italic"
+           }
+          ],
+          "value": " Eclesiastés 4:9-12",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  }
+ }
+}

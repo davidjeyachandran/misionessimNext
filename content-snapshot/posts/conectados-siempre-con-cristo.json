@@ -1,0 +1,137 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:47.741Z\"},\"slug\":\"conectados-siempre-con-cristo\",\"title\":\"Conectados siempre con Cristo\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Vivimos en un mundo que continúa cambiando y donde cada día aparecen nuevos avances, por lo que debemos saber que la tecnología también puede ayudarnos a crecer espiritualmente. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3QR6opv2a0dMDCG4rAUVtY/b50f1463f0d183aa38f947e7200da6dd/2016-12-VidaEspiritualVAMOS-pdf.png\",\"width\":524,\"height\":521,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:47.741Z"
+  },
+  "slug": "conectados-siempre-con-cristo",
+  "title": "Conectados siempre con Cristo",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Vivimos en un mundo que continúa cambiando y donde cada día aparecen nuevos avances, por lo que debemos saber que la tecnología también puede ayudarnos a crecer espiritualmente. ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3QR6opv2a0dMDCG4rAUVtY/b50f1463f0d183aa38f947e7200da6dd/2016-12-VidaEspiritualVAMOS-pdf.png",
+   "width": 524,
+   "height": 521,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hay diferentes herramientas que harán que tu tiempo con Dios sea creativo y no tenga límites. Estas son algunas de ellas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Aplicaciones:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "\nLlevar tu Biblia a todos lados ya no significa cargar con el libro grande de siempre, bájala en tu celular y en la versión que más te guste. ¡Hay muchas apps para escoger!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Devocionales en línea:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "\nMuchas de las apps de la Biblia también tienen una opción para suscribirse a devocionales, incluso te mandan un versículo a diario, para que siempre estés conectado con Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Audios:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "\nYa sea la biblia narrada o incluso los devocionales y otras prédicas, puedes descargar los audios y ponerlos en tu celular para escucharlos mientras manejas, sales a correr, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Videos:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "\nSi buscas algún tema en especial, puedes encontrar muchas prédicas en Youtube con mensajes que impactarán tu vida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  }
+ }
+}

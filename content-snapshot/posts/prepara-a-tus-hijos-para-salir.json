@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:32.774Z\"},\"slug\":\"prepara-a-tus-hijos-para-salir\",\"title\":\"Prepara a tus hijos para salir\",\"publishDate\":\"2013-01-01T00:09:00.000Z\",\"description\":\"Si tienes una familia, tu cónyuge e hijos necesitan estar preparados para salir como familia enviada por Dios como misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5uT2jc3p2puGXCYEPcyISd/a86a3ce80c1ef2a4fff75c5577259bdc/doc-9_2.jpg\",\"width\":738,\"height\":618,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:32.774Z"
+  },
+  "slug": "prepara-a-tus-hijos-para-salir",
+  "title": "Prepara a tus hijos para salir",
+  "publishDate": "2013-01-01T00:09:00.000Z",
+  "description": "Si tienes una familia, tu cónyuge e hijos necesitan estar preparados para salir como familia enviada por Dios como misioneros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5uT2jc3p2puGXCYEPcyISd/a86a3ce80c1ef2a4fff75c5577259bdc/doc-9_2.jpg",
+   "width": 738,
+   "height": 618,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si tienes una familia, tu cónyuge e hijos necesitan estar preparados para salir como familia enviada por Dios como misioneros. Emocional y espiritualmente necesitan saber cómo serán las cosas en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El misionero latino Niky, preparó a sus hijos para salir, desde pequeños ellos sabían que irían a un país de acceso restringido y crecieron con ese llamado. De tal forma que hoy, ellos participan activamente y se sienten parte de todo lo que sus padres hacen en el campo misionero. Porque ellos los prepararon antes de salir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La misionera Giannina Posner de Kids Alive, dice que todo el tiempo con su esposo les hablaban a sus hijos que saldrían como misioneros. “Ellos eran los más emocionados por nuestra salida, contaban los días para que saliéramos”. Ellos les hablaron a sus hijos con entusiasmo sobre su labor misionera, -les dijimos toda la verdad, cómo iba de ser diferente a lo que ellos tenían y estaban acostumbrados, si los vieras ahora, están felices, parecen los más adaptados”, dijo Giannina.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

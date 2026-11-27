@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.046Z\"},\"slug\":\"no-buscamos-solo-deportistas\",\"title\":\"\\\"No buscamos solo deportistas\\\"\",\"publishDate\":\"2026-09-01T00:33:00.000Z\",\"description\":\"No solo buscan amantes del fútbol o a los mejores deportistas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/502ZlMK4BOkjwy3ENWs1G5/93c988166c17bbeb8ce9706e9830eee6/doc-33_4.jpg\",\"width\":650,\"height\":866,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.046Z"
+  },
+  "slug": "no-buscamos-solo-deportistas",
+  "title": "\"No buscamos solo deportistas\"",
+  "publishDate": "2026-09-01T00:33:00.000Z",
+  "description": "No solo buscan amantes del fútbol o a los mejores deportistas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/502ZlMK4BOkjwy3ENWs1G5/93c988166c17bbeb8ce9706e9830eee6/doc-33_4.jpg",
+   "width": 650,
+   "height": 866,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No solo buscan amantes del fútbol o a los mejores deportistas. Para el ministerio Sports Friends, el perfil de un voluntario o misionero está marcado principalmente por el deseo de acercarse a la comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es importante que las personas entiendan el deporte o que les guste el deporte, pero eso no es lo más importante”, explica Natán, director de Sports Friends Perú. “Buscamos personas que quieran conectar con las comunidades en un proceso a largo plazo; no solamente realizar tres actividades al año o visitarlas en una temporada específica, sino mantenerse en comunicación constante con ellas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los obreros ideales son personas dispuestas a compartir, capacitar y equipar a otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No se trata de decir: ‘Yo me capacité, ahora tengo el conocimiento y no lo voy a compartir con nadie más’. Nuestra misión es equipar a las iglesias, a los plantadores de iglesias y a las organizaciones que están llevando el Evangelio. Hay personas que hablan de ‘mi ministerio’, pero en Sports Friends necesitamos personas que estén interesadas en la misión de Dios”, afirma Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además de capacitadores, la organización busca personas con habilidades en administración y comunicación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hay tantas historias por compartir y tantas cosas por hacer que todavía no tenemos la capacidad de cubrirlas todas. Necesitamos personas que nos ayuden a escribir, a contar historias y a plasmarlas en videos e imágenes”, dice Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sports Friends desea ser una plataforma donde las personas puedan descubrir su llamado y entender cómo utilizar los talentos que Dios les ha dado. Quizás dentro de diez años ya no estén trabajando con Sports Friends, pero habrán aprendido la importancia de involucrarse con la comunidad y de usar sus talentos, dones y hasta su profesión para alcanzarla y conectar con ella.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Según Natán, buscan personas con cualquier habilidad que pueda ser relevante para las comunidades, especialmente en áreas como salud, nutrición, psicología y discipulado, entre otras. El objetivo es contribuir al crecimiento integral de niños, adolescentes y jóvenes desde una perspectiva bíblica y en el contexto de la comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Un entrenador impactará a más personas en un año que una persona promedio en toda una vida.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Waldemar, pastor y parte del equipo de Sports Friends Perú",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

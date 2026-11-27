@@ -1,0 +1,271 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:54.161Z\"},\"slug\":\"al-estilo-latino\",\"title\":\"Al estilo latino\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"Levantar fondos misioneros se ve distinto en la cultura latina en algunas maneras:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6r0IyjoYFnKtOd6perA4Gk/b43b59279aaf7a5409f5387233191bbb/2016-02-FondosVAMOS-pdf.png\",\"width\":1156,\"height\":261,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:54.161Z"
+  },
+  "slug": "al-estilo-latino",
+  "title": "Al estilo latino",
+  "publishDate": "2016-02-01T00:00:00.000Z",
+  "description": "Levantar fondos misioneros se ve distinto en la cultura latina en algunas maneras:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6r0IyjoYFnKtOd6perA4Gk/b43b59279aaf7a5409f5387233191bbb/2016-02-FondosVAMOS-pdf.png",
+   "width": 1156,
+   "height": 261,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Hay agencias e iglesias que permiten un rubro en el presupuesto para apoyar a la familia del misionero, que ahora queda sin él/ella.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un pastor o líder se encarga de la agenda del misionero, coordinando con otras iglesias para que el misionero pueda compartir en sus cultos o grupos de jóvenes.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un pastor se encarga directamente de hablar con los pastores de otras iglesias para recordarles la ofrenda mensual a su misionero.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Una iglesia madre o enviadora se carga de juntar los fondos y hacer seguimiento con los que hacen un compromiso a dar.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Una persona mediadora entre el misionero y la agencia o iglesia que ayude a coordinar y negociar cuestiones de finanzas en todos los procesos antes de ir al campo, durante y de regreso a casa.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Una persona del equipo del misionero abre una cuenta bancaria a nombre de ambos para encargarse de hacerle los depósitos mensualmente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Unas personas se encargan de ir a las casas de los hermanos que quieren dar, para hacer un seguimiento personal con cada donante y para evitar que el hermano tenga que salir para hacer un depósito.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Eventos para levantar fondos misioneros en la iglesia (vendiendo comida, noche de talentos, conciertos cristianos, remate, etc.)",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Dar ofrenda misionera mensual por ministerio o grupo humano de la iglesia,",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un librería cristiana en la Iglesia Local, donde además de informar acerca de los misioneros enviados, se les pueda enviar el dinero recaudado de las ventas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Colocar sobres de diezmo con un rubro de misiones.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Una meta tangible nos ayuda a entender y cubrir la necesidad como un proyecto de leche para un orfanato.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:01.583Z\"},\"slug\":\"haz-al-evangelio-relevante\",\"title\":\"Haz al Evangelio relevante\",\"publishDate\":\"2013-07-01T00:05:00.000Z\",\"description\":\"Generalmente los kenianos no se resisten al Evangelio. De hecho ser cristiano es algo que es honroso y altamente valorado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:01.583Z"
+  },
+  "slug": "haz-al-evangelio-relevante",
+  "title": "Haz al Evangelio relevante",
+  "publishDate": "2013-07-01T00:05:00.000Z",
+  "description": "Generalmente los kenianos no se resisten al Evangelio. De hecho ser cristiano es algo que es honroso y altamente valorado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Generalmente los kenianos no se resisten al Evangelio. De hecho ser cristiano es algo que es honroso y altamente valorado. Lo malo es que son básicamente los mismos “cristianos” que son responsables de los males sociales de la sociedad, como la corrupción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otra área de preocupación podría ser el sincretismo, muchos cristianos africanos encuentran extremadamente difícil apartarse de su pasado tradicional. La generación más joven tiende a etiquetar a los cristianos como hipócritas, especialmente cuando no ven a los llamados modelos cristianos que viven conforme a los ideales cristianos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La frenética vida moderna ha jugado un rol en el crecimiento reducido del cristianismo no solo en Kenia sino en toda África.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El desafío es hacer al Evangelio relevante sin cambiar la Biblia. Si no dirigirnos las necesidades de la generación de hoy usando la Biblia, de una u otra manera la iglesia se vuelve irrelevante para ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Bev sirviendo en Kenia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:20.721Z\"},\"slug\":\"perfecciona-tu-ingles-para-el-campo-misionero\",\"title\":\"Perfecciona tu inglés para el campo misionero\",\"publishDate\":\"2022-09-01T00:16:00.000Z\",\"description\":\"Los misioneros latinos en el campo nos dicen que debemos animar a los candidatos a trabajar su inglés aún más de lo que ellos crean necesario.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5adzRFrx5UUeqGlBmzKISJ/8f455d0dc3c9716c23026814848de764/doc-16_5.jpg\",\"width\":803,\"height\":547,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:20.721Z"
+  },
+  "slug": "perfecciona-tu-ingles-para-el-campo-misionero",
+  "title": "Perfecciona tu inglés para el campo misionero",
+  "publishDate": "2022-09-01T00:16:00.000Z",
+  "description": "Los misioneros latinos en el campo nos dicen que debemos animar a los candidatos a trabajar su inglés aún más de lo que ellos crean necesario.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5adzRFrx5UUeqGlBmzKISJ/8f455d0dc3c9716c23026814848de764/doc-16_5.jpg",
+   "width": 803,
+   "height": 547,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros latinos en el campo nos dicen que debemos animar a los candidatos a trabajar su inglés aún más de lo que ellos crean necesario.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¡No puedo expresarme como quisiera!”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Es tan frustante. Me da mucho cansancio\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El idioma local nos enseñan desde inglés y me duele tanto la cabeza.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se lanza un curso, completamente en inglés, para personas que ya cuentan con un buen nivel de inglés, pero falta perfeccionarlo antes de ir al campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Abarca temas como la visión de Dios, cómo contar tu testimonio, recursos para mejorar tu inglés, cómo orar en inglés, cómo compartir tu fe, cómo hablar de tu llamado misionero, cómo discipular, el autocuidado misionero, la movilización, cómo levantar fondos, cómo trabajar en los equipos multiculturales, entre otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Normalmente es difícil practicar cuando no hay gente que hable inglés a su alrededor, pero Christina Conti, instructora del curso dice que esto no debe ser obstáculo al practicar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Muchas veces necesitas soltarte, hablar y hablar, ya sea con tu mamá o con tu perrito. Si bien es lindo tener a alguien que te pueda corregir, no siempre es un requisito”, ella dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al final de cada lección, hay una tarea para conversar con alguien más sobre el tema. La hoja, en este caso, es bilingüe para que cualquier persona pueda ayudar -- aun alguien que no entiende ni una palabra en inglés.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Lanzando",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

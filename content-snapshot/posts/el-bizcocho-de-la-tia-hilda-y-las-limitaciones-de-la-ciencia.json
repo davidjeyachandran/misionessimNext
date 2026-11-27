@@ -1,0 +1,89 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:31.424Z\"},\"slug\":\"el-bizcocho-de-la-tia-hilda-y-las-limitaciones-de-la-ciencia\",\"title\":\"El bizcocho de la tía Hilda y las limitaciones de la ciencia\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Imagina que mi tía Matilda ha horneado un bizcocho, y se lo entregamos a un grupo de los mejores científicos mundiales para que lo analicen.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NX9fH6qqRyyrt7D1XzFZA/f0f498615f21fedce10fe87ef84e38c6/screenshot_2021-11-02_at_15-39-30_apolgeticavamosoct21_pdf.png\",\"width\":463,\"height\":329,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:29:31.424Z"
+  },
+  "slug": "el-bizcocho-de-la-tia-hilda-y-las-limitaciones-de-la-ciencia",
+  "title": "El bizcocho de la tía Hilda y las limitaciones de la ciencia",
+  "publishDate": "2021-10-01T00:00:00.000Z",
+  "description": "Imagina que mi tía Matilda ha horneado un bizcocho, y se lo entregamos a un grupo de los mejores científicos mundiales para que lo analicen.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5NX9fH6qqRyyrt7D1XzFZA/f0f498615f21fedce10fe87ef84e38c6/screenshot_2021-11-02_at_15-39-30_apolgeticavamosoct21_pdf.png",
+   "width": 463,
+   "height": 329,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los bioquímicos nos informarán sobre la estructura de las proteínas, las grasas y otros componentes del bizcocho; los químicos, sobre los elementos contenidos en él; los físicos podrán analizar el bizcocho en términos de las partículas fundamentales; y los matemáticos, qué duda cabe, nos ofrecerán una serie de elegantes ecuaciones para describir el comportamiento de esas partículas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ahora ya sabemos cómo se hizo el bizcocho y de qué está hecho, pero imagina que ahora preguntamos a los científicos por qué se hizo ese bizcocho.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La sonrisa en el rostro de tía Matilda evidencia que ella sabe la respuesta, porque fue ella quien hizo el bizcocho. Pero sin duda es evidente por sí mismo que los mejores científicos del mundo no serán capaces de decirnos, basándose en sus investigaciones, por qué ella hizo el bizcocho. Nunca lo averiguarán, a menos que ella les revele la respuesta. Las ciencias naturales pueden abordar las preguntas sobre la naturaleza y la estructura del bizcocho, pero no pueden responder “por qué”, la pregunta sobre el propósito. La ciencia tiene sus limitaciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "John Lennox, apologista cristiano, doctor de matemáticas en la universidad de Oxford",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

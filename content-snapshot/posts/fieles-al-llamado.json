@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:58.815Z\"},\"slug\":\"fieles-al-llamado\",\"title\":\"Fieles al llamado\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El Dr. Kent Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/16sySl3MUG5yvQC75eb6Xf/5d327c798ef74ffb572da5ddde31f38c/dr._nancy.png\",\"width\":450,\"height\":420,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/fieles-al-llamado\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:17:58.815Z"
+  },
+  "slug": "fieles-al-llamado",
+  "title": "Fieles al llamado",
+  "publishDate": "2020-09-25T00:00:00.000Z",
+  "description": "El Dr. Kent Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/16sySl3MUG5yvQC75eb6Xf/5d327c798ef74ffb572da5ddde31f38c/dr._nancy.png",
+   "width": 450,
+   "height": 420,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/fieles-al-llamado\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Estoy escribiendo esta actualización desde mi habitación aislada en el Hospital de la Universidad Emory, donde los doctores y enfermeras están proveyendo el mejor cuidado posible. Me estoy fortaleciendo cadadía, y le agradezco a Dios por Su misericordia mientras he luchado contra esta terrible enfermedad. También quiero extender mis profundas y sinceras gracias a todos ustedes que han estado orando por mi recuperación, así como por Nancy Writebol ypor el pueblo de Liberia y África Occidental.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mi esposa Amber y yo, junto con nuestros dos hijos, no nos mudamos a Liberia con el propósito específico de combatir el Ébola.Fuimos a Liberia porque creemos que Dios nos llamó a servirlo en el Hospital ELWA. Una cosa que he aprendido es que seguir a Dios frecuentemente nos lleva a lugares inesperados. Cuando el Ébola se extendió a Liberia, mi trabajo usual de hospital se volcó más y más hacia tratar el creciente número de pacientes con Ébola. Sostuve las manos de incontables individuos mientras esta terrible enfermedad les quitaba la vida. Fui testigo presencial del horror, y puedo aún recordar cada rostro y nombre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando mi diagnóstico salió positivo, recuerdo unprofundo sentido de paz que estaba más allá de todo entendimiento. Dios estaba recordándome que me había enseñado años atrás, que Él me dará todo lo que necesito para serle fiel.Ya han pasado dos semanas, y estoy en un establecimiento totalmente diferente. Mi enfoque, sin embargo, permanece igual – seguir a Dios. Mientras continúen orando por Nancy y por mí, sí, por favor oren por nuestra recuperación. Más importante aún, oren para que podamos ser fieles al llamado de Dios en nuestras vidas en estas nuevas circunstancias.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

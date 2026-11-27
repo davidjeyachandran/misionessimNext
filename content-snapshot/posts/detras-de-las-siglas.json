@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:07.025Z\"},\"slug\":\"detras-de-las-siglas\",\"title\":\"Detrás de las siglas \",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Detrás de las siglas \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65pWSBXuTgL8xAMjBJ9bgo/d73b3c0c5bc7403ccf0c9915389e73d7/imagen_2.jpg\",\"width\":425,\"height\":341,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/detras-de-las-siglas\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:38:07.025Z"
+  },
+  "slug": "detras-de-las-siglas",
+  "title": "Detrás de las siglas ",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Detrás de las siglas ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/65pWSBXuTgL8xAMjBJ9bgo/d73b3c0c5bc7403ccf0c9915389e73d7/imagen_2.jpg",
+   "width": 425,
+   "height": 341,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/detras-de-las-siglas\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En 1893, nuestros tres jóvenes fundadores partieron rumbo al África para alcanzar a los millones de personas que vivían y morían sin Cristo en lo que en aquel entonces era conocido como Sudán, formándose la Misión al Interior de Sudán (de sus siglas en inglés: Sudan Interior Mission).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En la década de 1980, varias organizaciones misioneras de África y Asia se unieron al trabajo de SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un tercer grupo de organizaciones de Sudamérica se unió a SIM en 1998. Todas estas fusiones llenas de diversidad e historia, que siguen sucediendo hasta el hoy en día, nos llevó a cambiarnos de nombre a SIM, la Sociedad Internacional Misionera para Latinoamérica, mientras que en otras regiones se usa Sirviendo en Misión o solo las siglas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/aniversario-de-sim",
+   "title": "Aniversario de SIM"
+  }
+ }
+}

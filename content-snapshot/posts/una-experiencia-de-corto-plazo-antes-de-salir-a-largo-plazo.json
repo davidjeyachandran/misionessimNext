@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:34.810Z\"},\"slug\":\"una-experiencia-de-corto-plazo-antes-de-salir-a-largo-plazo\",\"title\":\"Una experiencia de corto plazo antes de salir a largo plazo\",\"publishDate\":\"2024-12-01T00:29:00.000Z\",\"description\":\"Una joven tenía llamado a África y se interesó por la oportunidad en Senegal. Contaba con el apoyo de su pastora y su iglesia. Estaba convencida y determinada.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2z0nX68jgQQTXSPpkKi1uC/a59ec7b3b2bbb294b4acbd15d93145b1/doc-29_4.jpg\",\"width\":529,\"height\":389,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:34.810Z"
+  },
+  "slug": "una-experiencia-de-corto-plazo-antes-de-salir-a-largo-plazo",
+  "title": "Una experiencia de corto plazo antes de salir a largo plazo",
+  "publishDate": "2024-12-01T00:29:00.000Z",
+  "description": "Una joven tenía llamado a África y se interesó por la oportunidad en Senegal. Contaba con el apoyo de su pastora y su iglesia. Estaba convencida y determinada.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2z0nX68jgQQTXSPpkKi1uC/a59ec7b3b2bbb294b4acbd15d93145b1/doc-29_4.jpg",
+   "width": 529,
+   "height": 389,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una joven tenía llamado a África y se interesó por la oportunidad en Senegal. Contaba con el apoyo de su pastora y su iglesia. Estaba convencida y determinada. Se sentía lista para salir al campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Le recomendamos una experiencia de dos meses, regresar para tomar el entrenamiento para candidatos y entonces establecerse en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En esos dos meses pudo darse cuenta de que no estaba lista. Su apego a la familia y su poca capacidad para lidiar con el choque cultural, fueron aspectos que le dejaron ver que no estaba tan lista como ella pensaba. Tuvo una buena experiencia, pero le dejó ver con mayor claridad su realidad y finalmente no salió al campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El obrero iberoamericano es conocido por su facilidad para establecer relaciones personales por dónde vaya, por otro lado, el dedicar tiempo al aprendizaje del idioma es visto como una pérdida de tiempo -- tanto por los enviadores como también por muchos obreros que no se percatan de su importancia ministerial.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

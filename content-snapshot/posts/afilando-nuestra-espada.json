@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:50.856Z\"},\"slug\":\"afilando-nuestra-espada\",\"title\":\"Afilando nuestra espada\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Cuando Jesús fue tentado se defendió utilizando la Palabra de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/01NIUlCINtvmQ0pq8IVxak/bdf6ad5bb0b8314a780b6f88f58cb0ad/pexels-maria-pop-339805.jpg\",\"width\":3072,\"height\":4608,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:50.856Z"
+  },
+  "slug": "afilando-nuestra-espada",
+  "title": "Afilando nuestra espada",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Cuando Jesús fue tentado se defendió utilizando la Palabra de Dios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/01NIUlCINtvmQ0pq8IVxak/bdf6ad5bb0b8314a780b6f88f58cb0ad/pexels-maria-pop-339805.jpg",
+   "width": 3072,
+   "height": 4608,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Él no tenía una Biblia o un celular con internet para buscar el versículo que necesitaba, sino que sabía los versos de memoria porque vivía estudiando las Escrituras.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡Él sembró un ejemplo que debemos seguir! “Los textos bíblicos nos ayudan a recordar las promesas de Dios cuando estamos en tiempos de aflicción o cuando pasamos por nuestros desiertos”, dice Jael Cervantes, quien sirve en la traducción de la Biblia al sureste de Asia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia tiene palabras para todas las circunstancias que podamos imaginar, y puede confortar nuestros corazones especialmente en momentos de soledad o de tristeza.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La palabra de Dios tiene múltiples funciones en nuestra vida, pero se presentan momentos en los que no podemos ir y literalmente abrir la biblia, es entonces cuando hacemos uso de esa reserva que hemos colocado en nuestra memoria, pudiendo así hacer uso de los recursos maravillosos que el Señor nos has provisto”, dice Oscania Soriano, pastora en República Dominicana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero no solo nos ayuda a superar las pruebas o tentaciones, memorizar versículos también nos ayuda a consolar o dar ánimo a los demás en el momento justo, sin tener que decirles “espera, voy a buscar mi Biblia”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  }
+ }
+}

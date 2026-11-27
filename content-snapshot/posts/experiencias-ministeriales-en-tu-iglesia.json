@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:29.854Z\"},\"slug\":\"experiencias-ministeriales-en-tu-iglesia\",\"title\":\"Experiencias ministeriales en tu iglesia\",\"publishDate\":\"2013-01-01T00:05:00.000Z\",\"description\":\"El misionero Eldon Porter que trabaja en alianzas para varias organizaciones como COMIBAM, Misio Nexus, dice que es un error pensar que recién cuando llegues al\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11kVcuD79a43WQzcNRu7bo/8da41a31137e44aca3f497e7f8868f12/doc-5_3.jpg\",\"width\":640,\"height\":480,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:29.854Z"
+  },
+  "slug": "experiencias-ministeriales-en-tu-iglesia",
+  "title": "Experiencias ministeriales en tu iglesia",
+  "publishDate": "2013-01-01T00:05:00.000Z",
+  "description": "El misionero Eldon Porter que trabaja en alianzas para varias organizaciones como COMIBAM, Misio Nexus, dice que es un error pensar que recién cuando llegues al",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/11kVcuD79a43WQzcNRu7bo/8da41a31137e44aca3f497e7f8868f12/doc-5_3.jpg",
+   "width": 640,
+   "height": 480,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El misionero Eldon Porter que trabaja en alianzas para varias organizaciones como COMIBAM, Misio Nexus, dice que es un error pensar que recién cuando llegues al campo, vas a poder hacer cosas que antes no hiciste en tu país. “Si nunca evangelizaste a alguien en tu Jerusalén, no podrás automáticamente hacerlo en el extranjero, necesitas empezar a tener experiencias en tu propio país e iglesia”, dijo Eldon.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por eso, necesitarás exponerte a cierto tipo de experiencias ministeriales o tener la oportunidad de ganar experiencia en varios tipos de ministerios:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• • Enseñar la Biblia en clases de diversas edades • • Liderando grupos pequeños • • Organizando y liderando ministerios de hombres/mujeres/jóvenes/niños • • Desarrollando ministerios de restauración • • Hacer evangelismo personal en la misma cultura o transculturalmente • • Organizar /liderar programas misioneros • • Planificar un entrenamiento para liderazgo • • Preparar y predicar un sermón • • Hacer visitas a las casas, los enfermos, huérfanos, presos, etc. • • Dirigir un matrimonio y un funeral • • Dirigir un bautismo y la Santa Cena • • Hacer consejería pre-matrimonial • • Liderar una reunión y facilitar la conversación • • Desarrollar el presupuesto de la iglesia o un ministerio • • Planificar y dirigir la alabanza • • Liderar un equipo ministerial en la iglesia • • Realizar la plantación de una iglesia • • Resolver conflictos • • Ejerciendo disciplina en la iglesia • • Discipular a nuevos creyentes y mentorear líderes en potencia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

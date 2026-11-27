@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:00:36.399Z\"},\"slug\":\"estrategias-para-la-intercesion-global\",\"title\":\"Estrategias para la Intercesión Global\",\"publishDate\":\"2014-06-01T00:00:00.000Z\",\"description\":\"“¡La intercesión es la inversión más efectiva y menos costosa que la Iglesia latinoamericana puede hacer por las misiones!” Rudy Girón, de COMIBAM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5aeASA47TVmn5aGlxCuY1m\"},\"slug\":\"/la-oracion\",\"title\":\"La Oración\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/279Bhr7e0981RRZ2ONsWve/2a3d00dc1f50bf626d59c1caaa7c90e6/2014-06-OracionVAMOS-pdf.png\",\"width\":300,\"height\":539,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:00:36.399Z"
+  },
+  "slug": "estrategias-para-la-intercesion-global",
+  "title": "Estrategias para la Intercesión Global",
+  "publishDate": "2014-06-01T00:00:00.000Z",
+  "description": "“¡La intercesión es la inversión más efectiva y menos costosa que la Iglesia latinoamericana puede hacer por las misiones!” Rudy Girón, de COMIBAM",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oración"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/279Bhr7e0981RRZ2ONsWve/2a3d00dc1f50bf626d59c1caaa7c90e6/2014-06-OracionVAMOS-pdf.png",
+   "width": 300,
+   "height": 539,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En Impacto Mundial tienen una reunión semanal cada miércoles donde incluyen orar por 1 país de la lista de países donde existe mayor persecución a cristianos. Oran por nuestros hermanos que se encuentran en prisión por no negar su fe en Jesucristo, por situaciones que se estén dando a nivel de país o a nivel mundial, por sus candidatos y por los misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es importante involucrar a toda la iglesia en misiones y para eso hay dos estrategias: la Oración y el Estudio de la Palabra de Dios. “Es la oración donde tienes la gran oportunidad de colocarte entre una persona y Jesucristo, e interceder por su salvación, ayuda espiritual, física, económica, o de cualquier otra índole”, dijo Edson Salazar de COMIMEX.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Asimismo, nuestros hermanos de Impacto Mundial, suben diariamente a su página de Facebook información sobre una etnia no alcanzada y por la cual oran a las 10:02 am. ó pm., tomando como mandato lo que dice Lucas 10:2. “Esta actividad la hemos desempeñado por dos años y este año decidimos que sean los candidatos quienes se encarguen de buscar la información, filtrar los motivos de oración, hacer la presentación, comentarnos qué está pasando y por qué debemos orar por tal o cual motivo. En el caso de los países cerrados al Evangelio nos presentan un vídeo donde podemos ver la necesidad\nde nuestros hermanos y finalmente nos unimos en grupos de oración para poner todas las peticiones delante de las manos del Señor. Decidimos hacerlo de esta manera porque así podrán entender la importancia de levantar un equipo de oración desde antes de salir al campo y podrán liderar equipos de oración en sus propias iglesias”, dijo María encargada del Departamento de Oración en Impacto Mundial.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

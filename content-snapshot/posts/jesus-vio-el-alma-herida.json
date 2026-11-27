@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:46.350Z\"},\"slug\":\"jesus-vio-el-alma-herida\",\"title\":\"Jesús vio el alma herida\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"Detrás de cada cuerpo postrado por la enfermedad, hay un alma herida. Jesús vio ambos aspectos de la condición humana cuando caminaba en la tierra, predicando las Buenas Noticias mientras sanaba al leproso y restauraba la vista al ciego.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5kbr4w58ccxmeI0L1Z91it/1a6d5e00025272094f462f5e4dfe700a/doctor.jpg\",\"width\":519,\"height\":303,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesus-vio-el-alma-herida\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:17:46.350Z"
+  },
+  "slug": "jesus-vio-el-alma-herida",
+  "title": "Jesús vio el alma herida",
+  "publishDate": "2020-09-26T00:00:00.000Z",
+  "description": "Detrás de cada cuerpo postrado por la enfermedad, hay un alma herida. Jesús vio ambos aspectos de la condición humana cuando caminaba en la tierra, predicando las Buenas Noticias mientras sanaba al leproso y restauraba la vista al ciego.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5kbr4w58ccxmeI0L1Z91it/1a6d5e00025272094f462f5e4dfe700a/doctor.jpg",
+   "width": 519,
+   "height": 303,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/jesus-vio-el-alma-herida\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Aunque las especialidades médicas, la tecnología y el tratamiento médico se han desarrollado, el poder sanador del amor de Cristo permanece igual”, dicen los líderes de OMF (omf.org). Antes esta misión fue conocida como China Inland Mission, fundada por James Hudson Taylor cuando usaba sus habilidades médicas como una manera de alcanzar a los chinos con el evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Se busca el corazón correcto",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Las oportunidades en el ministerio de la salud abundan, pero la necesidad más grande en esta área, según el Dr. Neil Thompson, médico misionero, es que exista gente con el corazón correcto. “Buscamos flexibilidad y humildad”, dice. También buscan excelencia, dice Dr. David Leung. “Excelencia no solo describe el nivel de habilidad y conocimiento, sino también la disposición de la persona.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Realmente estamos siendo misionales?",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Encontrar tiempo para la obra del Evangelio en medio de un trabajo de alta presión orientado al rendimiento es duro. Encontrar formas creativas de ser misional en un contexto no cristiano es una lucha. Esta es una crítica legítima y frecuentemente cierta para los trabajadores profesionales de la salud en locales de salud con poco personal.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "La salvación por Jesucristo es todavía la mejor noticia para cada corazón humano y la mejor medicina para nuestro dolor.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  }
+ }
+}

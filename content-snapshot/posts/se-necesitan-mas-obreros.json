@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:38.481Z\"},\"slug\":\"se-necesitan-mas-obreros\",\"title\":\"Se necesitan más obreros\",\"publishDate\":\"2014-05-01T00:09:00.000Z\",\"description\":\"“Todavía hay una gran necesidad de obreros para vivir y trabajar entre los muchos pueblos no alcanzados en estos países perseguidos; sin embargo, las estrategia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7h815ACdlw0GYrXUAMY8kV/8834bf0bd8267f1fd7e744342a0bbdf9/doc-9_2.jpg\",\"width\":425,\"height\":365,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-29T09:08:38.481Z"
+  },
+  "slug": "se-necesitan-mas-obreros",
+  "title": "Se necesitan más obreros",
+  "publishDate": "2014-05-01T00:09:00.000Z",
+  "description": "“Todavía hay una gran necesidad de obreros para vivir y trabajar entre los muchos pueblos no alcanzados en estos países perseguidos; sin embargo, las estrategia",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7h815ACdlw0GYrXUAMY8kV/8834bf0bd8267f1fd7e744342a0bbdf9/doc-9_2.jpg",
+   "width": 425,
+   "height": 365,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Todavía hay una gran necesidad de obreros para vivir y trabajar entre los muchos pueblos no alcanzados en estos países perseguidos; sin embargo, las estrategias tradicionales de envío no hacen en su mayoría el trabajo. Lo que se necesita son personas profesionales o con una ocupación que puedan ir, de trabajo, y vivir de forma natural en estos pueblos, y sobre todo hacer discípulos de manera natural como Pablo lo hizo al reparar tiendas de campaña entre las personas a donde viajó”, dijo Phillip Kesler, líder de movilización mundial para la Américas de la IMB.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Lo principal, es la oración. Ya que cuando oramos, Dios obra milagros. Debemos entender que, no tenemos lucha contra carne ni sangre, sino contra huestes espirituales… por lo que, es necesario e imprescindible, saber cómo pelear, fortalecernos en el Señor y permanecer firmes en la fe”, dijo Adriana, misionera en el norte de África.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Si es necesario salir, porque hay millones aun sin escuchar el mensaje. La persecusion siempre existirá, el mismo Jesús fue perseguido. No debemos temer. Hay que ser valientes y ser comprometidos, si no vas a hacer nada por el temor, mejor es no ir,” dijo Julieta Murillo, directora de Impacto Mundial.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

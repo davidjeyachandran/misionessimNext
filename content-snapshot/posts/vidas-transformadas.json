@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:10.561Z\"},\"slug\":\"vidas-transformadas\",\"title\":\"Vidas transformadas\",\"publishDate\":\"2013-08-01T00:12:00.000Z\",\"description\":\"“Nací en una familia hindú, sin embargo, de niño nunca hubo paz en mi mente, ni a través de la lectura e ir a templo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2bdXmsL9KMNsdObQmLDCiG/bf4469cd41a41b36b19e440064881744/doc-12_3.jpg\",\"width\":221,\"height\":224,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:10.561Z"
+  },
+  "slug": "vidas-transformadas",
+  "title": "Vidas transformadas",
+  "publishDate": "2013-08-01T00:12:00.000Z",
+  "description": "“Nací en una familia hindú, sin embargo, de niño nunca hubo paz en mi mente, ni a través de la lectura e ir a templo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2bdXmsL9KMNsdObQmLDCiG/bf4469cd41a41b36b19e440064881744/doc-12_3.jpg",
+   "width": 221,
+   "height": 224,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Nací en una familia hindú, sin embargo, de niño nunca hubo paz en mi mente, ni a través de la lectura e ir a templo. En 2003 me enteré acerca de Jesús, pero no claramente. Quería conocerlo profundamente. Cuando vi el sitio Web GMO, me sentí feliz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Quiero un poco de información acerca de la Biblia. He hecho una firme decisión para Jesús.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Me gusta pensar que debe haber más que descubrir día a día en la vida. Me sentía sola, lejos de Dios, pero tenía hambre de Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escribí GMO y me dieron una respuesta y que ha hecho una gran diferencia. Ahora sé que no estoy sola, mi nuevo amigo (online misionero) me está ayudando a mantenerme fuerte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora sé que todo lo malo que he pasado en la vida, tenía una razón para ello.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Han pasado once días desde que recibí un mensaje de inspiración de GMO a través de e-mail y mi fe en Dios está creciendo fuerte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sé que las soluciones a mis problemas han comenzado a desarrollarse recientemente, porque puedo sentir la presencia de la Señor Jesucristo en todo mi ser. Siento ahora sé que Él no me dejará en el momento en que más lo necesito.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  }
+ }
+}

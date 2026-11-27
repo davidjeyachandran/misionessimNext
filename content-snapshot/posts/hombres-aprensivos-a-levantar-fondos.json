@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:17.548Z\"},\"slug\":\"hombres-aprensivos-a-levantar-fondos\",\"title\":\"Hombres aprensivos a levantar fondos\",\"publishDate\":\"2022-12-01T00:16:00.000Z\",\"description\":\"Los hombres ocupan la mayoría de los puestos ministeriales remunerados en las iglesias locales, pero cuando se trata de misiones en el extranjero, las mujeres s\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/akfdK5MYv2Dffp1ZogQSl/8accddddb87167ce1a1d35c8ab40c923/doc-16_3.jpg\",\"width\":421,\"height\":281,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:17.548Z"
+  },
+  "slug": "hombres-aprensivos-a-levantar-fondos",
+  "title": "Hombres aprensivos a levantar fondos",
+  "publishDate": "2022-12-01T00:16:00.000Z",
+  "description": "Los hombres ocupan la mayoría de los puestos ministeriales remunerados en las iglesias locales, pero cuando se trata de misiones en el extranjero, las mujeres s",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/akfdK5MYv2Dffp1ZogQSl/8accddddb87167ce1a1d35c8ab40c923/doc-16_3.jpg",
+   "width": 421,
+   "height": 281,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los hombres ocupan la mayoría de los puestos ministeriales remunerados en las iglesias locales, pero cuando se trata de misiones en el extranjero, las mujeres superan en número a los hombres. ¿Por qué?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una de las razones es según el blog: www. alifeoverseas.com",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los hombres tienen una verdadera aprensión sobre la recaudación de fondos. Es posible que estén dispuestos a ir al extranjero y tener un trabajo remunerado, pero la idea de pedir apoyo a las iglesias se siente ardua y humillante”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Especialmente para los hombres, resulta humillante el levantar fondos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No sabemos pedir ayuda. No solo monetaria, sino en general. Nos gusta salir por nosotros mismos y muchas veces es cuestión de orgullo. A Dios no le gusta el orgullo de ningún tipo. La obra misionera es de Dios, no es nuestra. No hay cabida para el orgullo”, dijo Gio, líder en SIM Latinoamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay muchos videos en varios",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

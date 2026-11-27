@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:06.930Z\"},\"slug\":\"la-espera-nos-formo\",\"title\":\"La espera nos formó\",\"publishDate\":\"2012-09-01T00:07:00.000Z\",\"description\":\"Pedro y Karen han pasado muchos años a la espera de salir al campo misionero. Ya habrían tirado la toalla, sino fuera porque Dios los ha seguido fortaleciendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FoIVwt2PAi9P4k0LwFsYA/c791955c41b5eb97b8e0d9e0299c99ae/doc-7_2.jpg\",\"width\":465,\"height\":477,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:06.930Z"
+  },
+  "slug": "la-espera-nos-formo",
+  "title": "La espera nos formó",
+  "publishDate": "2012-09-01T00:07:00.000Z",
+  "description": "Pedro y Karen han pasado muchos años a la espera de salir al campo misionero. Ya habrían tirado la toalla, sino fuera porque Dios los ha seguido fortaleciendo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2FoIVwt2PAi9P4k0LwFsYA/c791955c41b5eb97b8e0d9e0299c99ae/doc-7_2.jpg",
+   "width": 465,
+   "height": 477,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pedro y Karen han pasado muchos años a la espera de salir al campo misionero. Ya habrían tirado la toalla, sino fuera porque Dios los ha seguido fortaleciendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hace años compartieron su llamado misionero con el pastor de la iglesia, empezaron a servir en el Comité de Misiones y a trabajar en este proceso, pero el pastor fue enviado a otro país y su proyecto misionero quedó en el olvido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se contactaron con las autoridades de su denominación y fueron enviados dos años a servir como pastores en uno de los departamentos de su país, ya que era un requisito para ser misioneros. Cumplidos los dos años, las autoridades denominacionales habían sido cambiadas y tras tiempo de espera, el proyecto volvió a quedar en el olvido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tras dos proyectos olvidados, Pedro y Karen se involucraron con una entidad misionera norteamericana que trabaja con comunidades al interior del país y estuvieron sirviendo con ellos durante dos años. Parecía que el llamado misionero que habían recibido para salir fuera de su tierra había quedado en simples papeleos, pero Dios usó a familiares y misioneros para recordárselos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se involucraron con la agencia misionera internacional Latin Link (www.latinlink.org) que hoy, está ayudándoles para salir al campo misionero en Inglaterra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque el camino ha sido largo, y aún continúan en el proceso, han aprendido a confiar en el Señor, y a rescatar lo bueno del largo proceso. “Dios siempre tiene su tiempo y su método para preparar a cada uno de sus hijos y en cada proceso siempre va a haber un por qué de las cosas. El trabajará en cada uno de nosotros en aquellas áreas en las cuales sabe que somos deficientes y se tomará Su tiempo para hacerlo. En esos tiempos de desánimo encontramos refugio en la Palabra y la oración, así como en la familia, hermanos en la fe y compañeros misioneros que nos acompañaron en estos momentos difíciles. Nos animó mucho el estar ocupados en su obra pues hemos aprendido que Dios nos quiere usar donde estemos y entre quienes estemos y que “Él que es fiel en lo muy poco, también en lo más es fiel…” Lc. 16:10ª.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

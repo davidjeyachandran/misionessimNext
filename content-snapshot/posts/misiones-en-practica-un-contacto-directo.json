@@ -1,0 +1,175 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:55.101Z\"},\"slug\":\"misiones-en-practica-un-contacto-directo\",\"title\":\"Misiones en práctica: Un contacto directo\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"José Antonio Pacheco, pastor en Oruro, Bolivia nos cuenta su experiencia en misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1sVO60f6D7SAvEL5Aj2eYP/6a5c8943d3764aa2bf15a295ed163264/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":704,\"height\":527,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:55.101Z"
+  },
+  "slug": "misiones-en-practica-un-contacto-directo",
+  "title": "Misiones en práctica: Un contacto directo",
+  "publishDate": "2015-06-01T00:00:00.000Z",
+  "description": "José Antonio Pacheco, pastor en Oruro, Bolivia nos cuenta su experiencia en misiones.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1sVO60f6D7SAvEL5Aj2eYP/6a5c8943d3764aa2bf15a295ed163264/2015-06-PastoresclaveVAMOS-pdf.png",
+   "width": 704,
+   "height": 527,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿De qué manera se ha involucrado en las misiones?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Somos un puente entre la familia misionera y la iglesia:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Captamos y canalizamos el apoyo económico, logístico, oración, etc. desde la iglesia hacia la familia misionera adoptada.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Informamos constante a la iglesia todo lo referente al progreso de la obra, necesidades, pedidos de oración y cualquier requerimiento que tengan nuestros misioneros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué lo influenció para abrazar la visión misionera?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestro pastor años atrás, permitió que los jóvenes acompañaran a los misioneros en su labor en lugares cercanos. Como resultado, algunos confirmaron su llamado misionero y otros que creían tenerlo, se dieron cuenta que no era una labor sencilla, pero entendieron\nque podrían ser una parte importante sustentando y apoyando la obra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué es lo primordial que una iglesia debe entender al involucrarse en misiones?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Que debe haber un contacto directo entre los misioneros y las congregaciones que los sustentan y apoyan. Cuando la iglesia entiende el plan de trabajo y las necesidades, pueden tener una mayor y mejor respuesta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

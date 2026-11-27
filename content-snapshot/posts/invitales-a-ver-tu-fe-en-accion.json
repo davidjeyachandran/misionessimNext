@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:19.458Z\"},\"slug\":\"invitales-a-ver-tu-fe-en-accion\",\"title\":\"Invítales a ver tu fe en acción\",\"publishDate\":\"2022-06-02T00:21:00.000Z\",\"description\":\"Jesús dijo “venid y ved” a los primeros discípulos. Él invita a la gente a Su mundo, y ellos lo siguieron.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cbEFWP4T8KTSk9P9Ohnf0/b7c2393cf7afb18da11f8da918cfb2f5/doc-21_5.jpg\",\"width\":219,\"height\":171,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:19.458Z"
+  },
+  "slug": "invitales-a-ver-tu-fe-en-accion",
+  "title": "Invítales a ver tu fe en acción",
+  "publishDate": "2022-06-02T00:21:00.000Z",
+  "description": "Jesús dijo “venid y ved” a los primeros discípulos. Él invita a la gente a Su mundo, y ellos lo siguieron.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6cbEFWP4T8KTSk9P9Ohnf0/b7c2393cf7afb18da11f8da918cfb2f5/doc-21_5.jpg",
+   "width": 219,
+   "height": 171,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jesús dijo “venid y ved” a los primeros discípulos. Él invita a la gente a Su mundo, y ellos lo siguieron.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entonces, en un contexto de trabajo, ¿cómo podemos ser más intencionales al invitar a las personas a estar con nosotros, para que puedan observar lo que estamos haciendo?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luego, a medida que avanzamos, podemos preguntarles: “¿Entendieron lo que estaba pasando aquí? Déjame explicarte esto\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entonces, hay un proceso de las cosas que suceden en el contexto del trabajo a la luz de nuestra fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después, mientras que caminamos juntos, podemos preguntarle: “¿Entendiste lo que ha pasado y por qué tomé esta decisión?” y puedes explicarle. Entonces conversando, van a ver, de forma más clara, cómo es tu fe en acción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La gente necesita ver cómo operamos. Necesitan ver cómo manejamos cosas como sobornos y otras decisiones éticas. Incluso necesitan ver las cosas difíciles, como un momento en el que tal vez lo manejamos mal. Tal vez perdimos los estribos. Entonces, hablemos de eso, así ambos podemos aprender de la experiencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El discipulado es mucho más que estudiar las Escrituras. Es mostrar a otros cómo aplicar esas Escrituras en su vida diaria.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jack Benjamin, director de Global Enterprise Network de Navegantes",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:24.238Z\"},\"slug\":\"climas-diferentes\",\"title\":\"Climas diferentes\",\"publishDate\":\"2023-06-02T00:00:00.000Z\",\"description\":\"El libro ¿Por qué somos diferentes? de Sarah A. Lanier, recorre las diferencias culturales entre personas que viven en lugares cálidos y fríos. No se puede generalizar, pero puedes tener una idea de lo que es la cultura.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4U5J4bf79Y9Pxbrdp6NW5k/75dd4c925dfdb3bd9024d63bb7503fe6/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":590,\"height\":411,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:24.238Z"
+  },
+  "slug": "climas-diferentes",
+  "title": "Climas diferentes",
+  "publishDate": "2023-06-02T00:00:00.000Z",
+  "description": "El libro ¿Por qué somos diferentes? de Sarah A. Lanier, recorre las diferencias culturales entre personas que viven en lugares cálidos y fríos. No se puede generalizar, pero puedes tener una idea de lo que es la cultura.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4U5J4bf79Y9Pxbrdp6NW5k/75dd4c925dfdb3bd9024d63bb7503fe6/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 590,
+   "height": 411,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Culturas cálidas: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sudamérica (excepción las zonas pobladas por europeos como Argentina), África, los países mediterráneos, el medio oriente, Sur de los EE. UU, Asia, islas del pacifico, la mayoría del resto del mundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Orientados a las relaciones sociales.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La sociedad está orientada a los sentimientos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La eficiencia y el tiempo no tienen prioridad sobre la persona.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comunicación indirecta: buscan ser amigables y no ofender.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cultura de identidad grupal: pertenezco a un grupo, luego existo. Mi identidad está unida al grupo. Mi comportamiento refleja al grupo entero.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Inclusiva: los individuos saben que están automáticamente incluidos en la conversación, comidas o actividades. Las posesiones son usadas libremente. No es amable dejar a alguien solo. Es inadecuado tener una conversación que excluya a otros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La hospitalidad es espontánea, sin previa invitación. Generalmente se realiza en el hogar. El anfitrión provee para todas las necesidades de la visita y este no tiene que pagar nada.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tiempo y planificación: no están muy orientados al horario, sino al evento. Son espontáneos y flexibles. Ahorrar tiempo no es tan importante como experimentar el momento.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Culturas Frías:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Canadá, los estados del norte de los EE. UU, Europa del norte (norte de Suiza), Israel (población judía que emigró de Europa), poblaciones blancas de Nueva Zelanda, Australia, sur de Brasil, Sur África y Argentina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Orientados a la tarea o meta por cumplir.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La sociedad está orientada a la lógica.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La eficiencia y tiempo tiene una alta prioridad, tomarlas seriamente es una muestra de respeto por la otra persona.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comunicación directa: una respuesta directa es solo información y no refleja lo que la persona siente hacia ti. No hay significados escondidos en lo que se dice. Preguntas cortas y directas muestran profesionalismo y respeto por el tiempo de la otra persona.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cultura individualista: soy una persona que me valgo por mí misma. Cada individuo debe tener una opinión y debe expresarla por sí mismo. Mi comportamiento refleja mi pensamiento no el del grupo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Privacidad: disfrutan tener tiempo para sí mismos. Esperan que la gente pida permiso al tomar algo prestado o interrumpir una conversación. Cada persona es considerada administradora de sus posesiones y debe protegerlas. Es normal apartar las posesiones comunes del grupo. Es normal hacer planes privados y exclusivos sin incluir al resto del grupo presente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La hospitalidad: es tomada seriamente y planificada. No es espontánea, debido a que el anfitrión necesita que se le avise con anticipación. Se espera que los viajeros hagan sus propios arreglos excepto los que han sido específicamente acordados. Si el anfitrión planea pagar, generalmente lo dirá.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tiempo y planificación: orientados a los horarios. Estructurados de acuerdo con su modo de vida. Disfrutan de usar el tiempo efectivamente. Esperan que un evento empiece en el horario anunciado.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

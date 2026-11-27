@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:52.572Z\"},\"slug\":\"tratar-abiertamente-las-diferencias-culturales\",\"title\":\"Tratar abiertamente las diferencias culturales\",\"publishDate\":\"2023-06-01T00:30:00.000Z\",\"description\":\"Puede parecer obvio, pero hablar abiertamente sobre las diferencias culturales y las expectativas desde el principio, y en el camino, es esencial para construir\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ULBPwGAPM2qYrTJoh0Zvj/ae0c77bc435eca34db51efa60e3d4d00/doc-30_5.jpg\",\"width\":860,\"height\":506,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:52.572Z"
+  },
+  "slug": "tratar-abiertamente-las-diferencias-culturales",
+  "title": "Tratar abiertamente las diferencias culturales",
+  "publishDate": "2023-06-01T00:30:00.000Z",
+  "description": "Puede parecer obvio, pero hablar abiertamente sobre las diferencias culturales y las expectativas desde el principio, y en el camino, es esencial para construir",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ULBPwGAPM2qYrTJoh0Zvj/ae0c77bc435eca34db51efa60e3d4d00/doc-30_5.jpg",
+   "width": 860,
+   "height": 506,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Puede parecer obvio, pero hablar abiertamente sobre las diferencias culturales y las expectativas desde el principio, y en el camino, es esencial para construir y liderar equipos interculturales saludables.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No basta con pensar: “bueno, tendré que acostumbrarme a eso…”, como solemos hacer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Identificar las diferencias de perspectivas, patrones o expectativas es un honor para todos los involucrados. Tome nota de esas cosas mentalmente, o escríbalas si es útil recordarlas, para que no repita las cosas cada vez que surjan. Eso es irritante para todos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No importa en qué cultura estamos trabajando, hemos descubierto que tomarse el tiempo para escucharse bien unos a otros y al Espíritu Santo, a través de la oración y la Palabra, genera grandes dividendos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estos se han convertido en puntos claves para nosotros en la toma de las decisiones saludables. Nuestro objetivo es que todo lo que hacemos sea concebido, nacido y llevado a cabo en oración. Ese valor nos ha servido bien a nivel intercultural.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Galen Burkholder, sirviendo con Global disciples",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

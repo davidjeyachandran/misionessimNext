@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:20.902Z\"},\"slug\":\"una-luz-para-las-mujeres\",\"title\":\"Una luz para las mujeres\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"El ministerio de NightLight trabaja en Tailandia de dos formas: como NightLight Design, Co. Ltd, un negocio certificado de joyas y NightLight Foundation, entidad sin fines de lucro enfocada en ayuda integral para las mujeres, familias y comunidades afectadas por la industria mundial del sexo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7aOTQpTXJChSS5ka4KQ2zJ/ddf6e8b583c14b3c65cdb226efe23bb6/pexels-vlad-bagacian-3163877.jpg\",\"width\":3456,\"height\":5184,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:20.902Z"
+  },
+  "slug": "una-luz-para-las-mujeres",
+  "title": "Una luz para las mujeres",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "El ministerio de NightLight trabaja en Tailandia de dos formas: como NightLight Design, Co. Ltd, un negocio certificado de joyas y NightLight Foundation, entidad sin fines de lucro enfocada en ayuda integral para las mujeres, familias y comunidades afectadas por la industria mundial del sexo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7aOTQpTXJChSS5ka4KQ2zJ/ddf6e8b583c14b3c65cdb226efe23bb6/pexels-vlad-bagacian-3163877.jpg",
+   "width": 3456,
+   "height": 5184,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se inició en 2005 y hasta ahora 160 mujeres han sido empleadas. Durante la semana, las mujeres participan en una sesión grupal para el desarrollo personal y así, mientras van adquiriendo habilidades, también se les da la oportunidad de desarrollarse en otras áreas como la tecnología, contabilidad, gestión, comercialización, marketing y relaciones públicas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los salarios son por encima del mínimo legal y se dan ascensos según el desempeño profesional. NightLight también proporciona seguro médico y un plan de ahorro, beca a aquellas que optan por continuar su educación y proporciona el servicio guardería para los hijos de las mujeres empleadas en la compañía.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El equipo de NightLight está presente en el barrio de Nana Sukhumvit, el más grande centro de entretenimiento para adultos, entablando amistad con mujeres y niños del comercio sexual para ofrecerles una salida de su situación. En Bangkok, el equipo reúne cientos de mujeres y niños cada año a través de visitas y en la calles. Estas mujeres y niños vienen de, al menos, 20 diferentes países, incluyendo Camboya, Vietnam, Laos, Rusia, Turquía, Ucrania, Bielorrusia, Uganda, Kenia, Irán, India y Bangladesh.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además, NightLight ha colaborado en el rescate de mujeres de Asia Central y África desde agosto del 2007, asociándose con la Organización Internacional para las Migraciones (OIM) para la seguridad y el éxito de la repatriación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un suceso de mucha alegría y bendición es que las propias mujeres de NightLight Bangkok han comenzado recientemente una iglesia llamada “Envía la luz”. Ellas tienen el deseo de lograr el crecimiento espiritual, desarrollo y transformación de amigos, familia y comunidad en torno a ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  }
+ }
+}

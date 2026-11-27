@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:21.439Z\"},\"slug\":\"libres-del-alcohol-y-el-chamanismo\",\"title\":\"Libres del alcohol y el chamanismo\",\"publishDate\":\"2013-10-01T00:08:00.000Z\",\"description\":\"Cuando la esposa de Zorig cayó gravemente enferma, se le dijo que no había cura y que debía convertirse en un chamán.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3FkggSFX2cteQcftPu4nFc/457551c677a5f01a24d2de0660457085/doc-8_2.jpg\",\"width\":344,\"height\":437,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:21.439Z"
+  },
+  "slug": "libres-del-alcohol-y-el-chamanismo",
+  "title": "Libres del alcohol y el chamanismo",
+  "publishDate": "2013-10-01T00:08:00.000Z",
+  "description": "Cuando la esposa de Zorig cayó gravemente enferma, se le dijo que no había cura y que debía convertirse en un chamán.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3FkggSFX2cteQcftPu4nFc/457551c677a5f01a24d2de0660457085/doc-8_2.jpg",
+   "width": 344,
+   "height": 437,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando la esposa de Zorig cayó gravemente enferma, se le dijo que no había cura y que debía convertirse en un chamán. Queriendo ver a su esposa curada, siguió el consejo y se convirtió en un chamán. La gente empezó a venir a él en busca de ayuda, y traían el alcohol como forma de pago.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Zorig se emborrachaba con regularidad, y su esposa les decía a sus hijos que sería mejor si se quedaban fuera de casa cuando su padre estuviese tomando. Los niños iban a la iglesia, donde se les daba dulces y una Biblia, pero al llegar a casa, Zorig los golpeaba. Con el tiempo, la esposa de Zorig se volvió también alcohólica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hasta que un día un amigo se enteró de Celebremos la Recuperación, y le pidió Zorig que vaya con él. Dios comenzó a trabajar en la vida de Zorig y le dio las fuerzas para apartarse de su adicción. Era un alcohólico en recuperación, él le entregó su vida a Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando Zorig estaba quemando todos sus amuletos y baratijas chamanes, el pastor que lo ayudaba sentía que todavía había algo escondido en el fondo de su alacena y que necesitaba deshacerse de él. Así que se lo dijo a Zorig, que fue y lo sacó de ahí, y luego",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

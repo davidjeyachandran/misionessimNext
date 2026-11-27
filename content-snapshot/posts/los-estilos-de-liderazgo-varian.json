@@ -1,0 +1,137 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:15.446Z\"},\"slug\":\"los-estilos-de-liderazgo-varian\",\"title\":\"Los estilos de liderazgo varían\",\"publishDate\":\"2023-06-05T00:00:00.000Z\",\"description\":\"Las culturas difieren en cuanto a la manera en que los líderes se conducen a sí mismos y en la relación que el personal tiene con ellos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7umLrhIAcDgVeVnBuZTWvX/dffcd009178a3b63bf73caa018fd83ff/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":823,\"height\":413,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:15.446Z"
+  },
+  "slug": "los-estilos-de-liderazgo-varian",
+  "title": "Los estilos de liderazgo varían",
+  "publishDate": "2023-06-05T00:00:00.000Z",
+  "description": "Las culturas difieren en cuanto a la manera en que los líderes se conducen a sí mismos y en la relación que el personal tiene con ellos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7umLrhIAcDgVeVnBuZTWvX/dffcd009178a3b63bf73caa018fd83ff/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 823,
+   "height": 413,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Algunos prefieren líderes autoritarios, aquellos que toman sus propias decisiones con poca participación del resto del equipo. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Otros prefieren líderes democráticos que animan a los miembros del equipo a compartir sus ideas. A los occidentales que están acostumbrados a seguir un liderazgo democrático les resulta difícil adaptarse a un líder autoritario.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A medida que los miembros conversen sobre estas diferencias en sus culturas, tendrán una nueva perspectiva del por qué ellos responden de una manera distinta al estilo de liderazgo de su líder de equipo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cada cultura tiene un método para la toma de decisiones. En los equipos donde se permite la discusión, muchas veces surgen dificultades, debido a las diferencias culturales que se reflejan en la manera de conducir la discusión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por ejemplo, los alemanes al participar en una discusión tienen un método dialéctico. Cuando dices algo, el alemán siente que tiene que decir algo opuesto sobre el asunto. Las primeras dos palabras que pronuncian son “sí, pero…”. Al comprender esto de la cultura alemana, es fácil entender por qué misioneros de otras culturas pueden pensar que los alemanes son muy negativos y preguntan demasiado el por qué de las cosas. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando los norteamericanos necesitan tomar una decisión, reúnen la información positiva sobre el asunto y luego deciden. Mientras que los británicos tratan de ver los problemas y la solución. Pero, cuando un africano habla sobre un tema, pinta un cuadro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Debido a las diferencias culturales en cuanto al estilo de liderazgo y la toma de decisiones, los miembros del equipo deben comunicar de qué manera se manejan estos asuntos en sus culturas. El estilo de liderazgo que el equipo asuma dependerá de la estructura de la misión y de la actitud del líder. Al sentarse a discutir estos asuntos se promoverá la comprensión mutua.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Sandra Mackin en su artículo sobre Equipo Multinacional",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

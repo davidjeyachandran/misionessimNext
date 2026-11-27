@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:54.534Z\"},\"slug\":\"una-historia-de-obediencia\",\"title\":\"Una historia de obediencia\",\"publishDate\":\"2025-12-01T00:04:00.000Z\",\"description\":\"En 1893, Rowland Bingham, Walter Gowans y Thomas Kent partieron hacia Lagos, Nigeria, con la audaz visión de alcanzar a los 60 millones de personas menos evange\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UrfMOhm2L5cLBO2WVFoyS/ff76de6d3f9fd31f3561a79486ba1236/doc-4_5.jpg\",\"width\":768,\"height\":606,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:54.534Z"
+  },
+  "slug": "una-historia-de-obediencia",
+  "title": "Una historia de obediencia",
+  "publishDate": "2025-12-01T00:04:00.000Z",
+  "description": "En 1893, Rowland Bingham, Walter Gowans y Thomas Kent partieron hacia Lagos, Nigeria, con la audaz visión de alcanzar a los 60 millones de personas menos evange",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3UrfMOhm2L5cLBO2WVFoyS/ff76de6d3f9fd31f3561a79486ba1236/doc-4_5.jpg",
+   "width": 768,
+   "height": 606,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En 1893, Rowland Bingham, Walter Gowans y Thomas Kent partieron hacia Lagos, Nigeria, con la audaz visión de alcanzar a los 60 millones de personas menos evangelizadas del África subsahariana, en la región entonces conocida como Sudán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Poco después de llegar, Walter y Thomas murieron, y Rowland, gravemente enfermo, tuvo que regresar a casa. Sin rendirse, se convirtió en un movilizador apasionado, formando un equipo que en 1902 logró establecer una base misionera a 800 km tierra adentro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así nació la Misión al Interior de Sudán (SIM).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con los años, Rowland apoyó incansablemente desde el frente interno, y su pasión inspiró a muchos otros a unirse a la causa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy, esa visión continúa bajo el nombre de SIM: Sociedad Internacional Misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, quien ahora sirve como director, estaba en Asia, junto a su familia, como pioneros en esta aventura de fe, creyendo que Dios quería facilitar y acompañar a quienes deseaban servir desde Latinoamérica. El trabajo de envío se fortalece a través de cooperaciones con agencias locales que en una relación de confianza, respeto y profesionalismo buscan movilizar iglesias y obreros a campos donde SIM ya está presente. “El saber que enviaremos a nuestros misioneros a un equipo de SIM en el campo nos da confianza y seguridad. Sabemos que serán acompañados, orientados, mentoreados y evaluados desde el proceso de envío, durante y después del campo. Esto nos permite brindar tranquilidad a las iglesias locales que desean entender cómo será el desarrollo del ministerio de sus misioneros”, expresó María Lola Moreno, de Impacto Mundial, Ecuador.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  }
+ }
+}

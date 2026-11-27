@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:32.683Z\"},\"slug\":\"ser-flexible-e-invertir\",\"title\":\"Ser flexible e invertir\",\"publishDate\":\"2024-12-01T00:25:00.000Z\",\"description\":\"Mi primer año en Colombia fue muy bueno pues la cultura allá es muy similar a la de México, aunque si me tuve que enfrentar con algunos desafíos con la comunida\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/WlX1jWJDXEoAN2SbhHEn4/4a15707ca86c6a1b791257107a5321f1/doc-25_4.jpg\",\"width\":532,\"height\":374,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:32.683Z"
+  },
+  "slug": "ser-flexible-e-invertir",
+  "title": "Ser flexible e invertir",
+  "publishDate": "2024-12-01T00:25:00.000Z",
+  "description": "Mi primer año en Colombia fue muy bueno pues la cultura allá es muy similar a la de México, aunque si me tuve que enfrentar con algunos desafíos con la comunida",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/WlX1jWJDXEoAN2SbhHEn4/4a15707ca86c6a1b791257107a5321f1/doc-25_4.jpg",
+   "width": 532,
+   "height": 374,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi primer año en Colombia fue muy bueno pues la cultura allá es muy similar a la de México, aunque si me tuve que enfrentar con algunos desafíos con la comunidad en la isla donde estaba sirviendo. La gente de esa isla tiende a ser muy agresiva, así que el trabajar con los niños y padres de familia me tomó algo de tiempo para poder ganarme su confianza y entender todo su contexto. El haberme sumergido a la cultura de ellos en la isla, participar junto con ellos de todas sus actividades fue lo que abrió las puertas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También mi proceso de adaptación fue muy bueno, algo clave que sí noté era la gran importancia de ser flexibles, y que nuestros líderes invirtieran cada semana en tomar un espacio para trabajar la unidad del equipo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El tener un mentor en el área de cuidado integral fue vital en mi primer año, esa persona que me acompañó con todos los cambios que enfrenté, poder abrir mi corazón y dialogar cada etapa por la que iba atravesando, ayudó mucho para que esa adaptación fuera más llevadera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rocío Pizano, facilitadora de Cuidado Integral para PIMEX",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  }
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:03.064Z\"},\"slug\":\"estudiantes-con-proposito\",\"title\":\"Estudiantes con propósito\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Una conversación con Silas Rivera, estudiante de Contabilidad y Felipe Escobar, Chef\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/105pkH1ygolrYUmUbuU8sZ/ac40c432a411627123b433315613fa1c/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":352,\"height\":536,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:03.064Z"
+  },
+  "slug": "estudiantes-con-proposito",
+  "title": "Estudiantes con propósito",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Una conversación con Silas Rivera, estudiante de Contabilidad y Felipe Escobar, Chef",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/105pkH1ygolrYUmUbuU8sZ/ac40c432a411627123b433315613fa1c/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 352,
+   "height": 536,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Por qué escogiste esta profesión? ¿En qué manera Dios guió tu decisión?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Silas:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Escogí otra carrera que no resultó. Luego al pedir la dirección de Dios decidí estudiar esta carrera. Para mí era imposible hacerlo pero Él me ha guiado y respaldado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Felipe: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Me llamó la atención ver todo lo que podía crear y aprender. Vi que el talento que Dios había puesto en mí no era sólo de casualidad. Dios fue abriendo puertas y todo salía conforme a Su voluntad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿De qué manera usas Su profesión para Dios?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Silas: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Apoyo a mi iglesia en tesorería, predicando a mis colegas en la universidad y en mi trabajo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Felipe: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Todo lo hago pensando en cautivar a la persona que va a consumir y sé que marco la diferencia con la ayuda de Dios, quien hace la obra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Algún testimonio de impacto en tu ministerio dentro de tu trabajo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Silas: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hubo un joven que me odiaba por ser cristiano. Yo seguía predicándole. Un día Dios tocó su corazón y él cambió, comenzó a confiar en mí, quererme y defenderme cuando otros se burlaban de mí. Dios obró en su vida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Felipe:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " He tenido el agrado de hablar y predicar el Evangelio y ha sido de gran bendición para mi vida y para los demás también. Dios pone la palabra indicada en mi boca.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué dirías para animar a otros profesionales a usar su profesión para el reino?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Silas: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Que todo lo que somos o seremos no es por nosotros. Si Dios nos entrega un oficio o profesión es para usarlo en la extensión de Su Reino.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Felipe: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los talentos y dones los tenemos gracias a Dios, no por mérito propio. No es casualidad que estés haciendo lo que haces. Para Dios, el trabajo que realizas es perfecto y el más indicado para ti.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  }
+ }
+}

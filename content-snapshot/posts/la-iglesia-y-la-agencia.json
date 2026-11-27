@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:06.577Z\"},\"slug\":\"la-iglesia-y-la-agencia\",\"title\":\"La iglesia y la agencia\",\"publishDate\":\"2010-11-01T00:02:00.000Z\",\"description\":\"Una buena agencia misionera debe ayudar a la iglesia proveyendo pasos prácticos para realizar el proceso de envío del misionero al campo de misión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3f0jBS5eHS7hmI5iq0OkzO/d18e971579b12737a11fe352a515a9d8/doc-2_3.jpg\",\"width\":453,\"height\":199,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:06.577Z"
+  },
+  "slug": "la-iglesia-y-la-agencia",
+  "title": "La iglesia y la agencia",
+  "publishDate": "2010-11-01T00:02:00.000Z",
+  "description": "Una buena agencia misionera debe ayudar a la iglesia proveyendo pasos prácticos para realizar el proceso de envío del misionero al campo de misión.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3f0jBS5eHS7hmI5iq0OkzO/d18e971579b12737a11fe352a515a9d8/doc-2_3.jpg",
+   "width": 453,
+   "height": 199,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una buena agencia misionera debe ayudar a la iglesia proveyendo pasos prácticos para realizar el proceso de envío del misionero al campo de misión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La agencia no debe tomar el puesto de la Iglesia ni en la movilización, sensibilización, preparación, ni en el envío sino más bien, dar el apoyo proactivo y necesario para que la iglesia mantenga real y vivo el llamado apostólico a la misión tanto en Jerusalén, Judea, Samaria y a lo último de la tierra”, comentan José y su esposa, misioneros de SIM. Por lo tanto, debe buscarse el trabajo en equipo, entendiendo que así el obrero puede estar mucho más cuidado y protegido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Una alianza entre organizaciones reduce los riesgos en el campo, eso es un gran beneficio ya que estos riesgos pueden perjudicar al misionero”, dijo Obed Cruz, representante de SIM para Latinoamérica. Estos riesgos pueden ser: la soledad al no adaptarse a la nueva cultura, desorientación del ministerio a realizar, desconocimiento de la cultura local a la que se va a servir, falta de canalización de fondos, entre otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carlos Scott dice que la agencia y la iglesia pueden trabajar muy bien y verse beneficiadas cuando conocen con claridad qué se espera de cada una de ellas, acordar cual será el rol de cada una se traducirá en ventajas y beneficios para ambas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Necesitamos iglesias y agencias que den énfasis a la relación e interacción, ya que la clave son las personas. Es más importante su ser antes que el hacer, la relación antes que la producción”, dijo Carlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/agencias-misioneras",
+   "title": "Agencias Misioneras"
+  }
+ }
+}

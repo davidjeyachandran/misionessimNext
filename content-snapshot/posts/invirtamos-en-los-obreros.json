@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:16.706Z\"},\"slug\":\"invirtamos-en-los-obreros\",\"title\":\"Invirtamos en los obreros\",\"publishDate\":\"2022-09-01T00:11:00.000Z\",\"description\":\"Estar certificado es la manera en la que confirmamos que el obrero tiene la capacidad de entender no solo la conversación, sino también leer y escribir con los \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2VS6o33Wzp19Kr4cGCqU2R/d94445db864f69a89c9fd86f61d5578f/doc-11_6.jpg\",\"width\":283,\"height\":373,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:16.706Z"
+  },
+  "slug": "invirtamos-en-los-obreros",
+  "title": "Invirtamos en los obreros",
+  "publishDate": "2022-09-01T00:11:00.000Z",
+  "description": "Estar certificado es la manera en la que confirmamos que el obrero tiene la capacidad de entender no solo la conversación, sino también leer y escribir con los ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2VS6o33Wzp19Kr4cGCqU2R/d94445db864f69a89c9fd86f61d5578f/doc-11_6.jpg",
+   "width": 283,
+   "height": 373,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estar certificado es la manera en la que confirmamos que el obrero tiene la capacidad de entender no solo la conversación, sino también leer y escribir con los demás obreros en el campo y con la gente que se van a encontrar allá. Un ejemplo es: tener al menos un nivel B2 en el TOEFL.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Le sugiero a los pastores tener en cuenta no reducir los gastos que se tengan para la capacitación del idioma. A veces pensamos que por invertir un poco menos en el obrero que aún es candidato y enseñarle un idioma de forma “casera” va a dar cierto resultado. Pero hay cuestiones del idioma que precisan ser aprendidas de forma académica y formal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así que invirtamos en los obreros, en su preparación para aprender un nuevo idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Este consejo es para el candidato igual para su pastor. No hay manera rápida para aprender bien otro idioma, especialmente el inglés. Si van a responder al llamado de Dios por las misiones, entonces tienen que hacer el sacrificio de tiempo que durará para alcanzar éxito. Recordemos la encarnación de Jesucristo en Su misión y tengamos la misma actitud que es sacrifico.\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mark Lans, profesor de inglés Rio Grande Bible Ministries",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  }
+ }
+}

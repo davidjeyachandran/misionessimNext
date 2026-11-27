@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.740Z\"},\"slug\":\"anos-de-servicio-silencioso-hoy-una-iglesia-viva\",\"title\":\"Años de servicio silencioso, hoy una iglesia viva\",\"publishDate\":\"2026-09-01T00:15:00.000Z\",\"description\":\"En 1998 en un lugar remoto del valle Ommo, en el Cuerno de África, un equipo médico y de traducción de SIM llevaba más de diez años sirviendo a una tribu nómada\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3A3OvGeHQOCCKl96GrfBne/3f301a5f144f6c43aa169ebabea1201e/doc-15_3.jpg\",\"width\":509,\"height\":597,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.740Z"
+  },
+  "slug": "anos-de-servicio-silencioso-hoy-una-iglesia-viva",
+  "title": "Años de servicio silencioso, hoy una iglesia viva",
+  "publishDate": "2026-09-01T00:15:00.000Z",
+  "description": "En 1998 en un lugar remoto del valle Ommo, en el Cuerno de África, un equipo médico y de traducción de SIM llevaba más de diez años sirviendo a una tribu nómada",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3A3OvGeHQOCCKl96GrfBne/3f301a5f144f6c43aa169ebabea1201e/doc-15_3.jpg",
+   "width": 509,
+   "height": 597,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En 1998 en un lugar remoto del valle Ommo, en el Cuerno de África, un equipo médico y de traducción de SIM llevaba más de diez años sirviendo a una tribu nómada sin ver aún creyentes. La estación ofrecía atención médica y, al mismo tiempo, realizaba traducciones tanto para asuntos del gobierno como para la Biblia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tuve la oportunidad de visitar varias veces la estación, animar a los obreros de largo plazo y brindar apoyo técnico. Con jóvenes cristianos que llevamos para desarrollar la visión por los no alcanzados instalamos sistemas eléctricos para el funcionamiento de la clínica, que era precisamente la razón por la cual el gobierno permitía que los obreros sirvieran en estas áreas de tribus protegidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Señor bendijo el esfuerzo constante de los obreros y, de repente, una persona de la tribu entregó su vida a Cristo. Hoy, esa misma tribu cuenta con una iglesia que está creciendo y reproduciéndose.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamerica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

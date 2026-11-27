@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:57.045Z\"},\"slug\":\"tambien-nos-llamo-a-europa\",\"title\":\"También nos llamó a Europa\",\"publishDate\":\"2011-09-01T00:02:00.000Z\",\"description\":\"Melanie tiene 15 años y nació en Grecia. Todo en su vida parecía normal hasta el día en que fue abusada sexualmente por sus tíos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/39YjQZpoyJDC1bo5SvYNgz/2d97b56b0a1836431c7b16814c50c6cb/doc-2_4.jpg\",\"width\":781,\"height\":554,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:57.045Z"
+  },
+  "slug": "tambien-nos-llamo-a-europa",
+  "title": "También nos llamó a Europa",
+  "publishDate": "2011-09-01T00:02:00.000Z",
+  "description": "Melanie tiene 15 años y nació en Grecia. Todo en su vida parecía normal hasta el día en que fue abusada sexualmente por sus tíos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/39YjQZpoyJDC1bo5SvYNgz/2d97b56b0a1836431c7b16814c50c6cb/doc-2_4.jpg",
+   "width": 781,
+   "height": 554,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Melanie tiene 15 años y nació en Grecia. Todo en su vida parecía normal hasta el día en que fue abusada sexualmente por sus tíos. Tratando de sobreponerse a esta terrible experiencia e intentando pedir ayuda; les contó a sus padres lo que había sucedido. Ellos no pudieron creer que estos familiares tan cercanos le hubieran hecho eso a su hija y en vez de apoyarla, no le creyeron y es más, la echaron de su casa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después de salir de su casa, mantuvo una relación con un hombre del cual tuvo un hijo, pero después de eso este hombre la dejó. Más adelante conoció a otro hombre que la llevó a trabajar como prostituta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con ese “trabajo” Melanie consiguió comprarse una casa, pero fue contagiada con una enfermedad de transmisión sexual. Por un problema con la Corte, Melanie fue condenada a pasar cuatro meses en la cárcel. Allí, ella intentó quitarse la vida, cortándose las muñecas dos veces. Lamentablemente a salir de la cárcel, Melanie tenía 24 años, estaba enojada con Dios y amargada con los hombres. Volvió al trabajo en los burdeles al no tener a donde ir y le dijo a Gina que solo sería por un tiempo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Grecia, así como en otros países europeos, la prostitución es considerada como cualquier otro trabajo, y es regulada pagando sus impuestos. En la República Checa miles de jóvenes son víctimas del tráfico de personas y son esclavizadas para dedicarse a la industria del sexo. Engañadas por falsos novios que les ofrecen matrimonio o trabajo, aprovechando su condición vulnerable.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta no es la trama de una película de Hollywood, ni la trágica historia de una película Hindú. Es la realidad de un continente; que detrás de su prosperidad material, esconde a millones de personas que han dejado a Dios fuera de sus vidas; y que se ha constituido en una zona donde podríamos decir, sin exagerar, se trata de un gran grupo personas no alcanzadas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  }
+ }
+}

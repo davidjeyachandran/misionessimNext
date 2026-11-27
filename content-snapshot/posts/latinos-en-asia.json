@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:54.092Z\"},\"slug\":\"latinos-en-asia\",\"title\":\"Latinos en asia\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El misionero latino tiene mucho para dar en Asia, dice Diana, líder de los campos de Asia con SIM, y quien trabajó en Latinoamérica durante muchos años. “Los latinos aman a Dios, aman a la gente y aman la vida. Son altamente relacionales. Creo que los misioneros latinos traerán nuevas fuerzas a la misión mundial de Cristo. Y sobre todo en Asia”, dijo Diana.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/UmDLOqWTbpi6OzqkduldT/dc4e76d8cbd4c250947b46e110592510/asia.jpg\",\"width\":430,\"height\":261,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/latinos-en-asia\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:17:54.092Z"
+  },
+  "slug": "latinos-en-asia",
+  "title": "Latinos en asia",
+  "publishDate": "2020-09-25T00:00:00.000Z",
+  "description": "El misionero latino tiene mucho para dar en Asia, dice Diana, líder de los campos de Asia con SIM, y quien trabajó en Latinoamérica durante muchos años. “Los latinos aman a Dios, aman a la gente y aman la vida. Son altamente relacionales. Creo que los misioneros latinos traerán nuevas fuerzas a la misión mundial de Cristo. Y sobre todo en Asia”, dijo Diana.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/UmDLOqWTbpi6OzqkduldT/dc4e76d8cbd4c250947b46e110592510/asia.jpg",
+   "width": 430,
+   "height": 261,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/latinos-en-asia\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los latinos, sobre todo, traen pasión, idealismo y una preocupación por la justicia social y los pobres, dijo ella. Sin embargo, con una vida y cosmovisión tan distintas, un latino que viene de un transfondo cristiano, tiene que entender que éste es un enfoque muy diferente a la vida cotidiana, a la salvación, y para la eternidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Diana cree que es el día para que los misioneros de América Latina se levanten y ha visto que muchos latinos quieren ir a los lugares de difícil acceso. Solo advierte que se necesita entrar con mucha paciencia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los latinos a menudo quieren resultados rápidos. “Mientras que algunos grupos de personas en Asia son muy abiertos al evangelio, otros están cerrados. Es posible que necesitemos sembrar la semilla durante años antes de que veamos una cosecha”, dijo Diana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los latinos se relacionan muy libremente el uno con el otro, y con el sexo opuesto en comparación con la mayoría de las culturas asiáticas. Por ejemplo, el beso y el abrazo son signos de amistad en Latinoamérica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Si los misioneros latinos se relacionan de esta manera, particularmente con el sexo opuesto, puede ser malinterpretado por los asiáticos y crear barreras para el ministerio.” “Los latinos son muy relacionales. En un contexto dominado por las reglas y regulaciones en lugar de las relaciones, los latinos podrían sentirse obligados y reprimidos.” Otro obstáculo grande es que posiblemente necesiten aprender de uno a dos nuevos idiomas para trabajar en Asia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

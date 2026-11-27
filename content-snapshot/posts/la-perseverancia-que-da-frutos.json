@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:08.300Z\"},\"slug\":\"la-perseverancia-que-da-frutos\",\"title\":\"La perseverancia que da frutos\",\"publishDate\":\"2012-09-01T00:10:00.000Z\",\"description\":\"Pasaron ocho años para que Karen Carlson llegara al campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sjXZ6oqARB1G6wmToPxLc/0f3a06367a9adf48ed4686662f98a66f/doc-10_3.jpg\",\"width\":380,\"height\":200,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:08.300Z"
+  },
+  "slug": "la-perseverancia-que-da-frutos",
+  "title": "La perseverancia que da frutos",
+  "publishDate": "2012-09-01T00:10:00.000Z",
+  "description": "Pasaron ocho años para que Karen Carlson llegara al campo misionero.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3sjXZ6oqARB1G6wmToPxLc/0f3a06367a9adf48ed4686662f98a66f/doc-10_3.jpg",
+   "width": 380,
+   "height": 200,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pasaron ocho años para que Karen Carlson llegara al campo misionero. Su familia no tenía muchos recursos y gastar en preparación no era una opción en su presupuesto familiar, pero Karen confió en que Dios iba a proveer, y así lo hizo. Un mes antes de que empezara el seminario, Dios le regaló dos becas que cubrieron todo sus estudios. “Aprendí a vivir por fe en esta espera. Aprendí que Dios siempre iba a cuidarme”, dijo Karen.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Durante esos años que esperó para ir al campo, sus padres muchas veces le dijeron que tal vez no lograría ser misionera, pero ella continuó trabajando hacia su meta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La preparación fue muy valiosa, incluso todo lo que aprendió sobre la espera y perseverancia le han ayudado en su vida diaria en el campo misionero. Varias veces, cuando estaba a punto de tirar la toalla, Dios le enviaba una palabra de ánimo o una tarjeta que llegaba desde lejos, justo en el momento en que lo necesitaba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy, Karen tiene 38 años sirviendo como misionera en el Perú. Le apasiona enseñar a los niños en crisis acerca de las promesas de Jesús, por eso creó el ministerio “Llamados a Ser Maestros”, (http://llamadosasermaestros.org), un ministerio que busca capacitar profesores y padres para instruir a los niños sobre Cristo. “Tratamos de mostrarles a los niños dónde encontrar la esperanza en medio de la crisis, ayudándoles a vencer sus miedos, dudas y otras cosas difíciles en sus vidas”, dijo Karen.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ella sabe que hay muchos obstáculos que se presentan en el camino misionero, pero que la confianza en Dios y la perseverancia, traen su recompensa. Durante su vida en el servicio, ha visto generaciones de niños siguiendo a Cristo, ahora convertidos en maestros. Incluso maestros de niños a los que ella enseñó, ahora están en el campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Señor le dejó ver el fruto de su perseverancia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:55.981Z\"},\"slug\":\"un-sentido-de-comunidad\",\"title\":\"Un sentido de comunidad\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"La clave para la supervivencia de equipos multiculturales consiste en fomentar un “sentido de comunidad”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3mwFMYztsfTnaixk0QpVMm/8d1429581ed3c9c8626a747c372fb792/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":1254,\"height\":432,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:55.981Z"
+  },
+  "slug": "un-sentido-de-comunidad",
+  "title": "Un sentido de comunidad",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "La clave para la supervivencia de equipos multiculturales consiste en fomentar un “sentido de comunidad”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3mwFMYztsfTnaixk0QpVMm/8d1429581ed3c9c8626a747c372fb792/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 1254,
+   "height": 432,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Percibir que se es semejante a otros, reconocer y estar dispuesto a mantener la interdependencia unos de otros y sentir que uno es parte de una estructura mayormente dependiente y estable.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hay cuatro elementos necesarios para que haya un alto sentido de comunidad en un grupo particular.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El elemento de la membresía: se refiere al sentido de pertenencia o de compartir cierta afinidad personal.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El elemento de la influencia: sentir que uno ejerce cierta influencia en un grupo y a la vez es influenciado por este.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El elemento de la satisfacción de las necesidades: creer que las necesidades pueden ser y serán satisfechas a través de los recursos colectivos del grupo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El elemento de la conexión emocional compartida: el compromiso y la unidad que surgen al experimentar una historia compartida.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desarrollar este sentido de comunidad puede convertirse en un proceso desafiante, pero, cuando los miembros del equipo se comprometen a crecer juntos durante este proceso, los beneficios son mayores.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Extracto del Articulo “Evadiendo peligros potenciales en los equipos misioneros internacionales”, por Yong Joong Cho y David Greenlee- International Journal of Frontier Missions",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

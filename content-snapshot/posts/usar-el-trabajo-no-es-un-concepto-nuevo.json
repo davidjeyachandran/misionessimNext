@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:00.363Z\"},\"slug\":\"usar-el-trabajo-no-es-un-concepto-nuevo\",\"title\":\"Usar el trabajo NO es un concepto nuevo\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Guillermo Carey en la India estableció un enorme número de empresas “seculares”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tAM2ojoPDfAksEg4QDtnC/8d10b60e3724d6b54424a14008c69f05/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":822,\"height\":486,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:00.363Z"
+  },
+  "slug": "usar-el-trabajo-no-es-un-concepto-nuevo",
+  "title": "Usar el trabajo NO es un concepto nuevo",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Guillermo Carey en la India estableció un enorme número de empresas “seculares”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5tAM2ojoPDfAksEg4QDtnC/8d10b60e3724d6b54424a14008c69f05/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 822,
+   "height": 486,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Carey debió superar muchos de los mismos problemas que nosotros enfrentamos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En primer lugar, tuvo que convencer a su propia congregación y a los pastores de su denominación de que sus ideas no eran «locura». Le costó años convencerlos y tan pronto como lo hizo tuvo que enfrentar el desafío de los gastos de envío.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como pastor, ganaba 12 libras por año, pero el pasaje a la India para él y su equipo era de 500 libras. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desde un comienzo se hizo la idea de que debería trabajar para sostenerse. Pidió que los hermanos lo sostenieran durante el primer año y que después, él se encargaría por sí mismo. Este plan fue necesario no sólo por la pobreza que tenían las iglesias bautistas sino porque la India estaba totalmente cerrada para los misioneros y Carey no podía sostener una identidad dentro del país sin un empleo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Logró llegar a la India y, aunque no tuvo ninguna preparación formal, por sus logros académicos (los que le llevaron al dominio de varios de los idiomas principales de la India) consiguió un importante empleo como profesor de idiomas que le proveyó el sustento, no sólo para él y su familia, sino para la misión entera durante muchos años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "También es notable que en su carrera misionera de más de 70 años nunca volvió a su país natal.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Dr. Jonatán Lewis, autor y misionero",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

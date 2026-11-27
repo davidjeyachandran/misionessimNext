@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:48.502Z\"},\"slug\":\"hoy-es-la-oportunidad\",\"title\":\"Hoy es la oportunidad\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Cuando un autobús llegó de la frontera austríaca, 60 pasajeros salieron. Cuando se alinearon para un breve examen médico, me apreté en la línea de bienvenida para saludar personalmente a los recién llegados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ZlcvnIkWtcQwRmSymmBHm/77e18063d6953b15a1eb482a3ef7c922/2017-02-MigracionyRefugiadosVAMOS-pdf.png\",\"width\":507,\"height\":486,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:48.502Z"
+  },
+  "slug": "hoy-es-la-oportunidad",
+  "title": "Hoy es la oportunidad",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "Cuando un autobús llegó de la frontera austríaca, 60 pasajeros salieron. Cuando se alinearon para un breve examen médico, me apreté en la línea de bienvenida para saludar personalmente a los recién llegados.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/ZlcvnIkWtcQwRmSymmBHm/77e18063d6953b15a1eb482a3ef7c922/2017-02-MigracionyRefugiadosVAMOS-pdf.png",
+   "width": 507,
+   "height": 486,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un eritreo delgado que se había quedado sin dinero por el costo del pasaje y no había comido en una semana. Un sirio con los pies hinchados llenos de ampollas debido a una larga caminata, una señora con un pequeño bebé en sus brazos y un libio que necesitaba atención médica inmediata.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cada uno de estos refugiados fue creado a la semejanza de Dios. Un gran número está traumatizado, y tienen muchas preguntas. Los musulmanes constituyen el 73% de estos refugiados, muchos de los cuales están profundamente conmocionados por las atrocidades cometidas en nombre de su religión. Se preguntan ¿por qué hay tanta injusticia, violencia, corrupción, subdesarrollo y supresión de las minorías en su país de origen si el Islam es la mejor de todas las sociedades? ¿Por qué tienen que moverse hacia el oeste para vivir en paz y practicar libremente su religión? ¿Por qué las naciones hermanas musulmanas bloquean su entrada mientras las naciones occidentales ‘infieles’ generosamente abren la puerta? Muchos vienen de “pueblos no alcanzados” y nunca han oído el Evangelio, ni han conocido a un seguidor de Jesús antes. Ellos echan de menos sus familias y desean hacer amistades.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto proporciona miles de oportunidades para servir en el nombre de Jesús. No todos serán capaces de quedarse. Algunos serán reubicados y otros, enviados a su país de origen. ¿Volverán con Jesús en sus corazones? Aun si no reciben a Jesús, han experimentado el amor cristiano, la libertad religiosa, la tolerancia, el respeto a la mujer, medios pacíficos para resolver los problemas de la sociedad y regresará a su país de origen con una mente abierta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No hay tiempo que perder ya que la apertura de los refugiados es temporal, y dura hasta que hayan encontrado trabajo y estén establecidos. Nuevas olas de refugiados se espera en los próximos años. Dios puede transformarlo en una nueva oportunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Detlef Bloecher, director de German Missionary Fellowship (DMG)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

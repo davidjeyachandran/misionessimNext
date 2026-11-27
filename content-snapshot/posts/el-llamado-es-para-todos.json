@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:36.842Z\"},\"slug\":\"el-llamado-es-para-todos\",\"title\":\"El llamado es para todos\",\"publishDate\":\"2012-04-01T00:07:00.000Z\",\"description\":\"Noelía Juarez, tiene 11 años y fue con sus padres a servir en Santa Cruz Bolivia:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5R9VKQc5hADAFNpN5KqDmI\"},\"slug\":\"/trabajando-con-ninos\",\"title\":\"Trabajando con Niños\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/sbpwcFBKw7lWa4XTpHLxm/3886072eb5084e406c988f678a7dd55f/doc-7_8.jpg\",\"width\":416,\"height\":301,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:36.842Z"
+  },
+  "slug": "el-llamado-es-para-todos",
+  "title": "El llamado es para todos",
+  "publishDate": "2012-04-01T00:07:00.000Z",
+  "description": "Noelía Juarez, tiene 11 años y fue con sus padres a servir en Santa Cruz Bolivia:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/sbpwcFBKw7lWa4XTpHLxm/3886072eb5084e406c988f678a7dd55f/doc-7_8.jpg",
+   "width": 416,
+   "height": 301,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Noelía Juarez, tiene 11 años y fue con sus padres a servir en Santa Cruz Bolivia:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Yo queria ser misionera pero tenía mucho miedo. Recuerdo mi llamado a las misiones en el 2007. Estaba en la iglesia en el culto de los niños. El hermano que dirigía mencionó el pasaje: Josué 1:9 y antes que él lo leyera escuché una voz que me dijo lo siguiente: “Mira que te mando que te ESFUERCES y seas VALIENTE no temas ni desmayes porque YO TU DIOS ESTARÉ CONTIGO POR DONDE QUIERA QUE VAYAS”, yo nunca antes había leído este pasaje.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue muy bonito escuchar que Dios no me abandonaría jamás en cualquier lugar que esté. Así sentí que podía ser misionera porque Él iba a estar conmigo ¡siempre!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando pensaba en ser misionera, me imaginaba ya adulta, en un país nuevo y desconocido, yo nunca me imaginé ir, siendo aún niña. Cuando mi papá nos contó acerca de esta misión, me sorprendí mucho.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creo que la mayoría de los niños de esta época, incluso los de la iglesia, no les preocupa la salvación de otras personas. A veces ni siquiera en realidad son creyentes, así que aconsejaría a los padres que despierten este interés de salvación por los no creyentes. Esto se promueve en gran parte con el ejemplo, mostrándoles a los hijos la importancia de la Gran Comisión. Además a mí me ayudó saber la concecuencia y el castigo que se describe en Apocalipsis que los que no son hijos de Dios tendrán”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La revista SIM tiene varios temas acerca de misiones. Encontrarás muchos recursos en la web:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "misionessim.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trabajando-con-ninos",
+   "title": "Trabajando con Niños"
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T22:00:41.748Z\"},\"slug\":\"5-razones-para-usar-la-nueva-tecnologia-para-evangelizar\",\"title\":\"5 razones para usar la nueva tecnología para evangelizar\",\"publishDate\":\"2024-03-02T00:00:00.000Z\",\"description\":\"Adolescentes de 13 a 18 años pasan un promedio de 8 horas al día en sus pantallas. Fuente: Statista\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ZhKH8SKywNH3GO1KuM3U7/89d70d617fb6f10ebc3d2a8bfa303dc3/pexels-olly-3771127.jpg\",\"width\":1280,\"height\":1920,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T22:00:41.748Z"
+  },
+  "slug": "5-razones-para-usar-la-nueva-tecnologia-para-evangelizar",
+  "title": "5 razones para usar la nueva tecnología para evangelizar",
+  "publishDate": "2024-03-02T00:00:00.000Z",
+  "description": "Adolescentes de 13 a 18 años pasan un promedio de 8 horas al día en sus pantallas. Fuente: Statista",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2ZhKH8SKywNH3GO1KuM3U7/89d70d617fb6f10ebc3d2a8bfa303dc3/pexels-olly-3771127.jpg",
+   "width": 1280,
+   "height": 1920,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "ordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "Las personas pasan cantidades significativas de tiempo absortos en las nuevas tecnologías: teléfonos, realidad virtual, redes sociales, etc.",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "Somos llamados a alcanzar a las personas en todo lugar. La tecnología es una forma de establecer nuevas relaciones.",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "La tecnología nos permite acortar las distancias geográficas y culturales de manera rápida y económica.",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "El enemigo ya está alcanzando a personas a través de la tecnología. No podemos dejar de usar esos canales.",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "Las relaciones virtuales pueden ser el primer paso para pasar a relaciones en el mundo real.",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Visual Story Network, ministerio que usa los medios y la innovación para hacer discípulos en todas las naciones. ",
+        "marks": [],
+        "data": {}
+       },
+       {
+        "nodeType": "hyperlink",
+        "data": {
+         "uri": "www.visualstory.org"
+        },
+        "content": [
+         {
+          "nodeType": "text",
+          "value": "www.visualstory.org",
+          "marks": [],
+          "data": {}
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "value": "",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Foto: ",
+        "marks": [],
+        "data": {}
+       },
+       {
+        "nodeType": "hyperlink",
+        "data": {
+         "uri": "https://www.pexels.com/@olly/"
+        },
+        "content": [
+         {
+          "nodeType": "text",
+          "value": "Andrea Piacquadio",
+          "marks": [],
+          "data": {}
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "value": "",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:32.167Z\"},\"slug\":\"hemos-tenido-exito-con-esto\",\"title\":\"Hemos tenido éxito con esto\",\"publishDate\":\"2022-09-01T00:32:00.000Z\",\"description\":\"Un aspecto donde los latinos han tenido éxito es en el aprendizaje de la cultura.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tMQTE0EJdGW9qCQdXTXiy/c84dcf1065b9e9168d71f72a0d3e9e2d/doc-32_4.jpg\",\"width\":865,\"height\":455,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:32.167Z"
+  },
+  "slug": "hemos-tenido-exito-con-esto",
+  "title": "Hemos tenido éxito con esto",
+  "publishDate": "2022-09-01T00:32:00.000Z",
+  "description": "Un aspecto donde los latinos han tenido éxito es en el aprendizaje de la cultura.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3tMQTE0EJdGW9qCQdXTXiy/c84dcf1065b9e9168d71f72a0d3e9e2d/doc-32_4.jpg",
+   "width": 865,
+   "height": 455,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un aspecto donde los latinos han tenido éxito es en el aprendizaje de la cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La cultura se llega a valorar según se conozca y eso requiere tiempo, dijo Carlos Abarca, encargado del área de envío con COMIBAM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Lo primero que se hace es conocer la cultura, y mientras la vamos conociendo, la vamos amando, y eso nos hace apreciarla profundamente”, dijo Carlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Eso ayudará a evitar errores de interpretación. A medida que se conocen los valores, las creencias y la cosmovisión, se logrará valorar de manera mejor la cultura. Conociendo el panorama, se logrará identificar aquello que concuerda o no con la cultura cristiana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Leí un libro que decía: Jesús se identificó, pero sin pecar, nosotros podemos identificarnos con la cultura, pero aquello que va en contra del Reino de Dios, yo no puedo aprobar, porque estaría pecando”, dijo Carlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el aprendizaje de la cultura, los latinos han tenido éxitos, pero también fracasos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todo este conocimiento permite que la presentación del evangelio se haga de una manera contextualizada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los latinos somos superficiales. Decimos: todos son mis amigos, lo cual no es cierto, son conocidos. Amigos son aquellos con los que se caminan varias millas extras”, dijo Carlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es fácil quedarse en la epidermis de la cultura, en la superficie y creer que ya se conoce todo. Pero en realidad no se ha indagado, para ello se necesita ser intencional, invertir tiempo y relacionarse de manera directa con la gente, dijo Carlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

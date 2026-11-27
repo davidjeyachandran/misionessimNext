@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:56.563Z\"},\"slug\":\"un-pasado-glorioso\",\"title\":\"Un pasado glorioso\",\"publishDate\":\"2011-09-01T00:02:00.000Z\",\"description\":\"Europa fue la cuna del protestantismo que llevó la luz de la Biblia a todas las naciones, de donde salieron miles de misioneros a llevar el Evangelio al mundo e\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/25VxjhRBCkleXmXsxWm6Jn/4c3345cc37cabd3fdd90d61da86b92a3/2011-09.png\",\"width\":440,\"height\":624,\"description\":\"Donde Cristo ya no es conocido: 2011 septiembre\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:56.563Z"
+  },
+  "slug": "un-pasado-glorioso",
+  "title": "Un pasado glorioso",
+  "publishDate": "2011-09-01T00:02:00.000Z",
+  "description": "Europa fue la cuna del protestantismo que llevó la luz de la Biblia a todas las naciones, de donde salieron miles de misioneros a llevar el Evangelio al mundo e",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/25VxjhRBCkleXmXsxWm6Jn/4c3345cc37cabd3fdd90d61da86b92a3/2011-09.png",
+   "width": 440,
+   "height": 624,
+   "description": "Donde Cristo ya no es conocido: 2011 septiembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Europa fue la cuna del protestantismo que llevó la luz de la Biblia a todas las naciones, de donde salieron miles de misioneros a llevar el Evangelio al mundo entero y que tiene numerosos templos evangélicos tradicionales en sus grandes ciudades. Muchos grandes misioneros como William Carey, David Livingston, Hudson Taylor, entre otros, fueron de origen europeo y llevaron el Evangelio al África, China, India, Latinoamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Pensamos en Europa como un continente protestante, que ha mandado tantos misioneros y que ha trabajado tanto por la extensión del reino”. Dijo Antonio González, misionero español, presidente del comité de misiones de las Asambleas de Hermanos de España.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos de nosotros hemos recibido a Cristo por la semilla que ellos plantaron en nuestros países y por el ejemplo que dejaron para los miles de misioneros que fundaron agencias misioneras e iglesias alrededor del mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por esta herencia, es que tanto cristianos, iglesias como agencias misioneras necesitan darse cuenta que Europa como un campo de misión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  }
+ }
+}

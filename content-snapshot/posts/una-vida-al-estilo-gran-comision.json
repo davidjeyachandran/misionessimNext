@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:58.308Z\"},\"slug\":\"una-vida-al-estilo-gran-comision\",\"title\":\"Una vida al estilo “Gran Comisión”\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"¡El ser discípulo es abandonar nuestros planes para unirnos a los planes de Dios en todo!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5n4KN0PTRkvbjBriIyh1Qv/3ff241c58e54f6916d844909f97d9cf5/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":538,\"height\":298,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:58.308Z"
+  },
+  "slug": "una-vida-al-estilo-gran-comision",
+  "title": "Una vida al estilo “Gran Comisión”",
+  "publishDate": "2014-01-01T00:00:00.000Z",
+  "description": "¡El ser discípulo es abandonar nuestros planes para unirnos a los planes de Dios en todo!",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5n4KN0PTRkvbjBriIyh1Qv/3ff241c58e54f6916d844909f97d9cf5/2014-01-DiscipuladoVAMOS-pdf.png",
+   "width": 538,
+   "height": 298,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Entiende correctamente el Evangelio (1 Corintios 15:1-5).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ama a Dios sobre todas las cosas y ama a tu prójimo como a ti mismo (Lucas 10:27).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Conoce a Dios, camina con Jesús, vive de acuerdo al Espíritu Santo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Vive intencionalmente (2 Corintios 5:17-20).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Invierte intencionalmente vida y verdad con tu discípulo (1 Tesalonicenses 2:8).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Comprendiendo correctamente el Evangelio, amando a Dios sobre todas las cosas y a tu prójimo como a ti mismo, conociéndolo, caminando y viviendo de acuerdo a Sus principios, mientras vives e inviertes intencionalmente vida y verdad con tus discípulos. De esta manera, vivirás obedeciendo el mandato dado por nuestro Señor Jesucristo y el deseo de Dios para el mundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
+  }
+ }
+}

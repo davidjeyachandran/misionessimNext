@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:32.720Z\"},\"slug\":\"mi-llamado-es-capacitar\",\"title\":\"Mi llamado es capacitar\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Una entrevista con Hans Ziefle, misionero de SIM en Chile, director de SalGlobal, quien ve la capacitación como el llamado de Dios para su vida ministerial.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1I37WtOWNkXNfH2lhT8bkP/b24ea734c1f975eba165d8593c29c2ef/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":630,\"height\":580,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:32.720Z"
+  },
+  "slug": "mi-llamado-es-capacitar",
+  "title": "Mi llamado es capacitar",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "Una entrevista con Hans Ziefle, misionero de SIM en Chile, director de SalGlobal, quien ve la capacitación como el llamado de Dios para su vida ministerial.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1I37WtOWNkXNfH2lhT8bkP/b24ea734c1f975eba165d8593c29c2ef/2016-06-CapactiacionVAMOS-pdf.png",
+   "width": 630,
+   "height": 580,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué ha significado la capacitación para ti?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El elemento que es esencial para tener misioneros eficaces que logren resultados con la ayuda de Dios en sus campos interculturales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Cree que la capacitación misionera es relevante/ necesaria? ¿De qué modo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin la capacitación no hay misioneros sino sólo pastores o maestros y se limitan a una sola cultura en su actuar. Es lo que hace la diferencia en los campos interculturales y elimina muchos desvíos en los ministerios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Ha podido presenciar la influencia de la capacitación misionera en la vida o servicio de sus alumnos?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hubo un joven llamado Andrés que salió de su iglesia para ir al campo sin capacitación específica misionera y después de años se dio la oportunidad de que estudiara teología y misionología; y desde entonces tiene visión misionera mundial y no sólo el deseo que alguna organización crezca y sea efectiva, sino ahora la meta es que el reino de Dios crezca y que la palabra corra en todo el mundo. Andrés ahora quiere invertir su vida en la movilización y capacitación de obreros latinos. Andrés es fruto de la capacitación misionera y este fruto ahora se multiplica por otros que forma, acompaña e instruye.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

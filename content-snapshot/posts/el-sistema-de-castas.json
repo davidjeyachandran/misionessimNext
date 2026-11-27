@@ -1,0 +1,187 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:40.129Z\"},\"slug\":\"el-sistema-de-castas\",\"title\":\"El sistema de castas\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"El sistema de castas de la India es una de las formas más antiguas de estratificación social que ha sobrevivido a lo largo de los años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3T8Xma944RAtcsHvjwcPBO/86cbff4e7fa2f77d43fe4efacf59d53d/sin_titulo_43.png\",\"width\":569,\"height\":492,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:36:40.129Z"
+  },
+  "slug": "el-sistema-de-castas",
+  "title": "El sistema de castas",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "El sistema de castas de la India es una de las formas más antiguas de estratificación social que ha sobrevivido a lo largo de los años.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3T8Xma944RAtcsHvjwcPBO/86cbff4e7fa2f77d43fe4efacf59d53d/sin_titulo_43.png",
+   "width": 569,
+   "height": 492,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El sistema de castas de la India es una de las formas más antiguas de\nestratificación social que ha sobrevivido a lo largo de los años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su origen es histórico religioso, está basado en el karma (acciones) y el dharma\n(deber), tiene más de 3000 años de antigüedad y es muy complejo. Se reforzó por el desarrollo social y económico de los tiempos coloniales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La palabra “casta” proviene del portugués que significa “raza, linaje, estirpe”. Este sistema que divide a los hindúes en rígidos grupos jerárquicos, perpetuando la desigualdad por clase social o nacimiento en India.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos creen que los grupos se originaron en Brahmán, el dios hindú de la\ncreación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Brahmanes: maestros e intelectuales, se cree que provienen de la cabeza de Brahmán.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Kshatriyas: guerreros y gobernantes, supuestamente de sus\nbrazos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Vaishyas: comerciantes y artesanos, quienes fueron creados a\npartir de sus muslos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Shudras: trabajadores o sirvientes, vinieron de sus pies.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Dalits: los achhoots, los parias o los intocables, están fuera\ndel sistema de castas hindú, básicamente los más pobres y\ndiscriminados de la sociedad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

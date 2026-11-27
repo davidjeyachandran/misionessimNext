@@ -1,0 +1,137 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:37.054Z\"},\"slug\":\"la-biblia-hebrea\",\"title\":\"La Biblia hebrea\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Aunque no existe un cuerpo único que sistematice y fije el contenido dogmático del judaísmo, su práctica se basa en las enseñanzas contenidas en la Torá, también llamado Pentateuco. En su sentido más amplio, el término Torá que implica todos los libros de la Biblia hebrea, los israelitas suelen denominarla \\\"Tanaj\\\", que es un acrónimo para designar a los 24 libros de la Biblia hebrea.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FVGP8XDWPrmBDG7NNGpuH/fa3d1b9021514ac5209aff4eb2aa0b8e/bibliahebrea.png\",\"width\":271,\"height\":265,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-biblia-hebrea\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:23:37.054Z"
+  },
+  "slug": "la-biblia-hebrea",
+  "title": "La Biblia hebrea",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Aunque no existe un cuerpo único que sistematice y fije el contenido dogmático del judaísmo, su práctica se basa en las enseñanzas contenidas en la Torá, también llamado Pentateuco. En su sentido más amplio, el término Torá que implica todos los libros de la Biblia hebrea, los israelitas suelen denominarla \"Tanaj\", que es un acrónimo para designar a los 24 libros de la Biblia hebrea.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4FVGP8XDWPrmBDG7NNGpuH/fa3d1b9021514ac5209aff4eb2aa0b8e/bibliahebrea.png",
+   "width": 271,
+   "height": 265,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/la-biblia-hebrea\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El acrónimo formado por 3 consonantes, T-a-N-a-J, que son las iniciales de los términos hebreos que designan las 3 secciones que forman la Biblia hebrea: T de Torá (Pentateuco), N de Nevi'im (Profetas) y J de Ketuvim (Escritos). El Tanaj constituye los 24 libros de la Biblia hebrea aquellos que junto a otros libros los cristianos denominamos “Antiguo Testamento”, pero a diferencia de éste, no está ordenado cronológicamente, ni consideran el Nuevo Testamento.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La tradición oral",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La tradición oral rige la interpretación del texto bíblico; la codificación y comentario de esta tradición ha dado origen a la Mishná, al Talmud y a un enorme cuerpo exegético, desarrollado hasta el día de hoy por los estudiosos. El compendio de estos textos forma la denominada Ley Judía o Halajá.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los judíos y la Biblia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“¿Sabías que está prohibido por los rabinos que los judíos lean el Nuevo Testamento? Además, muchos de los que llamaríamos pasajes ‘mesiánicos’ del Antiguo Testamento no son leídos ni enseñados dentro de las sinagogas. Durante los últimos 10 años, con la apertura del diálogo interreligioso, algunos rabinos reformados están animando activamente a sus seguidores a leer el Nuevo Testamento, para que contrarresten los argumentos cristianos de manera más efectiva. Sería interesante ver cómo Dios usará esto para alcanzar a Su pueblo cuando sean presentados a Su Hijo, el Mesías” Sara Steiner, sirviendo con la Junta de Ministerios Unidos por Israel.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ],
+          "value": "“Al testicarle a alguien, el evangelio se presenta fácilmente a través del Nuevo Testamento, pero esto se torna distinto cuando le quieres hablara un judío sobre Jesús. El Nuevo Testamento no es reconocido como autoritario en sus vidas el día de hoy. Es por eso, que el evangelio se presenta mejor en el Antiguo Testamento. Una preparación en cómo presentar el evangelio desde esa perspectiva es clave.”",
+          "nodeType": "text"
+         },
+         {
+          "data": {},
+          "marks": [],
+          "value": " David Brickner, sirviendo con Judíos para Jesús",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:04.570Z\"},\"slug\":\"soy-arabe-y-no-soy-musulman\",\"title\":\"Soy árabe y no soy musulmán\",\"publishDate\":\"2013-07-01T00:14:00.000Z\",\"description\":\"La gente nos dice que la razón por la que no aceptamos a Cristo es que no podemos cambiar, dicen que todos los árabes tienen que ser musulmanes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:04.570Z"
+  },
+  "slug": "soy-arabe-y-no-soy-musulman",
+  "title": "Soy árabe y no soy musulmán",
+  "publishDate": "2013-07-01T00:14:00.000Z",
+  "description": "La gente nos dice que la razón por la que no aceptamos a Cristo es que no podemos cambiar, dicen que todos los árabes tienen que ser musulmanes.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La gente nos dice que la razón por la que no aceptamos a Cristo es que no podemos cambiar, dicen que todos los árabes tienen que ser musulmanes. El sacerdote en Sousse es un árabe jordano, no es un musulmán. El diez por ciento de los egipcios son cristianos. Así que no creo que realmente ese sea el problema.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me parece que el más grande impedimento para los tunecinos es el materialismo. Están tan preocupados con lo material, que no se interesan en las cosas espirituales. Muy pocos tunecinos son serios con respecto a su fe islámica. Muy pocos van a la mezquita. Más y más mujeres usan velos, pero al mismo tiempo usan pantalones apretados. El velo se volvió un símbolo de rebelión contra el régimen anterior. El presidente anterior estuvo castigando a las mujeres por usar un velo. Túnez fue la primera tierra árabe-musulmán en haber legalizado el aborto. Se volvió legal casi al mismo tiempo que en Estados Unidos. La gente está limitando sus familias a uno o dos hijos, para que puedan tener más dinero en que gastar. Los doctores lo llaman una “reducción”, en lugar de un aborto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡África está abierta al Evangelio, por eso oren para que el Señor de la cosecha envíe más obreros!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pastor Mike en Túnez",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

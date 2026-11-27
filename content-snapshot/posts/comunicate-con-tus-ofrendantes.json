@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:29.975Z\"},\"slug\":\"comunicate-con-tus-ofrendantes\",\"title\":\"¡Comunícate con tus ofrendantes!\",\"publishDate\":\"2022-12-01T00:40:00.000Z\",\"description\":\"“Dios no ha llamado solo a individuos a las misiones sino a la iglesia a las misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6MLbld6mOYohsoJFmxVczL/906fe10228ec2e2af1f396d9b1585a97/doc-40_7.jpg\",\"width\":268,\"height\":213,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:29.975Z"
+  },
+  "slug": "comunicate-con-tus-ofrendantes",
+  "title": "¡Comunícate con tus ofrendantes!",
+  "publishDate": "2022-12-01T00:40:00.000Z",
+  "description": "“Dios no ha llamado solo a individuos a las misiones sino a la iglesia a las misiones.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6MLbld6mOYohsoJFmxVczL/906fe10228ec2e2af1f396d9b1585a97/doc-40_7.jpg",
+   "width": 268,
+   "height": 213,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Dios no ha llamado solo a individuos a las misiones sino a la iglesia a las misiones. Dios está invitando a la iglesia entera a unirse a lo que Él está haciendo alrededor del mundo. Y una de las maneras importantes para que la iglesia sea una es el envío y apoyo de misioneros. La iglesia debe proveer un apoyo integral a los misioneros”, dijo Vivian Ochoa, guatemalteca, sirviendo con FAM Internacional en España.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vivian ha sido misionera durante 20 años, sus experiencias en levantamiento de fondos han sido diversas, por ello nos comparte algunas de las iniciativas que ella realiza para hacerlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No todo es fácil, no todo es color de rosa. Pero un recurso muy importante ha sido escribir cartas de noticias y mantener a los ofrendantes informados, esto regularmente es mensual. Fue así también, como otros decidieron apoyarme, a través de las cartas que comparto. Otro aspecto importante es visitar a los ofrendantes individuales, pero también visitar a las iglesias, afirma Vivian.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La agencia misionera le permite estar al tanto de quienes envían donaciones, eso abre la puerta de mantener comunicación con los ofrendantes y mostrarles gratitud.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Levantar fondos es un trabajo arduo, Vivian",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Perspectiva bíblica 2. Actitudes personales 3. Levantando equipos de oración 4. Enseñando a tu iglesia cómo mantener su compromiso. 5. La buena comunicación 6. Pasos y planes prácticos Curso en línea: 7. Una gira misionera",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "https://cursos.movilicemos.org aconseja algunas prácticas que ha realizado, mientras se encuentra en este proceso de levantamiento. • Un ejército de oración • Comunicación consistente con los que oran y los que apoyan • Encontrar formas creativas y establecer alianzas con otros que puedan ayudar a levantar fondos de forma creativa • Dependencia del Señor, con valentía y convicción al llamado • Crear relaciones nuevas con personas que puedan interesarse en el proyecto “Dios es nuestro proveedor. Es algo importante de recordar, a veces nos sorprende con regalos y donaciones que nunca imaginamos”, dijo Vivian. Vivian terminó compartiendo uno de sus testimonios, “en una ocasión, estaba levantando fondos para mudarme, el presupuesto era muy alto humanamente y no sabía a quién acudir. Enviaba cartas, noticias y comunicaba la necesidad. Un día de esos, una amiga, que no veía desde 10 años atrás, escribió un mensaje, diciendo: Dios me ha bendecido y quiero pagar el boleto aéreo. Y así fue. Dios proveyó de manera inesperada”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

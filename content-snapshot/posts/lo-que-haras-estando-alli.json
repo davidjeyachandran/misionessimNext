@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:34.709Z\"},\"slug\":\"lo-que-haras-estando-alli\",\"title\":\"Lo que harás estando allí\",\"publishDate\":\"2013-01-01T00:12:00.000Z\",\"description\":\"Primeramente no pienses en salir si tu llamado no está claro y no estás seguro que proviene de Dios, tu iglesia es el mejor lugar donde tu llamado será confirma\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6VE7jpzDxH2KULBSjEXCOe/fd0432767f4ceb2a6d48249b3d4f342e/doc-12_6.png\",\"width\":127,\"height\":82,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:34.709Z"
+  },
+  "slug": "lo-que-haras-estando-alli",
+  "title": "Lo que harás estando allí",
+  "publishDate": "2013-01-01T00:12:00.000Z",
+  "description": "Primeramente no pienses en salir si tu llamado no está claro y no estás seguro que proviene de Dios, tu iglesia es el mejor lugar donde tu llamado será confirma",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6VE7jpzDxH2KULBSjEXCOe/fd0432767f4ceb2a6d48249b3d4f342e/doc-12_6.png",
+   "width": 127,
+   "height": 82,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Primeramente no pienses en salir si tu llamado no está claro y no estás seguro que proviene de Dios, tu iglesia es el mejor lugar donde tu llamado será confirmado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Lo importante sería, si realmente tengo un llamado misionero y no son sólo ‘emociones’ que me las que me mueven”. Carmen Ziefle Directora de SIM Chile.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos misioneros salen de sus países con muchos deseos de ser útiles para el Reino de Dios, llenos de entusiasmo y de sueños sobre lo emocionante que es estar en otro país. Sin embargo, no toman en cuenta lo que significa adaptarse a una nueva cultura y aprender un nuevo idioma. Y, muchas veces salen sin siquiera tener un plan establecido de lo que harán en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La misionera Margarita, que trabaja en Asia del Sur dice que llegan misioneros sin tener ni la menor idea de lo que van a hacer. Esperan que la agencia misionera le diga lo que necesitan hacer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Eso causa tensión en el equipo misionero, ellos te apoyarán tal vez unos días, pero luego podrías convertirte en una carga para ellos, sobretodo en países de acceso restringido; donde no hay una oficina a la cual puedas acudir y la gente no estará allí para atenderte”, dijo Margarita.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debes establecer metas realistas, por ejemplo: si vas a un país donde la cultura y el idioma son muy distintos al tuyo; tus primeras tareas serán aprender el idioma y cultura, para que puedas comunicarte y transmitir adecuadamente el mensaje de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Iglesia, también debes entender que si tu misionero pasa un tiempo sin reportarte conversiones en el campo,  no es que sea un ocioso, sino que necesita pasar un tiempo para adaptarse y saber el idioma (si aun no lo supiera).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También es importante considerar el contexto al que irá: si es un país cerrado al Evangelio, las conversiones demorarán años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la mayoría de campos, primero necesitarás hacer amistades genuinas y demostrar la clase de persona que eres. Una vez que te ganes la confianza de ellos, podrás poco a poco ir mostrándoles a Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  }
+ }
+}

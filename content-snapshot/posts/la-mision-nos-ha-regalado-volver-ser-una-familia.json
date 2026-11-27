@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:39.759Z\"},\"slug\":\"la-mision-nos-ha-regalado-volver-ser-una-familia\",\"title\":\"La misión nos ha regalado volver a ser una familia\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"La misión nos ha regalado volver a ser una familia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7zdYurmkcgSMzzvr0h7b8N/2adea6e70c8a4105ae7fda60a6e7ece1/9.jpeg\",\"width\":202,\"height\":141,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:22:39.759Z"
+  },
+  "slug": "la-mision-nos-ha-regalado-volver-ser-una-familia",
+  "title": "La misión nos ha regalado volver a ser una familia",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "La misión nos ha regalado volver a ser una familia",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7zdYurmkcgSMzzvr0h7b8N/2adea6e70c8a4105ae7fda60a6e7ece1/9.jpeg",
+   "width": 202,
+   "height": 141,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para Miguel Gallardo, su adolescencia no había sido fácil (estaba llena de pandillas, alcohol y drogas) hasta que conoció a Cristina, una joven con pasión misionera que iba a los barrios necesitados de Ecuador para compartir de Jesús.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Señor me limpió, y pusó a una joven que luego se volvería mi esposa”, dijo Miguel. Aunque él tuvo una recaída en el alcohol, “fue con la perseverancia en oración de mi esposa, que Dios me mostró que era tiempo de finalizar con esto de una vez por todas, agregó Miguel.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hoy, Miguel, Cristina y sus hijos pasaron de la mitad del mundo ecuatoriana a la otra mitad áfricana en Guinea Ecuatorial.Aunque la cultura es algo que todavía nos cuesta, la misión nos ha regalado volver a ser una familia. Dios me limpió otra vez, restauró mi matrimonio y mi relación con mis hijos. Nos ha traído mucha alegría. Estar todos juntos, disfrutar los unos de los otros y reírnos más que nunca. Lo que fue imposible para mí, nunca lo será para Él, finalizó.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

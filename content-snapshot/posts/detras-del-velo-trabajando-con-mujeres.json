@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:00.772Z\"},\"slug\":\"detras-del-velo-trabajando-con-mujeres\",\"title\":\"Detrás del velo, trabajando con mujeres\",\"publishDate\":\"2015-02-01T00:40:00.000Z\",\"description\":\"Las mujeres obreras tienen grandes retos y mucho trabajo entre las musulmanas. “ya sean casadas o solteras, Dios las puede y quiere usar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lw5obOYGQyFVLUapuqRCj/e99f21ee919be565c090a106f14db387/doc-40_2.png\",\"width\":243,\"height\":326,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:00.772Z"
+  },
+  "slug": "detras-del-velo-trabajando-con-mujeres",
+  "title": "Detrás del velo, trabajando con mujeres",
+  "publishDate": "2015-02-01T00:40:00.000Z",
+  "description": "Las mujeres obreras tienen grandes retos y mucho trabajo entre las musulmanas. “ya sean casadas o solteras, Dios las puede y quiere usar.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3lw5obOYGQyFVLUapuqRCj/e99f21ee919be565c090a106f14db387/doc-40_2.png",
+   "width": 243,
+   "height": 326,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las mujeres obreras tienen grandes retos y mucho trabajo entre las musulmanas. “ya sean casadas o solteras, Dios las puede y quiere usar. Una de las claves es el entender los aspectos de la comunidad musulmana. Esto nos llevó a entender que la mujer necesita tener “padrinos” en el campo. Es decir, que un hombre sea su representante en la comunidad. Esto no camina muy bien con la mujer latina inclinada a su independencia femenina, pero es la realidad”, dijo el Indio Jonás, obrero en el Sudeste Asiático.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay trabajo que realizar en el corazón de la mujer soltera especialmente para servir en la comunidad musulmana. El trabajo con la mujer musulmana es completamente distinto al del varón, “la mujer en la mayoría de los casos no tiene ningún conocimiento del Islam, siguen ritos y se visten de esa manera porque se les enseñó, pero de igual manera son guardianas de su fe”, dijo Noa Osorio, obrera uruguaya entre musulmanes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Como obrera, me es un privilegio y una gran bendición trabajar con mujeres musulmanas. Es un trabajo interesante y hermoso por los lazos de amistad que uno establece. El Señor me ha enseñado mucho a través de ellas, de su sufrimiento, sus alegrías, sus tristezas, puesto que ellas son mujeres, como toda mujer tiene con sus propios desafíos y necesidades. Esto justamente es una puerta abierta para ministrarles mucho mejor”, dijo Lupe sirviendo en España. La historia de misiones está llena de mujeres que están plantado el reino de Dios en todas partes del mundo. “Un obstáculo es, que parece que en el contexto latino las mujeres tienden a tener más dificultades cumpliendo con los requisitos establecidos por las iglesias que envían, que los candidatos varones”, dijo Jonathan Ritchey. Según la investigación de parte de la Dr. Jessie Ritchey, muchas solteras han expresado su frustración al escuchar a sus pastores, una y otra vez “No todavía, necesitas casarte antes de que podamos enviarte” o “¿Quién cuidará de ti? No puedo responsabilizarme por enviarte si aún estas soltera.” Es muy común que en los países musulmanes, la mayoría de obreras que hay son mujeres y solteras, que sensiblemente han escuchado el llamado de Dios, han obedecido este mandato y han sido fieles, “aunque no siempre es valorado, respetado y comprendido por la iglesia y algunos pastores como debería ser, muchas de ellas trabajan con agencias y otras enviadas por iglesias, la mayoría trabaja en el anonimato, dependiendo del Señor”, dijo Xiomara, obrera chilena entre musulmanes. Vemos que con frecuencia, las mujeres solteras han enfrentado grandes obstáculos para llegar al campo. “Históricamente, las mujeres solteras pasan por momentos difíciles cuando deben obedecer el llamado de Dios para sus vidas. Este no es exclusivamente un fenómeno cultural latino”, dijo Jonathan Ritchey.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

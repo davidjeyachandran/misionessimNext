@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:19.048Z\"},\"slug\":\"tranquilizando-las-aguas\",\"title\":\"Tranquilizando las aguas\",\"publishDate\":\"2012-01-01T00:09:00.000Z\",\"description\":\"Unos consejos prácticos para solucionar y evitar conflictos mayores:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uKVPBlOKt7SyvlDKUSf0Y/7ce007038a5379bf3a5333488bd70698/conflictosportada-2012-01.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:19.048Z"
+  },
+  "slug": "tranquilizando-las-aguas",
+  "title": "Tranquilizando las aguas",
+  "publishDate": "2012-01-01T00:09:00.000Z",
+  "description": "Unos consejos prácticos para solucionar y evitar conflictos mayores:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6uKVPBlOKt7SyvlDKUSf0Y/7ce007038a5379bf3a5333488bd70698/conflictosportada-2012-01.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Unos consejos prácticos para solucionar y evitar conflictos mayores:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• No esperes que los conflictos desaparezcan por sí solos, toma la iniciativa para solucionarlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Conócete bien a ti mismo para que sepas lo que te molesta, la privacidad que necesitas, la forma en que manejas los problemas, qué tipos de problemas has tenido antes, etc. Así puedes prever ciertos conflictos o saber qué cosas evitar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Cuando estés tratando un problema con alguien déjalo compartir su perspectiva del problema. Dale un tiempo para que exprese lo que sintió y le fastidió, entendiendo que está expresando su lado de la historia y no tienes que sentirte ofendido, sino comprenderlo desde su punto de vista. Después que le hayas dado un tiempo para hablar, puedes compartir tu perspectiva.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Recuerda usar frases como: “Cuando hiciste eso, me hizo sentir lastimado” en lugar de expresar un calificativo de la persona “Eres malo porque hiciste eso”. Siempre habla de acciones y no de personalidad ni otra cosa que sería casi imposible cambiar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El problema debe discutirse en privado, no necesitas a más personas dentro del conflicto. Si no son parte el problema o de la solución, no los involucres.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• En un conflicto, las dos partes deben tomar responsabilidad dentro del problema y pedir perdón. Es una señal de un discípulo de Cristo cuando aceptamos nuestra parte en una crisis. Si hay algo que se necesita cambiar, explica bien tus expectativas y pregunta si va a ser posible seguir así.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Busquen que ambas partes puedan salir ganando en la relación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tu iglesia local te envía. SIM te ayuda a que llegues y sirvas bien.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
+  }
+ }
+}

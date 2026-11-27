@@ -1,0 +1,193 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:41.597Z\"},\"slug\":\"tipos-de-mentores\",\"title\":\"Tipos de mentores\",\"publishDate\":\"2012-05-01T00:06:00.000Z\",\"description\":\"Paul Stanley y Robert Clinton, en su libro Connecting: The Mentoring Relationships You Need to Succeed, mencionan tres clases de mentores:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6JAZcyJG9F5oCdfxsKgS0W\"},\"slug\":\"/mentoria\",\"title\":\"Mentoría\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/364fQS2qEh8RQoHMlWt9xd/9e8e1e2b2f5142183e3e007a183bd134/doc-6_3.jpg\",\"width\":800,\"height\":553,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:41.597Z"
+  },
+  "slug": "tipos-de-mentores",
+  "title": "Tipos de mentores",
+  "publishDate": "2012-05-01T00:06:00.000Z",
+  "description": "Paul Stanley y Robert Clinton, en su libro Connecting: The Mentoring Relationships You Need to Succeed, mencionan tres clases de mentores:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/364fQS2qEh8RQoHMlWt9xd/9e8e1e2b2f5142183e3e007a183bd134/doc-6_3.jpg",
+   "width": 800,
+   "height": 553,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Paul Stanley y Robert Clinton, en su libro Connecting: The Mentoring Relationships You Need to Succeed, mencionan tres clases de mentores:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Mentor Intensivo:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El Discipulador - Ayuda en lo básico de cómo seguir a Cristo y a crecer en las cuestiones elementales de la fe cristiana. Enseña a orar, estudiar la Biblia y compartir su fe con los demás. El discipulado es un proceso relacional donde un seguidor de Cristo con más experiencia comparte con un creyente más nuevo, el compromiso, la comprensión y las habilidades básicas necesarias para conocer y obedecer a Jesucristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El Asesor Espiritual - Es alguien a quien hay que rendir cuentas en el buen sentido de la palabra. Provee dirección y la percepción en cuanto a interrogantes y decisiones que afectan la madurez y la espiritualidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sus contribuciones básicas son pedir cuentas, aconsejar, tener perspectiva en cuanto a los compromisos y a la dirección que se está tomando y que afecta a la espiritualidad y madurez (integración espiritual). La relación con un asesor espiritual se puede mantener durante más tiempo que con unos otros tipos de mentores y con variaciones de intensidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El Director Técnico (Coach) - Comparte la motivación, las habilidades y las aplicaciones de un desafío específico para enfrentar ciertas tareas, tales como relaciones familiares (ejemplo: tiempo devocional con sus hijos), tareas puntuales en el ministerio. Es idóneo para la observación, las sugerencias, las tareas específicas y la evaluación. Sus funciones deben durar un tiempo predeterminado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Mentor Ocasional:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El Consejero - Aconseja y da su punto de vista, la percepción de otros, de las circunstancias y del ministerio. Actúa de manera imparcial para dar ánimo, para escuchar, para ayudar a evaluar, para dar otra perspectiva, para conectar recursos y necesidades, para sanar heridas emocionales profundas, etc. Su actuación es por un tiempo limitado y determinado según sea necesario.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El Maestro - Transmite conocimiento y entendimiento de un tema particular. No tiene que ser en un ámbito totalmente formal sino que puede ser informal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• El Patrocinador - Ofrece la dirección a seguir y la protección durante el tiempo que un líder trabaja en una organización. Es un proceso relacional en el que el mentor, que tiene una mayor credibilidad y autoridad organizacional o espiritual se relaciona con otros, para aumentar la influencia de éste en la organización.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Mentores Pasivos:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Modelos contemporáneos - Este un modelo vivo y personal en cuanto a los aspectos de la vida, del ministerio o de la profesión y provee no sólo el ejemplo sino una motivación a seguir e imitar. Es una persona contemporánea cuya vida y cuyo ministerio se aprovechan para compartir indirectamente habilidades, valores y principios que ayudan a otras personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Modelos históricos - Se refiere a una persona que ya no vive, cuya vida o ministerio recordados en las páginas de un libro, se usan como ejemplo para compartir indirectamente valores, principios y habilidades que ayudan a otra persona. Una vida del pasado que enseña principios dinámicos y valores de vida, ministerio y profesión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mentoria",
+   "title": "Mentoría"
+  }
+ }
+}

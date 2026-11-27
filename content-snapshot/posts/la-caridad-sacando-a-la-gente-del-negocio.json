@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:18.413Z\"},\"slug\":\"la-caridad-sacando-a-la-gente-del-negocio\",\"title\":\"La Caridad Sacando a la Gente del Negocio\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"“No le des un pescado a un hombre, enséñale a pescar.” – refrán de Lao Lzu\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RMhn1uPnxvHjAFffakIcn/532c2ac4ab9505bc113fad0cf556b3de/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":288,\"height\":268,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:43:18.413Z"
+  },
+  "slug": "la-caridad-sacando-a-la-gente-del-negocio",
+  "title": "La Caridad Sacando a la Gente del Negocio",
+  "publishDate": "2014-02-01T00:00:00.000Z",
+  "description": "“No le des un pescado a un hombre, enséñale a pescar.” – refrán de Lao Lzu",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3RMhn1uPnxvHjAFffakIcn/532c2ac4ab9505bc113fad0cf556b3de/2014-02-DesarollocomunitarioVAMOS-pdf.png",
+   "width": 288,
+   "height": 268,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se me abrieron los ojos por medio de una amistad con Jono en Ruanda. Él me contó la historia de que después del genocidio de Ruanda, una iglesia de Estados Unidos empezó a enviar huevos y a distribuirlos en una pequeña comunidad fuera de Kigali.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Esto parece una gran cosa por hacer, verdad? La iglesia quería ayudar después del genocidio. Pero Jono, unos años antes, había empezado un pequeño negocio de huevos. Él estaba en una pequeña comunidad, e invertió en las gallinas. Su negocio estaba empezando a crecer. Luego, de repente, la comunidad tuvo un superávit de huevos que estaba inundando el mercado, Jono dijo que no podía competir con un bien regalado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este deseo que la iglesia tenía, de realmente cuidar a los necesitados, sacó a Jono del negocio. El terminó vendiendo sus gallinas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Luego al año siguiente, la iglesia decidió concentrar su atención en algún otro lugar del mundo donde no hubiera un proveedor local de huevos. Jono estaba fuera del negocio, nadie más estaba proveyendo huevos, así que tuvieron que traer los huevos de otro país. Este deseo de ayudar en la comunidad, de acuerdo a Jono, realmente tuvo un impacto negativo a largo plazo en esa comunidad. La comunidad local tuvo que pagar más por los huevos, no tuvieron la misma disponibilidad hasta que alguien como Jono pudo empezar un pequeño negocio de nuevo.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente: Peter Greer, Presidente, Esperanza Internacional www.povertycure.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  }
+ }
+}

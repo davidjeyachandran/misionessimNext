@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:21.715Z\"},\"slug\":\"excelentes-oportunidades-de-crear-lazos\",\"title\":\"Excelentes oportunidades de crear lazos\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Es más fácil para nuestros misioneros cuando están comunicando el evangelio, el usar los métodos convencionales para la predicación del evangelio, que emplear los métodos de los nativos que estamos tratando de alcanzar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/758WBrwLPcJCkwVEfOgski/38b9fb6a75f924eb6df3f9fe249381d4/2016-10-ContextualizacionVAMOS-pdf.png\",\"width\":680,\"height\":488,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:21.715Z"
+  },
+  "slug": "excelentes-oportunidades-de-crear-lazos",
+  "title": "Excelentes oportunidades de crear lazos",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "Es más fácil para nuestros misioneros cuando están comunicando el evangelio, el usar los métodos convencionales para la predicación del evangelio, que emplear los métodos de los nativos que estamos tratando de alcanzar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/758WBrwLPcJCkwVEfOgski/38b9fb6a75f924eb6df3f9fe249381d4/2016-10-ContextualizacionVAMOS-pdf.png",
+   "width": 680,
+   "height": 488,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para muchas comunidades indígenas los conceptos importantes son basados en la forma de arte local. La expresión artística está fuertemente presente en su vida diaria, haciendo que el arte sea una gran forma de comunicar principios bíblicos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos que probablemente no estén dispuestos a hablar abiertamente de Dios sí mostrarán interés en escuchar una canción, ver una obra teatral o mirar una pieza de arte; además, las expresiones artísticas atrapan la mente y las emociones, ayudando a la gente a procesar los conceptos bíblicos en un nivel más profundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las personas creativas tienen excelentes oportunidades de crear lazos más profundos con los locales, que provean caminos para compartir la esperanza que tenemos en Jesús. Nosotros podemos crear grandes lazos al aprender de las formas de arte indígenas y enseñando destrezas artísticas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Podemos emplear artes creativas o terapia artística para aquellos que han sufrido traumas, o armar proyectos de vida para quienes tienen pocos ingresos económicos. Artistas creativos pueden también trabajar con traductores de la biblia así como usar formas artísticas para hacer conocidas las nuevas traducciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Maria, sirviendo en la Filipinas",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  }
+ }
+}

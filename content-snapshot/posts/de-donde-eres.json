@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:10.121Z\"},\"slug\":\"de-donde-eres\",\"title\":\"¿De dónde eres?\",\"publishDate\":\"2020-09-21T00:00:00.000Z\",\"description\":\"Si bien para la mayoría de nosotros, esta es una pregunta fácil de responder, cuando conozcas a un hijo de la tercera cultura (HTC), ten en cuenta que la respuesta puede ser difícil porque su “lugar de procedencia” y “hogar” es algo relativo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3l6l16jSL1XWqMeNTpVDUF/5afe5a528c6057add347d028afd58f28/mision.jpg\",\"width\":707,\"height\":575,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/de-donde-eres\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:19:10.121Z"
+  },
+  "slug": "de-donde-eres",
+  "title": "¿De dónde eres?",
+  "publishDate": "2020-09-21T00:00:00.000Z",
+  "description": "Si bien para la mayoría de nosotros, esta es una pregunta fácil de responder, cuando conozcas a un hijo de la tercera cultura (HTC), ten en cuenta que la respuesta puede ser difícil porque su “lugar de procedencia” y “hogar” es algo relativo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3l6l16jSL1XWqMeNTpVDUF/5afe5a528c6057add347d028afd58f28/mision.jpg",
+   "width": 707,
+   "height": 575,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/de-donde-eres\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Alguien preguntó a cuatro hermanos HTC: \"¿De dónde son?”. Dos hermanos dijeron: \"De Camboya\", uno dijo: \"De Estado Unidos\" y el otro: \"Siento que soy de Estados Unidos y Camboya”. Los cuatro nacieron en Estados Unidos, pero viven en Camboya desde hace años por el ministerio de sus padres.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "David Pollock, escritor y estudioso del tema, definió aun HTC como \"un individuo que ha pasado una porciónsignificativa de sus años de formación en una culturadistinta a la cultura de sus padres; desarrolla un sentidode pertenencia de ambas culturas, sin ser dueño deninguna, resultando en una integración de elementos deambas culturas y formando una tercera cultura\".El hogar generalmente se asocia con la pertenencia. Yaunque los HTC anhelan sentir que pertenecen a algúnlugar, no pueden definir uno exacto, porque varios lugaresy culturas los definen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Conforme crecen, los HTC descubren que sus raíces y su hogar (lugar de pertenencia) no están en un lugar físico, sino en las relaciones con otros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Mi identidad personal y mi cosmovisión son una síntesis de culturas, incluyendo mi país de origen”, dijo Carolina, quien sirve en el Sudeste Asiático. “He llegado aaceptar que mi hogar no es un lugar físico. Es mi familia, mi familia nuclear, mis parientes, mi familia misionera y mis amigos que están esparcidos por todo el mundo”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.624Z\"},\"slug\":\"prepara-a-tu-familia-para-el-regreso\",\"title\":\"Prepara a tu familia para el regreso\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Los padres necesitan mucha sabiduría para preparar a sus hijos para regresar del campo. Una de las cosas más importantes que pueden hacer es hablar con ellos y explicarles lo que pueden esperar al llegar a casa, las cosas que serán diferentes de la cultura donde viven y las que serán similares.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/QWgLU03uZA90uNAo3AeFm/91edebfd01677f232b6c1062413fc6af/regresoacasavamosdic23-pdf.png\",\"width\":778,\"height\":490,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:57.624Z"
+  },
+  "slug": "prepara-a-tu-familia-para-el-regreso",
+  "title": "Prepara a tu familia para el regreso",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Los padres necesitan mucha sabiduría para preparar a sus hijos para regresar del campo. Una de las cosas más importantes que pueden hacer es hablar con ellos y explicarles lo que pueden esperar al llegar a casa, las cosas que serán diferentes de la cultura donde viven y las que serán similares.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/QWgLU03uZA90uNAo3AeFm/91edebfd01677f232b6c1062413fc6af/regresoacasavamosdic23-pdf.png",
+   "width": 778,
+   "height": 490,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En caso de que tengas familia considera las siguientes recomendaciones:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Ayuda a tus hijos a evaluar la experiencia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No olvides incluir a tus hijos en el proceso de evaluación, especialmente si son adolescentes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Prepáralos para el choque cultural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Intenta algo de reaculturación con tus hijos antes de regresar. Piensa en las cosas que tus hijos dicen o hacen que fueran raras para su familia y amigos en casa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Lleva objetos especiales a casa. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Deja que tus hijos escojan algunos objetos que son especiales para ellos. Aún si escogen cosas raras, respeta sus gustos. Anímale a escoger regalitos para llevar a las personas que son importantes para ellos. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Anima que hagan un álbum de fotos para contar sus historias",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Aurora Garza, socióloga en México",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

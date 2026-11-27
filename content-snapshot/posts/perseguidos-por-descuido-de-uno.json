@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:41.397Z\"},\"slug\":\"perseguidos-por-descuido-de-uno\",\"title\":\"Perseguidos por descuido de uno\",\"publishDate\":\"2014-05-01T00:16:00.000Z\",\"description\":\"El trabajo en países restringidos tiene sus complicaciones, no sólo porque has de padecer persecución, si no porque hay una serie de cosas que uno debe saber y \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4xWrl6JzXUQoCiyKr0qEVg/8c4454e96d60ff6f0902bce7e902ea4c/doc-16_3.jpg\",\"width\":788,\"height\":406,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:41.397Z"
+  },
+  "slug": "perseguidos-por-descuido-de-uno",
+  "title": "Perseguidos por descuido de uno",
+  "publishDate": "2014-05-01T00:16:00.000Z",
+  "description": "El trabajo en países restringidos tiene sus complicaciones, no sólo porque has de padecer persecución, si no porque hay una serie de cosas que uno debe saber y ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4xWrl6JzXUQoCiyKr0qEVg/8c4454e96d60ff6f0902bce7e902ea4c/doc-16_3.jpg",
+   "width": 788,
+   "height": 406,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El trabajo en países restringidos tiene sus complicaciones, no sólo porque has de padecer persecución, si no porque hay una serie de cosas que uno debe saber y manejar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Nuestros misioneros en Mongolia, tienen que andar con papelitos escritos, porque no pueden cargar una Biblia, en los correos que les enviamos, no podemos usar palabras “cristianas”, limitándonos a decirles palabras como Dios, oración o bendiciones, ya que sus computadoras son intervenidas para ver sobre lo que ellos hacen en su país”, dijo Ada de Paz, sirviendo con IMB en Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios nos protege pero también debemos cuidarnos. Recordemos lo que Su Palabra nos dice: «Yo os envío como a ovejas en medio de lobos. Sed, pues, prudentes como serpientes y sencillos como palomas.» Mateo 10:16. “Si Dios nos permite ingresar a un país cerrado, hagamos todo lo posible para permanecer ahí para Su gloria,” dijo Ada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces, lo errores pequeños o la falta de preparación llevan a que los misioneros sean ejecutados o expulsados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Un equipo de voluntarios que fueron a apoyar a nuestros hermanos en Irán, fueron arrestados y golpeados, gracias a Dios los dejaron libres, pero fueron expulsados de ese país”, dijo Ada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Te recomendamos que conozcas y te prepares más sobre el trabajo en países restringidos llevando este capítulo del Manual Vamos. (Haz clic)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aprende más sobre la seguridad para tu computadora haciendo clic aquí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  }
+ }
+}

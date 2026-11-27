@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:00:04.917Z\"},\"slug\":\"equipos-de-intercesion\",\"title\":\"Equipos de Intercesión\",\"publishDate\":\"2014-06-01T00:00:00.000Z\",\"description\":\"“Nuestra cultura individual nos roba la visión para la oración colectiva. La Escritura nos enseña, en el libro de Hechos que en la Iglesia todos oraban juntos.” Ps. Daniel Henderson, sirviendo en California\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5aeASA47TVmn5aGlxCuY1m\"},\"slug\":\"/la-oracion\",\"title\":\"La Oración\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5OeIMECdcX6gxEFgwSlh9B/aa269ecef1b1a986f63430f5cb8c8d45/2014-06-OracionVAMOS-pdf.png\",\"width\":819,\"height\":342,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:00:04.917Z"
+  },
+  "slug": "equipos-de-intercesion",
+  "title": "Equipos de Intercesión",
+  "publishDate": "2014-06-01T00:00:00.000Z",
+  "description": "“Nuestra cultura individual nos roba la visión para la oración colectiva. La Escritura nos enseña, en el libro de Hechos que en la Iglesia todos oraban juntos.” Ps. Daniel Henderson, sirviendo en California",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oración"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5OeIMECdcX6gxEFgwSlh9B/aa269ecef1b1a986f63430f5cb8c8d45/2014-06-OracionVAMOS-pdf.png",
+   "width": 819,
+   "height": 342,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "COMIBAM Internacional a través de un equipo de investigación cuyo enfoque fue descubrir las fortalezas y debilidades del movimiento misionero Iberoamericano reveló que sólo un 33.5% de los misioneros en el campo tienen un grupo de intercesión en sus iglesias de origen, y el 50.5% no lo tienen, pero saben que de alguna manera sus iglesias los apoyan en oración.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Personalmente creo que esto es algo en lo que no sólo deberíamos meditar, sino hacer algo al respecto”, dijo Edson Salazar de COMIMEX.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tener un equipo de oración, es de gran apoyo en la labor misionera. Es tan importante contar con un equipo de oración que nos sostenga.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Mientras parte de nuestro equipo está en un viaje exploratorio, la otra parte está en el país orando por ellos. Tengo un equipo de oración específico para el trabajo que realizo con un grupo no alcanzado dentro de mi país, ellos son personas de diferentes países apasionados por alcanzarlos; así que, armamos un grupo en el cual podemos compartir como va nuestro trabajo y pedir oración por temas específicos. Dentro de este grupo contamos con una persona que ya está por salir al campo y hemos estado apoyando en oración por su visa”, dijo María de Impacto Mundial en Ecuador.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Cuando me conecto a las redes sociales y hay un mensaje, diciéndome: “hermano estoy orando por ti.” Si ellos no se doblaran ante Dios nunca sentirían la carga de orar y de bendecir tu vida”, dijo Coke Hernández, misionero chileno.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:10.924Z\"},\"slug\":\"un-mar-inquieto-de-emociones\",\"title\":\"Un mar inquieto de emociones\",\"publishDate\":\"2012-10-01T00:02:00.000Z\",\"description\":\"Por un momento es apacible, quieto e inspirador y otro día, olas alborotadas levantan sus aguas y un mar furioso se muestra ante nuestros ojos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uEJBUxsE4YtoV6rPccsv3/5bf69caf78bdb2e981c949f8491d7b77/doc-2_2.png\",\"width\":463,\"height\":373,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:10.924Z"
+  },
+  "slug": "un-mar-inquieto-de-emociones",
+  "title": "Un mar inquieto de emociones",
+  "publishDate": "2012-10-01T00:02:00.000Z",
+  "description": "Por un momento es apacible, quieto e inspirador y otro día, olas alborotadas levantan sus aguas y un mar furioso se muestra ante nuestros ojos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/emocionalmente-libres",
+   "title": "Emocionalmente Libres"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6uEJBUxsE4YtoV6rPccsv3/5bf69caf78bdb2e981c949f8491d7b77/doc-2_2.png",
+   "width": 463,
+   "height": 373,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por un momento es apacible, quieto e inspirador y otro día, olas alborotadas levantan sus aguas y un mar furioso se muestra ante nuestros ojos. Así como el mar son nuestras emociones; profundas, enigmáticas, incontrolables. Dejarnos llevar tan sólo por ellas, puede dar como resultado una vida de oleadas y remolinos. Por eso, necesitamos que sean controladas y sanadas por la obra transformadora de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las emociones juegan un papel importante y algunas veces, pueden afectar nuestras decisiones, así lo explica Karen Marroquín, misionera de Latin Link. “Las emociones, como parte de la vida de todo ser humano, interfieren muchas veces, negativamente”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todos tenemos momentos de ansiedad, penas y desánimo, sin embargo cuando estas dificultades emocionales interfieren en la rutina diaria de la vida, deben tratarse.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los problemas emocionales, también afectan la salud física y mental. “Hasta hace un tiempo no se daba crédito a esto, pero la realidad es que el estado de ánimo puede aliviar síntomas incluso hacerlos desaparecer o complicar aún más la enfermedad”, comenta el médico neurocirujano español Roberto Prado Castillo para un artículo de enplenitud.com.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el caso de las misiones, es necesario que la salud emocional del misionero sea saludable, para poder soportar las diversas presiones del campo, así lo explicó Karuna, misionera que sirve en Asia del sur.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Al estar en el campo, el misionero se vuelve más vulnerable emocionalmente, los conflictos emocionales no resueltos, se vuelven más intensos”, dijo Karuna.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En un artículo llamado “Preparación del Misionero Latino para Europa Occidental”, el misionero latino Tony Vásquez, movilizador global, dijo que el misionero con una buena salud emocional tiene lo siguiente: • • Cuenta con salud psicológica para el campo. • Tiene resueltos los conflictos • emocionales mayores. • • Se muestra abierto para recibir consejo para su salud emocional. • • Tiene un concepto apropiado de sí mismo (autoestima). • • Mantiene un balanceado equilibrio emocional. • • Sostiene su motivación cuando emprende algo. • • Maneja positivamente el fracaso. • • Cuenta con buena salud física para el campo. • • Practica un hobby, pasatiempo o deporte. • • Toma un tiempo de descanso semanal y anual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No olvidemos que las pequeñas emociones son los capitanes de nuestras vidas y las obedecemos sin siquiera darnos cuenta”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:05.676Z\"},\"slug\":\"como-un-papa-atento-de-su-hijo\",\"title\":\"Como un papá atento de su hijo\",\"publishDate\":\"2025-03-01T00:18:00.000Z\",\"description\":\"Mi iglesia enviadora siempre estuvo atenta a mis necesidades, no solo las físicas, sino también las espirituales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3XMblf6wp2ZsSE9VxvZZZL/484545cb0ee9e8de1313bb19823fe411/doc-18_3.jpg\",\"width\":620,\"height\":413,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:05.676Z"
+  },
+  "slug": "como-un-papa-atento-de-su-hijo",
+  "title": "Como un papá atento de su hijo",
+  "publishDate": "2025-03-01T00:18:00.000Z",
+  "description": "Mi iglesia enviadora siempre estuvo atenta a mis necesidades, no solo las físicas, sino también las espirituales.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3XMblf6wp2ZsSE9VxvZZZL/484545cb0ee9e8de1313bb19823fe411/doc-18_3.jpg",
+   "width": 620,
+   "height": 413,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi iglesia enviadora siempre estuvo atenta a mis necesidades, no solo las físicas, sino también las espirituales. Hubo hermanas que apartaban tiempo de oración por mi persona en relación con mi tiempo de servicio y, estoy seguro de que lo siguen haciendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "De igual manera, Dios me regaló una comunidad eclesiástica en esta zona de servicio que oran por mí de manera incesante, y como obrero de campo decidieron abrazarme.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El pastor principal de la iglesia local enviadora por muchos años fue como un papá atento de su hijo, siempre orando por mis necesidades y aún al rendir cuentas en el área personal supo cómo aconsejarme, un hombre con sabiduría de Dios y de mucha intimidad con Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No puedo dejar de pasar lo importante que ha sido para mí la oración de mi madre, quién también era mi líder del departamento de misiones. Creo que por el amor de madre y como mi líder siempre estuvo ahí para mí dentro del servicio ministerial.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Cuiden de la grey de Dios, que está bajo su cuidado. Pero háganlo de manera voluntaria y con el deseo de servir, y no por obligación ni por el mero afán de lucro. No traten a la grey como si ustedes fueran sus amos. Al contrario, sírvanle de ejemplo. Así, cuando se manifieste el Príncipe de los pastores, ustedes recibirán la corona incorruptible de gloria\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  }
+ }
+}

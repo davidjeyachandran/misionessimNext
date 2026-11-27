@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:32.690Z\"},\"slug\":\"hay-que-adaptarse-a-la-cultura\",\"title\":\"Hay que adaptarse a la cultura\",\"publishDate\":\"2022-09-01T00:34:00.000Z\",\"description\":\"Entender y adoptar la cultura es clave para la efectividad en el campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5XEsP7evGSY9ACXzvEuGG7/95d0ff1955d8ef0621ce945014a0bc9a/doc-34_3.jpg\",\"width\":587,\"height\":684,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:32.690Z"
+  },
+  "slug": "hay-que-adaptarse-a-la-cultura",
+  "title": "Hay que adaptarse a la cultura",
+  "publishDate": "2022-09-01T00:34:00.000Z",
+  "description": "Entender y adoptar la cultura es clave para la efectividad en el campo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5XEsP7evGSY9ACXzvEuGG7/95d0ff1955d8ef0621ce945014a0bc9a/doc-34_3.jpg",
+   "width": 587,
+   "height": 684,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entender y adoptar la cultura es clave para la efectividad en el campo. El esfuerzo por contextualizar el mensaje se puede percibir por el uso del idioma y las formas locales de culto y adoración, las cuales son parte intrínseca de las culturas representadas en cada ministerio de campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sin embargo, hay que distinguir entre la gente y sus costumbres; el obrero corre el riesgo de rechazar a la gente al rechazar su cultura. En otras palabras, el obrero debe de esforzarse por adaptarse a la cultura y a la gente que lo recibe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No está obligado a aceptarlo todo, pero si no se adapta tendrá dificultad en comunicar el Evangelio de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Levi DeCarvalho, en su investigación: “Fortalezas y debilidades del movimiento misionero iberoamericano”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La adaptación cultural es muy importante para alcanzar a los que no han escuchado el Evangelio. Es necesario sentirse parte de la comunidad con la que se va a compartir para ser un canal de bendiciones para ellos.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jean y Diana Alexis, nuevos obreros en Madagascar de Impacto Mundial en Ecuador",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Observar las diferencias culturales. Toda cultura tiene su encanto y su propio desencanto. Uno de los esfuerzos que hace un misionero es amar a la gente donde sirve y apreciar su cultura, costumbre e idioma.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lázaro Pascual, sirviendo en España",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:37.629Z\"},\"slug\":\"una-generacion-de-martires\",\"title\":\"Una generación de mártires\",\"publishDate\":\"2013-02-01T00:09:00.000Z\",\"description\":\"Los misioneros vivirán rechazo, peligros y la muerte misma por causa de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/l8XiWByxzenvRFdoqH764/2b2127e65fdae6a435cb932e579da763/doc-9_3.jpg\",\"width\":340,\"height\":600,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:37.629Z"
+  },
+  "slug": "una-generacion-de-martires",
+  "title": "Una generación de mártires",
+  "publishDate": "2013-02-01T00:09:00.000Z",
+  "description": "Los misioneros vivirán rechazo, peligros y la muerte misma por causa de Cristo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/l8XiWByxzenvRFdoqH764/2b2127e65fdae6a435cb932e579da763/doc-9_3.jpg",
+   "width": 340,
+   "height": 600,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros vivirán rechazo, peligros y la muerte misma por causa de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Constantemente, aparecen noticias de misioneros que son capturados en países cerrados al Evangelio, intentos de asesinato a cristianos, acusaciones falsas y otras series de agravios. No es una vida de lujos, incluye el sufrimiento y el costo de proclamar el Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "José, es misionero latino que introduce Biblias al Medio Oriente. Desde 1991 invita a otros latinos a participar en este proyecto porque está convencido de que Dios lo llamó a realizar esta tarea. Ha visto los milagros de Dios para salvarlo, pero también ha ingresado a la cárcel cuatro veces, ha sido detenido, interrogado y cuestionado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En cada viaje enfrenta miedos, pero obedece por amor. Sus palabrasradicales muestran el sentir de un corazón apasionado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En la Biblia está que Dios nos va a bendecir, cuidar, proteger y hay todas las promesas buenas de las que la iglesia latina se ha agarrado por muchos años, ¿y qué hay de las promesas malas donde se habla de sufrimiento, persecución, angustia, temor, terror?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yo creo que en Latinoamérica Dios está levantando una generación de mártires. Dios ha entrenado a la iglesia latina con muchas necesidades, carencias, estamos listos para pasar penalidades por el Evangelio, tal vez más que otras nacionalidades, y eso es una ventaja.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El mundo no necesita más misioneros, el mundo necesita mártires. ¿Estaremos dispuestos a salir con pensamiento de mártires?”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¿Quién nos separará del amor de Cristo? ¿Tribulación, o angustia, o persecución, o hambre, o desnudez, o peligro, o espada?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por causa tuya somos puestos A Muerte Todo El Dia; Somos Considerados Como Ovejas Para El Matadero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero en todas estas cosas somos más que vencedores por medio de aquel que nos amó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Porque estoy convencido de que ni la muerte, ni la vida, ni ángeles, ni principados, ni lo presente, ni lo por venir, ni los poderes, ni lo alto, ni lo profundo, ni ninguna otra cosa creada nos podrá separar del amor de Dios que es en Cristo Jesús Señor nuestro”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Déjenme recordarles que la Gran Comisión nunca estuvo basada en el llamamiento a avanzar solamente si existiesen campos suficientes, falta de privaciones o sin la necesidad de negarse a sí mismo. Al contrario, se nos fue dicho que pasaríamos por tribulaciones y hasta por persecuciones, más, juntamente con estas cosas, tendríamos la victoria en Cristo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "John Stam, misionero y mártir de China",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/seguridad-en-el-campo",
+   "title": "Seguridad en el campo"
+  }
+ }
+}

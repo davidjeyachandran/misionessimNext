@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:32.160Z\"},\"slug\":\"un-profesor-de-espanol-comparte-su-fe-en-asia\",\"title\":\"Un profesor de español comparte su fe en Asia\",\"publishDate\":\"2022-06-02T00:40:00.000Z\",\"description\":\"La forma en que un creyente puede compartir sobre Jesús en su centro laboral es diferente dependiendo de cada profesión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4iM229zljqDmem4O3k3aKr/ae44d215eaf978975ab0c41c4ec017c1/doc-40_4.jpg\",\"width\":235,\"height\":232,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:32.160Z"
+  },
+  "slug": "un-profesor-de-espanol-comparte-su-fe-en-asia",
+  "title": "Un profesor de español comparte su fe en Asia",
+  "publishDate": "2022-06-02T00:40:00.000Z",
+  "description": "La forma en que un creyente puede compartir sobre Jesús en su centro laboral es diferente dependiendo de cada profesión.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4iM229zljqDmem4O3k3aKr/ae44d215eaf978975ab0c41c4ec017c1/doc-40_4.jpg",
+   "width": 235,
+   "height": 232,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La forma en que un creyente puede compartir sobre Jesús en su centro laboral es diferente dependiendo de cada profesión. Un abogado no se relacionará con las mismas personas que una asistenta social o que una doctora. Lo mismo sucede con los profesores.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para ellos, hay muchas más restricciones cuando se trata de compartir a estudiantes. Karuna, salvadoreña misionera en Asia comenta que hablar de Jesús a sus estudiantes atenta contra las normas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Con mis compañeros era más fácil compartir mi fe que con los estudiantes, con ellos las políticas institucionales prohiben hablar de cualquier tema religioso”, agregó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sin embargo, a pesar de las limitaciones, siempre es posible encontrar una forma de mostrar a Jesús. Para Gabriela, argentina sirviendo en Asia, se trata de mostrar a Jesús en el día a día, tanto en los momentos felices como en los de crisis. Con el tiempo, ella ha",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "podido ver cómo Dios ha obrado en su entorno. “No siempre pasa, pero Dios nos ha permitido ver muchos frutos a lo largo de estos años en el área profesional. Estamos llegando a personas que nunca entrarían a una iglesia, pero que se acercan y nos dicen ‘yo quiero eso que usted tiene’ o ‘¿me deja que la abrace?’”, comentó. Sobre cómo compartió su fe en su trabajo, Karuna dijo que, aunque principalmente ha podido hablar de Jesús con sus compañeros, también en algunas ocasiones ha podido compartir con sus estudiantes. “En mi vida laboral, intentaba incorporar mi fe a través de versículos bíblicos, en mi WhatsApp o personalmente, dependiendo de la necesidad de la persona. También ofreciendo orar por las necesidades de mis compañeros o de mis estudiantes”, agregó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:42.256Z\"},\"slug\":\"plantar-semillas-y-no-llevar-maceta\",\"title\":\"Plantar semillas y no llevar maceta\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"“El evangelio debe ser plantado como una semilla que brotará dentro del suelo cultural y será alimentado por la lluvia y los nutrientes de los pueblos receptores.”\\nCharles H. Kraft, quien sierve en Nigeria\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3KayUSz5lAMzS0q8dDmiyc/84b7196a13bb9b3d5f907b70f4a201f7/2016-10-ContextualizacionVAMOS-pdf.png\",\"width\":364,\"height\":318,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:42.256Z"
+  },
+  "slug": "plantar-semillas-y-no-llevar-maceta",
+  "title": "Plantar semillas y no llevar maceta",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "“El evangelio debe ser plantado como una semilla que brotará dentro del suelo cultural y será alimentado por la lluvia y los nutrientes de los pueblos receptores.”\nCharles H. Kraft, quien sierve en Nigeria",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3KayUSz5lAMzS0q8dDmiyc/84b7196a13bb9b3d5f907b70f4a201f7/2016-10-ContextualizacionVAMOS-pdf.png",
+   "width": 364,
+   "height": 318,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para entender mejor lo que significa la contextualización, utilizaremos el ejemplo de la semilla y la maceta. El Evangelio es como una semilla que se cultiva en cualquier lugar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando se siembra en la India, la planta crece y lleva consigo la identidad y el carácter de los indios. Si se siembra el Evangelio en Roma, Londres o México, brotan plantas parecidas pero con características propias de estos lugares porque se nutren de la tierra (la cultura) del lugar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El sembrador que lleva la semilla de un lugar a otro, no debe llevar la maceta consigo. No se permite llevar esta semilla valiosísima junto con la tierra; viaja sola porque tiene la capacidad de conservar toda su esencia y también adecuarse completamente a cada lugar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una contextualización inadecuada puede convertirse en acomodación, aculturación, domesticación o sincretismo (que es mezclar o unir un conjunto de creencias o filosofías diversas e integrar esa mezcla al diario vivir). Por eso, el uruguayo Mortimer Arias afirma lo siguiente: “La relación entre el Evangelio y la cultura debe ser dinámica y dialéctica, exactamente como la semilla que crece tomando del suelo los nutrientes que son compatibles con la planta sin que esta pierda su propia naturaleza”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es decir, la semilla (el Evangelio) nunca cambia, pero la planta y los frutos tienen características propias del suelo y la tierra (cultura) de la cual crece y se nutre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fuente: Marcelo Vargas, del Centro de Capacitación Misionera en Bolivia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  }
+ }
+}

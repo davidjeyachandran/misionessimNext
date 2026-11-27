@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:10.636Z\"},\"slug\":\"vale-mas-la-cantidad-que-la-calidad\",\"title\":\"¿Vale más la cantidad que la calidad?\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Si sales con alguna persona y solo está mirando su teléfono, revisando sus cosas, sin prestar atención al tiempo que pasan juntos, ¿dirías que se trata de un tiempo de calidad? Pasa lo mismo con Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5uiTO0EL21sLulAbpI0Zp6\"},\"slug\":\"/vida-espiritual\",\"title\":\"Vida Espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/d4M9ndssGoKFf5T767SdQ/3c6f49ba13f4fa617369065d55598622/pexels-lukas-942768.jpg\",\"width\":4928,\"height\":3264,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:10.636Z"
+  },
+  "slug": "vale-mas-la-cantidad-que-la-calidad",
+  "title": "¿Vale más la cantidad que la calidad?",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Si sales con alguna persona y solo está mirando su teléfono, revisando sus cosas, sin prestar atención al tiempo que pasan juntos, ¿dirías que se trata de un tiempo de calidad? Pasa lo mismo con Dios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/d4M9ndssGoKFf5T767SdQ/3c6f49ba13f4fa617369065d55598622/pexels-lukas-942768.jpg",
+   "width": 4928,
+   "height": 3264,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando pasamos tiempo con Él y tenemos la mente en otro lado, sin realmente tratar de entender lo que nos está diciendo, ¿podrá contar como un tiempo de calidad? Hay personas que dicen que pasan más de dos horas a diario leyendo la Biblia, pero la mitad de ese tiempo tienen los pensamientos en otro lado. ¿Qué es lo que cuenta para Dios al pasar tiempo con Él? ¿La cantidad o la calidad?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Creo que valen ambas cosas, nuestro tiempo de búsqueda de Dios debería ser tiempo de calidad, es como cuando estamos enamorados y queremos cultivar una buena relación, debemos dedicar tiempo de calidad a la persona amada, a pasar tiempo con esa persona (aquí está involucrada la cantidad), a escucharle con atención, a conocernos el uno al otro, ¿cuánto más con Dios que nos conoce bien?”, dice Naara de Tasama, quien sirve en la traducción bíblica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para Wilson Smith, movilizador junto a Pasión Misionera (www.iglesiaemmanuel.pe/pasionmisionera) en Perú, se trata de darle a Dios el mayor tiempo posible y que a su vez, sea de calidad. “Al querer tener una intimidad con Dios vamos a querer pasar más tiempo con Él”, agrega.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tu tiempo con Dios, siempre debe ser de calidad y en buena cantidad, pero es completamente normal que haya días en que se haga un poco difícil dedicar la cantidad de tiempo que te gustaría. “No siempre se puede, pero entre más personal o cercano es el momento con Él, más tiempo quiere uno pasar con Él”, dice Jael Cervantes, quien sirve en la traducción bíblica en el sureste de Asia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El tiempo que pasas con Dios también tiene que ver con tu crecimiento espiritual y se modifica con los años. “Es algo en lo que vamos creciendo con el tiempo; a medida que crece nuestra necesidad de Dios, crece el tiempo que dedicamos a ser enseñados por Él, Me he dado cuenta que a medida que voy creciendo en conocerle, se hace más necesario para mí estudiar Su Palabra y aprender de ella”, agrega Naara.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/vida-espiritual",
+   "title": "Vida Espiritual"
+  }
+ }
+}

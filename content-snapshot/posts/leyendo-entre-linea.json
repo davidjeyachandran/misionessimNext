@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:27.854Z\"},\"slug\":\"leyendo-entre-linea\",\"title\":\"Leyendo entre línea\",\"publishDate\":\"2011-03-01T00:05:00.000Z\",\"description\":\"Las cartas de oración no te cuentan toda la historia, aquí hay algunas cosas que probablemente no te diríamos: • Estamos solos, las buenas amistades son difícil\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"510YlBAown9qQ3QVl6AJ6i\"},\"slug\":\"/cuidado-pastoral\",\"title\":\"Cuidado Pastoral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/69K1ZaZoe628do2tZbKXHe/cda9226f92d095725143a096c67d5247/2011-03.png\",\"width\":453,\"height\":637,\"description\":\"Cuidado Pastoral: 2011 marzo\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:27.854Z"
+  },
+  "slug": "leyendo-entre-linea",
+  "title": "Leyendo entre línea",
+  "publishDate": "2011-03-01T00:05:00.000Z",
+  "description": "Las cartas de oración no te cuentan toda la historia, aquí hay algunas cosas que probablemente no te diríamos: • Estamos solos, las buenas amistades son difícil",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/69K1ZaZoe628do2tZbKXHe/cda9226f92d095725143a096c67d5247/2011-03.png",
+   "width": 453,
+   "height": 637,
+   "description": "Cuidado Pastoral: 2011 marzo"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las cartas de oración no te cuentan toda la historia, aquí hay algunas cosas que probablemente no te diríamos: • Estamos solos, las buenas amistades son difíciles de encontrar. • El diario vivir es mucho más duro. • Sólo queremos ser escuchados. Saber que no estamos solos. • Algunos días, queremos que alguien se regocije o llore con nosotros. • Algunos días, nos caería bien un poco de aliento. • Necesitamos saber que estás orando. • Necesitamos saber que no te has olvidado de nosotros. • Quisiéramos que nos trates como un ser humano, no siempre como un misionero o como si fuéramos perfectos. • No queremos ser juzgados si tomamos un día libre o unas vacaciones. Esto es saludable • No nos parece justo que el pastor reciba un aumento con más frecuencia que nosotros que recibimos el mismo apoyo económico por muchos años. • No nos preguntes solo por números o cifras. • ¿Puedo ser completamente honesto contigo?, ¿Puedo compartir contigo que este año ha sido completamente malo sin que le digas a otros que he sido un fracaso como misionero? • Ser un apoyo también significa que seas un amigo con el que podamos contar sean momentos de triunfos o derrotas. • Nos gustaría un cuidado integral pensando en todas las áreas. A veces sólo se enfocan en los resultados del ministerio. • Soy miembro de la iglesia y necesito el apoyo espiritual de mi pastor, que me cuide de igual manera que se cuida a un miembro de la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidado-pastoral",
+   "title": "Cuidado Pastoral"
+  }
+ }
+}

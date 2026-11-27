@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:11.365Z\"},\"slug\":\"de-relaciones-destructivas-a-constructivas\",\"title\":\"De relaciones destructivas a constructivas\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Moda & Compasión (M&C) es una organización que trabaja con mujeres que están superando la pobreza y la injusticia en Estados Unidos, Ecuador, México y muchos países de África.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3f8fjdfmufPnPnjqyI45RE/9935989d6159ecda041b326d8cc488c3/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":335,\"height\":509,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:11.365Z"
+  },
+  "slug": "de-relaciones-destructivas-a-constructivas",
+  "title": "De relaciones destructivas a constructivas",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "Moda & Compasión (M&C) es una organización que trabaja con mujeres que están superando la pobreza y la injusticia en Estados Unidos, Ecuador, México y muchos países de África.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3f8fjdfmufPnPnjqyI45RE/9935989d6159ecda041b326d8cc488c3/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 335,
+   "height": 509,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "También trabajan con mujeres rescatadas del tráfico humano y la explotación a través de proyectos en diferentes lugares, entre ellos Ecuador, donde se trabaja con niñas menores de edad que han escapado o han sido rescatadas del tráfico sexual. “Hemos ayudado a mujeres que han sobrevivido a la explotación laboral y sexual”, dice Michele Dudley, fundadora de M&C.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "M&C se enfoca en el empoderamiento económico a través de la creación de empleo haciendo joyería y accesorios. “Nuestra misión es proveer una transformación holística en las vidas de las mujeres que ayudamos al conectarlas con los recursos básicos para sustentar sus necesidades”, afirma Michele.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ellos no trabajan solos, en cada comunidad se unen a otros ministerios, incluyendo refugios, centros de rehabilitación de adicciones, servicios de salud mental, iglesias y también con algunos que brindan recursos prácticos como comida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para las mujeres, las nuevas relaciones, crecimiento espiritual y apoyo que encuentran en los proyectos de M&C son valiosos mientras pasan de relaciones destructivas a relaciones productivas y de apoyo en un nuevo capítulo de sus vidas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

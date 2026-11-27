@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:16.457Z\"},\"slug\":\"siempre-vamos-a-tener-a-los-pobres-entre-nosotros-no\",\"title\":\"Siempre vamos a tener a los pobres entre nosotros, ¿no?\",\"publishDate\":\"2024-09-01T00:12:00.000Z\",\"description\":\"Mucha gente se toma solo un versículo y lo saca de contexto, y este es el caso aquí.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1OVp9ypL8a7C7tVEynjM9l/76788580d99e795e2a1fafa95bea5fdb/doc-12_3.jpg\",\"width\":720,\"height\":394,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:16.457Z"
+  },
+  "slug": "siempre-vamos-a-tener-a-los-pobres-entre-nosotros-no",
+  "title": "Siempre vamos a tener a los pobres entre nosotros, ¿no?",
+  "publishDate": "2024-09-01T00:12:00.000Z",
+  "description": "Mucha gente se toma solo un versículo y lo saca de contexto, y este es el caso aquí.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1OVp9ypL8a7C7tVEynjM9l/76788580d99e795e2a1fafa95bea5fdb/doc-12_3.jpg",
+   "width": 720,
+   "height": 394,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mucha gente se toma solo un versículo y lo saca de contexto, y este es el caso aquí. Jesús también dijo en Lucas 4:18 que el Espíritu está sobre Él para predicar a los pobres, para romper las cadenas, para dar vista a los ciegos y traer el año de júbilo del Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hablando del año de júbilo del Señor, ese era el año donde se repartía otra vez la riqueza, era un año de fiesta y de descanso. Están ignorando los bienaventurados, están ignorando las canciones de María, están ignorando toda la historia de Navidad, están ignorando la cruz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los pobres quizás van a estar porque hay injusticia, pero a esa injusticia no le tenemos que decir, “De acuerdo, está bien”. Cuando hay injusticia tenemos que enfrentarla. Siempre habrá injusticia hasta que Jesús regrese.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay muchos versículos que hablan de lo peligroso que es ser alguien rico. Si lo soy, tengo que luchar contra mi propio deseo de lujo, y disfrutar los regalos de Dios. Además también saber cuándo eso es demasiado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los pobres van a estar con nosotros siempre, pero hay menos pobres que en el tiempo de Jesús. En el tiempo de Jesús había esclavitud por todos lados. En el tiempo de Jesús no había hospitales, ahora hay hospitales porque los cristianos los inventaron.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el tiempo de Jesús no había orfanatos, ahora hay orfanatos, además de las instituciones que velan por los derechos humanos. Todo eso lo inventamos nosotros, con los valores del Reino de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tenemos que retomar nuestra posición como personas que van a transformar el mundo y mostrarles a los humanistas que podemos ganarles porque lo hacemos con gozo y lo hacemos con amor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  }
+ }
+}

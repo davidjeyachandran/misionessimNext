@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:40.362Z\"},\"slug\":\"por-que-fallamos\",\"title\":\"¿Por qué Fallamos?\",\"publishDate\":\"2014-12-01T00:00:00.000Z\",\"description\":\"“En el siglo XX cometimos un error crucial que debilitó lo que de otro modo se hubiese sido un gran esfuerzo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2txb0lJU8SMSJSIRZmCzEn\"},\"slug\":\"/mision-local-y-global\",\"title\":\"Misión Local y Global\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5UgHUdUmJOOKexTw5BGitr/58669364495d8049dfed7ab74c8aca86/2014-12-GlocalVAMOS-pdf.png\",\"width\":1100,\"height\":599,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:40.362Z"
+  },
+  "slug": "por-que-fallamos",
+  "title": "¿Por qué Fallamos?",
+  "publishDate": "2014-12-01T00:00:00.000Z",
+  "description": "“En el siglo XX cometimos un error crucial que debilitó lo que de otro modo se hubiese sido un gran esfuerzo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/mision-local-y-global",
+   "title": "Misión Local y Global"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5UgHUdUmJOOKexTw5BGitr/58669364495d8049dfed7ab74c8aca86/2014-12-GlocalVAMOS-pdf.png",
+   "width": 1100,
+   "height": 599,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dejamos a la mayoría de combatientes fuera del conflicto… cada creyente, sin importar su educación o capacidad económica – o talentos o dones espirituales, tiene un lugar en las misiones”, dijo Steven Saint, en su libro, La Gran Omisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Josy Huainoca, misionera brasileña, quien sirve en Bolivia dice que para ella no ha sido fácil levantar líderes en la iglesia, “Para nosotros, los domingos es una lucha para que los hermanos bolivianos cierren sus negocios y vengan a la iglesia. Hoy los miembros de la iglesia, poco a poco están comprendiendo la visión”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Son muchas las coincidencias de las realidades de nuestros pueblos de América Latina, donde la iglesia local duda que pueda cumplir fielmente la Gran Comisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas aún no conocen a Dios como el Dios de la provisión y que se mueve en lo sobrenatural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A veces la Iglesia mira las circunstancias que la rodean, sus pocos recursos y se mira asimismo como pobre y limitada para cumplir con la misión encomendada.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“En Bolivia aún son pocas las iglesias que envían misioneros a otras naciones, mayormente envían más de manera local que transcultural, son pocos los bolivianos que están en otras naciones. Muchas iglesias aún siguen esperando la ayuda de afuera. Tal vez, tienen miedo de no hacer frente a la carga familiar y a la carga económica. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tal vez, esa puede ser la barrera para involucrarse activamente en la evangelización o ¿es otra la barrera?”, dijo Josy.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas iglesias en América Latina, se ven aún muy jóvenes y con poca experiencia para participar activamente en las misiones transculturales. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Seguir a Jesús significa asumir Su vida y misión. Jesús les recuerda a sus discípulos que no deben preocuparse de la comida, el vestido y donde dormir. Nos proyecta a ser y hacer como Jesús cuando les dijo: ´Crucemos al otro lado´ Mr. 4.35”, dijo Carlos Scott, director de Misión Local y Global (GloCal) y miembro de la Comisión de Misiones de la Alianza Evangélica Mundial (WEA).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

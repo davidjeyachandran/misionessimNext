@@ -1,0 +1,244 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:13.401Z\"},\"slug\":\"cambios-significativos-que-estamos-viviendo\",\"title\":\"Cambios significativos que estamos viviendo\",\"publishDate\":\"2024-05-15T22:18:06.000Z\",\"description\":\"De lo presencial a lo virtual. Nos guste o no, hay que decirle adiós a las megas iglesias, las conferencias en masas. Hoy las misiones se puede hacer desde casa. Ser estratégico en el envío de los obreros transculturales, de la misma manera debemos enfocarnos en el perfil de los que van y los grupos\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Llamado\",\"Misión Urbana\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/YI9khyuSbt8Pyr7OjkWeo/ed9dd14b12633a8185bc528f6b1b87a1/pexels-harshit-tiwari-273769.jpg\",\"width\":2368,\"height\":4208,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:14:13.401Z"
+  },
+  "slug": "cambios-significativos-que-estamos-viviendo",
+  "title": "Cambios significativos que estamos viviendo",
+  "publishDate": "2024-05-15T22:18:06.000Z",
+  "description": "De lo presencial a lo virtual. Nos guste o no, hay que decirle adiós a las megas iglesias, las conferencias en masas. Hoy las misiones se puede hacer desde casa. Ser estratégico en el envío de los obreros transculturales, de la misma manera debemos enfocarnos en el perfil de los que van y los grupos",
+  "categories": [
+   "Evangelismo, movilización y discipulado",
+   "Llamado",
+   "Misión Urbana",
+   "Misiones transculturales"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/YI9khyuSbt8Pyr7OjkWeo/ed9dd14b12633a8185bc528f6b1b87a1/pexels-harshit-tiwari-273769.jpg",
+   "width": 2368,
+   "height": 4208,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "De lo presencial a lo virtual.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Nos guste o no, hay que decirle adiós a las megas iglesias, las conferencias en masas. Hoy las misiones se puede hacer desde casa.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Ser estratégico",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " en el envío de los obreros transculturales, de la misma manera debemos enfocarnos en el perfil de los que van y los grupos étnicos en donde servirán.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Colaboración radical.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " No hay más lugar para ir solos como denominaciones o agencias. Si queremos ser efectivos en el futuro, tenemos que colaborar: Uno para todos y todos para uno.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Dar espacio a la gente joven.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Los innovadores, creativos. Como dijo alguien: “No esperes cambios en lo que haces si sigues haciendo lo mismo, con la misma gente y la misma estrategia.”",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "9.  ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Más capacitaciones y literatura virtual.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Tiene que ser en un contenido: bíblico, relevante, fácil de multiplicar y transformacional. Los materiales tienes que ser, concisos, concretos y convincentes. ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Tony Vásquez, director de ILI",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestro futuro en la misión",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es imprescindible tener en cuenta cinco elementos a la hora de intentar descifrar qué está pasando, y que pasará con la obra misionera a corto, mediano y largo plazo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "-   El modelo cristológico en la misión como modelo de todos los tiempos y bajo todas las circunstancias. -   La apertura al impulso y liderazgo del Espíritu Santo como el director de la obra misionera en estrategias, tiempos y detalles. -   El discernimiento de contexto y momento como escenario permitido por Dios (Soberano) en las diferentes épocas de la historia de la humanidad. -   La necesidad de estar batallando con el diario vivir. Los golpes asestados a la misión en áreas como la económica, la vida en comunidad, la cercanía con la sociedad, la soledad de los misioneros, entre otras. -   El trabajo en equipo. Será escuchar, dar participación, generar confianza, unir a la gente, no promocionarse y no establecerse por arriba de otros. ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Jesús Londoño, director del departamento de misiología de COMIBAM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

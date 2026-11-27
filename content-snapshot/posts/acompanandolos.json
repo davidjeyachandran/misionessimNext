@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:58.650Z\"},\"slug\":\"acompanandolos\",\"title\":\"Acompañándolos\",\"publishDate\":\"2025-03-01T00:06:00.000Z\",\"description\":\"Grabé en mi corazón los principios que me han acompañado todos estos años, tanto en lo pastoral como en el servicio de apoyo a los misioneros. 1.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3jpA8YwJjeWlmGliyh3Bnq/b684afecc3c558634b4a2cfad7d9e7a0/doc-6_5.jpg\",\"width\":605,\"height\":407,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:31:58.650Z"
+  },
+  "slug": "acompanandolos",
+  "title": "Acompañándolos",
+  "publishDate": "2025-03-01T00:06:00.000Z",
+  "description": "Grabé en mi corazón los principios que me han acompañado todos estos años, tanto en lo pastoral como en el servicio de apoyo a los misioneros. 1.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3jpA8YwJjeWlmGliyh3Bnq/b684afecc3c558634b4a2cfad7d9e7a0/doc-6_5.jpg",
+   "width": 605,
+   "height": 407,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Grabé en mi corazón los principios que me han acompañado todos estos años, tanto en lo pastoral como en el servicio de apoyo a los misioneros. 1. El pastor debe reconocer el valor del obrero/a que Dios llama, aparta y envía a una Misión. 2. El pastor debe acompañar este proceso desde el inicio, durante y aún al regreso, en todo lo que viva su obrero. 3. La agencia con la que va a trabajar es una elección y decisión compartida entre el obrero y su pastor, basada en la mejor definición sobre sus estrategias de campo y dones del obrero. 4. Tanto el pastor como la agencia deben agendar diálogos abiertos en pro de cuidar al obrero que tienen en común. 5. El obrero no debe ser manipulado por su agencia ni presionado por su pastor e iglesia, el obrero debe entender la guía de Dios a nivel personal y a través del consenso de ambas partes. 6. El obrero jamás deberá representar el “hijo del divorcio” entre la iglesia y la agencia, por el contrario, la unidad y cobertura de su agencia e iglesia asegurará su éxito en el campo. 7. El obrero no deberá olvidar su iglesia por amar más a su agencia ni viceversa, reconocerá en cada una su aporte. Cuando la iglesia enviadora, la agencia de campo y el obrero son sólidos, maduros y entendidos del rol que a cada uno le toca en esta alianza, vivirán bajo este principio espiritual que Eclesiastés menciona, “cordón de tres hilos no se rompe fácilmente”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Claudia Bustamante, directora de RAIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

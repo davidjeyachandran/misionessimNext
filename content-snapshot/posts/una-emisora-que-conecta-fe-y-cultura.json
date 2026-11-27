@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.542Z\"},\"slug\":\"una-emisora-que-conecta-fe-y-cultura\",\"title\":\"Una emisora que conecta fe y cultura\",\"publishDate\":\"2026-09-01T00:16:00.000Z\",\"description\":\"Con un amigo comenzamos Nueveynueveradio, una emisora que transmite música cristiana y también secular, siempre cuidando el mensaje.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Skw0Pij9nOoCWq6z0TZMc/3e174bdcc8083575538f238fbab9cf4d/doc-16_4.jpg\",\"width\":422,\"height\":389,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.542Z"
+  },
+  "slug": "una-emisora-que-conecta-fe-y-cultura",
+  "title": "Una emisora que conecta fe y cultura",
+  "publishDate": "2026-09-01T00:16:00.000Z",
+  "description": "Con un amigo comenzamos Nueveynueveradio, una emisora que transmite música cristiana y también secular, siempre cuidando el mensaje.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3Skw0Pij9nOoCWq6z0TZMc/3e174bdcc8083575538f238fbab9cf4d/doc-16_4.jpg",
+   "width": 422,
+   "height": 389,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con un amigo comenzamos Nueveynueveradio, una emisora que transmite música cristiana y también secular, siempre cuidando el mensaje. Ya lleva más de un año al aire.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yo conduzco un programa llamado MXS Rock a la Vena, en el que comparto música -- no muy pesada, para no incomodar a quienes escuchan en la tarde, mientras trabajan en sus oficinas. Pero mi objetivo no es solo pasar canciones: busco llevar un mensaje a los oyentes. Les cuento de qué tratan las letras, comparto historias de los cantantes o grupos y cómo Dios ha obrado en sus vidas. A veces también comento libros o películas, y la audiencia responde con mucho interés.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creo firmemente que hoy no podemos ponernos excusas. Tenemos medios a la mano para invertir y llegar a otros con el Evangelio. En el caso de la radio, basta un micrófono y mucha paciencia para armar y editar los programas, pero el esfuerzo vale la pena.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los animo a escuchar la emisora y también a que se atrevan a hacer algo parecido. Si alguno tiene experiencia en radio, puede contactarme; quizá podamos armar algo bonito para la gloria de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es tiempo de dejar la comodidad y lanzarnos a hacer cosas nuevas. Afuera hay muchas personas que necesitan escuchar la Palabra de Dios y también mucho talento que no debería desperdiciarse.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luigi, sirviendo desde el Perú zeno.fm/radio/nueveynueveradio",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:57.904Z\"},\"slug\":\"cuidense-unos-a-otros\",\"title\":\"Cuídense unos a otros\",\"publishDate\":\"2025-03-01T00:05:00.000Z\",\"description\":\"Esas frases de “unos a otros” revelan la responsabilidad de las iglesias enviadoras: • Busquen lo que contribuye a la paz y a la edificación mutua (Romanos 14:1\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bwUM4xHmaFRjN89tkXEdu/2f82a1d28271ecaed00045ef1fe72c97/doc-5_3.jpg\",\"width\":284,\"height\":227,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:31:57.904Z"
+  },
+  "slug": "cuidense-unos-a-otros",
+  "title": "Cuídense unos a otros",
+  "publishDate": "2025-03-01T00:05:00.000Z",
+  "description": "Esas frases de “unos a otros” revelan la responsabilidad de las iglesias enviadoras: • Busquen lo que contribuye a la paz y a la edificación mutua (Romanos 14:1",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5bwUM4xHmaFRjN89tkXEdu/2f82a1d28271ecaed00045ef1fe72c97/doc-5_3.jpg",
+   "width": 284,
+   "height": 227,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esas frases de “unos a otros” revelan la responsabilidad de las iglesias enviadoras: • Busquen lo que contribuye a la paz y a la edificación mutua (Romanos 14:19). • Tengan el mismo cuidado unos por otros (1 Corintios 12:25). • Amonéstense unos a otros (Romanos 15:14). • Dedíquense unos a otros, prefiriéndose y dando crédito (Romanos 12:10). • Sírvanse unos a otros (Gálatas 5:13). • Sométanse unos a otros (Efesios 5:21). • Consideren a los demás como más importantes que ustedes mismos (Filipenses 2:3). • Sean hospitalarios unos con otros (1 Pedro 4:9). • Acéptense unos a otros (Romanos 15:7). • Lleven los unos las cargas de los otros (Gálatas 6:2). • Sopórtense unos a otros con toda humildad, mansedumbre y paciencia (Efesios 4:2). • Sean amables unos con otros, de corazón tierno, perdonándose unos a otros (Efesios 4:32). • Confiesen sus pecados unos a otros y oren unos por otros (Santiago 5:16).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La palabra griega traducida como “unos a otros” es un pronombre recíproco, lo que significa que ambas partes experimentarán la acción realizada. Si la acción es positiva—amor, apoyo, consuelo—ambas partes se beneficiarán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:35.621Z\"},\"slug\":\"la-movilizacion-de-todos-los-creyentes\",\"title\":\"La movilización de todos los creyentes\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Otro aspecto de lo que SIM Latinoamérica tiene es la creencia firme que la Iglesia, o mejor dicho, todos los creyentes deben participar activamente en la misión de Dios, en lo Dios ya está haciendo en el mundo para que el nombre de Jesús sea conocido. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Pd5RuBmvwVR52aw1l0L4D/4de57c469b98989d7c37d6d79fdf49f0/imagen_2_0.jpg\",\"width\":480,\"height\":195,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-movilizacion-de-todos-los-creyentes\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:35.621Z"
+  },
+  "slug": "la-movilizacion-de-todos-los-creyentes",
+  "title": "La movilización de todos los creyentes",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Otro aspecto de lo que SIM Latinoamérica tiene es la creencia firme que la Iglesia, o mejor dicho, todos los creyentes deben participar activamente en la misión de Dios, en lo Dios ya está haciendo en el mundo para que el nombre de Jesús sea conocido. ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6Pd5RuBmvwVR52aw1l0L4D/4de57c469b98989d7c37d6d79fdf49f0/imagen_2_0.jpg",
+   "width": 480,
+   "height": 195,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/la-movilizacion-de-todos-los-creyentes\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el mundo, pero no en todas las etnias hay 700 millones de seguidores de Jesús en 5 millones de iglesias. La misión de Dios es alcanzar a todas las etnias, evangelizar los donde la iglesia ya existe y transformar su cuerpo, su gente, para demostrar como testimonio, el Reino de Cristo que viene. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "SIM Latinoamérica está comprometido en ayudar la Iglesia en ver esta misión y movilizar a su gente ser involucrados. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Movilicemos por medio de cursos, eventos, revistas, enseñanzas, conversaciones y mucho más. ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Colin Bakon, movilizador con SIM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": " Kairos ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "(Un curso de Simply Mobilizing) Se trata de conocer más el corazón de Dios. Es un curso interactivo, con muchos componentes. Las enseñanzas se dan con introducciones a los capítulos, devocionales, videos de enseñanza, desafío y ánimo, grupos pequeños de interacción. Su enfoque es movilizar a la Iglesia de Cristo en todo el mundo para que alcance a cada etnia menos alcanzada más cercana a su localidad y hasta lo último de la tierra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Contacto: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "mailto:colin.bakon@sim.org"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ],
+          "value": "colin.bakon@sim.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-4"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/aniversario-de-sim",
+   "title": "Aniversario de SIM"
+  }
+ }
+}

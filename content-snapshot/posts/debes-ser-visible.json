@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:25.206Z\"},\"slug\":\"debes-ser-visible\",\"title\":\"Debes ser visible\",\"publishDate\":\"2022-12-01T00:31:00.000Z\",\"description\":\"No podemos recaudar fondos si no tenemos credibilidad con el pastor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/44MaOXSXqQBAVvvLC6aiQZ/406e5a05875a42f439eb9e9aeae991dd/doc-31_3.jpg\",\"width\":172,\"height\":226,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:25.206Z"
+  },
+  "slug": "debes-ser-visible",
+  "title": "Debes ser visible",
+  "publishDate": "2022-12-01T00:31:00.000Z",
+  "description": "No podemos recaudar fondos si no tenemos credibilidad con el pastor.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/44MaOXSXqQBAVvvLC6aiQZ/406e5a05875a42f439eb9e9aeae991dd/doc-31_3.jpg",
+   "width": 172,
+   "height": 226,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No podemos recaudar fondos si no tenemos credibilidad con el pastor. No podemos recaudar fondos si no estamos sirviendo, si no estamos animando a la iglesia, si ellos no nos ven y no somos visibles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El autor John Maxwell dice: “el liderazgo es visible”, y es igual para ti. Si no eres visible en tu iglesia, en tu servicio, va a ser muy difícil recaudar fondos, pero cuando las personas ven tu potencial y tu entrega en el servicio, van a saber que vas a hacer un gran trabajo en el exterior y ahí van a apoyar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Juan Echévarri, director de OM Región Andina",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Considero que una de las bendiciones más grandes en el proceso de levantar fondos no es lograr conseguirlos (la meta) sino el poder conocer a aquellos que están dispuestos a proveerlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando una iglesia o un ministerio se compromete a apoyarte con ayuda económica o espiritual, demuestra que el amor de Cristo habita en ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Manfredi Hernández, parte del Equipo Coordinador de",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Perspectivas Guatemala",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

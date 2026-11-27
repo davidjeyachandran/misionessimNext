@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:08.319Z\"},\"slug\":\"alcanzar-a-otros-a-traves-de-tu-profesion\",\"title\":\"Alcanzar a otros a través de tu profesión\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Alcanzar a otros a través de tu profesión\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7NbgZPLu90N1iwCgJXoM9/4d0b85d35039b1e715cec239d3353f72/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":851,\"height\":521,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:08.319Z"
+  },
+  "slug": "alcanzar-a-otros-a-traves-de-tu-profesion",
+  "title": "Alcanzar a otros a través de tu profesión",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Alcanzar a otros a través de tu profesión",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7NbgZPLu90N1iwCgJXoM9/4d0b85d35039b1e715cec239d3353f72/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 851,
+   "height": 521,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Creo que se debe de tomar cualquier oportunidad para compartir de Cristo, pero también sé que no soy responsable por la decisión que cada persona hace. Sólo tengo que confiar en el obrar de Dios y entender que Él usa muchas circunstancias y personas para hablar a los corazones de otros y atraerlos a Él”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Jill Neuenschwander – fisioterapista y líder de misiones de corto plazo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Lamentablemente, ahora en los Estados Unidos yo podría ser despedida por compartir directamente a otros. Sin embargo, en situaciones donde la gente se cuestiona por cosas malas que les sucede, tengo la oportunidad para compartir de Jesucristo y contarles que Él es mi descanso, fuerza y paz cuando la vida se ve injusta y dolorosa. “Francamente, es más fácil evangelizar, a través de mi profesión, en misiones fuera del país donde la gente está ansiosa por escuchar del amor de Dios y donde no hay restricciones”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  }
+ }
+}

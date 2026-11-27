@@ -1,0 +1,312 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:02.075Z\"},\"slug\":\"por-favor-prestenme-atencion\",\"title\":\"¡Por favor, préstenme atención!\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Cuando un joven está herido o se ha decepcionado por sus autoridades, estos pueden presentar alguno de estos comportamientos:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6hKMPulN4rk1e7ftDQ5jD8/d636a2aef2d4ad8729171754c69ae52c/window-view-1081788_1920.jpg\",\"width\":1920,\"height\":1281,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/por-favor-prestenme-atencion\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:25:02.075Z"
+  },
+  "slug": "por-favor-prestenme-atencion",
+  "title": "¡Por favor, préstenme atención!",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Cuando un joven está herido o se ha decepcionado por sus autoridades, estos pueden presentar alguno de estos comportamientos:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6hKMPulN4rk1e7ftDQ5jD8/d636a2aef2d4ad8729171754c69ae52c/window-view-1081788_1920.jpg",
+   "width": 1920,
+   "height": 1281,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/por-favor-prestenme-atencion\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Abandona todo tipo de responsabilidad con la excusa de “no sirvo para nada”.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Pelea con todo el mundo, especialmente con pastores o líderes.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Piensa que todo el mundo es hipócrita, y sólo confían en ciertas personas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No asiste a ninguna reunión por la sencilla razón de que en ella está  esa persona que no puedo ver ni en pintura.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Trata de demostrar de manera exagerada su rebeldía, es más, lo hace a propósito.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se la mantienen diciendo que sus mejores amigos están fuera de la iglesia, y lo hacen para que los demás escuchen.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Viven amargados, y tratan de demostrar que su estadía en la iglesia es un verdadero infierno (pero ellos saben que no es así).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Son vulnerables a escuchar consejos. Se cierran de tal manera que a la final terminan ofendiendo a propósito.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Manifiestan su desinterés por Dios en todos los sentidos, y lo que logran hacer en la iglesia es por una obligación que tienen.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se encargan de poner en mal a las personas a través de comentarios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se la mantienen diciendo que nadie los entiende, y magnifican sus problemas con el fin de llamar la atención.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Están pendientes quien dice el más mínimo comentario para reclamarle de manera exagerada.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Lo más probable es que si leen esto, en vez de reflexionar, se pondrán más bravos. Lo bueno es que esto no es para ellos, es para los líderes y pastores.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Nosotros hemos cometido muchos errores por la sencilla razón de abandonar o no hablar con ellos sobre su llamado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Eivert Caridad, venezolano, pastor de Iglesia Arca de Cristo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  }
+ }
+}

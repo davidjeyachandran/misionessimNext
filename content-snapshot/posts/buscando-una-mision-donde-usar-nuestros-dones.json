@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:55.988Z\"},\"slug\":\"buscando-una-mision-donde-usar-nuestros-dones\",\"title\":\"Buscando una misión donde usar nuestros dones\",\"publishDate\":\"2025-12-01T00:08:00.000Z\",\"description\":\"Junto con mi esposa, estábamos en búsqueda de una misión en la que pudiéramos usar nuestros dones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/45SYUMWeTsUX7pVuxuUro2/51a108c2d33f69c4e95314485c9b68e8/doc-8_4.jpg\",\"width\":282,\"height\":449,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:55.988Z"
+  },
+  "slug": "buscando-una-mision-donde-usar-nuestros-dones",
+  "title": "Buscando una misión donde usar nuestros dones",
+  "publishDate": "2025-12-01T00:08:00.000Z",
+  "description": "Junto con mi esposa, estábamos en búsqueda de una misión en la que pudiéramos usar nuestros dones.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/45SYUMWeTsUX7pVuxuUro2/51a108c2d33f69c4e95314485c9b68e8/doc-8_4.jpg",
+   "width": 282,
+   "height": 449,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Junto con mi esposa, estábamos en búsqueda de una misión en la que pudiéramos usar nuestros dones. Nuestro mayor interés era llevar el Evangelio a lugares donde todavía no lo han escuchado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo que más me gusta de trabajar con SIM es que hay mucha gente, de muchas partes del mundo, con el único propósito de cumplir la Misión de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me gusta mucho la formalidad, la seriedad con la que se hacen las cosas es excelente. Los directores internacionales de SIM han sido de muchas nacionalidades, y eso me encanta porque cada uno le pone su propia tinta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ya son 22 años de estar involucrados con SIM. Seguiremos así hasta que el Señor disponga de nosotros, porque la gente hace las cosas con pasión; somos amigos y somos familia. Los que sirven allí son verdaderos hijos de Dios que inspiran.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Obed Cruz, guatemalteco, misionero de SIM – exdirector de SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5 preguntas",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:52.332Z\"},\"slug\":\"mas-multiculturales-que-nunca\",\"title\":\"Más multiculturales que nunca\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Con el objetivo de llegar a un grupo hindú no alcanzado, un equipo de tres sudamericanos, cuatro indios y dos europeas se instalaron en Asia y con todas sus lenguas, contextos y costumbres diferentes, se volvió todo un desafío y los problemas no tardaron en aparecer dentro de este equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MEYe2wN3evTKAMGE4cHJo/3546b128709e9ec426ea8bcdf03bcbab/mi15.png\",\"width\":437,\"height\":315,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/mas-multiculturales-que-nunca\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:20:52.332Z"
+  },
+  "slug": "mas-multiculturales-que-nunca",
+  "title": "Más multiculturales que nunca",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Con el objetivo de llegar a un grupo hindú no alcanzado, un equipo de tres sudamericanos, cuatro indios y dos europeas se instalaron en Asia y con todas sus lenguas, contextos y costumbres diferentes, se volvió todo un desafío y los problemas no tardaron en aparecer dentro de este equipo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4MEYe2wN3evTKAMGE4cHJo/3546b128709e9ec426ea8bcdf03bcbab/mi15.png",
+   "width": 437,
+   "height": 315,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/mas-multiculturales-que-nunca\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hoy en día, al trabajo en equipo se le suma un nuevo desafío: los equipos son cada vez más multiculturales. Son misioneros de todas partes del mundo intentando trabajar juntos. Los misioneros no solo deben lidiar con los problemas que surgen en el trabajo de campo, sino que deben sumarle el choque cultural con las nuevas culturas dentro de su propio equipo de trabajo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque los desafíos parecieran convertirse en obstáculos, la realidad es que trabajar en equipo es muy enriquecedor, y Dios está dando una oportunidad para sacar las riquezas de muchas culturas y proclamar el Evangelio entre las naciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "“Trabaja con una mente abierta para aprender, para aceptar y para perdonar”. Allen Andrews, director de SIM Bolivia",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "\n\nAllen Andrews, director de SIM Bolivia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Monoculturalidad es un veneno",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "\n\nThomas Milk, misionero impulsando la misión Back to Europe (back2europe.org) dice que normalmente, nuestro corazón es monocultural y rechaza lo diferente, pero que la monoculturalidad es un veneno para las misiones.Si se mandan misioneros de un país a otro, para que abran una iglesia tal y como es en el otro lado del mundo, esto ya no es misión, sino imperialismo. Si leemos la historia de Hechos 11:19- 20, entendemos que había un concepto monocultural en los judíos. Les costaba mucho abrirse y compartir con otras culturas. A causa de la persecución, los hombres salieron esparcidos de sus tierras y predicaron el evangelio, pero sólo lo hicieron con los judíos. Sin embargo, en el vs.20 un cambio ocurrió. Los varones de Chipre y Cirene empezaron a hablarle a los gentiles y se formó un nuevo tipo de iglesia: La iglesia de Antioquia, una iglesia de diversidad. De esta iglesia salen los primeros misioneros: Pablo y Bernabé. ¿Qué clase de iglesia estamos siendo? Seamos una iglesia de diversidad. Ya sea de nacionalidades, contextos sociales y culturales, edades, etc. No debemos tener miedo a lo desconocido y querer alinear a todos a una sola forma. Tenemos que ser gente de diversidad permitiendo diversidad entre nosotros. Como iglesia enviadora, al ir trabajando en ello, tendremos misioneros que salen preparados y más abiertos al mundo, y una iglesia más enfocada a las naciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

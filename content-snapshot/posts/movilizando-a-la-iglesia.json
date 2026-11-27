@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:51.469Z\"},\"slug\":\"movilizando-a-la-iglesia\",\"title\":\"Movilizando a la iglesia\",\"publishDate\":\"2011-08-01T00:05:00.000Z\",\"description\":\"La iglesia local debe involucrarse y entender que es parte de su tarea como iglesia (porque es un mandato bíblico), estar moviéndose en la oración por misiones,\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/j3MmenwxPF6rrWXul8Sz9/610a710b3332c8b870c8026f2d5dea96/doc-5_3.jpg\",\"width\":563,\"height\":368,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:51.469Z"
+  },
+  "slug": "movilizando-a-la-iglesia",
+  "title": "Movilizando a la iglesia",
+  "publishDate": "2011-08-01T00:05:00.000Z",
+  "description": "La iglesia local debe involucrarse y entender que es parte de su tarea como iglesia (porque es un mandato bíblico), estar moviéndose en la oración por misiones,",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/j3MmenwxPF6rrWXul8Sz9/610a710b3332c8b870c8026f2d5dea96/doc-5_3.jpg",
+   "width": 563,
+   "height": 368,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La iglesia local debe involucrarse y entender que es parte de su tarea como iglesia (porque es un mandato bíblico), estar moviéndose en la oración por misiones, ofrendar para sustentar a sus misioneros, capacitarlos, así como ayudarlos a que desarrollen sus dones y enviarlos a las naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es muy importante enseñar a la iglesia para que tenga una fuerte conciencia misionera, y como consecuencia no le será difícil estar movilizada para las misiones. “Hemos tenido que educar y formar a la congregación de todas las edades, para que todos hagan su parte y estén dispuestos a salir al campo misionero. Luego hemos formado un buen comité de misiones. Con gente apasionada, comprometida y dispuesta a ir al campo y que es un ejemplo para la congregación en la movilización”. Dijo Josué Oses de Costa Rica, pastor en Honduras, Director Nacional de COMIBAM Honduras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La falta de las finanzas necesarias para enviar misioneros, es una de las razones más comunes en nuestras iglesias. Sergio Galaz, chileno, director ejecutivo de la agencia misionera Provisión, dijo que Jesús nunca puso en Su mensaje un énfasis en la falta de recursos. “Le dejó a su iglesia el Espíritu Santo y la fe suficiente para creer que el Señor provee”. Cuando las iglesias son pequeñas se puede compartir el financiamiento del proyecto misionero para enviar a los obreros al campo, en unidad con otras congregaciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.529Z\"},\"slug\":\"anima-que-oren\",\"title\":\"Anima que oren\",\"publishDate\":\"2013-03-01T00:13:00.000Z\",\"description\":\"El precioso don de Dios de la oración nos permite tocar las vidas de las mujeres musulmanas que viven en nuestra propia calle o alrededor del mundo, para la glo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Rzjt0horTFLU9LZYRSvl/07db2a8f94b83561cae35b6ddb532dfb/doc-13_8.jpg\",\"width\":438,\"height\":500,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.529Z"
+  },
+  "slug": "anima-que-oren",
+  "title": "Anima que oren",
+  "publishDate": "2013-03-01T00:13:00.000Z",
+  "description": "El precioso don de Dios de la oración nos permite tocar las vidas de las mujeres musulmanas que viven en nuestra propia calle o alrededor del mundo, para la glo",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5Rzjt0horTFLU9LZYRSvl/07db2a8f94b83561cae35b6ddb532dfb/doc-13_8.jpg",
+   "width": 438,
+   "height": 500,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El precioso don de Dios de la oración nos permite tocar las vidas de las mujeres musulmanas que viven en nuestra propia calle o alrededor del mundo, para la gloria de Dios. Tú puedes movilizar a las mujeres cristianas para que oren por las mujeres musulmanas, quienes representan la décima parte de la población del mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pasos para seguir",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Baja el material de la página de IMB. Lee las guías familiarízate con las Escrituras incluidas, las diferentes posiciones en que orarán y las necesidades de las mujeres musulmanas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Busca lugar. Transformar la sala de tu casa o templo en una sala de oración a favor de las mujeres musulmanas y sus familias. Para un evento más grande, recluta y entrena a anfitrionas de mesa y líderes de oración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Invita a amigas interesadas en aprender y orar por las mujeres musulmanas. Pídele a cada invitada que traiga un pañuelo o una manta con que tapar su cabeza, y una toalla para usar como su tapete de oración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. Consigue tazas de té, ollas para té y platos en donde servir frutas y nueces.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  }
+ }
+}

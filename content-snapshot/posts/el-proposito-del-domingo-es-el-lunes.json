@@ -1,0 +1,237 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:31.850Z\"},\"slug\":\"el-proposito-del-domingo-es-el-lunes\",\"title\":\"¡El propósito del domingo es el lunes!\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"Estamos aquí para equipar al pueblo de Dios para las obras que Él les ha encomendado (Efesios 4:11-12).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/J3qsYPrpgWz2UjhsTF74i/85180edad8c011e4ba09cc7e3a9b92d3/screenshot_2021-09-17_at_15-18-35_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":530,\"height\":317,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:31.850Z"
+  },
+  "slug": "el-proposito-del-domingo-es-el-lunes",
+  "title": "¡El propósito del domingo es el lunes!",
+  "publishDate": "2021-08-01T00:00:00.000Z",
+  "description": "Estamos aquí para equipar al pueblo de Dios para las obras que Él les ha encomendado (Efesios 4:11-12).",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/J3qsYPrpgWz2UjhsTF74i/85180edad8c011e4ba09cc7e3a9b92d3/screenshot_2021-09-17_at_15-18-35_movilizacionesdiscipuladovamosjago21_pdf.png",
+   "width": 530,
+   "height": 317,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estamos aquí para equipar al pueblo de Dios para las obras que Él les ha encomendado (Efesios 4:11-12). En otras palabras, el propósito de la 'congregación de la Iglesia' los domingos (\"kuriakos\" en griego), es el de edificar a las personas para su misión en la 'iglesia dispersa' el día lunes (\"ecclesia\" en griego).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El propósito está en posicionarte para que Dios pueda 'encender tu vida por el poder del Espíritu Santo' (Hechos 4:31, 13:52).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Iglesia IgniteLife, en AustraliaPuntos claros enacción",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La meta es ver a los discipulos:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Entender que la Gran Comisión es para todos los cristianos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Vivir su fe de forma intencional en casa, en el trabajo, en la comunidad y alrededor del mundo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Discipular a otros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Orar por las necesidades locales y globales.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Ofrendar para misiones locales y globales.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "De acuerdo a su realidad",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si la persona que estás discipulando todavía no hace evangelismo personal, ¿cómo vas a estudiar sobre la iglesia perseguida o cómo alcanzar a los musulmanes?¿Cómo podemos pedir que ore por los hindúes de la India si todavía no es fiel al orar por su propia familia y comunidad? ¿Cómo pedimos ofrendas para los zulúes sitodavía no es fiel en su diezmo y ofrenda en la iglesia local?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tampoco debemos esperar que evangelice, ore y ofrende perfectamente antes de enseñarle sobre su rol en la Gran Comisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Empieza de acuerdo a su realidad, y poco a poco, ayúdalos a desarrollar disciplinas espirituales y ser constantes en ellas – tanto local como globalmente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

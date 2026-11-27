@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:21.658Z\"},\"slug\":\"aprendiendo-lecciones-valiosas-en-las-transiciones\",\"title\":\"Aprendiendo lecciones valiosas en las transiciones\",\"publishDate\":\"2020-10-26T00:00:00.000Z\",\"description\":\"Con solo una semana de estar en el campo, mi esposo y yo nos encontrábamos tomando té con dos damas musulmanas de nuestro vecindario.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/20XO6D1myYYRwDWZDpF72J/3b44af034a01a54509890573d909cbe5/11_te.jpg\",\"width\":1283,\"height\":799,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/aprendiendo-lecciones-valiosas-en-las-transiciones\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:55:21.658Z"
+  },
+  "slug": "aprendiendo-lecciones-valiosas-en-las-transiciones",
+  "title": "Aprendiendo lecciones valiosas en las transiciones",
+  "publishDate": "2020-10-26T00:00:00.000Z",
+  "description": "Con solo una semana de estar en el campo, mi esposo y yo nos encontrábamos tomando té con dos damas musulmanas de nuestro vecindario.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/20XO6D1myYYRwDWZDpF72J/3b44af034a01a54509890573d909cbe5/11_te.jpg",
+   "width": 1283,
+   "height": 799,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/aprendiendo-lecciones-valiosas-en-las-transiciones\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las abuelas sonrieron y se rieron con nosotros, felices de recibir visitas por la tarde. Mientras tomábamos té caliente y comíamos bocadillos que nunca antes había visto, me maravillé del acceso que obtuvimos en cuestión de días.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mi esposo no podía tomar té y conversar con estas mujeres sin levantar las cejas de asombro. Y como soy introvertida, es probable que me llevara más de una semana acostumbrarme a tener visitas inesperadas con vecinos que no conozco. Sin embargo, allí estábamos, hablando con ellas como amigos, obteniendo información valiosa sobre nuestro nuevo vecindario y abriendo posibilidades para nuestras primeras relaciones profundas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios llama a todo tipo de personas al campo misionero: estudiantes, jubilados, solteros, matrimonios, familias, etc. Cada uno trae algo único a los lugares donde Dios nos envía. En esta etapa de la vida, mi esposo y yo llevamos casados poco más de dos años y todavía no tenemos hijos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ha sido gratificante y desafiante navegar la transición de la soltería al matrimonio, al mismo tiempo que te ajustas a los cambios que trae el mudarse al otro lado del mundo. Aunque somos relativamente nuevos en el matrimonio y a nuestro lugar de servicio actual, hemos aprendido algunas lecciones valiosas en estas transiciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Julián y Brenda, misioneros sirviendo en el Medio Oriente",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  }
+ }
+}

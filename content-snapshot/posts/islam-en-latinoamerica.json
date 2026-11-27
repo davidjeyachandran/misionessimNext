@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:51.509Z\"},\"slug\":\"islam-en-latinoamerica\",\"title\":\"Islam en Latinoamérica\",\"publishDate\":\"2015-02-01T00:20:00.000Z\",\"description\":\"Las estadísticas dicen que hay más de 5 millones de musulmanes en América Latina, y se predice que para el 2030 esta cifra se duplicará.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XO7T6TfMKrqkVZKXGZaBh/b51d4e797ea4406e79937166c80913e1/doc-20_3.png\",\"width\":637,\"height\":463,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:51.509Z"
+  },
+  "slug": "islam-en-latinoamerica",
+  "title": "Islam en Latinoamérica",
+  "publishDate": "2015-02-01T00:20:00.000Z",
+  "description": "Las estadísticas dicen que hay más de 5 millones de musulmanes en América Latina, y se predice que para el 2030 esta cifra se duplicará.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2XO7T6TfMKrqkVZKXGZaBh/b51d4e797ea4406e79937166c80913e1/doc-20_3.png",
+   "width": 637,
+   "height": 463,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las estadísticas dicen que hay más de 5 millones de musulmanes en América Latina, y se predice que para el 2030 esta cifra se duplicará. Según organizaciones como WhyIslam.org, los latinos son uno de los segmentos con más rápido crecimiento en la comunidad musulmana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los latinos están buscando nuevas formas espirituales porque sienten un vacío, dicen los nuevos convertidos. Ellos aprecian la dedicación de los musulmanes al rezar cinco veces al día y vivir su fe de maneras tan visibles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A pesar de que el Islam es considerado opresivo para las mujeres, más de la mitad de los convertidos en América Latina son mujeres, a menudo a través del matrimonio con un musulmán. Puesto que el Islam permite al hombre casarse hasta con cuatro mujeres a la vez, los musulmanes empresarios usan este método para propagar la fe en todo el mundo. Los servicios de citas online o sitios web a menudo conectan a los musulmanes con las interesadas en matrimonio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los cristianos en América Latina sólo están empezando a ver la necesidad de aprender a defender su fe y evangelizar a este grupo de personas a medida que más musulmanes se mudan a sus ciudades. Es también interesante observar que un alto porcentaje de los candidatos misioneros latinos están interesados en trabajar en áreas musulmanas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Latinoamérica es un terreno fértil para invitar a la gente al Islam. La gente es sencilla, abierta, sin mucha hostilidad hacia el Islam. La profecía del profeta Mahoma de que el Islam alcanzará a todos los rincones del mundo, está siendo atestiguada en la realidad”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

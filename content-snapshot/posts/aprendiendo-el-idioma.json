@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:55.813Z\"},\"slug\":\"aprendiendo-el-idioma\",\"title\":\"Aprendiendo el idioma\",\"publishDate\":\"2013-06-01T00:12:00.000Z\",\"description\":\"El aprender un lenguaje extranjero ha demostrado ser muy humillante para mí aquí en Nepal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iSQBFOEzaqMclYafj98b2/1de7b0bf88ae53175126b3acea3821ba/doc-12_3.jpg\",\"width\":298,\"height\":382,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:55.813Z"
+  },
+  "slug": "aprendiendo-el-idioma",
+  "title": "Aprendiendo el idioma",
+  "publishDate": "2013-06-01T00:12:00.000Z",
+  "description": "El aprender un lenguaje extranjero ha demostrado ser muy humillante para mí aquí en Nepal.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7iSQBFOEzaqMclYafj98b2/1de7b0bf88ae53175126b3acea3821ba/doc-12_3.jpg",
+   "width": 298,
+   "height": 382,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El aprender un lenguaje extranjero ha demostrado ser muy humillante para mí aquí en Nepal. Aprender los dichos y modismos comunes ha sido una forma divertida de aprender más acerca de la cultura y también he comprendido que las expresiones pueden frecuentemente proveerme del humor necesario ya que a veces tengo días difíciles. Al aprender la importancia del trabajo en equipo, pensé que sería apropiado aprender modismos nepaleses relacionados al tema. Ek thuki suki, Saya thuki nadi (un escupitajo se seca pero cien escupitajos hacen un río). La visión que viene a la mente es bastante graciosa, así que los que estén aprendiendo un nuevo idioma, encuentren el humor en ello y aprendan a reírse de sí mismos. Al memorizar versículos de la Escritura el año pasado para mejorar mi vocabulario, yo quería decir “En el principio, Dios creó el mundo” pero en cambio salí con “en el principio Dios planchó (como si fuera ropa) al mundo”. ¡Nunca olvidaré ese versículo! Bendiciones desde el Himalaya.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "de Ryan en Nepal",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

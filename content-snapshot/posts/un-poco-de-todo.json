@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:09.445Z\"},\"slug\":\"un-poco-de-todo\",\"title\":\"Un poco de todo\",\"publishDate\":\"2011-12-01T00:02:00.000Z\",\"description\":\"Siempre me asombra ver que los misioneros necesitamos saber de tantas áreas diferentes para servir bien.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3HSduxaAITVyN8zBpxaFX/88603f53fbde4bffd42cc8b20c3126ad/portadacomunicacion_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Comunicación Integral: 2011 diciembre\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:09.445Z"
+  },
+  "slug": "un-poco-de-todo",
+  "title": "Un poco de todo",
+  "publishDate": "2011-12-01T00:02:00.000Z",
+  "description": "Siempre me asombra ver que los misioneros necesitamos saber de tantas áreas diferentes para servir bien.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3HSduxaAITVyN8zBpxaFX/88603f53fbde4bffd42cc8b20c3126ad/portadacomunicacion_large.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": "Comunicación Integral: 2011 diciembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Siempre me asombra ver que los misioneros necesitamos saber de tantas áreas diferentes para servir bien. Una misionera que es profesora quizás necesitará aprender algo sobre cómo matar y preparar un pollo para sobrevivir en un lugar remoto en África. Un plantador de iglesias quizás va a esforzarse en aprender a tocar guitarra o hacer cosas de administración que no hizo antes. Necesitamos saber un poco de todo para servir bien en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No importa dónde vayan o como sirvan, todos los misioneros, desde su llamado a las misiones hasta su llamado a su Hogar en el Cielo, necesitan de una habilidad integral: la buena comunicación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después de 10 años trabajando como periodista y siendo profesora de periodismo, seguí el llamado de Dios para ser misionera. Ahora tengo nueve años sirviendo en Lima, Perú. Quiero usar mi experiencia para ayudar a que los misioneros se comuniquen bien.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las enseñanzas y pautas que he dado han sido útiles a los misioneros. Por esta razón ofrecemos esta edición de Vamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

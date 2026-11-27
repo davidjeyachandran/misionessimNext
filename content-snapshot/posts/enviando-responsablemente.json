@@ -1,0 +1,193 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:52.343Z\"},\"slug\":\"enviando-responsablemente\",\"title\":\"Enviando responsablemente\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"La labor de la Iglesia no acaba cuando el obrero despega en el avión, sino está en el caminar con ellos como lo hizo Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6C9qetOR8j2Bnp3kf20VbB/83bd79bc2f422c4a17c9367d717cfed1/sin_titulo_51.png\",\"width\":631,\"height\":581,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:52.343Z"
+  },
+  "slug": "enviando-responsablemente",
+  "title": "Enviando responsablemente",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "La labor de la Iglesia no acaba cuando el obrero despega en el avión, sino está en el caminar con ellos como lo hizo Jesús.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6C9qetOR8j2Bnp3kf20VbB/83bd79bc2f422c4a17c9367d717cfed1/sin_titulo_51.png",
+   "width": 631,
+   "height": 581,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La labor de la Iglesia no acaba cuando el obrero despega en el avión, sino está en el caminar con ellos como lo hizo Jesús. Considera estos puntos en el envío de obreros al mundo hindú:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El ministerio transcultural es una batalla espiritual. Es importante sostener la cuerda en todo momento en oración, cuidado pastoral y finanzas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Déjenle saber a su obrero que su iglesia está comprometida siempre con él y su ministerio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tengan cuidado con la identidad del obrero para no estropear la obra.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tengan en cuenta la comunicación entre el obrero y la iglesia. En algunas partes del mundo hindú existe la persecución.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El trabajo en el mundo hindú es un trabajo a largo plazo. No abandonen su compromiso de apoyar al obrero.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Sean consciente del desafío del mundo hindú y que los resultados son a largo plazo,\nquizás pasen años hasta que vean los primeros frutos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Estén dispuestos a dar lo mejor a la obra en cuanto a recursos humanos, económicos y demás",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

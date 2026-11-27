@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:28.893Z\"},\"slug\":\"un-modelo-a-seguir-para-mujeres\",\"title\":\"Un modelo a seguir para mujeres\",\"publishDate\":\"2013-11-01T00:09:00.000Z\",\"description\":\"El coraje de las hijas de Zelofehad, que hicieron consultar a Moisés y cambiar a Dios la jurisprudencia de su tiempo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5f2wO16jKnV3gs9TUQJkpp/32497bc55ebbb98601ca40a66b3014df/doc-9_3.jpg\",\"width\":235,\"height\":299,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:28.893Z"
+  },
+  "slug": "un-modelo-a-seguir-para-mujeres",
+  "title": "Un modelo a seguir para mujeres",
+  "publishDate": "2013-11-01T00:09:00.000Z",
+  "description": "El coraje de las hijas de Zelofehad, que hicieron consultar a Moisés y cambiar a Dios la jurisprudencia de su tiempo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5f2wO16jKnV3gs9TUQJkpp/32497bc55ebbb98601ca40a66b3014df/doc-9_3.jpg",
+   "width": 235,
+   "height": 299,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El coraje de las hijas de Zelofehad, que hicieron consultar a Moisés y cambiar a Dios la jurisprudencia de su tiempo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La compasión y autoestima de la sierva de Naamán, que no perdió ni identidad ni corazón cuando le quitaron su patria y su libertad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La grandeza de la reina Ester, que no desestimó su inteligencia ni su fe por pertenecer al círculo de las más bellas, y supo aprovechar esa influencia para librar del exterminio a su nación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El espíritu dulce y prudente de María, la joven madre a quien Dios pudo confiar el niño más importante de la historia humana; una mujer que había aprendido desde temprano a «guardar cosas en su corazón».",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay muchos ejemplos en la Biblia para revivir hoy día. Sus voces resuenan todavía y tienen más poder que la sordera posmoderna porque la gente sigue clamando por modelos verdaderos y coherentes, por vidas que valgan la pena vivirse; porque Dios todavía continua hablándole al mundo a través de las historias de mujeres, incluyendo también la historia que tú y yo, en elocuente silencio, vamos construyendo cada día.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  }
+ }
+}

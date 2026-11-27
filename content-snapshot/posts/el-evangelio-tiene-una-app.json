@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:59.824Z\"},\"slug\":\"el-evangelio-tiene-una-app\",\"title\":\"El Evangelio tiene una app\",\"publishDate\":\"2015-02-01T00:38:00.000Z\",\"description\":\"Muchos musulmanes viven en Auburn, Australia, donde Jessica dirige un grupo de discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7puMCfRj7dQSVxijxPCyoq/e79fe9789b3538b72cf72983669ca923/doc-38_2.png\",\"width\":308,\"height\":205,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:59.824Z"
+  },
+  "slug": "el-evangelio-tiene-una-app",
+  "title": "El Evangelio tiene una app",
+  "publishDate": "2015-02-01T00:38:00.000Z",
+  "description": "Muchos musulmanes viven en Auburn, Australia, donde Jessica dirige un grupo de discipulado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7puMCfRj7dQSVxijxPCyoq/e79fe9789b3538b72cf72983669ca923/doc-38_2.png",
+   "width": 308,
+   "height": 205,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos musulmanes viven en Auburn, Australia, donde Jessica dirige un grupo de discipulado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Un día Azita, una señora musulmana de Afganistán, aceptó mi invitación para visitar la clase. Azita habla dari pero al mismo tiempo es analfabeta”, dijo Jessica. No obstante, Jessica quería compartir el Evangelio con ella en dari. A Dios gracias, Jessica estaba preparada ‹‹para presentar defensa ante todo el que les pida razón de la esperanza que tienen››. (1 Pedro 3:15) Ella había descargado la app 5fish de www.5fish.mobi en su celular, una herramienta con la que se puede compartir el Evangelio en miles de idiomas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras que otros le daban la bienvenida a Azita, Jessica navegó en 5fish hasta encontrar el idioma dari y para más tarde compartirle el Evangelio. Azita escuchó atentamente el programa de ocho minutos y terminó con deseos de saber más.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La app 5fish es un ejemplo de una herramienta enfocada en contar la historia de Jesús en cada idioma. La aplicación móvil incorpora materiales audiovisuales que comparten el Evangelio y una enseñanza bíblica básica en más de 6.000 lenguas y dialectos. Muchos de estos idiomas se hablan en el mundo musulmán y los recursos son gratuitos. La app 5fish puede descargarse y utilizarse fácilmente para escuchar y compartir el Evangelio discretamente, algo útil para los evangelistas y los que se interesan en Jesús y el cristianismo en países cerrados al Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al igual que Jessica, hay que estar preparados para dar razón de nuestra esperanza en todos los idiomas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "https://5fish.mobi/regions https://www.facebook.com/5fish.mobi",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:50.745Z\"},\"slug\":\"cada-tension-no-es-solo-sobre-la-cultura\",\"title\":\"Cada tensión no es solo sobre la cultura\",\"publishDate\":\"2023-06-01T00:28:00.000Z\",\"description\":\"Nuestra personalidad es única, somos creados (Salmo 139) y moldeados por historias de experiencias y una mezcla de pensamientos, emociones y comportamientos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XJEFgMY4J0lvbbXq1shaD/8f1ac25251218dbd87448e61575f9a69/doc-28_3.jpg\",\"width\":1183,\"height\":631,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:50.745Z"
+  },
+  "slug": "cada-tension-no-es-solo-sobre-la-cultura",
+  "title": "Cada tensión no es solo sobre la cultura",
+  "publishDate": "2023-06-01T00:28:00.000Z",
+  "description": "Nuestra personalidad es única, somos creados (Salmo 139) y moldeados por historias de experiencias y una mezcla de pensamientos, emociones y comportamientos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2XJEFgMY4J0lvbbXq1shaD/8f1ac25251218dbd87448e61575f9a69/doc-28_3.jpg",
+   "width": 1183,
+   "height": 631,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestra personalidad es única, somos creados (Salmo 139) y moldeados por historias de experiencias y una mezcla de pensamientos, emociones y comportamientos. También, contamos con los efectos de nuestra cultura del país de origen, cultura denominacional y cultura familiar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No podemos decir que cada tensión es sobre una diferencia cultural, ya que puede ser de personalidad, de valores de nuestra familia, u otros aspectos de nuestro pasado que contribuyen al problema. Hay una variedad de factores que podrían ser un problema dentro de un equipo multicultural. Estos van desde las perspectivas doctrinales, las costumbres diferentes en cada país, las finanzas que reciben, la manera de resolver conflictos, el idioma, la forma en que demuestran hospitalidad, el cuidado de la salud, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es importante discernir cuando un conflicto es cultural o de una diferencia de personalidad. No debemos decir que todo conflicto es cultural, y, de todos modos, debemos buscar una buena comunicación y comprensión los unos a los otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

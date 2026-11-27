@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:58.849Z\"},\"slug\":\"y-como-son-los-htc\",\"title\":\"¿Y cómo son los HTC?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"Según David Pollack, autor del libro “Hijos de la terceracultura: La experiencia de crecer entre mundos”, estas son algunas de sus características.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tRjkTSlZIKsT6SXNky8Xs/22a21cb1befa0a876ebe02d202ab0961/adolescentes_en_un_campamento_de_htc.jpg\",\"width\":619,\"height\":337,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/y-como-son-los-htc\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:58.849Z"
+  },
+  "slug": "y-como-son-los-htc",
+  "title": "¿Y cómo son los HTC?",
+  "publishDate": "2020-09-22T00:00:00.000Z",
+  "description": "Según David Pollack, autor del libro “Hijos de la terceracultura: La experiencia de crecer entre mundos”, estas son algunas de sus características.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5tRjkTSlZIKsT6SXNky8Xs/22a21cb1befa0a876ebe02d202ab0961/adolescentes_en_un_campamento_de_htc.jpg",
+   "width": 619,
+   "height": 337,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/y-como-son-los-htc\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Personalidad:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Tienen una visión amplia de vida. Casisiempre son autodisciplinados, se auto motivan y son muy pensantes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Relación familiar:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Tienden a tener una relación estrecha con su familia y ven a los padres como modelos de socialización.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Relación amical:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Se relacionan mejor con adultos o niños menores que con sus pares. Les es difícil encontrar ese amigo del alma, aunque frecuentemente eligen a un extranjero como amigo, especialmente a otro HTC. Generalmente tienen poca tolerancia con la gente de cosmovisión pequeña y prejuiciosa; pero se sienten cómodos e identifican fácilmente con el marginado, el extranjero y la persona solitaria.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Percepción ante otros:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Son ‘camaleones’ culturales. Debido a que pertenecen a varias culturas, tienen varias facetas y cuando conocen a alguien que no muestra el lado que más conviene y esconden lo que puede causarles un obstáculo. Algunos pueden tomar esto como hipocresía o llevar puesta una “máscara”; sin embargo, este cuidado es una parte integral de la tercera cultura. Les ayuda para sobrevivir crisis y servir a los que no los comprenden.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Relación con su entorno:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Son conocidos por observar mucho. Se sienten cómodos con los cambios y por ende son flexibles y resilientes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Desarrollo cognitivo:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Tienden a sobresalir en lo intelectual: se interesan especialmente en la lectura, la redacción; dominan con facilidad los idiomas, y muestran un alto nivel de habilidad musical. Aman conocer más del mundo. Desean aprender algo nuevo siempre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

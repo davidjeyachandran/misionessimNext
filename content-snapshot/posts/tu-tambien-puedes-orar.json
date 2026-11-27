@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:41.549Z\"},\"slug\":\"tu-tambien-puedes-orar\",\"title\":\"Tú también puedes orar\",\"publishDate\":\"2010-06-01T00:02:00.000Z\",\"description\":\"Andrés, Sonia y Abby, misioneros sirviendo a Dios en Uruguay. Que Dios siga derramando de su gracia sobre sus vidas y ministerios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BjhfCUia50KR2rJcVsPhQ/9fcfd2abdf8f21215b5e5ad9d555ecff/doc-2_4.jpg\",\"width\":239,\"height\":145,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:41.549Z"
+  },
+  "slug": "tu-tambien-puedes-orar",
+  "title": "Tú también puedes orar",
+  "publishDate": "2010-06-01T00:02:00.000Z",
+  "description": "Andrés, Sonia y Abby, misioneros sirviendo a Dios en Uruguay. Que Dios siga derramando de su gracia sobre sus vidas y ministerios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oracion"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7BjhfCUia50KR2rJcVsPhQ/9fcfd2abdf8f21215b5e5ad9d555ecff/doc-2_4.jpg",
+   "width": 239,
+   "height": 145,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Andrés, Sonia y Abby, misioneros sirviendo a Dios en Uruguay. Que Dios siga derramando de su gracia sobre sus vidas y ministerios. Provisión para la compra de un auto. Por todos los compromisos que tienen, que a todas las personas a las que predican puedan recibir algo de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lucho y Mariana Pinto, misioneros argentinos que trabajan en el grupo Toba Maskoy con Letra Paraguay – Atodalengua, ellos están trabajando en la elaboración de materiales; pero tuvieron que cortar la rutina de su trabajo en la comunidad, ya que dejaron de recibir algunas ofrendas esporádicas y no tiene una movilidad, oremos para que Dios les provea de las finanzas suficientes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Elsa Corvacho Peréz, misionera de ADIEL en Tarma Perú. Oremos por las charlas de valores que ha empezado a dar en los colegios y las 6 clases de discipulado que está dando. Por los niños de la Hora Feliz y sus familias para que el Evangelio llegue a sus vidas y hogares.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

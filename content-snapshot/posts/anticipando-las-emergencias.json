@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:37.184Z\"},\"slug\":\"anticipando-las-emergencias\",\"title\":\"Anticipando las emergencias\",\"publishDate\":\"2013-02-01T00:06:00.000Z\",\"description\":\"En el campo misionero pueden suceder situaciones imprevistas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5gcGumYKMbFpLhoQ6b8jSS/ae4dd7d3073969c8d48f6585014ffc44/doc-6_3.jpg\",\"width\":366,\"height\":251,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:37.184Z"
+  },
+  "slug": "anticipando-las-emergencias",
+  "title": "Anticipando las emergencias",
+  "publishDate": "2013-02-01T00:06:00.000Z",
+  "description": "En el campo misionero pueden suceder situaciones imprevistas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5gcGumYKMbFpLhoQ6b8jSS/ae4dd7d3073969c8d48f6585014ffc44/doc-6_3.jpg",
+   "width": 366,
+   "height": 251,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el campo misionero pueden suceder situaciones imprevistas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Has analizado cómo manejarías situaciones de emergencia? ¿Te has preparado emocional y de manera práctica con tu iglesia, agencia o personalmente para afrontar estas situaciones?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Marilyn Valderde, misionera de FEDEMEC, sirviendo en traducción de la Biblia dice que los temas de seguridad son una prioridad. “Robos, extorsiones, secuestros, etc. Hay que saber manejar esos asuntos. Las agencias misioneras deben tratar este tema y tener planes para tratar las emergencias”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunas agencias toman muy en serio el tema de seguridad capacitando y conversando con el misionero sobre cómo manejar estas situaciones. Sin embargo, algunas iglesias que están empezando en misiones, no han considerado estos temas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se recomienda que cada iglesia desarrolle una política en cuanto a situaciones de crisis que pueden afectar a los equipos y/o misioneros enviados por la iglesia. Hay que determinar los procedimientos, costos a la hora de elaborar el presupuesto del misionero, tener un seguro de salud y accidentes, etc. Además se debe nombrar a las personas responsables para cada cosa y sus roles específicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros latinos, muchas veces no consideran estos aspectos por las dificultades para levantar fondos, sin embargo, en lo posible, el misionero latino también debería tener un plan para resolver las diferentes emergencias e ir preparado y apoyado por su iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ver en detalle lo que un kit de emergencia debe contener, haciendo clic aquí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/seguridad-en-el-campo",
+   "title": "Seguridad en el campo"
+  }
+ }
+}

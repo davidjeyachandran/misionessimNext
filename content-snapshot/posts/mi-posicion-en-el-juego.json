@@ -1,0 +1,190 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:49.650Z\"},\"slug\":\"mi-posicion-en-el-juego\",\"title\":\"Mi posición en el juego\",\"publishDate\":\"2020-09-29T00:23:49.000Z\",\"description\":\"La Biblia dice algo respecto al voluntariado: Romanos 12:4-8 menciona que Dios escogió a Sus hijos – a ti y a mí- para compartir el mensaje transformador de Jesús, con otros: «Pues, así como cada uno de nosotros tiene un solo cuerpo con muchos miembros, y no todos estos miembros desempeñan la misma función, también\",\"categories\":[\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1KRj1quGvSd7VNDrVHNg8j/d803e4da66b429afe1ff5d5236351a3c/mi-posicion-en-el-juego.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:17:49.650Z"
+  },
+  "slug": "mi-posicion-en-el-juego",
+  "title": "Mi posición en el juego",
+  "publishDate": "2020-09-29T00:23:49.000Z",
+  "description": "La Biblia dice algo respecto al voluntariado: Romanos 12:4-8 menciona que Dios escogió a Sus hijos – a ti y a mí- para compartir el mensaje transformador de Jesús, con otros: «Pues, así como cada uno de nosotros tiene un solo cuerpo con muchos miembros, y no todos estos miembros desempeñan la misma función, también",
+  "categories": [
+   "Llamado",
+   "Voluntariado"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1KRj1quGvSd7VNDrVHNg8j/d803e4da66b429afe1ff5d5236351a3c/mi-posicion-en-el-juego.jpg",
+   "width": 1279,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia dice algo respecto al voluntariado: Romanos 12:4-8 menciona que Dios escogió a Sus hijos – a ti y a mí- para compartir el mensaje transformador de Jesús, con otros:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "«Pues, así como cada uno de nosotros tiene un solo cuerpo con muchos miembros, y no todos estos miembros desempeñan la misma función, también nosotros, siendo muchos, formamos un solo cuerpo en Cristo, y cada miembro está unido a todos los demás. Tenemos dones diferentes, según la gracia que se nos ha dado. Si el don de alguien es el de profecía, que lo use en proporción con su fe; si es el de prestar un servicio, que lo preste; si es el de enseñar, que enseñe; si es el de animar a otros, que los anime; si es el de socorrer a los necesitados, que dé con generosidad; si es el de dirigir, que dirija con esmero; si es el de mostrar compasión, que lo haga con alegría.»",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este pasaje muestra claramente que cada miembro de la familia de Dios es importante, escogido y diseñado para ser parte del plan divino. Cuando pones tu fe en Cristo, te conviertes en parte de la familia, Su equipo, Su tribu, Su cohorte (o como quieras llamarlo).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios espera que uses tus dones, talentos y habilidades para Su gloria y el avance de Su reino. En verdad, somos voluntarios, para gloria y honra de Dios. Si te gustan los deportes, piensa de esta forma: Dios no te ha inscrito en su grupo para que simplemente te sientes en el banquillo de suplentes de por vida, Él te diseñó para que juegues. Y Él tiene en mente la posición perfecta para ti.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Piensa un momento en tu vida. ¿Estás con la multitud mirando el partido, estás sentado en el banquillo de suplentes o estás en el campo de juego? ¿Cómo te describirías a ti y tú disposición de servicio hoy en día?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿De qué formas sirves a otros en la semana ya sea en casa, en la iglesia, o en tu lugar de trabajo? Aunque quizá no seamos voluntarios de forma oficial, podemos estar involucrados en otras formas de servicio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Qué actividades realizas y que no consideras que sean realmente importantes o valiosas? Muchas veces nuestro servicio llega a convertirse en peldaños hacia otras oportunidades. Fuera de tu zona de comodidad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Cuáles son algunos de los dones, talentos y habilidades que Dios te ha dado? ¿Qué experiencias has vivido que Dios usaría? Asumiendo que no haya barreras para servir en un ministerio (técnica, educación, tiempo, etc.), ¿qué es lo que más te gustaría hacer como voluntario?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Has visto a Dios usando voluntarios en Su Iglesia? ¿Qué es lo que apreciaste acerca de estos voluntarios y el servicio desarrollado por ellos?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

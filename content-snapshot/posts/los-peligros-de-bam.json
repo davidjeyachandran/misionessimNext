@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:32.674Z\"},\"slug\":\"los-peligros-de-bam\",\"title\":\"Los peligros de BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Que no se dedique tiempo suficiente para evangelizar y dar testimonio de vida en la práctica del negocio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4vcLJsZ9bOsbGhs9YP6Vqn/d2f88c65fbaac2e6b367faaf0837cd19/doc-4_8.jpg\",\"width\":282,\"height\":167,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:32.674Z"
+  },
+  "slug": "los-peligros-de-bam",
+  "title": "Los peligros de BAM",
+  "publishDate": "2011-05-01T00:04:00.000Z",
+  "description": "Que no se dedique tiempo suficiente para evangelizar y dar testimonio de vida en la práctica del negocio.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4vcLJsZ9bOsbGhs9YP6Vqn/d2f88c65fbaac2e6b367faaf0837cd19/doc-4_8.jpg",
+   "width": 282,
+   "height": 167,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Que no se dedique tiempo suficiente para evangelizar y dar testimonio de vida en la práctica del negocio. Porque solamente estamos orientados en conseguir que la empresa sea rentable. O que por una falta de madurez se ambicione la riqueza material, perdiendo así, el verdadero objetivo de hacer BAM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Que buscando dar mayor énfasis a la obra de evangelización se descuide el negocio, haciendo que la gente del lugar sospeche de las actividades de los empresarios y piense que son, por ejemplo, espías de la CIA, y es sólo una empresa fantasma que no genera ninguna ganancia, ni produce un cambio social en su entorno.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No se toma en cuenta la relación con la iglesia local. La participación de la iglesia es vital para BAM. Toda obra misionera es también una obra de la iglesia local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Poner la empresa de BAM sin que ésta tenga los valores cristianos como, salarios y un trato justo a los empleados, no usar sus relaciones e influencias para ser de ejemplo a las autoridades, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  }
+ }
+}

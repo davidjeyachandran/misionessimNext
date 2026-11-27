@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:58.436Z\"},\"slug\":\"comprando-convertidos\",\"title\":\"Comprando convertidos\",\"publishDate\":\"2015-02-01T00:35:00.000Z\",\"description\":\"Mientras aprendo más y más sobre el Islam, a menudo me he preguntado por qué es que el Islam está creciendo rápidamente; en parte se debe a que muchas personas \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/507OWYCvuaNHuD7RMzpIlB/b71b55aa9181969ef2cdb6f724ff6c03/doc-35_2.png\",\"width\":427,\"height\":320,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:58.436Z"
+  },
+  "slug": "comprando-convertidos",
+  "title": "Comprando convertidos",
+  "publishDate": "2015-02-01T00:35:00.000Z",
+  "description": "Mientras aprendo más y más sobre el Islam, a menudo me he preguntado por qué es que el Islam está creciendo rápidamente; en parte se debe a que muchas personas ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/507OWYCvuaNHuD7RMzpIlB/b71b55aa9181969ef2cdb6f724ff6c03/doc-35_2.png",
+   "width": 427,
+   "height": 320,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras aprendo más y más sobre el Islam, a menudo me he preguntado por qué es que el Islam está creciendo rápidamente; en parte se debe a que muchas personas están naciendo en la fe musulmana, y también porque muchas personas se están convirtiendo al Islam.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero ahora tengo una mejor respuesta después de un viaje a Malasia. Me sorprendió descubrir que la táctica utilizada ampliamente por los musulmanes para ganar convertidos es el “soborno”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los musulmanes en Malasia son conocidos por ofrecer dinero, trabajo, vivienda, e incluso becas completas para la universidad; a todo aquel que se convierta al Islam. Es fácil para un musulmán manejar hacia una aldea remota, ofreciendo dinero a cualquier familia que esté dispuesta a convertirse. ¿Puede imaginarse lo difícil que es esto en países destrozados por la pobreza y donde un alto porcentaje de la población se enfrenta a la lucha constante por sobrevivir?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Malasia cada persona nace con una tarjeta de identidad, en esta tarjeta dice su religión, por ejemplo, “musulmán” o “cristiano”. Los cristianos, o cualquier otra religión que no sea el Islam, son bienvenidos a cambiar su documento de identidad en cualquier momento que “luz del Islam” los toque. Sin embargo, es ilegal e imposible para un musulmán cambiar su documento de identidad. Literalmente, hasta el día de su muerte; aunque se convirtiera al cristianismo y fuera enterrado en un cementerio cristiano, los representantes de las comunidades musulmanas vendrán a desenterrar el cuerpo para darle un entierro musulmán. El Gobierno de Malasia utilizó ésta táctica con un grupo de refugiados de la isla peligrosa de Mindanao, en Filipinas. El grupo estaba tratando de huir de Mindanao, lejos de la violencia de los grupos terroristas musulmanes allí, pero las Filipinas no los reconocían como ciudadanos porque vivían en Mindanao. El Gobierno de Malasia intervino y les ofreció asilo con una condición: convertirse al Islam. Ellos estuvieron de acuerdo. ¿Dónde están esos nuevos conversos musulmanes ahora? Son refugiados que viven en la pobreza extrema en un barrio marginal que visité en Malasia, sin ayuda de las mezquitas cercanas o el gobierno de Malasia. Con el tiempo, la verdad sale. El Islam en Malasia, aunque pueda parecer que promete libertad de la pobreza a través de sobornos, en última instancia, los hace vivir en esclavitud. El cristianismo, a pesar de que parece prometer la persecución en muchas naciones restringidas y hostiles, en última instancia, trae libertad. Como discípulos, es nuestra responsabilidad ofrecer al mundo algo mucho más grande que una bolsa de dinero en efectivo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Gracia Taylor sirviendo con La Voz de los Mártires (VOM) http://lavozdelosmartirescostarica.weebly.com",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

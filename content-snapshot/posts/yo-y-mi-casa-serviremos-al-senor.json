@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:27.732Z\"},\"slug\":\"yo-y-mi-casa-serviremos-al-senor\",\"title\":\"Yo y mi casa serviremos al Señor\",\"publishDate\":\"2010-03-01T00:03:00.000Z\",\"description\":\"A los 8 años de edad, Marko, hijo de misioneros, fue junto a su familia a la India.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3h4xK2qqTtl3ZziqQUkVhT/a7fe835c38b87dbe7752feff0aaa88f7/doc-3_4.jpg\",\"width\":305,\"height\":203,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:27.732Z"
+  },
+  "slug": "yo-y-mi-casa-serviremos-al-senor",
+  "title": "Yo y mi casa serviremos al Señor",
+  "publishDate": "2010-03-01T00:03:00.000Z",
+  "description": "A los 8 años de edad, Marko, hijo de misioneros, fue junto a su familia a la India.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3h4xK2qqTtl3ZziqQUkVhT/a7fe835c38b87dbe7752feff0aaa88f7/doc-3_4.jpg",
+   "width": 305,
+   "height": 203,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A los 8 años de edad, Marko, hijo de misioneros, fue junto a su familia a la India. Para él no fue difícil aceptar la misión, ya que entendió que no era sólo responsabilidad de sus padres, sino que él también era parte de esa tarea.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sé que cada uno tiene un llamado diferente al de sus padres, pero mientras estén junto a sus papás, aprovechen cada momento al máximo. Estas cosas no le suceden a cualquier persona y hay que agradecer a Dios por ello”, dice Marko Aguirre, quien actualmente tiene 20 años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las familias pueden cumplir un tremendo rol dentro de misiones y ser de mucha utilidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tú tienes la responsabilidad de preparar a tu familia para asumir el llamado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jorge y Ana Aguirre, padres de Marko, fueron llamados a salir a la India cuando tenían dos de sus tres hijos. Sabían que la tarea como padres iba a ser dura, por eso hicieron su parte cuando sus hijos todavía estaban chicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Oraban con ellos todos los días y les decían que algún día, irían a la India.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cuáles fueron los temores que enfrentaron en cuanto a sus hijos para ir a las misiones?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Teníamos temor de que les pasara algo, que se enfermaran. También por sus estudios; pues iban a estudiar en otro idioma. Lo difícil que era adaptarse a una nueva cultura, el rechazo... Así que hablamos con ellos de los cambios. Dios nos ayudó a enfrentar ese proceso de adaptación de la mejor manera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué recomendaciones les darían a las familias que son llamadas a ir a las misiones?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Orar y conversar abiertamente sobre el tema. Se debe tener una convicción para decidir cuándo salir y a dónde, confiando en el Señor. Buscar consejeros al pasar por ese proceso sin dejar de orar, ¡Es vital!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  }
+ }
+}

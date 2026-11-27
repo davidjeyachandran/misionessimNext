@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:04.108Z\"},\"slug\":\"generacion-de-lideres-potenciales-en-africa\",\"title\":\"Generación de líderes potenciales en África\",\"publishDate\":\"2013-07-01T00:13:00.000Z\",\"description\":\"Soy Yubeli Perez, una colombiana con el privilegio de servir como misionera en Mahadaga- Burkina Faso.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/770yQuRHL467pgGhrkSMqp/1a43399eed80d2894e056bc64850b78e/doc-13_3.png\",\"width\":662,\"height\":433,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:04.108Z"
+  },
+  "slug": "generacion-de-lideres-potenciales-en-africa",
+  "title": "Generación de líderes potenciales en África",
+  "publishDate": "2013-07-01T00:13:00.000Z",
+  "description": "Soy Yubeli Perez, una colombiana con el privilegio de servir como misionera en Mahadaga- Burkina Faso.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/770yQuRHL467pgGhrkSMqp/1a43399eed80d2894e056bc64850b78e/doc-13_3.png",
+   "width": 662,
+   "height": 433,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Soy Yubeli Perez, una colombiana con el privilegio de servir como misionera en Mahadaga- Burkina Faso. Trabajo con adolescentes Gourmanchés y Fulanis, discipulándolos para que luego ellos discipulen a otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada domingo tenemos entre 100 y 150 jóvenes que vienen para escuchar una palabra justa para ellos, para su edad y su entorno. Sabemos que para Dios una persona es importante, pero este número de jóvenes muestra la gran necesidad de ser guiados, de conocer y apropiarse de su posición como hijos de Dios y de ser levantados como líderes en su propia cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ser misionera en África me ha dado la oportunidad de conocer a Dios en maneras y dimensiones distintas, las palabras “Gracia y Favor” tomaron un significado muy profundo y vivo; cuando el intelecto y las estrategias humanas no funcionan , cuando tus debilidades afloran al intentar hablar otras lenguas, cuando en medio de tu desconocimiento de la cultura y tu deseo de adaptarte te haces más propenso a cometer errores; es aquí cuando 2 Corintios 12:9 “Bástate mi gracia porque mi poder se perfecciona en la debilidad” se vuelve vida y lo que te sostiene es esa convicción de que eres hija y que estás en el lugar que Dios quiere que estés, que estás en Su sueño y en el centro de Su voluntad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Amo esta tierra y creo firmemente en que es un nuevo tiempo, un despertar para el continente negro y aunque no ha sido siempre fácil servir en un lugar de tradiciones tan arraigadas, en cada cosa que hago y que sueño, siempre escucho la voz de Dios, diciéndome, “VALE LA PENA Y VEREMOS EL FRUTO.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  }
+ }
+}

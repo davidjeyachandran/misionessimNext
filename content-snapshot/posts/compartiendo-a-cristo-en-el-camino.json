@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:41.831Z\"},\"slug\":\"compartiendo-a-cristo-en-el-camino\",\"title\":\"Compartiendo a Cristo en el camino\",\"publishDate\":\"2014-05-01T00:17:00.000Z\",\"description\":\"Nuestro amigo Musa es un nuevo creyente que ha sido fiel siguiendo a Jesús, a pesar de la persecución constante de estos cuatro años desde que se convirtió.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3VsPXyftDnM5wNB8lakAWe/f70367ff06f86fef55cfab34283c5fac/doc-17_2.jpg\",\"width\":366,\"height\":274,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:41.831Z"
+  },
+  "slug": "compartiendo-a-cristo-en-el-camino",
+  "title": "Compartiendo a Cristo en el camino",
+  "publishDate": "2014-05-01T00:17:00.000Z",
+  "description": "Nuestro amigo Musa es un nuevo creyente que ha sido fiel siguiendo a Jesús, a pesar de la persecución constante de estos cuatro años desde que se convirtió.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3VsPXyftDnM5wNB8lakAWe/f70367ff06f86fef55cfab34283c5fac/doc-17_2.jpg",
+   "width": 366,
+   "height": 274,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestro amigo Musa es un nuevo creyente que ha sido fiel siguiendo a Jesús, a pesar de la persecución constante de estos cuatro años desde que se convirtió. El año pasado mostramos la película Jesús, por primera vez en su pueblo (la curiosidad a menudo supera incluso la resistencia más fuerte), y esto hizo que los vecinos de Musa sean un poco más tolerantes al cambio en su vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hace unos meses, viajé a la aldea de Musa, y lo encontré en el camino. “¿Qué es ese bulto debajo de tu camisa?”, le pregunté. “Oh”, respondió Musa, “eso es sólo mi Biblia y folletos, así puedo hablar con la gente acerca de Jesús mientras hago mis labores”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora Musa usa un reproductor de casetes a manivela para despertar más interés entre sus vecinos. (Los reproductores manuales son esenciales en las aldeas donde las personas no tienen electricidad o el dinero para comprar baterías). Por favor oren por Musa, para que se mantenga firme en la fe, y que Dios lo use para alcanzar a otros en su área.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por un misionero de SIM sirviendo en África",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  }
+ }
+}

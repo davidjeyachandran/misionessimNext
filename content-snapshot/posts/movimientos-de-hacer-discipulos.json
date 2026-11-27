@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:59.297Z\"},\"slug\":\"movimientos-de-hacer-discipulos\",\"title\":\"Movimientos de hacer discípulos\",\"publishDate\":\"2025-06-01T00:31:00.000Z\",\"description\":\"Este modelo está asociado con los Movimientos de Hacer Discípulos (DMM) y los Movimientos de Discipulado Multiplicador (MDX), que se centran en la expansión del\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/EUQvVkKZhiZ31f76wjW0h/5b106d5a16a6a99166ac8782410b7973/doc-31_3.jpg\",\"width\":1280,\"height\":720,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:59.297Z"
+  },
+  "slug": "movimientos-de-hacer-discipulos",
+  "title": "Movimientos de hacer discípulos",
+  "publishDate": "2025-06-01T00:31:00.000Z",
+  "description": "Este modelo está asociado con los Movimientos de Hacer Discípulos (DMM) y los Movimientos de Discipulado Multiplicador (MDX), que se centran en la expansión del",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/EUQvVkKZhiZ31f76wjW0h/5b106d5a16a6a99166ac8782410b7973/doc-31_3.jpg",
+   "width": 1280,
+   "height": 720,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este modelo está asociado con los Movimientos de Hacer Discípulos (DMM) y los Movimientos de Discipulado Multiplicador (MDX), que se centran en la expansión del evangelio a través del discipulado y el compromiso comunitario. DMM enfatiza la multiplicación rápida de discípulos que, a su vez, hacen más discípulos, generalmente a través de grupos pequeños e iglesias en casas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los principios que mencionaste, como la oración extraordinaria, la búsqueda de la \"Persona de Paz\" y los estudios bíblicos de descubrimiento, son componentes clave de las estrategias DMM. Estos movimientos buscan formar grupos autosuficientes de creyentes que continúen discipulando a otros, generando un crecimiento exponencial en las comunidades de fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Desde el corazón de Dios: Seguros en su amor, en obediencia a su Palabra, vamos y hacemos discípulos que hacen discípulos. 2. Ayuno y oración extraordinaria: La intercesión profunda y comprometida es clave para el crecimiento del discipulado. 3. Interacción con propósito: A través del",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "servicio a la comunidad, se crea un impacto genuino en las vidas de las personas. 4. Búsqueda de la Persona de Paz: Identificar individuos receptivos al mensaje del evangelio para que sean puntos de conexión con más personas. 5. Estudios bíblicos de descubrimiento: Fomentar el aprendizaje y la reflexión en pequeños grupos de estudio. 6. Establecimiento de la Iglesia: Creyentes bautizados, centrados en la obediencia bíblica, con una nueva identidad en Cristo, llenos de su amor y su Espíritu, viviendo en comunidad con propósito. 7. Multiplicación de discípulos: Todos participando activamente en el crecimiento del discipulado, comenzando nuevamente con una oración extraordinaria.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hay una urgencia santa que ha llevado a muchos a volver a estudiar la Biblia como un manual de estrategia, y esto ha revolucionado los resultados entre los no alcanzados”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Kent Parks en su blog: “Cómo completar el 29% que falta de la evangelización del mundo” https://lausanne.org/es/global-analysis/ como-completar-el-29-que-falta-de-la- evangelizacion-del-mundo",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  }
+ }
+}

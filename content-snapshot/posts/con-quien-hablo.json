@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:11.818Z\"},\"slug\":\"con-quien-hablo\",\"title\":\"¿Con quién hablo?\",\"publishDate\":\"2023-12-01T00:30:00.000Z\",\"description\":\"Es una pregunta que todo misionero tiene al volver a casa, con quién compartir lo que sucedió, como estás ahora, los sentimientos que tienes y el proceso que es\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1DpGPVSC3SK07mLkMXoHfF/113043088bae4fed683ac65db2011346/doc-30_4.jpg\",\"width\":719,\"height\":480,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:11.818Z"
+  },
+  "slug": "con-quien-hablo",
+  "title": "¿Con quién hablo?",
+  "publishDate": "2023-12-01T00:30:00.000Z",
+  "description": "Es una pregunta que todo misionero tiene al volver a casa, con quién compartir lo que sucedió, como estás ahora, los sentimientos que tienes y el proceso que es",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1DpGPVSC3SK07mLkMXoHfF/113043088bae4fed683ac65db2011346/doc-30_4.jpg",
+   "width": 719,
+   "height": 480,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es una pregunta que todo misionero tiene al volver a casa, con quién compartir lo que sucedió, como estás ahora, los sentimientos que tienes y el proceso que estás pasando.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Elegir la persona adecuada va a ayudarlos a ir acompañados por esta nueva etapa. ¿Un pastor, una agencia, una amiga o mi familia?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rocío Pisano, encargada del área de cuidado integral de Pioneros Mexico considera que sería mejor con alguien externo, pero que no sea completamente ajeno, si no alguien que ya te conozca.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ella dijo “Para mí, hacer debriefing sería con un mentor, yo creo que es con la persona que ya conoce todo tu tiempo en el campo y tu regreso. Esa es la persona que mejor te va a entender por qué razones ese choque, por qué razón extrañas tanto esa gente, por qué fue tanto ese dolor de haber dejado ese país, entonces yo creo que mejor con un mentor”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Debriefing, es manejo en crisis y fue algo excelente, porque eres tú realmente siendo vulnerable a abrir tu corazón y procesar todo eso que te pasó, esa crisis o duelo por el que pasaste”, concluyó Rocío.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

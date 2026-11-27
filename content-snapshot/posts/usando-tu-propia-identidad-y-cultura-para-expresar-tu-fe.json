@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:35.296Z\"},\"slug\":\"usando-tu-propia-identidad-y-cultura-para-expresar-tu-fe\",\"title\":\"Usando tu propia identidad y cultura para expresar tu fe \",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"\\\"Esta es la primera vez que siento que soy cristiana e indígena al mismo tiempo. Antes me sentía como cristiana los domingos y Bla'an de lunes a sábado. ¡Ahora puedo ser cristiana y Bla'an de lunes a domingo!\\\", dijo una mujer del pueblo Bla'an, participante del taller étnico para cristianos indígenas en Filipinas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MO4F9wtB1lETfKKED5j8z/96e4b78aeafbcc8f92a8790adc8bb0b7/maria.png\",\"width\":422,\"height\":262,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/usando-tu-propia-identidad-y-cultura-para-expresar-tu-fe\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:27:35.296Z"
+  },
+  "slug": "usando-tu-propia-identidad-y-cultura-para-expresar-tu-fe",
+  "title": "Usando tu propia identidad y cultura para expresar tu fe ",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "\"Esta es la primera vez que siento que soy cristiana e indígena al mismo tiempo. Antes me sentía como cristiana los domingos y Bla'an de lunes a sábado. ¡Ahora puedo ser cristiana y Bla'an de lunes a domingo!\", dijo una mujer del pueblo Bla'an, participante del taller étnico para cristianos indígenas en Filipinas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/MO4F9wtB1lETfKKED5j8z/96e4b78aeafbcc8f92a8790adc8bb0b7/maria.png",
+   "width": 422,
+   "height": 262,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/usando-tu-propia-identidad-y-cultura-para-expresar-tu-fe\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estos son los tipos de comentarios que se reciben luego de cada taller, cuyo objetivo es alentar a las comunidades de creyentes indígenas a usar sus propios idiomas y formas \nde arte para adorar y enseñar a otros acerca de Dios. A veces, los plantadores de iglesias copian y desarrollan la cultura de la iglesia con la que están familiarizados, en las nuevas comunidades a las que van. Sin embargo, este enfoque dificulta a los pueblos indígenas establecer una relación armónica entre el cristianismo y su vida cotidiana. En estos talleres, los participantes reflexionan sobre sus propias formas de arte creativo, que incluyen música, danza, teatro, artes verbales y artes visuales. Consideran cuáles serían apropiadas para r en la adoración y para comunicar el Evangelio. Aunque el principal motivo es difundir la Palabra de Dios, un resultado inesperado fue ver a las personas comprender cómo su identidad cristiana se empareja con su identidad étnica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estamos trabajando en un país donde ciertos grupos étnicos han sido etiquetados como cristianos, otros musulmanes y otros animistas. ¿Qué significa para una persona seguir a Jesús si él o ella no tiene un trasfondo \"cristiano\"?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como las formas de arte de los participantes están profundamente conectadas con sus identidades étnicas, es alentador verlos animados por lo que significa seguir a Jesús dentro de su grupo de personas y entorno cultural. Muchos han aprendido que pueden ser ellos mismos en la comunidad que Dios los ha colocado y seguir a Jesús.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  }
+ }
+}

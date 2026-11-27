@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:43.190Z\"},\"slug\":\"perdonando-a-los-asesinos\",\"title\":\"Perdonando a los asesinos\",\"publishDate\":\"2014-05-01T00:19:00.000Z\",\"description\":\"El profesor norteamericano, Ronnie Smith, era un “hacedor de tiendas”, un término para alguien que quiere trabajar como misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Upm8zVDqGaxzjErsnChZB/b4a3b3bc6f35f99f88a5026702d13154/doc-19_3.jpg\",\"width\":379,\"height\":352,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:43.190Z"
+  },
+  "slug": "perdonando-a-los-asesinos",
+  "title": "Perdonando a los asesinos",
+  "publishDate": "2014-05-01T00:19:00.000Z",
+  "description": "El profesor norteamericano, Ronnie Smith, era un “hacedor de tiendas”, un término para alguien que quiere trabajar como misionero.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5Upm8zVDqGaxzjErsnChZB/b4a3b3bc6f35f99f88a5026702d13154/doc-19_3.jpg",
+   "width": 379,
+   "height": 352,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El profesor norteamericano, Ronnie Smith, era un “hacedor de tiendas”, un término para alguien que quiere trabajar como misionero. La estrategia es especialmente común en países donde está prohibido evangelizar abiertamente. Sin embargo, Ronnie fue asesinado en Benghazi, Libia a finales del 2013 mientras corría cerca de su casa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Su esposa, Anita Smith, dio varias entrevistas a las cadenas de televisión con declaraciones que revelan su compromiso cristiano. Ellos amaban y deseaban que dicho pueblo pudiese conocer a Jesús. Ella incluso escribió una “carta abierta” dirigida al pueblo de Libia que fue leída en televisión:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ronnie era mi esposo y mejor amigo. Amaba al pueblo de Libia. Durante más de un año. Trabajó como profesor de química en una escuela en Benghazi. Vinimos a Libia porque vimos el sufrimiento del pueblo libio, pero también su esperanza, y queríamos ayudar a construir un futuro mejor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestros amigos y familiares siempre estaban preocupados por nuestra seguridad. Nos quedamos porque nos encantó el pueblo de Libia, y creímos que merecíamos correr el riesgo. Aun sabiendo todo lo que sé hoy, no tengo ninguna duda de que volvería hacer la elección de nuevo. A sus asesinos quiero decirles que yo los amo y los perdono. ¿Cómo podría ser diferente? Jesús nos enseñó a “amar a nuestros enemigos”, no matarlos o tomar venganza. Jesús sacrificó su vida por la gente que tomó su vida, e hizo lo mismo para con todos nosotros. Su muerte y resurrección abrió la puerta para que andemos en el camino de Dios, en paz y perdón. Por causa de lo que Jesús hizo, Ronnie, ahora está con Jesús en el cielo. Jesús no vino sólo para llevarnos al cielo cuando morimos, sino para traer paz y restaurar esta tierra. Ronnie los amaba, porque Dios los ama, pueblo de Libia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Venimos para bendecirlos, pero nosotros hemos sido bendecidos más. Desde la muerte de Ronnie, mi amor por ustedes ha aumentado de una manera que yo no puedo imaginar. La sangre de Ronnie derramada en suelo libio, fomentará la paz y la reconciliación entre el pueblo libio y Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  }
+ }
+}

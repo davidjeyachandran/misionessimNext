@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:31.260Z\"},\"slug\":\"por-que-se-hacen-pruebas-psicologicas-en-el-proceso-de-seleccion-misionera\",\"title\":\"¿Por qué se hacen pruebas psicológicas en el proceso de selección misionera?\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"Existe una relación directa entre personalidad y orientación vocacional. Por ejemplo, alguien con una personalidad orientada a la gente es un buen candidato a una profesión de servicio, o, por el contrario, una persona cuya personalidad es rigurosa y organizada es un buen candidato para una profesión donde se requiera el uso de las ciencias exactas como ingeniería, etc.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xtVAgkrDuJRvubfWALmMh/552cdfd30283bc1f8b15aa45cddd14f5/11534261026_528fef6b37_k-small.jpg\",\"width\":1000,\"height\":667,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/por-que-se-hacen-pruebas-psicologicas-en-el-proceso-de-seleccion-misionera\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:39:31.260Z"
+  },
+  "slug": "por-que-se-hacen-pruebas-psicologicas-en-el-proceso-de-seleccion-misionera",
+  "title": "¿Por qué se hacen pruebas psicológicas en el proceso de selección misionera?",
+  "publishDate": "2021-02-18T00:00:00.000Z",
+  "description": "Existe una relación directa entre personalidad y orientación vocacional. Por ejemplo, alguien con una personalidad orientada a la gente es un buen candidato a una profesión de servicio, o, por el contrario, una persona cuya personalidad es rigurosa y organizada es un buen candidato para una profesión donde se requiera el uso de las ciencias exactas como ingeniería, etc.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1xtVAgkrDuJRvubfWALmMh/552cdfd30283bc1f8b15aa45cddd14f5/11534261026_528fef6b37_k-small.jpg",
+   "width": 1000,
+   "height": 667,
+   "description": "Hero blog image for <a href=\"/blog/2021-02/por-que-se-hacen-pruebas-psicologicas-en-el-proceso-de-seleccion-misionera\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las pruebas psicológicas ayudan a conocer la personalidad y aspectos de esta que muchas veces no son observables o son desconocidas por el candidato a ser misionero, como los mecanismos de defensa psicológica frente situaciones inesperadas o de crisis, nivel de adaptación a nuevas situaciones, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El nivel de estabilidad o madurez emocional es un factor crítico en el campo misionero por la\nnaturaleza del trabajo y esta información se adquiere al administrar una prueba psicológica. El trabajo en el campo misionero implica relaciones interpersonales con personas de diversas culturas y diversas idiosincrasias que exige madurez emocional para lidiar con las diferencias y los constantes cambios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Existen varias consideraciones psicológicas que pudieran tomarse en cuenta en el proceso del envío. Entre las más relevantes se encuentran: personalidad, pérdidas, expectativas, sentido de valor, estrés, deficiencias, descompensaciones y compensaciones, relación conyugal, sexualidad y relación parental.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La información obtenida de las pruebas psicológicas sirve como herramienta preventiva a la agencia misionera para conocer mejor el perfil del candidato, su reacción en el campo misionero; y prevenir conflictos o situaciones incómodas para el candidato y agencia. Sin embargo, los resultados de la prueba psicológica no deben usarse como palabra final sino como guía de orientación, acompañamiento a la misión y al candidato.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No debemos olvidar que no somos perfectos, pero gracias a Dios, somos personas restauradas por Jesucristo y en proceso de constante reforma.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Carlos Pinto, psicólogo clínico y de familia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

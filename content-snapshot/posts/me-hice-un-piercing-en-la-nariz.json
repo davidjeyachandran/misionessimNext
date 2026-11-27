@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:34.027Z\"},\"slug\":\"me-hice-un-piercing-en-la-nariz\",\"title\":\"Me hice un piercing en la nariz\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Un piercing en la nariz es sentido de pertenencia en la comunidad. Algunas mujeres cristianas no lo harían porque te hace ver “demasiado Hindú”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5glLycY2OD63ERu8hNqre8/d0d8ac4b037a8b837ea1492055d683eb/2016-10-ContextualizacionVAMOS-pdf.png\",\"width\":394,\"height\":501,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:34.027Z"
+  },
+  "slug": "me-hice-un-piercing-en-la-nariz",
+  "title": "Me hice un piercing en la nariz",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "Un piercing en la nariz es sentido de pertenencia en la comunidad. Algunas mujeres cristianas no lo harían porque te hace ver “demasiado Hindú”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5glLycY2OD63ERu8hNqre8/d0d8ac4b037a8b837ea1492055d683eb/2016-10-ContextualizacionVAMOS-pdf.png",
+   "width": 394,
+   "height": 501,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Vine a India sin un piercing y viví así por cuatro años. Pero lentamente cuando pasaba tiempo con mujeres hindúes, empecé a ver la belleza de un piercing. De vez en cuando, el tema de que los forasteros no se hacen un piercing salía a relucir, pero nunca pensé que no tener uno fuera un obstáculo a mi testimonio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después que me hice un piercing en la nariz, la reacción de la comunidad aquí fue abrumadoramente positiva. Aun la gente que no esperaba que se diera cuenta comentaba de cómo me había hecho “más india”, y sentí que estaba entrando más a la comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Comencé a ponerme otra joyería tradicional, como las pulseras de tobillo, y pronto era como una persona más incluida en las conversaciones, en la comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "De esta manera, la contextualización del mensajero da oportunidades de que el mensaje sea escuchado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Sara, sirviendo en la India",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  }
+ }
+}

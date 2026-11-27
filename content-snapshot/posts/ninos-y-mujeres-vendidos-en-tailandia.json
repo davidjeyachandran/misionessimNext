@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:23.093Z\"},\"slug\":\"ninos-y-mujeres-vendidos-en-tailandia\",\"title\":\"Niños y mujeres vendidos en Tailandia\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Tailandia es el origen, destino y país de tránsito más común para el tráfico de personas según el informe de la Oficina del Ministerio de Trabajo de Asuntos de Trabajo Internacionales de los EE.UU. del 2014.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36wJoV35v67VTOfXt01O2j/d9b6dd6ee413dd5bfd08c4ea46d5770d/pexels-sheep-1845969.jpg\",\"width\":3078,\"height\":2048,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:23.093Z"
+  },
+  "slug": "ninos-y-mujeres-vendidos-en-tailandia",
+  "title": "Niños y mujeres vendidos en Tailandia",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "Tailandia es el origen, destino y país de tránsito más común para el tráfico de personas según el informe de la Oficina del Ministerio de Trabajo de Asuntos de Trabajo Internacionales de los EE.UU. del 2014.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/36wJoV35v67VTOfXt01O2j/d9b6dd6ee413dd5bfd08c4ea46d5770d/pexels-sheep-1845969.jpg",
+   "width": 3078,
+   "height": 2048,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las personas son vendidos o amenazados para entrarlos en la prostitución y tráfico dentro y fuera de Bangkok para sostener una red cada vez más global. Además, miles de mujeres tailandesas sin educación de las aldeas rurales pobres migran a Bangkok cada año en busca de trabajo para mantener a sus familias. Estas entran en situación de riesgo de explotación sexual ya que carecen de aptitudes para el empleo y la educación necesaria para su subsistencia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se calcula que el 80% de los hombres tailandeses frecuentan mujeres en los bares y el 60% de los hombres extranjeros que van a Tailandia participan en la industria del sexo, generando aproximadamente US $1.2 mil millones anualmente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

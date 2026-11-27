@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.503Z\"},\"slug\":\"oralidad-en-el-discipulado-llegando-mas-lejos-con-los-aprendices-orales\",\"title\":\"Oralidad en el discipulado: llegando más lejos con los aprendices orales\",\"publishDate\":\"2013-09-01T00:04:00.000Z\",\"description\":\"Antes de llegar a Jesús, los aprendices orales recibieron información mejor por medio de medios orales. Todavía es el caso hoy en día.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6zq9kUCLjpPtIJD78usDvL/ed0518d8927244aeee5d21f769f5fa34/doc-4_2.jpg\",\"width\":729,\"height\":292,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:59:46.503Z"
+  },
+  "slug": "oralidad-en-el-discipulado-llegando-mas-lejos-con-los-aprendices-orales",
+  "title": "Oralidad en el discipulado: llegando más lejos con los aprendices orales",
+  "publishDate": "2013-09-01T00:04:00.000Z",
+  "description": "Antes de llegar a Jesús, los aprendices orales recibieron información mejor por medio de medios orales. Todavía es el caso hoy en día.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6zq9kUCLjpPtIJD78usDvL/ed0518d8927244aeee5d21f769f5fa34/doc-4_2.jpg",
+   "width": 729,
+   "height": 292,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Antes de llegar a Jesús, los aprendices orales recibieron información mejor por medio de medios orales. Todavía es el caso hoy en día.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ciertamente una de las cosas ideales sería que los nuevos creyentes aprendan a leer por sí mismos, pero la realidad es que las capacidades de los aprendices orales adultos que aprenden a leer tarde en la vida, en lo que se refiere a comprensión de lectura, son muy limitadas”, dijo Corey Garrett, misionero en África Occidental.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Corey recomienda el material para discipulado que mencionamos en la última página de esta revista.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Incluso los seminaristas que vienen de culturas orales se acostumbran tanto a expresarse en formas literarias abstractas que regresan a casa a predicar en formas que no son accesibles para su cultura local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El sermón de tres puntos es una forma muy literario de expresión. Las listas y conexiones que frecuentemente aparecen en nuestros sermones pueden ser abstractas y pocos accesibles para el aprendiz oral”, dijo Corey.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:12.032Z\"},\"slug\":\"iglesias-unidas-levantando-fondos\",\"title\":\"Iglesias unidas levantando fondos\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"No es solo una iglesia. Misioneros normalmente tienen 3 a 10 iglesias, más 30-50 individuos que dan para su apoyo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/73ASsPrJHlCrYbnpF8LQJo/1afeee832cbb72934d2cfe764860df1b/2016-02-FondosVAMOS-pdf.png\",\"width\":693,\"height\":490,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:58:12.032Z"
+  },
+  "slug": "iglesias-unidas-levantando-fondos",
+  "title": "Iglesias unidas levantando fondos",
+  "publishDate": "2016-02-01T00:00:00.000Z",
+  "description": "No es solo una iglesia. Misioneros normalmente tienen 3 a 10 iglesias, más 30-50 individuos que dan para su apoyo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/73ASsPrJHlCrYbnpF8LQJo/1afeee832cbb72934d2cfe764860df1b/2016-02-FondosVAMOS-pdf.png",
+   "width": 693,
+   "height": 490,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos candidatos al campo misionero piensan que solo es posible levantar fondos en su propia iglesia, pero ¿las ofrendas misioneras se pueden levantar en otras iglesias más allá de la congregación de uno mismo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Claro que sí. La iglesia no es la que te envía, te envía el Señor, la iglesia debe apoyarte porque si el Señor te llamó, llama a toda tu iglesia a ir contigo; pero no es la iglesia la que te va a sostener sino el Señor quien te llamó, por lo tanto tu llamado debe ser confirmado también por medio de la provisión de Dios para cumplirlo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Puedes levantar fondos en personas naturales, instituciones, iglesias, agencias misioneras y empresas. Pero esto no le quita a la iglesia la responsabilidad de que te apoye con todo lo que pueda apoyarte ejercitando la fe en su economía como iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No es difícil si la iglesia ha sido generosa y colaboradora en las medidas de sus posibilidades con los proyectos de otras iglesias. De estas relaciones ya hay consiervos con los que se comparte algo más que el ministerio, se comparte el corazón y los anhelos y ya tienen el corazón inclinado a apoyar a tu iglesia y tu ministerio. Se identifica primero a estos consiervos, luego se busca en oración que Dios esté obrando en ellos y se comienza a enviar el proyecto por correo y a llamar a estos pastores por teléfono. Si el pastor se muestra interesado en apoyar el proyecto se coordina una visita, luego de la aprobación de apoyar al misionero se pide visitar a la iglesia con el misionero para que le cuente a la congregación el proyecto. Nosotros pudimos hacerlo con una misionera de nuestra iglesia, sirviendo en África.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas veces encontramos un pensamiento de que la iglesia tiene suficientes fondos para enviar sola al misionero. Solo tienen que esforzarse un poco más. Pero la solicitud de apoyo se enfocó no como una necesidad económica principalmente, sino como una necesidad espiritual de trabajar en unidad. Nos necesitamos unos a otros, no importa que tan buena economía tenga la iglesia que está presentando el proyecto. Nos necesitamos y además va a ser una bendición a la iglesia que comparte el trabajo con nosotros. No importa el monto que den, sino el corazón con el que lo dan. Cada uno de conforme propuso en su corazón y si no se logra completar el presupuesto, seguir buscando más iglesias, pero no poner un límite mínimo ni máximo para participar.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Omar Larrazábal, pastor de misiones de la ACyM de Miraflores, Lima, Perú",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

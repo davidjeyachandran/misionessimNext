@@ -1,0 +1,359 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:57.693Z\"},\"slug\":\"perfil-de-misionero-bam\",\"title\":\"Perfil de misionero BAM\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Los 10 características que destacan una persona de BAM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1nCu1MqHpLewT08gIqoTX9/a980624fc40aef5ea0e1e4dbb18eac72/2015-10-BAMVAMOS-pdf.png\",\"width\":743,\"height\":492,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:57.693Z"
+  },
+  "slug": "perfil-de-misionero-bam",
+  "title": "Perfil de misionero BAM",
+  "publishDate": "2015-10-01T00:00:00.000Z",
+  "description": "Los 10 características que destacan una persona de BAM",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1nCu1MqHpLewT08gIqoTX9/a980624fc40aef5ea0e1e4dbb18eac72/2015-10-BAMVAMOS-pdf.png",
+   "width": 743,
+   "height": 492,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Espiritualmente maduro:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " La salud espiritual del misionero es más importante que su salud física porque un testimonio sólido glorifica a Cristo de maneras que nada puede hacerlo. El carácter de una persona se revela en lo que hace cuando nadie lo ve.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Socialmente adepto: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cualquier ministerio está dirigido a las personas, el evangelio y discipulado sucede mejor en el contexto de las relaciones personales. La habilidad para sostener buenas relaciones es esencial a fin de trabajar en un equipo y entrar en la comunidad del alcance.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Emocionalmente estable: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Es importante tener una autoestima equilibrada. Los obstáculos emocionales y psicológicos también pueden impedir que un candidato llegue a servir con eficiencia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Perseverante: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Los que residen más tiempo en el campo son los más efectivos. Raras veces los de corto plazo llegan a plantar iglesias.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Entusiasmo en la evangelización:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Los candidatos misioneros que están buscando no creyentes para estudiar la Biblia, son un ejemplo y una muestra clara de su pasión por las almas y su futura efectividad en el campo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Recluta a otros: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Una gran manera de reclutar es simplemente informando a otros de las oportunidades existentes.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Fluidez en el idioma: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "En nuestra preparación se debe separar de 1 a 2 años para estudiar la lengua y cultura a tiempo completo de modo que te comuniques fluidamente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Trabajar bien en un equipo: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "Los obreros potenciales necesitan ser guiados a equipos que en encajen a sus habilidades, dones y objetivos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Tiene objetivos claros:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Al establecer metas y objetivos debes ser realista y tener una clara estratégica para la plantación de iglesias.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Rinde de cuentas: ",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": "La razón por la que los obreros caen en pecado es por el sobre exceso de trabajo y fallan en la rendición de cuentas. Rendir cuentas ayuda a que la iglesia esté al tanto y que tu vida y tu ministerio én cubiertos en oración y apoyo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el campo todo lo que van a saber de Jesús es lo que aprendan de ti. Por eso, es necesario que te evalúes constantemente para un mejor desempeño para la gloria de Dios. Y tú, ¿eres es candidato ideal?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Jonatán Ritchey, movilizando para la Alianza Cristiana y Misionera",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  }
+ }
+}

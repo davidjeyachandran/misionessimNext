@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:11.573Z\"},\"slug\":\"es-el-mensaje-lo-que-cuenta\",\"title\":\"Es el mensaje lo que cuenta\",\"publishDate\":\"2011-12-01T00:06:00.000Z\",\"description\":\"Jesús dio Su mensaje con una visión simple, clara y desafiante. Esto es lo que necesitamos hacer cuando nos comunicamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5jdB9J4sCuQcg7eXL2SXYl/7de4014b22426b63087e5315b1f5d5e1/doc-6_2.jpg\",\"width\":511,\"height\":437,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:11.573Z"
+  },
+  "slug": "es-el-mensaje-lo-que-cuenta",
+  "title": "Es el mensaje lo que cuenta",
+  "publishDate": "2011-12-01T00:06:00.000Z",
+  "description": "Jesús dio Su mensaje con una visión simple, clara y desafiante. Esto es lo que necesitamos hacer cuando nos comunicamos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5jdB9J4sCuQcg7eXL2SXYl/7de4014b22426b63087e5315b1f5d5e1/doc-6_2.jpg",
+   "width": 511,
+   "height": 437,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jesús dio Su mensaje con una visión simple, clara y desafiante. Esto es lo que necesitamos hacer cuando nos comunicamos. La buena comunicación NO ES igual a saber cómo usar la computadora o un programa procesador de textos o de diseño.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La tecnología debe ayudarte para atraer a las personas a tu historia, y no ser una distracción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por ejemplo, hay personas que piensan que necesitan una cámara muy cara y muy complicada, pero es la composición lo que importa más que la tecnología. Una buena toma no depende tanto de tu cámara, sino de la forma en que vas a compartir la historia visualmente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sucede lo mismo con las cartas de oración y las presentaciones. Es más importante saber cómo contar una historia con palabras y con el diseño que saber cómo usar un programa. En muchos sentidos nos estanca hacerlo solo visualmente atractivo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las palabras e imágenes son la base de toda forma de comunicación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay que pensar bien en lo que vamos a contar ANTES de pensar en cómo vamos a diseñarlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una vez que tengas una historia lista para contar, puedes decidir qué formato usar: oral, escrito, PowerPoint, foto, web, blog, Facebook, etc. Todo está basado en tu historia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay personas que saben mucho de computación pero no consiguen una buena presentación de sus experiencias porque no saben cómo contar una historia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

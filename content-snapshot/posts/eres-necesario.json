@@ -1,0 +1,159 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:41.903Z\"},\"slug\":\"eres-necesario\",\"title\":\"Eres necesario\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Nos han preguntado dónde es qué está la mayor necesidad en el mundo misionero, así que con esta edición queremos ofrecerte las áreas ministeriales donde la necesidad aún es mayor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4tBo89iaArCWIjahO0Ow30/87b0cb554642c44bb8ae6e1d912a8e70/handsworld_medium.jpg\",\"width\":1151,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/content/eres-necesario\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:41.903Z"
+  },
+  "slug": "eres-necesario",
+  "title": "Eres necesario",
+  "publishDate": "2019-10-11T00:00:00.000Z",
+  "description": "Nos han preguntado dónde es qué está la mayor necesidad en el mundo misionero, así que con esta edición queremos ofrecerte las áreas ministeriales donde la necesidad aún es mayor.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4tBo89iaArCWIjahO0Ow30/87b0cb554642c44bb8ae6e1d912a8e70/handsworld_medium.jpg",
+   "width": 1151,
+   "height": 768,
+   "description": "Hero blog image for <a href=\"/content/eres-necesario\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No es una lista completa, ni oficial. Probablemente existan otras que pudiéramos haber cubierto. Incluso, quizás aquí haya algunas que nunca has considerado antes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Oremos que Dios levante a Su pueblo para que se involucre más en Su misión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se necesitan más obreros que vayan. Solamente en la agencia misionera SIM existen 800 puestos donde se necesitan obreros llamados.Para permanecer y servir en los campos misioneros más difíciles, el proceso es más extenso tanto como para la preparación antes de ir, la orientación en los primeros años en el campo misionero y esperar fruto. Recuerda que la perseverancia es preparación para lo que vendrá.Se necesitan más valientes que sequeden. No siempre se trata en que tengas que salir. Dios te colocó en tu trabajo, en tu barrio, en tu comunidad para ser SU representante. Quedarte y serle fiel en donde estás, usando tu puesto e influencia para glorificarlo, puede ser donde Dios quiere que estés.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "La oración",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " es una gran necesidad. Es de grande influencia en el mundo. ¡Hagamos un mayor compromiso a orar!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fondos.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " En un mundo donde todo tiene un valor económico, tenemos mucho que aprender para llegar a desprendernos. Ayudemos a que la iglesia entienda mejor cómo Dios quiere que usemos nuestro dinero, y a los obreros para que sepan cómo comunicar mejor su \nllamado y mantener informado a su equipo de apoyo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Movilización.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Ayudemos a que todos entiendan cuál es su rol en la misión de Dios. Ayudemos a que los pastores tengan los recursos para que entiendan y enseñen acerca de la misión de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Chris, directora de VAMOS",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

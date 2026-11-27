@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:13.924Z\"},\"slug\":\"responder-con-valentia\",\"title\":\"Responder con valentía\",\"publishDate\":\"2010-12-01T00:06:00.000Z\",\"description\":\"Dios es misericordioso y está pendiente de la vida espiritual y cotidiana de la gente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png\",\"width\":454,\"height\":642,\"description\":\"SIDA: 2010 diciembre\"},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:13.924Z"
+  },
+  "slug": "responder-con-valentia",
+  "title": "Responder con valentía",
+  "publishDate": "2010-12-01T00:06:00.000Z",
+  "description": "Dios es misericordioso y está pendiente de la vida espiritual y cotidiana de la gente.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png",
+   "width": 454,
+   "height": 642,
+   "description": "SIDA: 2010 diciembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios es misericordioso y está pendiente de la vida espiritual y cotidiana de la gente. Él está usando a su iglesia para dar una respuesta integral, que atienda los problemas de salud y de recursos; pero también que les muestre del amor y el propósito de Dios para sus vidas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estas historias nos han mostrado que no hay límites para servir a Dios, y que sea con la profesión o habilidad que tengas, si Dios es el que te llama a servir en este campo, puedes ser de mucha bendición para otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Toma el reto! Puedes colaborar directa o indirectamente con las personas que viven con el SIDA y los que están sufriendo a consecuencia de este mal. Responde a las necesidades de sufrimiento, salud, sexualidad, pobreza y enseña a otros a vivir un estilo de vida que alegre a Dios. Esto puedes iniciarlo en tu propia localidad y si Dios te llama a salir, responde con valentía a su llamado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:56.064Z\"},\"slug\":\"guiando-los-ninos-en-su-fe\",\"title\":\"Guiando los niños en su fe\",\"publishDate\":\"2025-06-01T00:25:00.000Z\",\"description\":\"El discipulado del corazón de un niño requiere intencionalidad, amor y enseñanza bíblica sólida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76M2ZfzG8vuDKKnHYzLEku/40c11cc4d74a10f9794cbad0dc70417d/doc-25_5.jpg\",\"width\":768,\"height\":503,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:56.064Z"
+  },
+  "slug": "guiando-los-ninos-en-su-fe",
+  "title": "Guiando los niños en su fe",
+  "publishDate": "2025-06-01T00:25:00.000Z",
+  "description": "El discipulado del corazón de un niño requiere intencionalidad, amor y enseñanza bíblica sólida.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/76M2ZfzG8vuDKKnHYzLEku/40c11cc4d74a10f9794cbad0dc70417d/doc-25_5.jpg",
+   "width": 768,
+   "height": 503,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El discipulado del corazón de un niño requiere intencionalidad, amor y enseñanza bíblica sólida. Aquí hay algunos principios clave: Instrucción en la Palabra – La Biblia debe ser el fundamento. Proverbios 22:6 nos recuerda: \"Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él.\" Es importante que los niños aprendan verdades fundamentales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Modelar la fe – Los niños aprenden más por lo que ven que por lo que escuchan. Padres, maestros y líderes deben vivir una fe auténtica y demostrar amor, paciencia y obediencia a Dios. Crear un ambiente seguro – Los líderes y padres deben proporcionar un espacio donde los niños puedan hacer preguntas, expresar sus emociones y recibir orientación sin temor. Evitar el moralismo – No se trata solo de enseñarles a \"portarse bien\", sino de ayudarlos a entender el Evangelio y su relación con Dios. La obediencia debe surgir del amor por Cristo, no del miedo o la manipulación. Fomentar la oración y la adoración – Enseñarles a orar y a adorar a Dios desde pequeños les ayuda a desarrollar una relación personal con Él. Discipulado en comunidad – La iglesia y la familia deben trabajar juntas para guiar a los niños en su crecimiento espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una encuesta entre los grupos de jóvenes en Uruguay, preguntándoles qué desean para este año.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Respondieron que necesitan que alguien",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  }
+ }
+}

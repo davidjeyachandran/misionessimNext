@@ -1,0 +1,65 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:40.166Z\"},\"slug\":\"me-siento-atraida-por-el-y-no-hablo-de-mi-esposo\",\"title\":\"Me siento atraída por él y no hablo de mi esposo\",\"publishDate\":\"2020-10-26T00:00:00.000Z\",\"description\":\"Me siento atraída por él y no hablo de mi esposo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6w7IRBN7RQaUCkcbo0No6v/9d2a045d7296c74b06e0a7177daef624/peleas.jpg\",\"width\":1282,\"height\":797,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/me-siento-atraida-por-el-y-no-hablo-de-mi-esposo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:55:40.166Z"
+  },
+  "slug": "me-siento-atraida-por-el-y-no-hablo-de-mi-esposo",
+  "title": "Me siento atraída por él y no hablo de mi esposo",
+  "publishDate": "2020-10-26T00:00:00.000Z",
+  "description": "Me siento atraída por él y no hablo de mi esposo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6w7IRBN7RQaUCkcbo0No6v/9d2a045d7296c74b06e0a7177daef624/peleas.jpg",
+   "width": 1282,
+   "height": 797,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/me-siento-atraida-por-el-y-no-hablo-de-mi-esposo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Me encontraba en la cocina, secando los platos con una toalla y secándome el sudor del cuello, cuando supe que era el momento de hablar con mi esposo. “Me he sentido atraída por él durante meses”. Y no estaba hablando de mi esposo. Me miró, sin mucha sorpresa, y me dijo: “Creo que ya lo sabía”. Esta conversación se produjo después de meses de servir de cerca con otro hombre en el Sudeste Asiático. Éramos un equipo muy unido e interactuábamos a diario, y me había “enamorado” de nuestro compañero de campo: fui flechada, sentí una fuerte atracción, como quieran llamarlo, eran sentimientos que una mujer casada no debería tener por otro hombre. Durante meses, me sofoqué bajo el peso de la culpa y la vergüenza. Mi atracción magnificó los defectos de mi esposo ante mis ojos, y me encontré buscando el tiempo y la atención de este hombre de maneras poco saludables que tal vez no eran visibles para nadie más que para mi esposo. Estaba aterrorizada de compartir mis luchas con alguien. Servía bajo la idea de que, como misionera transcultural, era inaceptable para mí admitir mis sentimientos. Y me sentí avergonzada de no poder controlar mis deseos. Afortunadamente, Dios me protegió de actuar sobre esas emociones. Finalmente, los sentimientos se desvanecieron y dejaron de ocupar el primer plano de mi \nmente. Dios me dio el coraje de contarle todo a mi esposo, incluso después de lo peor de la lucha.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "María Gracia, argentina sirviendo en Sudeste Asiático",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

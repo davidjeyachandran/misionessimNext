@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:57.648Z\"},\"slug\":\"oren-por-aquellos-que-los-persiguen\",\"title\":\"Oren por aquellos que los persiguen\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Es difícil encontrar las palabras para describir la matanza de 147 estudiantes en el Colegio Universitario de Garissa, en el noreste de Kenia el año 2015 el 2 de abril.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4J6zH1Uit92TiIM46Dz4vO/edef25682569d3137416c6b1066fe553/2017-08-MediosenMisionVAMOS-pdf.png\",\"width\":775,\"height\":546,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:57.648Z"
+  },
+  "slug": "oren-por-aquellos-que-los-persiguen",
+  "title": "Oren por aquellos que los persiguen",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "Es difícil encontrar las palabras para describir la matanza de 147 estudiantes en el Colegio Universitario de Garissa, en el noreste de Kenia el año 2015 el 2 de abril.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4J6zH1Uit92TiIM46Dz4vO/edef25682569d3137416c6b1066fe553/2017-08-MediosenMisionVAMOS-pdf.png",
+   "width": 775,
+   "height": 546,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los reportes noticiosos indicaban que los cuatro Jihaidistas del Al-Shabbaab que llevaron a cabo el ataque específicamente tenían como objetivos a estudiantes cristianos para matarlos y atacaron un servicio matinal de oración.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A medida que seguimos los informes de noticias de televisión e internet, pensamos en nuestros amigos que estaban sirviendo como misioneros en esa ciudad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue un alivio saber via Facebook y correos electrónicos que ellos se encontraban sin daño alguno, aunque el campus universitario estaba cerca de su casa. Sin embargo, hace dos años, todo fue distinto para un amigo nuestro, que estaba dispuesto a compartir su fe en Jesús, y fue muerto a tiros en el centro de Garissa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cómo debemos considerar a los radicales islamistas? La Escritura nos asegura que Jesucristo es el Señor de la historia. Su ministerio de predicación y sanación culminó con su sacrificio en la cruz y su resurrección victoriosa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A raíz de la matanza de la Universidad de Garissa, orar por consuelo para las familias de Kenia que han perdido a sus seres queridos es una respuesta normal y natural. Orar por la sanidad física y psicológica para los supervivientes de aquella atrocidad parece apropiado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero ¿qué hay de orar por los Yjaidistas del Al-Shabbaab? Durante el servicio de jueves Santo en nuestra iglesia, nuestro pastor oró por la terrible situación en Garissa. Concluyó con oraciones de bendición para los enemigos de los cristianos, al darse cuenta de que nuestro Dios Trino es a la vez justo y misericordioso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este es un tópico teológico complejo, y la Escritura prevé una vista acerca de cómo nuestro Señor respondió a quienes lo persiguieron.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es legítimo el orar por la derrota y caída de yihadistas que siembran el terror en todo el mundo. Sin embargo, intercambia tus oraciones con esperanza de resurrección, y oren para que nuestro bondadoso Dios haga que muchos se arrepientan y repudien el camino violento que han seguido, y confíen en el Príncipe de la Paz.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  }
+ }
+}

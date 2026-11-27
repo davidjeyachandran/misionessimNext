@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:14.647Z\"},\"slug\":\"tus-hijos-observan-todo\",\"title\":\"Tus hijos observan todo\",\"publishDate\":\"2023-12-01T00:36:00.000Z\",\"description\":\"Muchos HTC desarrollan una idea errónea de obtener apoyo. A través de la observación pueden pensar que: ▪ Si gustamos a los simpatizantes, nos apoyarán.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg\",\"width\":768,\"height\":1086,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:14.647Z"
+  },
+  "slug": "tus-hijos-observan-todo",
+  "title": "Tus hijos observan todo",
+  "publishDate": "2023-12-01T00:36:00.000Z",
+  "description": "Muchos HTC desarrollan una idea errónea de obtener apoyo. A través de la observación pueden pensar que: ▪ Si gustamos a los simpatizantes, nos apoyarán.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg",
+   "width": 768,
+   "height": 1086,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos HTC desarrollan una idea errónea de obtener apoyo. A través de la observación pueden pensar que: ▪ Si gustamos a los simpatizantes, nos apoyarán. ▪ Si no les gustamos, dejarán de apoyarnos. ▪ Si dejan de apoyarnos, tendremos que abandonar el campo y \"la-vida-como- la-conocemos\" llegará a su fin.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "▪ Sean sinceros y vulnerables al compartir sus historias y necesidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "▪ Asegúrate de que tus hijos misioneros sepan que tú eres el adulto, tú eres el personaje público, tú eres el que lleva la carga, el esfuerzo y el resultado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "▪ Libera a tus hijos de toda responsabilidad por los resultados de tu recaudación de fondos. Háblales de finanzas de una forma que ellos entiendan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "▪ Valide los talentos de tus hijos, pero no los utilice como herramientas para recaudar fondos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "▪ Dales la opción de no participar en tus reuniones, ni asistir a clases para jóvenes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Michele, HTC sirviendo HTCs",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

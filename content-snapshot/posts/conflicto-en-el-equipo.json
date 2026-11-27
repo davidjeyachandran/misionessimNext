@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:03.433Z\"},\"slug\":\"conflicto-en-el-equipo\",\"title\":\"Conflicto en Equipo\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"No se trata de la tensión que puede pasar, es lo que hacemos con ésta lo que importa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5XZRkPGJCQVI9V21Fra7IM/7812ef6175be02f6b1368529bdb390e5/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":547,\"height\":525,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:03.433Z"
+  },
+  "slug": "conflicto-en-el-equipo",
+  "title": "Conflicto en Equipo",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "No se trata de la tensión que puede pasar, es lo que hacemos con ésta lo que importa.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5XZRkPGJCQVI9V21Fra7IM/7812ef6175be02f6b1368529bdb390e5/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 547,
+   "height": 525,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El enemigo puede usar un conflicto no resuelto",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Joana, misionera latina que está sirviendo en Asia dice que un conflicto mal manejado perjudica emocionalmente, afectando todo el trabajo misionero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Perjudica tu autoestima, tus relaciones con los otros, porque empiezas a dudar de ti mismo, de cómo te ven los otros, si haces las cosas bien, etc”., dijo Johana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Así mismo, el misionero Jorge, quien ha servido por varios años en Asia también explicó que el mal manejo de los conflictos resulta en un mal testimonio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Hace que se establezcan malas relaciones, debido al mal manejo de las emociones, dan lugar a la amargura, celos, envidia y afectan a todos los colegas”, dijo Jorge. Y es que no debemos olvidar que un conflicto mal manejado puede ser una pequeña arma que provoca desunión y arruinar el trabajo de presentar el amor y unidad de Cristo. “Un conflicto no resuelto es algo que el enemigo puede usar para desanimar al misionero y perjudicar su trabajo”, dijo Ana en el Medio Oriente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por ello, si los conflictos van a existir, hay que aprender a enfrentarlos de la mejor manera posible para evitar que un conflicto mal manejado pueda terminar por arruinar el avance del Evangelio y el cuerpo de Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

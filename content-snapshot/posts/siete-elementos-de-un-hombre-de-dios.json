@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:19.649Z\"},\"slug\":\"siete-elementos-de-un-hombre-de-dios\",\"title\":\"Siete elementos de un hombre de Dios\",\"publishDate\":\"2013-10-01T00:04:00.000Z\",\"description\":\"La Valentía: Un hombre valiente es aquel cuya confianza en el poder de Dios lo ayuda a vencer cualquier miedo: Josué 1:9 dice: «Mira que te mando que te esfuerc\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CeFD0olAFnsrutvWuhFAN/2f1effa1e1572a29467f675aa8df733b/doc-4_2.jpg\",\"width\":713,\"height\":447,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:19.649Z"
+  },
+  "slug": "siete-elementos-de-un-hombre-de-dios",
+  "title": "Siete elementos de un hombre de Dios",
+  "publishDate": "2013-10-01T00:04:00.000Z",
+  "description": "La Valentía: Un hombre valiente es aquel cuya confianza en el poder de Dios lo ayuda a vencer cualquier miedo: Josué 1:9 dice: «Mira que te mando que te esfuerc",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5CeFD0olAFnsrutvWuhFAN/2f1effa1e1572a29467f675aa8df733b/doc-4_2.jpg",
+   "width": 713,
+   "height": 447,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Valentía: Un hombre valiente es aquel cuya confianza en el poder de Dios lo ayuda a vencer cualquier miedo: Josué 1:9 dice: «Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová, tu Dios, estará contigo dondequiera que vayas.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Honor: Un hombre de honor es íntegro; él se asegura de que no haya falsedad en otro antes que en él. Efesios 4:25 dice: «Por eso, desechando la mentira, hablad verdad cada uno con su prójimo, porque somos miembros los unos de los otros.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Caballerosidad: Un hombre caballero respeta a los demás, es atento y piensa en otros antes que en él. Filipenses 2:3-4 dice: «Nada hagáis por rivalidad o por vanidad; antes bien, con humildad, estimando cada uno a los demás como superiores a él mismo. No busquéis vuestro propio provecho, sino el de los demás.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Pureza: Un hombre puro es limpio de corazón, mente, palabra y cuerpo: Salmos 119:9- 11 dice: « ¿Con qué limpiará el joven su camino? ¡Con guardar tu palabra! Con todo mi corazón te he buscado; no me dejes desviar de tus mandamientos. En mi corazón he guardado tus dichos, para no pecar contra ti.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Lealtad: Un hombre leal es aquel que es fiel. 1 Corintios 15:58 dice: «Así que, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre, sabiendo que vuestro trabajo en el Señor no es en vano.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Obediencia: Un hombre obediente es aquel que sigue los mandamientos de la Palabra de Dios y cumple los deseos de aquellos que están en autoridad sobre él: Salmos 119:33- 34 dice: «Enséñame, Jehová, el camino de tus estatutos y lo guardaré hasta el fin. Dame entendimiento, guardaré tu Ley y la cumpliré de todo corazón.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Dedicación: Un hombre dedicado es aquel que se ha comprometido totalmente a Jesucristo. Romanos 12:1-2 dice: «Por lo tanto, hermanos, os ruego por las misericordias de Dios que presentéis vuestros cuerpos como sacrificio vivo, santo, agradable a Dios, que es vuestro verdadero culto. No os conforméis a este mundo, sino transformaos por medio de la renovación de vuestro entendimiento, para que comprobéis cuál es la buena voluntad de Dios, agradable y perfecta.»",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

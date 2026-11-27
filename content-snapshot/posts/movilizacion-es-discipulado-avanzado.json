@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:37.812Z\"},\"slug\":\"movilizacion-es-discipulado-avanzado\",\"title\":\"Movilización es discipulado avanzado\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"La movilización misionera fluye automáticamente con el discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/74r117ZAUhkgcOSZTJaFAq/06ce15ff0e600fe1e3e9f5853369f430/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":722,\"height\":513,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:37.812Z"
+  },
+  "slug": "movilizacion-es-discipulado-avanzado",
+  "title": "Movilización es discipulado avanzado",
+  "publishDate": "2015-06-01T00:00:00.000Z",
+  "description": "La movilización misionera fluye automáticamente con el discipulado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/74r117ZAUhkgcOSZTJaFAq/06ce15ff0e600fe1e3e9f5853369f430/2015-06-PastoresclaveVAMOS-pdf.png",
+   "width": 722,
+   "height": 513,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si alguien está en la Palabra y la iglesia está enseñando la Biblia, automáticamente esta persona mirará el mundo de manera diferente y querrá involucrarse en la obra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un pastor debe decir: “Que cada miembro de mi iglesia no sea sólo motivado ni inspirado, sino que se involucre orando, dando, yendo y/o movilizando.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Discípulos haciendo discípulos hasta lo último de la tierra, cumpliendo así la misión de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un discípulo maduro busca conocer cada vez más el corazón de Dios. Al conocer lo que Dios quiere, entiende que es importante el participar en el ir y compartir a todo el mundo y hacer más discípulos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La movilización es un producto del discipulado. Todos los cristianos somos llamados a participar en la misión de Dios. Y reconocemos que la movilización no se aplica sólo a los individuos sino a la vez a las iglesias. Las congregaciones alrededor del mundo deben esforzarse en responder a la Gran Comisión”, dijo Jeff Hahn, Director de SIM para las Américas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

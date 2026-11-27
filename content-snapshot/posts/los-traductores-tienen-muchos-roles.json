@@ -1,0 +1,129 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:24.490Z\"},\"slug\":\"los-traductores-tienen-muchos-roles\",\"title\":\"Los traductores tienen muchos roles\",\"publishDate\":\"2020-11-02T00:00:00.000Z\",\"description\":\"Cuando te lanzas al campo de la traducción bíblica debes ser consciente de que no solo serás un traductor; en realidad, te está comprometiendo a asumir diferentes “personalidades”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3AH08KIHkX9cEIKXDCtsMs\"},\"slug\":\"/traduccion-bibilica\",\"title\":\"Traducción Biblica\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2DOfGlXCXcPjaoCPGE4Zw2/cdb51dc7d29ed6ed7ec8ddcdee3bf355/traductores.jpg\",\"width\":1234,\"height\":800,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-11/los-traductores-tienen-muchos-roles\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:56:24.490Z"
+  },
+  "slug": "los-traductores-tienen-muchos-roles",
+  "title": "Los traductores tienen muchos roles",
+  "publishDate": "2020-11-02T00:00:00.000Z",
+  "description": "Cuando te lanzas al campo de la traducción bíblica debes ser consciente de que no solo serás un traductor; en realidad, te está comprometiendo a asumir diferentes “personalidades”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2DOfGlXCXcPjaoCPGE4Zw2/cdb51dc7d29ed6ed7ec8ddcdee3bf355/traductores.jpg",
+   "width": 1234,
+   "height": 800,
+   "description": "Hero blog image for <a href=\"/blog/2020-11/los-traductores-tienen-muchos-roles\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Serás un granjero, que producirá “alimento espiritual” para el mundo; serás un periodista, comunicando información crucial. Serás también un revolucionario, derribando mentiras y falsas creencias; un sembrador, poniendo los cimientos de las iglesias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por supuesto, serás un narrador y la historia que contarás es la más importante de todas. Serás un soldado, protegiendo a quienes necesitan ser protegidos y arrebatándole territorio al diablo y hasta te involucrarás en el área del transporte, pues llevarás a la gente al Reino de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Definitivamente, un traductor bíblico tendrá muchas personalidades, todas guiadas por un mismo corazón, motivado por llevar el amor de Dios a las personas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Estás listo? ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Orando por la bendición de Dios sobre las palabras",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para los traductores bíblicos y para aquellos que presentan el Evangelio a personas que nunca han oído claramente las buenas nuevas de Jesús, es fundamentalmente importante que estudien el idioma atentamente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero, además de aprender el idioma, es esencial entender la cultura y la comunicación grupal. Implica comprender más allá de las palabras y entender cómo funcionan éstas en ese grupo étnico. Y ese no es un proyecto fácil ni rápido.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/traduccion-bibilica",
+   "title": "Traducción Biblica"
+  }
+ }
+}

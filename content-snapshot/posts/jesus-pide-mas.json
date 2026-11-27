@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:48.151Z\"},\"slug\":\"jesus-pide-mas\",\"title\":\"Jesús pide más\",\"publishDate\":\"2025-06-01T00:06:00.000Z\",\"description\":\"Sus discípulos buscan “hacer conversos”: nada menos que eso cumplirá la misión. Deben ser evangelistas. Pero Jesús pide más.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71lgZhQfDeK0jTmJmKzTHA/398750efce2fa3321d26a4a2483e2958/doc-6_4.jpg\",\"width\":635,\"height\":850,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:48.151Z"
+  },
+  "slug": "jesus-pide-mas",
+  "title": "Jesús pide más",
+  "publishDate": "2025-06-01T00:06:00.000Z",
+  "description": "Sus discípulos buscan “hacer conversos”: nada menos que eso cumplirá la misión. Deben ser evangelistas. Pero Jesús pide más.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/71lgZhQfDeK0jTmJmKzTHA/398750efce2fa3321d26a4a2483e2958/doc-6_4.jpg",
+   "width": 635,
+   "height": 850,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sus discípulos buscan “hacer conversos”: nada menos que eso cumplirá la misión. Deben ser evangelistas. Pero Jesús pide más. En el corazón de Su mandato está la profundidad de hacer discípulos. El efecto inevitable, el impulso, es hacia afuera: expansivo, evangelístico, incluso global. La Comisión dirige al pueblo de Cristo tanto a “profundizar” como a “salir”, tanto localmente como a otras ciudades y pueblos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David Mathis, editor ejecutivo de desiringGod.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"El discipulado no es un programa ni un evento; es un estilo de vida. No es por un tiempo limitado, sino para toda nuestra vida. El discipulado no es solo para principiantes; es para todos los creyentes, cada día de su vida. El discipulado no es solo una de las cosas que hace la iglesia; es lo que la iglesia hace.\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Bill Hull, pastor y autor",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "en carácter y misión de vida, entonces estamos formando miembros de iglesia, no discípulos. Y eso significa que estamos fallando en la misión que Jesús nos dio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tenemos una sola misión:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "hacer discípulos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "John Whittaker, discipleship.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

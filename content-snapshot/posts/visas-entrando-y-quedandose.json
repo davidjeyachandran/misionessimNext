@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:52.657Z\"},\"slug\":\"visas-entrando-y-quedandose\",\"title\":\"Visas: entrando y quedándose\",\"publishDate\":\"2013-06-01T00:03:00.000Z\",\"description\":\"Trabajar en varios lugares en Asia requiere algo de creatividad, ya que para obtener una plataforma de visado para estar dentro del país, no siempre es sencillo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7wDFzQkXiO0XdVqyCrNpB3/24f3233c91f3160101bd07300f45bc9a/doc-3_3.jpg\",\"width\":396,\"height\":245,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:52.657Z"
+  },
+  "slug": "visas-entrando-y-quedandose",
+  "title": "Visas: entrando y quedándose",
+  "publishDate": "2013-06-01T00:03:00.000Z",
+  "description": "Trabajar en varios lugares en Asia requiere algo de creatividad, ya que para obtener una plataforma de visado para estar dentro del país, no siempre es sencillo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7wDFzQkXiO0XdVqyCrNpB3/24f3233c91f3160101bd07300f45bc9a/doc-3_3.jpg",
+   "width": 396,
+   "height": 245,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Trabajar en varios lugares en Asia requiere algo de creatividad, ya que para obtener una plataforma de visado para estar dentro del país, no siempre es sencillo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque la mayoría de los países asiáticos son generosos en la concesión de visas de turista, las visas de residencia, por lo general, requieren gran creatividad y trabajo duro. La oración es importante aquí, dijo Diana, líder de los campos en Asia con SIM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las visas de negocios a menudo están disponibles, sin embargo éstos requieren habilidades reales de negocio. La visa de educación - para aprender un idioma local o enseñar un idioma extranjero - puede estar disponible, tal vez requieran la asistencia diaria a una universidad o escuela de idiomas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Misioneros con doctorados en algunas especialidades pueden ser especialmente bienvenidos. A menudo las visas deben ser renovadas cada 6 o 12 meses, a veces requiriendo el misionero al salir del país y volver a aplicar. Hay que tomar esto en cuenta con el presupuesto del misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

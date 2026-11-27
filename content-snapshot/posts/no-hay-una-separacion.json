@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:25.521Z\"},\"slug\":\"no-hay-una-separacion\",\"title\":\"No hay una separación\",\"publishDate\":\"2022-06-02T00:29:00.000Z\",\"description\":\"Durante años he visto que no hay una separación entre lo que hacemos, quiero decir profesionalmente y la fe que profesamos, de tal manera que eso es una constan\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BEW9t1BvLrm3BhRMLCOj3/2309b02af8245570339edb230057bad4/doc-29_4.jpg\",\"width\":280,\"height\":409,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:25.521Z"
+  },
+  "slug": "no-hay-una-separacion",
+  "title": "No hay una separación",
+  "publishDate": "2022-06-02T00:29:00.000Z",
+  "description": "Durante años he visto que no hay una separación entre lo que hacemos, quiero decir profesionalmente y la fe que profesamos, de tal manera que eso es una constan",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7BEW9t1BvLrm3BhRMLCOj3/2309b02af8245570339edb230057bad4/doc-29_4.jpg",
+   "width": 280,
+   "height": 409,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Durante años he visto que no hay una separación entre lo que hacemos, quiero decir profesionalmente y la fe que profesamos, de tal manera que eso es una constante en los últimos años de nuestra vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la iglesia, ha sido bien difícil. El 90% son bastante receptores pasivos y bastante cómodos, pero eso ha sido algo como una tradición, una costumbre dentro de la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero también, hay experiencias muy bonitas para compartir. Varios jóvenes, en distintas circunstancias en su horario laboral, aprovechaban para comer con algunos compañeros y les daban las Buenas Nuevas de salvación en Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un par de miembros de la iglesia trabajan en el mercado oriental, en donde todos los días a los que llegan a hacerles compras, les entregan el tratado y les hablan acerca de su vida cristiana y los animan y oran por ellos porque algunos les piden oración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estamos recibiendo una capacitación con el hermano Jessie Rodriguez acerca de discipulado a los líderes de distintos sectores del mercado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Benigno Tórrez, profesor y pastor de la Iglesia Bautista Filadelfia-CIEMBIN, Nicaragua",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los ministros profesionales a menudo ven el domingo como \"lo principal\", mientras que, para la mayoría de su congregación, de lunes a sábado es \"lo principal\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El papel de la iglesia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

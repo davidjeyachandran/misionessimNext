@@ -1,0 +1,155 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:36.189Z\"},\"slug\":\"influenciador-o-influenciado\",\"title\":\"¿Influenciador o influenciado?\",\"publishDate\":\"2024-03-03T00:00:00.000Z\",\"description\":\"Influenciado POR el mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/48QRsPF5M6x1b9Xy80ASks/4df2ac0b3a679cdd4701148fcdd434ba/influencersvamosmar24-pdf.png\",\"width\":369,\"height\":371,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:39:36.189Z"
+  },
+  "slug": "influenciador-o-influenciado",
+  "title": "¿Influenciador o influenciado?",
+  "publishDate": "2024-03-03T00:00:00.000Z",
+  "description": "Influenciado POR el mundo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/48QRsPF5M6x1b9Xy80ASks/4df2ac0b3a679cdd4701148fcdd434ba/influencersvamosmar24-pdf.png",
+   "width": 369,
+   "height": 371,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Cuida lo que miras y escuchas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La corrupción de nuestras mentes comienza por los ojos y oídos cuando lo que hemos visto u oído se convierte en un video que la mente mira vez tras vez hasta que la influencia es tan fuerte que nos causa una reacción muchas veces lejos de lo que Dios desea para nosotros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tendríamos que preguntarnos: ¿estas cosas que vemos, escuchamos y seguimos nos están influenciando para bien o mal, llevándonos cerca o lejos de Dios y lo que Él desea para nuestras vidas?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En lugar de ser siervos de Dios aquí en el mundo, estamos cayendo más y más en las trampas de Satanás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "“Sean prudentes y manténganse atentos, porque su enemigo es el diablo, y él anda como un león rugiente, buscando a quien devorar”. 1 Pedro 5:8 (RVC)",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "paragraph"
+       }
+      ],
+      "nodeType": "blockquote"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este versículo nos está enseñando que es importante discernir si lo que estamos escuchando, viendo o leyendo es bueno o dañino para nosotros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El viejo refrán todavía es verdad, \"basura entrante, basura saliente.” Nos toca a nosotros cuidar nuestras mentes y resistir las influencias del mundo porque es la mente que hace controlar los pensamientos, palabras y acciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ese es el punto clave, que las personas se dejan influenciar por las redes porque están buscando ser aceptadas o caer bien a los demás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

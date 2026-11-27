@@ -1,0 +1,131 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:19.766Z\"},\"slug\":\"el-noviazgo-en-cristo\",\"title\":\"El noviazgo en Cristo\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"El noviazgo en Cristo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/u8xBiCg0ENmpO0LnguL2S/beb051a2403f832ea5c547b75dddd2e9/imagenamor.jpeg\",\"width\":261,\"height\":163,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:19.766Z"
+  },
+  "slug": "el-noviazgo-en-cristo",
+  "title": "El noviazgo en Cristo",
+  "publishDate": "2020-01-23T00:00:00.000Z",
+  "description": "El noviazgo en Cristo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/u8xBiCg0ENmpO0LnguL2S/beb051a2403f832ea5c547b75dddd2e9/imagenamor.jpeg",
+   "width": 261,
+   "height": 163,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La Biblia no habla explícitamente en cuanto a lo que ahora conocemos como “noviazgo”. Sin embargo, para el cristiano, debe ser una relación hacia el matrimonio (Gen. 2:20-24). No es un juego o pasatiempo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El noviazgo es menos íntimo y comprometido que el matrimonio, pero mucho más que una amistad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un noviazgo, aunque es una relación con mira al matrimonio, no tiene que terminar en una boda (en matrimonio). Pero, sin embargo, el noviazgo es la relación que establecen un hombre y una mujer con el fin de desarrollar la estructura base para el matrimonio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un noviazgo en Cristo es diferente a lo que se vive en el mundo. Es un amor real, genuino y de respeto.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Samuel Edelstein, sirviendo con Los Navegantes",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

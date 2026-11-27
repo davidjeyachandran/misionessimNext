@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:02.773Z\"},\"slug\":\"regalo-o-maldicion\",\"title\":\"¿Regalo o maldición?\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"En Proverbios 18:22 leemos “Él que halla esposa, halla algo bueno y alcanza el favor del Señor”, y pensamos, si el que se casa encuentra algo bueno, ¿qué hay de aquel que no se casa? Este tipo de pensamientos pueden inundar nuestra cabeza cuando los años pasan y aún no hemos encontrado a “la pareja ideal”. Sin embargo, al quedarnos con esa parte no estamos viendo la fotografía completa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yBkdfge2yskerz5idBkcL/327429d1c67f873c8d96164891c526ed/2016-04-SolteriaVAMOS-pdf.png\",\"width\":556,\"height\":481,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:02.773Z"
+  },
+  "slug": "regalo-o-maldicion",
+  "title": "¿Regalo o maldición?",
+  "publishDate": "2016-04-01T00:00:00.000Z",
+  "description": "En Proverbios 18:22 leemos “Él que halla esposa, halla algo bueno y alcanza el favor del Señor”, y pensamos, si el que se casa encuentra algo bueno, ¿qué hay de aquel que no se casa? Este tipo de pensamientos pueden inundar nuestra cabeza cuando los años pasan y aún no hemos encontrado a “la pareja ideal”. Sin embargo, al quedarnos con esa parte no estamos viendo la fotografía completa.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2yBkdfge2yskerz5idBkcL/327429d1c67f873c8d96164891c526ed/2016-04-SolteriaVAMOS-pdf.png",
+   "width": 556,
+   "height": 481,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia también dice que la soltería es un regalo. En 1 Corintios 7:7, Pablo dice que cada uno ha recibido un don, refiriéndose tanto a la soltería como al matrimonio, es decir, los coloca al mismo nivel. Uno no es más importante que otro y han sido dados de acuerdo al propósito que Dios tenga para tu vida. La verdad de la soltería es que es un regalo (al igual que el matrimonio) pero nadie quiere quedarse con este regalo mucho tiempo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Las escrituras lo llaman un regalo, pero yo creo que muchos de nosotros preferimos perder ese regalo en lugar de aprender a usarlo”, dice en una prédica el pastor Joshua Pokluda, quien sirve en “El Pórtico”, un ministerio para jóvenes adultos en Dallas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La soltería es un regalo útil, pero ¿para qué? Para servir al Señor. “Es un tiempo de aprendizaje genial que se puede aprovechar al máximo”, dice Mariana*, quien sirvió en India durante varios años. Se trata de un tiempo para crecer y prepararse, para aprovechar el tiempo que tenemos y ponerlo al servicio de nuestro Padre. La soltería no es una excusa para la impureza sexual o para jugar con el corazón de otras personas. “La forma de usar ese regalo es confiar en Quien te lo regaló”, dice Pokluda en su prédica sobre “Las crisis de la vida” y agrega que solo así podremos disfrutar de la etapa que vivimos en lugar de anhelar estar en otra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero ¿cuánto tiempo? Para algunos se trata de una temporada corta, mientras que para otros es algo que durará toda una vida, pero la verdad es que nadie estará solo por siempre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Ningún cristiano estará solo para siempre. El matrimonio humano refleja el matrimonio que Dios quiere para disfrutar con su pueblo para siempre. La Biblia habla de Jesús como el novio que un día volverá a tomar su novia, la iglesia, para estar con Él en la nueva creación perfecta. Ese día todo el dolor desaparecerá, incluyendo el dolor de un matrimonio difícil o la soltería”, dice Vaughan Roberts, rector de la Iglesia de San Ebbe en Oxford, en su artículo “4 cosas que Dios le dice a los solteros”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Entonces ¿cuál será tu forma de ver la soltería? ¿Vas a lamentarla o a vivirla para Dios?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-solteria-un-regalo",
+   "title": "La soltería, un regalo"
+  }
+ }
+}

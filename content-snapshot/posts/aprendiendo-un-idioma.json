@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:25.459Z\"},\"slug\":\"aprendiendo-un-idioma\",\"title\":\"Aprendiendo un idioma\",\"publishDate\":\"2022-09-01T00:23:00.000Z\",\"description\":\"Para ayudar en tu aprendizaje, compartimos algunos ítems tomados de la serie de capacitación misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Ulr81GYfKvwh2iZiUXG4G/a22add39af4cabfd0de49f515aa79389/doc-23_4.jpg\",\"width\":721,\"height\":506,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:25.459Z"
+  },
+  "slug": "aprendiendo-un-idioma",
+  "title": "Aprendiendo un idioma",
+  "publishDate": "2022-09-01T00:23:00.000Z",
+  "description": "Para ayudar en tu aprendizaje, compartimos algunos ítems tomados de la serie de capacitación misionera.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4Ulr81GYfKvwh2iZiUXG4G/a22add39af4cabfd0de49f515aa79389/doc-23_4.jpg",
+   "width": 721,
+   "height": 506,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para ayudar en tu aprendizaje, compartimos algunos ítems tomados de la serie de capacitación misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Conseguir la plática del día (elegir con nuestro ayudante frases para practicar) 2. Aprender la plática y hacer ejercicios (escuchando y repitiendo muchas veces) 3. Usar la plática con mucha gente (mientras más se use, más se recordará) 4. Seleccionar lo que aprenderás mañana (con el ayudante elegir qué aprender) 5. Autoevaluarse para comprobar tu progreso (apuntar los avances en un cuaderno puede ayudar)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Deberemos hacer ejercicios para practicar sonidos y otros para distinguir entre sonidos parecidos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Haz una lista de palabras que tengan el sonido a practicar, procurando poner en columnas distintas cuando el sonido está al comienzo, al medio o al final. Por ejemplo, si estuviéramos aprendiendo español, y tratáramos de aprender el sonido “j”, podríamos poner en la primera columna palabras como “jarrón”, “jirafa” o “gigante”, en la segunda columna palabras como “elija” o “paja”, y en la última columna la palabra “reloj”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pide a un ayudante que diga las palabras, prestando atención no solo al sonido, sino al movimiento de su boca y lengua. Luego, repite los sonidos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Daniel Castoldi, colaborador de la Revista VAMOS",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  }
+ }
+}

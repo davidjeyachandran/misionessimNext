@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:34.346Z\"},\"slug\":\"no-solo-se-trata-de-finanzas\",\"title\":\"No solo se trata de finanzas\",\"publishDate\":\"2022-06-02T00:44:00.000Z\",\"description\":\"Las iglesias enviadoras tienen que sumarse a la visión global.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1DOzBkAirpQBuL9fpLwxZ5/60428f0f753691c0047c3cda65298dd2/doc-44_4.jpg\",\"width\":829,\"height\":556,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:34.346Z"
+  },
+  "slug": "no-solo-se-trata-de-finanzas",
+  "title": "No solo se trata de finanzas",
+  "publishDate": "2022-06-02T00:44:00.000Z",
+  "description": "Las iglesias enviadoras tienen que sumarse a la visión global.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1DOzBkAirpQBuL9fpLwxZ5/60428f0f753691c0047c3cda65298dd2/doc-44_4.jpg",
+   "width": 829,
+   "height": 556,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las iglesias enviadoras tienen que sumarse a la visión global. Nosotros vamos a trabajar como ellos trabajan acá, como salen a trabajar en su día a día, y en el proceso lo hacemos con intención de evangelismo y discipulado en la iglesia local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vemos en el ejemplo con Pablo, cuando él dejó la iglesia de Antioquia, diciendo en el principio solo ustedes participaron, pero después, vemos que Pablo hacía tiendas conociendo a Aquila y Priscila, y ellos fueron lideres luego en la iglesia, ahí hubo un proceso.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luego, vemos a Pablo hablando con los líderes de Éfeso, diciendo “yo trabajé de día y de noche”, ahí vemos a Pablo que trabajó por finanzas para no ser de carga a la iglesia de Éfeso, y al final de todo, vemos a Pablo viviendo en Roma, posiblemente sostenido por las iglesias para hacer plantación de iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios sigue usando la combinación de varias cosas. Usa a iglesias para sostener, y a veces",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "usa totalmente el fruto de una empresa o de un trabajo para sostenerse. En términos prácticos es muy importante que las iglesias no se confundan y se desentiendan, que cuando se corta el vínculo financiero, se corta el vínculo con el campo. Cuando un hermano dice que quiere hacer un negocio para evitar pedir dinero, hay que trabajar en el tema de cómo él cree que Dios finanza la obra misionera y cómo es su responsabilidad discipular hacia la iglesia enviadora. Tiene que invertir en que la iglesia comprenda todos esos principios. Las finanzas nunca sobran, siempre son escazas. Si hoy tuviéramos un millón de dólares, yo sé cómo invertirlo para entrar a varios lugares del Medio Oriente. Si tengo 50 millones de dólares, te diría que tengo la posibilidad de extenderme a otros lados. Entonces, el dinero nunca va a ser demasiado porque la obra es muy grande todavía.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nelson, sirviendo en el Medio Oriente",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

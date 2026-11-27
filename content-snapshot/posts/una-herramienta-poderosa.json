@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:48.932Z\"},\"slug\":\"una-herramienta-poderosa\",\"title\":\"Una herramienta poderosa\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Una herramienta poderosa\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/546zHetByC2W9EodMH85sv/1a0da2e41ae31f0b2e2bbf66c42fe4c4/imagen_1_0.jpg\",\"width\":385,\"height\":324,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-herramienta-poderosa\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:27:48.932Z"
+  },
+  "slug": "una-herramienta-poderosa",
+  "title": "Una herramienta poderosa",
+  "publishDate": "2020-01-23T00:00:00.000Z",
+  "description": "Una herramienta poderosa",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/546zHetByC2W9EodMH85sv/1a0da2e41ae31f0b2e2bbf66c42fe4c4/imagen_1_0.jpg",
+   "width": 385,
+   "height": 324,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/una-herramienta-poderosa\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desde tiempos antiguos las naciones han expresado sus emociones a través de las artes. Desde Génesis hasta Apocalipsis, el pueblo de Dios y las culturas a su alrededor cuentan de sus celebraciones y sus cultos a través de las artes. Si las artes son parte de la vida cotidiana de cada cultura, incluyendo la de Dios; y si el humano las ha usado para expresarse, ¿por qué no usarlas para comunicar la mayor historia de amor de todos los tiempos? En todas las culturas, las artes han sido una parte vital de la vida cotidiana de los pueblos. Usar las artes en el campo es una herramienta poderosa para comunicar el mensaje del Evangelio, discipular a los nuevos creyentes, para la adoración colectiva y penetrar cada aspecto de la vida de los pueblos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  }
+ }
+}

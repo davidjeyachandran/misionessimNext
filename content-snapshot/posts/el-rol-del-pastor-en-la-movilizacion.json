@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:52.198Z\"},\"slug\":\"el-rol-del-pastor-en-la-movilizacion\",\"title\":\"El rol del pastor en la movilización\",\"publishDate\":\"2011-08-01T00:05:00.000Z\",\"description\":\"Podemos tener muchos candidatos para misioneros, que fueron llamados por Dios y que están dispuestos a entregar su vida al servicio del Maestro a las naciones, \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3V8Ju0jlA6LJ4gjfyemYo3/296e20cefd9343e95cbc982062a4ca83/doc-5_2.jpg\",\"width\":397,\"height\":365,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:52.198Z"
+  },
+  "slug": "el-rol-del-pastor-en-la-movilizacion",
+  "title": "El rol del pastor en la movilización",
+  "publishDate": "2011-08-01T00:05:00.000Z",
+  "description": "Podemos tener muchos candidatos para misioneros, que fueron llamados por Dios y que están dispuestos a entregar su vida al servicio del Maestro a las naciones, ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3V8Ju0jlA6LJ4gjfyemYo3/296e20cefd9343e95cbc982062a4ca83/doc-5_2.jpg",
+   "width": 397,
+   "height": 365,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos tener muchos candidatos para misioneros, que fueron llamados por Dios y que están dispuestos a entregar su vida al servicio del Maestro a las naciones, pero muchos de ellos están frustrados y desanimados porque sus iglesias y principalmente sus pastores no ven la importancia de que la iglesia esté involucrada en misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos pastores y misioneros manifiestan que cuando llegaron los primeros misioneros (de Europa o Estados Unidos) a Latinoamérica, se preocuparon de plantar nuevas iglesias, pero les faltó plantar la visión misionera en esas iglesias. “Quedó entre los latinos, el pensamiento que las misiones sólo eran para los extranjeros. Por eso, cuando en las iglesias alguien decía -Dios me ha llamado a ser misionero-, le sonaba extraño a la iglesia, y para el pastor no tenía ningún sentido”. Dijo Sergio Galaz, chileno, Director Ejecutivo de la agencia misionera Provisión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También sucede que por malas experiencias, los pastores ya no quieren apoyar la obra misionera o por falta de conocimiento de cómo establecer una plataforma de envío es que prefieren mantenerse lejos del tema de las misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es un trabajo arduo, que consiste en ganar a pastor por pastor para las misiones, porque en grandes conferencias no hay muchos resultados. Josué Oses de Costa Rica, pastor en Honduras, Director Nacional de COMIBAM Honduras, dijo: “Cuando los eventos son pequeños, nos podemos acercar a los pastores que más conocemos o tenemos confianza, le podemos trasmitir la idea y pedirles que nos acompañen y sean parte del evento. Allí hacen sus preguntas con confianza, son capacitados y pueden comprometerse con más facilidad en las misiones”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay varios testimonios de pastores que fueron tocados por Dios para las misiones, fue un cambio muy grande el que dieron sus congregaciones, luego que Dios les diera Su pasión por las misiones mundiales. “Yo le he dicho a mi iglesia que yo estoy primero en la lista de los que están dispuestos a salir al campo misionero, porque misiones está en mi corazón, es parte de mi visión y de mi pasión. Comentó Oses. Su iglesia comenzó a movilizarse (en oración, enseñanza de misiones, ofrendas etc.) y enviar misioneros a las naciones. “Los pastores están entendiendo que la tarea de la Gran Comisión es el eje principal de la iglesia, más que cualquier otro de los ministerios y que cualquier otra área que la iglesia desarrolla”. Dijo Galaz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  }
+ }
+}

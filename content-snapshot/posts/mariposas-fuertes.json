@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:56.705Z\"},\"slug\":\"mariposas-fuertes\",\"title\":\"Mariposas fuertes\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una mujer soltera latina regresó del campo misionero y se experimentó un choque grande al regresar con su familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/67eeMdi6BLNzzvEcQkcfZk/4edf031c20c63e90e095c32618ec67eb/pexels-jennifer-murray-1067202.jpg\",\"width\":3648,\"height\":5472,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:39:56.705Z"
+  },
+  "slug": "mariposas-fuertes",
+  "title": "Mariposas fuertes",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Una mujer soltera latina regresó del campo misionero y se experimentó un choque grande al regresar con su familia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/67eeMdi6BLNzzvEcQkcfZk/4edf031c20c63e90e095c32618ec67eb/pexels-jennifer-murray-1067202.jpg",
+   "width": 3648,
+   "height": 5472,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Ellas atraviesan un proceso de metamorfosis en el campo que es más extremo que las parejas, en una manera positiva”, dijo la Dra. Jessie Scarrow Ritchey, consultora decuidado integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "De ser independiente en el campo, llevando un ministerio y vida sola, hasta estar de nuevo en la casa de su familia, viviendo en comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Muchas mujeres latinas han tenido una libertad de usar dones, de crecer, confrontar problemas, solucionar problemas, desarrollar habilidades de liderazgo. Son como mariposas al descubrir sus dones y su pleno potencial”, dijo Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al regresar a casa han cambiado tanto, pero ahora tienen que mantener un perfil bajo (con cuidado de no ofender). “Pero ella ya no es lo que ellos creen que es.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se vuelve una mujer más fuerte, más franca, con más iniciativa… y a veces la cultura original no sabe qué hacer con esto”, dijo Jessie. Con varias conversaciones, ajustando expectativas de ambos lados, una soltera es de bendición a su familia e iglesia en sus tiempos de licencia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:14.202Z\"},\"slug\":\"pongamos-nuestras-capacidades-a-la-obra\",\"title\":\"¡Pongamos nuestras capacidades a la obra!\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Todos los cristianos poseen un ministerio donde se encuentran y tienen la obligación de “compartir a través de su vida a todo el mundo”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3uaDF4AQCaSAO7IBTtXSb2/3c71d7b6cae0bdcaaaed004ea3eae7db/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":1168,\"height\":464,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:14.202Z"
+  },
+  "slug": "pongamos-nuestras-capacidades-a-la-obra",
+  "title": "¡Pongamos nuestras capacidades a la obra!",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Todos los cristianos poseen un ministerio donde se encuentran y tienen la obligación de “compartir a través de su vida a todo el mundo”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3uaDF4AQCaSAO7IBTtXSb2/3c71d7b6cae0bdcaaaed004ea3eae7db/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 1168,
+   "height": 464,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En América Latina, CPEC (Comité de Profesionales y Empresarios Cristianos) trabaja con el propósito de “saturar la comunidad de negocios y profesionales con el evangelio de Jesucristo”, aplicando la evangelización y el discipulado:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Presentar a Jesucristo a los líderes profesionales y empresarios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Desarrollar líderes profesionales y empresarios cristianos para llevar a cabo la Gran Comisión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A la vez, consideran 3 puntos claves para ser un buen profesional cristiano:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Intimidad con Dios",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Relaciones Profundas",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Integridad Total",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Abramos nuestros ojos para ver el ministerio que Dios nos ha encomendado y agradezcamos por las capacidades que nos ha dado al utilizarlas para su gloria.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Más información en: www.cbmclatino.com y en Facebook: CBMC Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

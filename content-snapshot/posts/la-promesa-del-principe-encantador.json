@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:40.142Z\"},\"slug\":\"la-promesa-del-principe-encantador\",\"title\":\"La promesa del príncipe encantador\",\"publishDate\":\"2013-03-01T00:03:00.000Z\",\"description\":\"“Escapemos juntos”, dijo él. Tenía 28 años; ella tenía14 y era la hija de un obrero de plantaciones de té en el NE de la India.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/gVyJX9eRGjyseWoXiNhX4/b90439e284612e54397a2365d33d6b30/doc-3_3.jpg\",\"width\":635,\"height\":745,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:40.142Z"
+  },
+  "slug": "la-promesa-del-principe-encantador",
+  "title": "La promesa del príncipe encantador",
+  "publishDate": "2013-03-01T00:03:00.000Z",
+  "description": "“Escapemos juntos”, dijo él. Tenía 28 años; ella tenía14 y era la hija de un obrero de plantaciones de té en el NE de la India.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/gVyJX9eRGjyseWoXiNhX4/b90439e284612e54397a2365d33d6b30/doc-3_3.jpg",
+   "width": 635,
+   "height": 745,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Escapemos juntos”, dijo él. Tenía 28 años; ella tenía14 y era la hija de un obrero de plantaciones de té en el NE de la India. “No hay mucho futuro para ti aquí”, continuó diciéndole. “Podemos ir a la gran ciudad y encontrar trabajos. Después de que hayamos trabajado por tres meses, me casaré contigo y podremos tener una vida juntos.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Él la trajo a nuestra ciudad y la vendió a una mujer que necesitaba una mucama. La chica fue forzada a trabajar desde las 6 am hasta las 10 pm sin ningún pago, y frecuentemente era golpeada. Temiendo por su vida ella escapó un día. Fue descubierta por la policía en una estación de trenes local y fue llevada a Servicio Sociales de donde la enviaron a nosotros. El nombre del hombre que la vendió era Raj Kumar, que significa “Príncipe”. Ella siempre lo ve como su Príncipe Encantador, pensando que él está locamente enamorado de ella y que planea casarse con ella.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro príncipe le dijo a otra chica que tenía la mitad de su edad. “Vamos al templo y casémonos. Eres la mujer con la que quiero estar.” Él la llevó al templo y pintó en su frente – la línea roja vertical que muchas mujeres hindús usan, indicando que son casadas. Ella era demasiado ingenua para entender que el “matrimonio” no era legal – no habían testigos ni documentación ni sacerdote oficial. Ella ni sabía que su nuevo “príncipe” ya era casado con una esposa viviendo en otra parte de la ciudad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Él alquiló una habitación en un sórdido hotel, afirmando que su trabajo diario no podía cubrir todos los gastos, convenció a la chica de que le deje traer clientes para que le paguen por sexo. Hasta el día en que ella fue rescatada por la policía y traída a nuestro hogar de rehabilitación, ella nunca recibió ningún dinero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿El nombre del hombre? Raj Kumar. Príncipe Encantador.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

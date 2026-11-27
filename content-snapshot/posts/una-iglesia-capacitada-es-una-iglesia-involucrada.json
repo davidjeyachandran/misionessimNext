@@ -1,0 +1,137 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:05.933Z\"},\"slug\":\"una-iglesia-capacitada-es-una-iglesia-involucrada\",\"title\":\"Una iglesia capacitada es una iglesia involucrada\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Hace ya algunos años tuve la oportunidad de conocer a un pastor de una iglesia pequeña.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6dzwD41YP8xqI5eJg2CxWM/27d695e53459e2aa002303002b98e980/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":372,\"height\":510,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:05.933Z"
+  },
+  "slug": "una-iglesia-capacitada-es-una-iglesia-involucrada",
+  "title": "Una iglesia capacitada es una iglesia involucrada",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "Hace ya algunos años tuve la oportunidad de conocer a un pastor de una iglesia pequeña.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6dzwD41YP8xqI5eJg2CxWM/27d695e53459e2aa002303002b98e980/2016-06-CapactiacionVAMOS-pdf.png",
+   "width": 372,
+   "height": 510,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su corazón era muy sensible a la voz del Señor y a su llamado por la misión mundial, sin embargo, dado su contexto no había podido llevar a su congregación un paso más adelante en el involucramiento en ello.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por la gracia de Dios pudimos comenzar un programa de inducción a las misiones en aquella iglesia. Durante las sesiones que tuvimos revisamos diferentes puntos del involucramiento de una iglesia en la misión de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pronto comencé a observar que las personas que asistían comenzaron a entender el plan de Dios para las misiones mundiales y comenzaron a hacer ajustes en sus vidas para involucrarse de alguna manera en la misión transcultural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Varios de ellos manifestaron estar siendo movidos por el Señor para involucrarse en proyectos misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Otros, desearon comenzar a servir en organizaciones que estuvieran involucradas en la misión transcultural. Y después de ello, por iniciativa del comité de misiones que recién se estaba formando, la iglesia tomó la decisión de comenzar a apoyar a un misionero que estaba sirviendo en la traducción de la Biblia desde Chile.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A pesar de ser una congregación de recursos limitados, sus ofrendas fueron constantes por varios años, sin mencionar que, como dijo Pablo, dieron más allá de sus fuerzas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hasta el día de hoy, oran por las misiones y ofrendan cada vez que tienen la oportunidad de hacerlo. Para la gloria de Dios, el entrenamiento que recibieron aquellas personas, y la ayuda que ello significó para la visión de involucrarse en misiones para su pastor, permitió que una congregación que no sabía y por lo tanto, no le interesaba misiones, se convirtieran en uno de los principales ofrendantes de una familia misionera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Danilo Pizarro Ulloa, profesor de Misionología, ha trabajado años en traducción y alfabetización (LETRA Chile) y enseña y capacita en seminarios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  }
+ }
+}

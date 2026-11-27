@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:56.986Z\"},\"slug\":\"somos-la-iglesia\",\"title\":\"Somos la iglesia\",\"publishDate\":\"2025-12-01T00:12:00.000Z\",\"description\":\"Participar en una organización misionera no significa dejar de ser Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ERIWbRO0BreLihqXLfyKB/4a6fa23b95b1e65eeea9eee5ecb2fda2/doc-12_6.jpg\",\"width\":259,\"height\":352,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:56.986Z"
+  },
+  "slug": "somos-la-iglesia",
+  "title": "Somos la iglesia",
+  "publishDate": "2025-12-01T00:12:00.000Z",
+  "description": "Participar en una organización misionera no significa dejar de ser Iglesia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7ERIWbRO0BreLihqXLfyKB/4a6fa23b95b1e65eeea9eee5ecb2fda2/doc-12_6.jpg",
+   "width": 259,
+   "height": 352,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Participar en una organización misionera no significa dejar de ser Iglesia. Al contrario, cuando estamos en el campo, sirviendo bajo la guía, visión y estructura de una organización misionera, es una bendición encontrarnos siendo Iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando se habla de instituciones misioneras, a veces surge el término “paraeclesiástico”, y suele ser por asuntos institucionales, administrativos u organizacionales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se entiende, pero debemos recordar que son las personas quienes definen la iglesia, y que las “legalidades institucionales” solo deben ayudarnos a funcionar como iglesia. Los creyentes que servimos en organizaciones misioneras somos parte de la iglesia en el campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Decidí servir con SIM porque es una organización que me ayuda a vivir la Gran Comisión de manera práctica. Tiene ministerios en diferentes áreas donde puedo usar mi tiempo y mis dones de forma útil. Lo que más me gusta es que no trabajo solo, sino que formo parte de un equipo con una misma visión: compartir el amor de Dios con quienes aún no lo conocen. SIM también me da la oportunidad de aprender, crecer y servir en comunidad\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Natán Martinez, misionero de SIM y director de SportsFriends Perú",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Un candidato o un pastor debe considerar a SIM porque no es simplemente una organización de envío sino se sirve más como en familia. Cuidamos al candidato, cuidamos al misionero y tratamos de trabajar todas las áreas que involucran el enviar un candidato misionero al campo\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Michelle Áviles, presidente, Junta Directiva SIMLa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:27.467Z\"},\"slug\":\"cualquier-profesion-se-presta-para-servir\",\"title\":\"Cualquier profesión se presta para servir\",\"publishDate\":\"2022-06-02T00:32:00.000Z\",\"description\":\"Muchos piensan que solo se puede servir a Dios si estudian en un seminario y son pastores o evangelistas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4pT7t6ENFQorToz9qCqssK/cb49b9c5b044d97c6fa6cf225219c019/doc-32_3.jpg\",\"width\":424,\"height\":265,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:27.467Z"
+  },
+  "slug": "cualquier-profesion-se-presta-para-servir",
+  "title": "Cualquier profesión se presta para servir",
+  "publishDate": "2022-06-02T00:32:00.000Z",
+  "description": "Muchos piensan que solo se puede servir a Dios si estudian en un seminario y son pastores o evangelistas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4pT7t6ENFQorToz9qCqssK/cb49b9c5b044d97c6fa6cf225219c019/doc-32_3.jpg",
+   "width": 424,
+   "height": 265,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos piensan que solo se puede servir a Dios si estudian en un seminario y son pastores o evangelistas. De esa manera están olvidando que quienes trabajan fuera de la iglesia también pueden discipular, y ser luz y sal en los lugares oscuros donde se encuentren.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Por esta razón la iglesia debe guiar a sus jóvenes a explorar sus dones espirituales y habilidades, de esa manera ellos estudiarán carreras donde se desarrollen, llegando a esferas más grandes de influencia”, dijo Christina Conti, coordinadora de movilización para SIM Latinoamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cualquier profesión, trabajo, oficio o habilidad se presta para servir, es usar todo lo que Dios nos ha dado. Todo puede convertirse en un ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para los cristianos es importante entender que el trabajo da una oportunidad no solo para apoyarse económicamente, sino para glorificar a Dios al hacerlo con excelencia y tomando oportunidades de conversar con colegas y clientes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para servir en otro país como misionero con su profesión, es clave que tenga experiencia tanto profesional, como siendo sal y luz en este ámbito laboral antes de pensar en ir a otro país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Cuando alguien me pregunta si puede servir con su profesión, siempre le pregunto sobre cuánta experiencia tienen en su trabajo y cómo les ha ido siendo cristiano en su trabajo, si han podido mantener la fe y ser intencionales con cada oportunidad de compartir a Cristo”, comentó Chris.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nunca deben verlo como solo una manera de obtener una visa ni para solo ganarse la vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Para servir con una profesión, primero deben amar a Dios, y segundo deben amar lo que hacen como trabajo porque esto afecta su testimonio y efectividad”, finalizó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

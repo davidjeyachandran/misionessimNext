@@ -1,0 +1,152 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:09.111Z\"},\"slug\":\"5-consejos-para-alguien-con-llamado-plantar-iglesias\",\"title\":\"5 consejos para alguien con llamado a plantar iglesias\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"5 consejos para alguien con llamado a plantar iglesias\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/45oCMeQLAHXWtRSNH5BzIc/85ac8bd8d0ac4cc94ae147fd44438e75/16_0.jpeg\",\"width\":270,\"height\":169,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:23:09.111Z"
+  },
+  "slug": "5-consejos-para-alguien-con-llamado-plantar-iglesias",
+  "title": "5 consejos para alguien con llamado a plantar iglesias",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "5 consejos para alguien con llamado a plantar iglesias",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/45oCMeQLAHXWtRSNH5BzIc/85ac8bd8d0ac4cc94ae147fd44438e75/16_0.jpeg",
+   "width": 270,
+   "height": 169,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comparte este sentir con tu pastor, quien te ayudará un poco más a clarificar lo que estás experimentando.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Buscar diligentemente a Dios en oración, quien te revelará qué exactamente quiere de ti, pues Dios no revela sus secretos sino a los que están en lo íntimo con Él.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Prepárate en la Palabra, en todos los sentidos posibles.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Comienza a servir en algún área afín al llamado, para ejercitar los dones que Dios te ha dado y así servir a la extensión del reino de Dios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se paciente y aprende a asimilar los procesos de Dios. Él tiene Sus tiempos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Pastor Oscar Arias\n\n\nAlianza Misionera CristoCentro Internacional, Cuba ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  }
+ }
+}

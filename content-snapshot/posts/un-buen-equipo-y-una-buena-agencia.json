@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:07.080Z\"},\"slug\":\"un-buen-equipo-y-una-buena-agencia\",\"title\":\"Un buen equipo y una buena agencia\",\"publishDate\":\"2010-11-01T00:04:00.000Z\",\"description\":\"Tenía 19 años cuando escuché el llamado de Dios para servirle en misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bnxzgCUMhW91m0chlp7Hz/08d56a93b1769a3ec2a6772d2ce6a30e/doc-4_7.jpg\",\"width\":202,\"height\":276,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:07.080Z"
+  },
+  "slug": "un-buen-equipo-y-una-buena-agencia",
+  "title": "Un buen equipo y una buena agencia",
+  "publishDate": "2010-11-01T00:04:00.000Z",
+  "description": "Tenía 19 años cuando escuché el llamado de Dios para servirle en misiones.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1bnxzgCUMhW91m0chlp7Hz/08d56a93b1769a3ec2a6772d2ce6a30e/doc-4_7.jpg",
+   "width": 202,
+   "height": 276,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Douglas Christensen, SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tenía 19 años cuando escuché el llamado de Dios para servirle en misiones. Era joven y no sabía cómo ir, afortunadamente mi pastor y los ancianos oraron conmigo y me aconsejaron bien. Su primer consejo fue hacer un viaje misionero de corto plazo así que pasé el verano en Europa con Operación Movilización, al volver a casa estaba convencido que Dios de verdad me había llamado a las misiones. El tiempo pasó y me casé, hasta que un día la iglesia nos envió a Bolivia como misioneros de SIM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando Dios me llamó a las misiones, no reveló inmediatamente en dónde, cómo y cuándo; fue un proceso paso a paso mientras yo esperaba en Él para que guiara mi camino y proveyera para nuestras necesidades. Cuando consideraba las posibilidades me di cuenta que habían muchas buenas organizaciones misioneras, Dios usó a unos pastores africanos que estaban de visita en EE.UU. y a otros misioneros para guiarme a servir con SIM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/agencias-misioneras",
+   "title": "Agencias Misioneras"
+  }
+ }
+}

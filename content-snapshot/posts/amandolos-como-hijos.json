@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:10.435Z\"},\"slug\":\"amandolos-como-hijos\",\"title\":\"Amándolos como a hijos\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"El discipular a los jóvenes está repleto con historias de alegría.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ajYEPBt4o4dulw8927SB6/467dc92f22f5e498403ba2c8236c8a7f/amandolos_como_a_hijos.jpg\",\"width\":538,\"height\":387,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/amandolos-como-hijos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:10.435Z"
+  },
+  "slug": "amandolos-como-hijos",
+  "title": "Amándolos como a hijos",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "El discipular a los jóvenes está repleto con historias de alegría.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4ajYEPBt4o4dulw8927SB6/467dc92f22f5e498403ba2c8236c8a7f/amandolos_como_a_hijos.jpg",
+   "width": 538,
+   "height": 387,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/amandolos-como-hijos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Recuerdo uno de mis jóvenes de cabello largo con sus jeans y polera. No se veía muy pastoral. Sin embargo, dio una de las mejores prédicas que escuché durante mi tiempo en esa iglesia. Las lágrimas no solo correspondían al mensaje sino también al mensajero”, dijo Aaron Arnold, pastor sirviendo con Especiales 365.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero el ministerio también nos permite vivir dificultades. “Recuerdo de una joven con tanto potencial, ayudaba en todo, hasta que una serie de eventos demasiados tristes en su vida le hicieron perder su fe.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se me caían las lágrimas, no de orgullo o alegría sino de dolor y tristeza”, añadió Aaron.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pablo amaba a los Gálatas como hijos suyos (Gálatas 4:19). Y como pastores o líderes juveniles, tenemos que tomar esa misma actitud. “Pablo en sus cartas les repetía su deseo de visitarlos, verlos y compartir con ellos. Se enojaba con ellos al igual que un padre. ¿por qué? porque los amaba y quería verlos llegar a la meta que era la madurez en Cristo”, dijo Aaron.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El amarlos como hijos no significa reemplazar a los padres reales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Esto es una comparación de cómo debería ser el amor y la pasión que sentimos por ellos. Tenemos que tener una fuerte relación con ellos. No somos directores de un programa. No estamos en este ministerio para solo educar o enseñar. Esto se trata de amor”, dijo Aaron.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  }
+ }
+}

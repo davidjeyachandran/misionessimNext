@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:13.548Z\"},\"slug\":\"pero-no-tengo-tiempo\",\"title\":\"“Pero no tengo tiempo”\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Muchas veces podemos encontrarnos con cristianos que aseguran no tener suficiente tiempo para leer la Palabra.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4yBjcirKBNMhQEYO7Ogl7a/730164002b813e8da5a49f2e4ab11aca/pexels-valentin-antonucci-841286.jpg\",\"width\":5118,\"height\":2879,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:13.548Z"
+  },
+  "slug": "pero-no-tengo-tiempo",
+  "title": "“Pero no tengo tiempo”",
+  "publishDate": "2016-12-01T00:00:00.000Z",
+  "description": "Muchas veces podemos encontrarnos con cristianos que aseguran no tener suficiente tiempo para leer la Palabra.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4yBjcirKBNMhQEYO7Ogl7a/730164002b813e8da5a49f2e4ab11aca/pexels-valentin-antonucci-841286.jpg",
+   "width": 5118,
+   "height": 2879,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Me gustaría hacerlo todos los días, ¡pero es que no tengo tiempo!”, “entre los niños, la casa y mi esposo, ya casi no me queda tiempo para hacer mi devocional”. Si tú estás pasando por algo parecido, hay algunas cosas que debes tener en cuenta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Cuando ‘no hay tiempo’ es cuando más debemos aferrarnos a la Palabra. Si nos encontramos en esa situación de ‘no tener tiempo para leer la Biblia’ lo primero que debemos hacer es tener una pausa y evaluar si nuestras prioridades están distorsionadas”, dice Vivian Ochoa. Lo cierto es que Dios hizo el día con 24 horas y eso nunca va a cambiar, lo que debe cambiar es nuestra manera de administrarlo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La Palabra de Dios es alimento para el espíritu y así como en lo natural tomamos tiempo para alimentar el cuerpo, en lo espiritual debemos tomar tiempo para alimentar el espíritu”, dice Miguel, quien sirve al Oeste de China. Si entendemos la importancia de pasar un tiempo a diario con Dios, podremos ordenar nuestras prioridades de la manera correcta y a pesar de estar a mil por hora, seremos capaces de detenernos un momento y descubrir lo que nuestro Padre tiene para nosotros ese día.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

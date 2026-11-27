@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:30.072Z\"},\"slug\":\"barreras-para-el-aprendizaje-de-un-idioma\",\"title\":\"Barreras para el aprendizaje de un idioma\",\"publishDate\":\"2022-09-01T00:29:00.000Z\",\"description\":\"Ser estudiante de un idioma lo pone a uno en una posición de riesgo. A todos nos agrada entender las cosas y sentir que tenemos el control de cada situación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tJdN6X0nevTQ6fyxYdRKj/07577388c602a673c2f95f0dbb5dab53/doc-29_4.jpg\",\"width\":666,\"height\":499,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:30.072Z"
+  },
+  "slug": "barreras-para-el-aprendizaje-de-un-idioma",
+  "title": "Barreras para el aprendizaje de un idioma",
+  "publishDate": "2022-09-01T00:29:00.000Z",
+  "description": "Ser estudiante de un idioma lo pone a uno en una posición de riesgo. A todos nos agrada entender las cosas y sentir que tenemos el control de cada situación.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3tJdN6X0nevTQ6fyxYdRKj/07577388c602a673c2f95f0dbb5dab53/doc-29_4.jpg",
+   "width": 666,
+   "height": 499,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Autoprotección.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ser estudiante de un idioma lo pone a uno en una posición de riesgo. A todos nos agrada entender las cosas y sentir que tenemos el control de cada situación. Pero cuando uno no tiene dominio del idioma, no puede controlar su situación, ello resulta en ansiedad. Cuando estamos aprendiendo un idioma muchas veces nos tratan como a niños. Si no estamos dispuestos a exponernos a la burla, a que se rían de nosotros, y a que perdamos nuestra autoridad, no esperemos aprender un idioma nuevo. No dejes que el temor a cometer errores impida tu interacción con la gente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Etnocentrismo y enajenación. Si no estamos dispuestos a identificarnos con la cultura de la gente, no podremos aprender adecuadamente su idioma. Por lo tanto, es preciso despojarnos de todo prejuicio cultural.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Tensión. El aprendizaje de una nueva lengua es difícil cuando estamos bajo mucha tensión. Hay que aprender a manejar la tensión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

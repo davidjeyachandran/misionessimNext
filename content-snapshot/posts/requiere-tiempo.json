@@ -1,0 +1,65 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:38.859Z\"},\"slug\":\"requiere-tiempo\",\"title\":\"Requiere tiempo\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Requiere tiempo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/JA3pyeADU3bDjvlt7rweI/d4f3fdc69a61766c3d8bf8d0d26b6e94/mi19.png\",\"width\":692,\"height\":496,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/requiere-tiempo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:20:38.859Z"
+  },
+  "slug": "requiere-tiempo",
+  "title": "Requiere tiempo",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Requiere tiempo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/JA3pyeADU3bDjvlt7rweI/d4f3fdc69a61766c3d8bf8d0d26b6e94/mi19.png",
+   "width": 692,
+   "height": 496,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/requiere-tiempo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El trabajo en equipo no es fácil, requiere de tiempo, planificación y en ese proceso nos vamos dando cuenta que estamos creciendo en los dones y frutos del Espíritu Santo. Para cumplir la Gran Comisión, las habilidades y dones de cada uno son importantes. Algo que he podido discernir en estos años de servir mentoreando equipos, es que es importante rendir cuentas a Dios, al líder y llevar a los integrantes a que den respuesta al llamado de Dios en el contexto que se encuentran.\n\n\nLucy Narváez Gonzales, peruana, misionera IWP",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "“La clave del alto rendimiento reside no en el contenido de las discusiones de un equipo, sino en la manera como este se comunica en medio de ellas.”",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Alex Pentland, en el artículo “La nueva ciencia de construir grandes equipos”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

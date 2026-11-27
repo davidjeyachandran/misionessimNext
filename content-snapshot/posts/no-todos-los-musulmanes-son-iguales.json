@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:47.836Z\"},\"slug\":\"no-todos-los-musulmanes-son-iguales\",\"title\":\"No todos los musulmanes son iguales\",\"publishDate\":\"2015-02-01T00:05:00.000Z\",\"description\":\"Tenemos que entender que los musulmanes son diferentes. Por ejemplo:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lzTWIEqpGnLr1ZRf38LE8/cfa45ff60f52b840344b27f7a7fbc9ae/doc-5_3.png\",\"width\":414,\"height\":319,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:47.836Z"
+  },
+  "slug": "no-todos-los-musulmanes-son-iguales",
+  "title": "No todos los musulmanes son iguales",
+  "publishDate": "2015-02-01T00:05:00.000Z",
+  "description": "Tenemos que entender que los musulmanes son diferentes. Por ejemplo:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7lzTWIEqpGnLr1ZRf38LE8/cfa45ff60f52b840344b27f7a7fbc9ae/doc-5_3.png",
+   "width": 414,
+   "height": 319,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tenemos que entender que los musulmanes son diferentes. Por ejemplo:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay musulmanes nominales. Estos son musulmanes sólo de nombre porque son criados en una familia musulmana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay musulmanes occidentalizados que son influenciados por la cultura occidental.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay musulmanes liberales. A menudo son bien educados. Conozco musulmanes liberales que me han dicho que sus hijos pueden decidir por sí mismos respecto a la religión a la que deseen pertenecer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay musulmanes conservadores. Son el grupo más grande en el Islam, éstos son religiosos y pasivos, están representados por los Sunitas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay musulmanes místicos, representados por, según los musulmanes, la secta de los “Sufistas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay musulmanes radicales. Representado por los Chiitas, son los que tienen una visión global, una meta final: Poner fin a la influencia occidental y establecer un mundo dominado por musulmanes, y el establecimiento de un “califato” mundial fundado sobre la ley sharia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Jonathan Ritchey, sirviendo en Ecuador con la ACyM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  }
+ }
+}

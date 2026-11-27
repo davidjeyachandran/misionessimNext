@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:49.341Z\"},\"slug\":\"factor-pastor-en-las-misiones\",\"title\":\"Factor “pastor” en las misiones\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"“Tenemos una congregación consciente de que una sola vida nueva para el Señor es fruto de la misión.” José Antonio Pacheco, pastor de IESUM en Bolivia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h9fvBem6zgGauAW8053dy/646c2d365a998a04ee62d5933fae0ed3/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":738,\"height\":539,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:49.341Z"
+  },
+  "slug": "factor-pastor-en-las-misiones",
+  "title": "Factor “pastor” en las misiones",
+  "publishDate": "2015-06-01T00:00:00.000Z",
+  "description": "“Tenemos una congregación consciente de que una sola vida nueva para el Señor es fruto de la misión.” José Antonio Pacheco, pastor de IESUM en Bolivia",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6h9fvBem6zgGauAW8053dy/646c2d365a998a04ee62d5933fae0ed3/2015-06-PastoresclaveVAMOS-pdf.png",
+   "width": 738,
+   "height": 539,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El pastor (en referencia al misionero) tiene autoridad sobre otras organizaciones e instituciones misioneras que no son parte de la iglesia local.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El pastor es el factor determinante en la movilización.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El pastor es la provisión de Dios de autoridad para la vida cristiana del misionero.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El pastor es ejemplo. 1 Pedro 5:3: “no como teniendo señorío sobre los que están a vuestro cuidado, sino siendo ejemplos de la grey.”",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El pastor entabla lazos ministeriales con agencias misioneras para obtener respaldo y apoyo con los misioneros de su grey. ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Omar Larrazábal, pastor ACyM de Miraflores en Perú",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  }
+ }
+}

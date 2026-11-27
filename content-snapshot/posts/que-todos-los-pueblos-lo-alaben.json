@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:32.996Z\"},\"slug\":\"que-todos-los-pueblos-lo-alaben\",\"title\":\"¡Qué TODOS los pueblos lo alaben!\",\"publishDate\":\"2017-07-03T00:00:00.000Z\",\"description\":\"Los pueblos indígenas y tribales también necesitan conocer de Cristo, y el campo misionero en la selva tiene muchas cosas por descubrir. Es una aventura que día a día se vive de la mano de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7ntpgZSqWNSYlWYKvxblLr\"},\"slug\":\"/trabajo-en-la-selva\",\"title\":\"Trabajo en la selva\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7fIcHMM2X0dIW0FKFlgbRy/30ccfd51884ccfbddc3f4a21910f566b/misiones-selva.png\",\"width\":625,\"height\":721,\"description\":\"Hero blog image for <a href=\\\"/content/que-todos-los-pueblos-lo-alaben\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:32.996Z"
+  },
+  "slug": "que-todos-los-pueblos-lo-alaben",
+  "title": "¡Qué TODOS los pueblos lo alaben!",
+  "publishDate": "2017-07-03T00:00:00.000Z",
+  "description": "Los pueblos indígenas y tribales también necesitan conocer de Cristo, y el campo misionero en la selva tiene muchas cosas por descubrir. Es una aventura que día a día se vive de la mano de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-la-selva",
+   "title": "Trabajo en la selva"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7fIcHMM2X0dIW0FKFlgbRy/30ccfd51884ccfbddc3f4a21910f566b/misiones-selva.png",
+   "width": 625,
+   "height": 721,
+   "description": "Hero blog image for <a href=\"/content/que-todos-los-pueblos-lo-alaben\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las altas temperaturas, las lluvias torrenciales, el difícil acceso para llegar y salir, las enfermedades, los animales salvajes, la falta de necesidades básicas pueden ser algunas palabras que vengan a nuestra mente al pensar en la vida y ministerio en la selva. En parte, es cierto, pero nuestro Dios no lo ha hecho un impedimento para que misioneros lleguen, Su iglesia nazca y misioneros indígenas empiecen a salir a ahí.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La realidad de los pueblos de la selva ha ido cambiando con el pasar de los años y ya no son tan “inalcanzables” como solían ser, cada vez los tenemos más cerca. La mies en la selva todavía es mucha, hay muchos pueblos que siguen viviendo en tinieblas y sin esperanza, y nuestra intención con esta edición no es redireccionar todos los esfuerzos \nmisioneros hacía las pueblos indígenas o tribales de la selva en el mundo, sino brindarte un panorama de lo Dios está haciendo y ha hecho, lo qué todavía falta por hacer, y cómo podemos hacerlo juntos como Iglesia. Por eso, te invito a que te embarques con nosotros en este viaje refrescante a través de lo profundo de selva, escuchando su latido, lleno de experiencias únicas. Nuestra oración es que este esfuerzo misionero te movilice a ser parte de la Gran Comisión, ya sea preparándote para ir a servir al campo, orando por las comunidades y la iglesia indígena, ofrendado para los proyectos que respondan necesidades inmediatas, cuidando a los misioneros que ya están yendo o ya están allá o movilizando a la Iglesia y amigos para que juntos llegamos a la obediencia total del mandato que nuestro Señor nos ha encomendado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Gino",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

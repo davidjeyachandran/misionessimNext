@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:34.840Z\"},\"slug\":\"que-hay-en-tu-taza\",\"title\":\"¿Qué hay en tu taza?\",\"publishDate\":\"2025-09-01T00:06:00.000Z\",\"description\":\"Imagina este escenario, estás sosteniendo una taza de café, cuando alguien choca contigo, haciendo que tu café se derrame y salte por todos lados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7rXP5zQFuiQV0GII2yVjiV/08dae5cbad6e24a7fbe8f8573039b1ee/doc-6_3.jpg\",\"width\":951,\"height\":650,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:34.840Z"
+  },
+  "slug": "que-hay-en-tu-taza",
+  "title": "¿Qué hay en tu taza?",
+  "publishDate": "2025-09-01T00:06:00.000Z",
+  "description": "Imagina este escenario, estás sosteniendo una taza de café, cuando alguien choca contigo, haciendo que tu café se derrame y salte por todos lados.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7rXP5zQFuiQV0GII2yVjiV/08dae5cbad6e24a7fbe8f8573039b1ee/doc-6_3.jpg",
+   "width": 951,
+   "height": 650,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Imagina este escenario, estás sosteniendo una taza de café, cuando alguien choca contigo, haciendo que tu café se derrame y salte por todos lados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Por qué se derramó el café? Porque era lo que estaba dentro de la taza. Si hubieras tenido té dentro de la taza, habrías derramado té.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El punto es que se derramará lo que sea que esté dentro de la taza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo mismo ocurre cuando la vida te sacude, lo que tengas dentro de ti, eso vas a derramar; de lo que estés lleno, será lo que salga de ti y salpique a todos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Puedes ir por la vida fingiendo que tu taza está llena de virtudes, pero cuando la vida te empuje, vas a derramar lo que en realidad tengas en tu interior.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es importante que nos preguntemos: ¿qué hay dentro de mi taza?, cuando la vida se pone dura, ¿qué sale de mí? ¿Generosidad, gratitud, paz, humildad; o más bien rabia, amargura, reacciones hostiles, miedo…?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Llena tu taza de amor, compasión y gratitud. Tu carácter verdadero es lo que está en tu taza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

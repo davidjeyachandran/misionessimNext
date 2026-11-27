@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:09.528Z\"},\"slug\":\"entrevista-a-diane-marshall\",\"title\":\"Entrevista a Diane Marshall\",\"publishDate\":\"2010-12-01T00:02:00.000Z\",\"description\":\"Diane Marshall es consultora de SIM y trabaja en el Ministerio de VIH y SIDA.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6CE8qZak97uoJXIgYYr20J/734f449bd2bf02ef7f38f6b595f1f766/doc-2_3.jpg\",\"width\":639,\"height\":363,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:09.528Z"
+  },
+  "slug": "entrevista-a-diane-marshall",
+  "title": "Entrevista a Diane Marshall",
+  "publishDate": "2010-12-01T00:02:00.000Z",
+  "description": "Diane Marshall es consultora de SIM y trabaja en el Ministerio de VIH y SIDA.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6CE8qZak97uoJXIgYYr20J/734f449bd2bf02ef7f38f6b595f1f766/doc-2_3.jpg",
+   "width": 639,
+   "height": 363,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Diane Marshall es consultora de SIM y trabaja en el Ministerio de VIH y SIDA. Sirve de manera comprometida respondiendo compasivamente a los afectados por el SIDA.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Por qué debemos atender este ministerio de SIDA como iglesia latina?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestro Dios ha dotado exclusivamente a su iglesia para traer reconciliación y restauración a nuestro mundo quebreantado a través de Jesucristo. El SIDA y VIH son un mal que han fracturado la relación con Dios, y quienes están infectados y afectados por ellos, pierden la esperanza. La iglesia Latinoamericana es rica en esperanza y está bien posicionada en compartir con los marginados, incluyendo gente que vive con el SIDA y VIH.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Hay alguna oportunidad para que los latinos trabajen en este ministerio de VIH/SIDA?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El último mes estuve en nuestra reunión de Esperanza para el SIDA con 30 participantes importantes del ministerio del SIDA y VIH. Algo especial fue poder compartir el cuarto con Myriam Trott, una misionera argentina que trabaja con su esposo en Angola, brindando servicios clínicos como doctora y desarrollando habilidades de vida con jóvenes de escuelas y de las iglesias locales. Creo que Angola es un lugar estratégico para los latinos. David y Myriam estarían encantados de recibir latinos entusiastas y trabajar con ellos en su iglesia, que consta en su mayoría de jóvenes involucrados en el programa educativo para el SIDA y VIH llamado: “Vida Abundante”, enseñanzas para la vida a través de escuelas y grupos juveniles. En este país también es muy necesario el personal médico. También me encantaría ver latinos con habilidades profesionales unirse a nuestro equipo para tomar el reto de Asia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

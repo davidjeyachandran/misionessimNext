@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:33.290Z\"},\"slug\":\"los-papas-son-instrumentos\",\"title\":\"Los Papás Son Instrumentos\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"Para los niños sus padres son el punto de referencia, que les proporcionan seguridad y confianza.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6U0Pq1C1q9UDo6c8jviGX0/8abbd12a75dda73eb13a284d8865928f/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":975,\"height\":568,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:59:33.290Z"
+  },
+  "slug": "los-papas-son-instrumentos",
+  "title": "Los Papás Son Instrumentos",
+  "publishDate": "2014-04-01T00:00:00.000Z",
+  "description": "Para los niños sus padres son el punto de referencia, que les proporcionan seguridad y confianza.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6U0Pq1C1q9UDo6c8jviGX0/8abbd12a75dda73eb13a284d8865928f/2014-04-MovilJuventudVAMOS-pdf.png",
+   "width": 975,
+   "height": 568,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Procuremos cultivar en ellos desde pequeños el deseo de que siempre busquen a Dios. Jesús ama a los niños (Mar. 10:13-16), seamos parte del plan que Dios tiene para cada uno de los niños.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“No sólo Dios me ha permitido inspirar a niños y jóvenes de Su pueblo, sino primeramente a mis propios hijos... tengo cuatro preciosos hijos: todos llamados por el Señor a las naciones y preparándose para salir al campo cuando Dios lo mande. Mi hijo Juan Marcos (20 años) estuvo sirviendo un mes y medio en Mauritania, Norte de África el año pasado y Joaquín (23 años) viaja a fin de este año a India a realizar una experiencia misionera. ¡Bendito sea su Nombre!”, dijo Gabriela Montiel, misionera en Argentina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Los papás se convierten en un valioso aporte de crecimiento para fortalecer lo que lo empezamos con los niños, ellos escuchan y entienden que son parte de la extensión del Reino y piden consejos para acompañarlos y guiarlos en transmitir acerca de su carga por las naciones, grupos humanos o países específicos”, dijo Natalia Pereyra, RAIM Kids en Argentina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Con los padres se va creando un vínculo de confianza, (adolescentes, papás y coordinadores), juntos vamos aprendiendo cada día más sobre la necesidad global de conocer a Jesucristo”, dijo María Lola Moreno Coordinadora de Teens on Mission de Impacto Mundial en Ecuador.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

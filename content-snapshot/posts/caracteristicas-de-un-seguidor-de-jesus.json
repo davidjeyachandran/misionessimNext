@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:14.318Z\"},\"slug\":\"caracteristicas-de-un-seguidor-de-jesus\",\"title\":\"Características de un seguidor de Jesús\",\"publishDate\":\"2022-06-02T00:11:00.000Z\",\"description\":\"Fidelidad – Alguien llegó a pensar que no hacía nada para que sus compañeros creyeran en Dios, pero un día una compañera reconoció lo dura y difícil que había s\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/pHGh2TxTIkKAsSNW0ud9O/fed312d44fdc22fa804c7771e3002ef6/doc-11_4.jpg\",\"width\":473,\"height\":334,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:14.318Z"
+  },
+  "slug": "caracteristicas-de-un-seguidor-de-jesus",
+  "title": "Características de un seguidor de Jesús",
+  "publishDate": "2022-06-02T00:11:00.000Z",
+  "description": "Fidelidad – Alguien llegó a pensar que no hacía nada para que sus compañeros creyeran en Dios, pero un día una compañera reconoció lo dura y difícil que había s",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/pHGh2TxTIkKAsSNW0ud9O/fed312d44fdc22fa804c7771e3002ef6/doc-11_4.jpg",
+   "width": 473,
+   "height": 334,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fidelidad – Alguien llegó a pensar que no hacía nada para que sus compañeros creyeran en Dios, pero un día una compañera reconoció lo dura y difícil que había sido su vida y a pesar de ello nunca se apartó de los caminos de Dios. Conversaron y esa compañera hoy le sirve al Señor también.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Honestidad – Descubrir un error en contabilidad puede hacer perder mucho dinero, pero buscar la mejor solución para no mentir y llegar a un acuerdo con el cliente y proveedor será lo mejor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Retos – Muchos sentimos que es difícil crecer como profesional sin descuidar la familia y la fe cristiana, a veces hasta parecen incompatibles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gracia – Sucedió que sus compañeros suelen decirle que tiene una estrella que siempre le ayuda porque muchas cosas le salen bien, o dicen que es una suertuda, pero ella aprovecha en decirles que es Dios quien la guía. Sus jefes tienen mucha credibilidad en ella por el hecho de ser cristiana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Perseverancia – Dar testimonio de Dios y compartir experiencias con Él. Orar por personas del ambiente laboral y compartirles el evangelio, ser de buen ejemplo y buenos embajadores de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En nuestro trabajo con otros, hacemos discipulado, tal vez sea mejor no usar la palabra discipulado porque muchos con los que trabajamos podrían aun no ser cristianos por lo que podría ser un prediscipulado. Esto incluye la tutoría, incluye invertir en otros”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jack Benjamin, director de Global Enterprise Network de Navegantes",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

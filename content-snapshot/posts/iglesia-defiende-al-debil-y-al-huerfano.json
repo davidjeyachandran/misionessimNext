@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:13.897Z\"},\"slug\":\"iglesia-defiende-al-debil-y-al-huerfano\",\"title\":\"Iglesia: defiende al débil y al huérfano\",\"publishDate\":\"2024-09-01T00:09:00.000Z\",\"description\":\"Un ciclo perverso es el que deja a muchos niños abandonados y una problemática que destroza almas, ¿quiénes las rescatarán?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3f9jGCuwGk2ULzfM03uVTO/370791c9eb6d10dd9b5a12afcfc50def/doc-9_3.jpg\",\"width\":351,\"height\":340,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:13.897Z"
+  },
+  "slug": "iglesia-defiende-al-debil-y-al-huerfano",
+  "title": "Iglesia: defiende al débil y al huérfano",
+  "publishDate": "2024-09-01T00:09:00.000Z",
+  "description": "Un ciclo perverso es el que deja a muchos niños abandonados y una problemática que destroza almas, ¿quiénes las rescatarán?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3f9jGCuwGk2ULzfM03uVTO/370791c9eb6d10dd9b5a12afcfc50def/doc-9_3.jpg",
+   "width": 351,
+   "height": 340,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un ciclo perverso es el que deja a muchos niños abandonados y una problemática que destroza almas, ¿quiénes las rescatarán?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El desconocimiento de la importancia de construir familias saludables es la primera causa que encontramos en esta problemática.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La malformación familiar es el caldo de cultivo de este mal que nos aqueja como sociedad”, comenta Alberto, quien por 28 años sirvió con niños y jóvenes en situación de calle en Venezuela. Añade que, “la falta de valores espirituales genera carencia de principios morales para convivir en familia, y da como consecuencia una actitud apática e indiferente ante el prójimo, y por supuesto, hacia los niños en situación de calle”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además, menciona que “la irresponsabilidad paterna y la falta de vocación maternal vienen a ser producto de la ignorancia acerca del valor de la vida y la familia. Y da origen a una vida sin propósito, que, a la larga, se convierte en vidas que terminarán perdidas en la miseria de nuestras calles”, que comprendemos serán alrededor de 15 a 20 años sobreviviendo de esta manera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como solución ante esta problemática, Alberto cree que las entidades de atención de niños en situación de calle no son la mejor solución. Además, sugiere que deben ser abolidas las actuales y crear nuevas entidades (casas hogares) que beneficien a los niños y no a las entidades y gobiernos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por otra parte, tenemos el caso de Pedro, quien fue un niño de calle, y escapó de muchas instituciones que él definió como crueles. En su juventud fue acogido en una casa hogar cristiana donde recibió amor y paciencia. “Muchas de ellas, intentaron hacer la misma labor, pero muchas no conocían el verdadero amor de Dios, que era lo que yo necesitaba”, dijo Pedro, quien ahora se dedica a hablar del Evangelio a los niños y jóvenes en situación de calle en Colombia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cristo nos recuerda \"dejad a los niños venir a mí, y no se lo impidáis”. “La iglesia debe ser como Jesús, despertar y estar pendiente del menesteroso y defender al débil y al huérfano según Salmo 82:3-8”, dijo Pedro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sudely Reyes, colaboradora del equipo VAMOS",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

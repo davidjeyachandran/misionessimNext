@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:23.870Z\"},\"slug\":\"disfruten-de-la-luna-de-miel\",\"title\":\"Disfruten de la luna de miel\",\"publishDate\":\"2020-10-26T00:00:00.000Z\",\"description\":\"El matrimonio en sí mismo es una experiencia intercultural. No querrás complicarlo al lidiar con el choque cultural y el estrés del idioma al principio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7bgKmDsLBC9ew17hF4DMtm/bc37eef58d513bbb4fce5115f76d1912/11dis.png\",\"width\":1196,\"height\":801,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/disfruten-de-la-luna-de-miel\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:55:23.870Z"
+  },
+  "slug": "disfruten-de-la-luna-de-miel",
+  "title": "Disfruten de la luna de miel",
+  "publishDate": "2020-10-26T00:00:00.000Z",
+  "description": "El matrimonio en sí mismo es una experiencia intercultural. No querrás complicarlo al lidiar con el choque cultural y el estrés del idioma al principio.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7bgKmDsLBC9ew17hF4DMtm/bc37eef58d513bbb4fce5115f76d1912/11dis.png",
+   "width": 1196,
+   "height": 801,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/disfruten-de-la-luna-de-miel\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Aunque cada agencia es distinta, la mayoría requieren al menos un año de casados antes de ser enviados. Disfruten de la luna de miel, pasen al menos un año en casa para fortalecer el matrimonio, tomarse el tiempo para estudiar juntos su cultura futura y quizás participar en algún ministerio intercultural juntos a nivel local”, dijo Jim, misionero en Kazajstán. El tomarse un tiempo después de la boda es un consejo bíblico (Dt. 24:5) que te permite adaptarte al estar casado sin todas las distracciones y frustraciones de estar en otra cultura.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Cuando nos casamos, nadie nos dijo que bajáramos nuestra intensidad de servicio. Lo aprendimos cuando vimos que no teníamos un buen balance de tiempo entre el trabajo y nuestra identidad familiar. Ahí paramos y entendimos que teníamos que sentar mejores bases antes de continuar, por lo que fuimos retomando actividades paulatinamente”, dijo Rodrigo Martínez, uruguayo, sirviendo con FEDEMEC en Costa Rica. Acostumbrarse a la vida matrimonial es bastante difícil, pero pensar en hacerlo en el contexto de lo desconocido es aún más difícil.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Hay un período de adaptación para cualquier matrimonio y esto puede complicarse aún más al dejar tu sistema de apoyo y hacer la transición al campo. Entonces, la decisión más sabia es esperar. El campo puede ser un lugar difícil para las relaciones y necesita matrimonios fuertes que hayan desarrollado las herramientas para sobrellevar las tormentas que inevitablemente vendrán en su camino”, dijo Richelle Webb, coordinadora de personal para SIM Latinoamérica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El primer año de matrimonio lo deben pasar en un lugar donde ambos se sientan seguros, con gente amorosa y mentores a tu alrededor con los que ya tienes una relación.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  }
+ }
+}

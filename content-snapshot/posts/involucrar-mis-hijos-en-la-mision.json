@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:51.567Z\"},\"slug\":\"involucrar-mis-hijos-en-la-mision\",\"title\":\"¿Involucrar a mis hijos en la misión?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"En una encuesta a padres misioneros de HTC,las respuestas coincidieron en que lo mejor esno dejar a los hijos fuera, sino involucrarlos a lamedida de lo posible.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63lKudfhNRVPuPz7iy6HEz/ca9239177d52397a1c458b9f02e3e8b8/vanesa_y_su_familia.png\",\"width\":590,\"height\":322,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/involucrar-mis-hijos-en-la-mision\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:51.567Z"
+  },
+  "slug": "involucrar-mis-hijos-en-la-mision",
+  "title": "¿Involucrar a mis hijos en la misión?",
+  "publishDate": "2020-09-22T00:00:00.000Z",
+  "description": "En una encuesta a padres misioneros de HTC,las respuestas coincidieron en que lo mejor esno dejar a los hijos fuera, sino involucrarlos a lamedida de lo posible.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/63lKudfhNRVPuPz7iy6HEz/ca9239177d52397a1c458b9f02e3e8b8/vanesa_y_su_familia.png",
+   "width": 590,
+   "height": 322,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/involucrar-mis-hijos-en-la-mision\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Es importante involucrar a los hijos en todoel proceso de orientación y preparación para el servicio. Tienen que entender desde el principio que ellos forman parte del servicio y no solamente son acompañamiento”, dijo Dorothee Reuter, encargada de desarrollo familiar con SIM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los padres deben compartir con sus hijos sobre su llamado, incluso cuando estén aun orando por el lugar o comunidad; hablar con ellos y consultarles sobre el tema. La clave es tener una buena relación con tus hijos, llegar a conocerlos bien.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Los padres, que conocen mejor a sus hijos que nadie, deberían velar por la disposición de sus hijos para las misiones, sus posibles dificultades y qué hacer con ellas; ayudarlos acrecer, etc. No considerar estas cosas puede ser muy contra producente para la familia”, dijo Matías, HTC y psicólogo argentino.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "De ser positivo el proceso, los padres deben planificar y elegir estratégicamente el lugar, además de la escuela, la iglesia a las cuales irán sus hijos, y otros cuidados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, debemos tener en cuenta que “Dios no parcializa, ni divide familias, pero no necesariamente llama a los hijos al ministerio de los padres”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  }
+ }
+}

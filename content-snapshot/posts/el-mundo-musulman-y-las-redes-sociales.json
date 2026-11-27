@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:09.181Z\"},\"slug\":\"el-mundo-musulman-y-las-redes-sociales\",\"title\":\"El mundo musulmán y las redes sociales\",\"publishDate\":\"2013-08-01T00:08:00.000Z\",\"description\":\"Mientras en Latinoamérica muchas veces no entendemos la importancia de las redes sociales y su efecto viral, los musulmanes nos llevan ventaja considerable.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5cE5zndbKySv5VNYmCdEHA/85c0f4dc452ecc21704214704a7e1f64/doc-8_2.png\",\"width\":639,\"height\":466,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:09.181Z"
+  },
+  "slug": "el-mundo-musulman-y-las-redes-sociales",
+  "title": "El mundo musulmán y las redes sociales",
+  "publishDate": "2013-08-01T00:08:00.000Z",
+  "description": "Mientras en Latinoamérica muchas veces no entendemos la importancia de las redes sociales y su efecto viral, los musulmanes nos llevan ventaja considerable.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5cE5zndbKySv5VNYmCdEHA/85c0f4dc452ecc21704214704a7e1f64/doc-8_2.png",
+   "width": 639,
+   "height": 466,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras en Latinoamérica muchas veces no entendemos la importancia de las redes sociales y su efecto viral, los musulmanes nos llevan ventaja considerable.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por ejemplo, Mohamad Al-Arefe, teólogo islamista, tiene más de 5 millones de seguidores en Twitter. Esta cantidad de seguidores, mayormente son alcanzadas por figuras del futbol y del espectáculo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Facebook se ha transformado en la nueva aliada del Mundo Musulmán. A través de Facebook pueden alcanzar a muchos para el islamismo y detectar cuando un musulmán se convierte al cristianismo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los musulmanes no pierden tiempo ni escatiman medios para perseguir a los musulmanes convertidos al cristianismo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Según informa Bivouac- ID, que es un blog de información de noticias del mundo Musulmán. “En Bivouac dicen que marroquíes cristianos afirman que los extremistas musulmanes del país ayudan y alientan al gobierno para perseguirles, revelando sus informaciones privadas en facebook.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta terminología empleada en esa cuenta de facebook que está en árabe, es la misma que se emplea en la ley anti-proselitismo en Marruecos, que prohíbe mantener cualquier acto que pueda sacudir la fe de los musulmanes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las fotos muestran a los cristianos convertidos y a sus familias, de todos los lugares del país y también da detalles sobre su papel sus actividades en la iglesia, direcciones personales y anécdotas que usan para calumniarlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Centro de información de Israel para América Latina (Cidipal), en uno de sus artículos, señaló que el uso de las redes sociales entre los partidarios de los militares egipcios y los de Morsi, son un nuevo indicativo de la creciente importancia de las redes sociales como herramienta de propaganda.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

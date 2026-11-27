@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:08.748Z\"},\"slug\":\"durante-el-ramadan\",\"title\":\"Durante el Ramadán\",\"publishDate\":\"2013-08-01T00:08:00.000Z\",\"description\":\"Los musulmanes son muy activos en el uso de las redes sociales, pero como Facebook y Twitter no se menciona en el Corán, muchos musulmanes evitan su uso es esto\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2SsLp5iHYhCCkQ1tzTqyod/96cace0e789566b2c3eff55547570b88/doc-8_3.png\",\"width\":523,\"height\":393,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:08.748Z"
+  },
+  "slug": "durante-el-ramadan",
+  "title": "Durante el Ramadán",
+  "publishDate": "2013-08-01T00:08:00.000Z",
+  "description": "Los musulmanes son muy activos en el uso de las redes sociales, pero como Facebook y Twitter no se menciona en el Corán, muchos musulmanes evitan su uso es esto",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2SsLp5iHYhCCkQ1tzTqyod/96cace0e789566b2c3eff55547570b88/doc-8_3.png",
+   "width": 523,
+   "height": 393,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los musulmanes son muy activos en el uso de las redes sociales, pero como Facebook y Twitter no se menciona en el Corán, muchos musulmanes evitan su uso es estos días, ya que puede ser considerado un ‘deber diario’, que debe evitarse durante el Ramadán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Algunos musulmanes en los Estados Unidos tratan de reducir el uso de los medios sociales para estar más concentrandos en la introspección y en la reflexión sobre su estado espiritual, mientras que otros afirman que no deben dejar de cumplir con sus obligaciones religiosas, como la lectura del Corán y las publicaciones de versículos en las redes sociales”. Según informa CIDIPAL (Centro de información de Israel para América Latina)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Paradójicamente y contra todo pronóstico, el uso de las redes sociales, en especial Facebook y Twitter, aumentó en un 30% en relación a el Ramadán del año pasado, según informe de la agencia de investigación “The Online Project”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  }
+ }
+}

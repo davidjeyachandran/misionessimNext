@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.454Z\"},\"slug\":\"la-estrategia-sirve-para-muchos-aspectos-de-ministerio\",\"title\":\"La estrategia sirve para muchos aspectos de ministerio\",\"publishDate\":\"2013-09-01T00:09:00.000Z\",\"description\":\"Evangelismo: Campañas, arenas al aire libre, encuentros personales de los que todos se pueden beneficiar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EUFVkyDwPmO1XmhuhtjsC/4b6c00e7f3a24db8129d2e531babf21a/doc-9_2.jpg\",\"width\":337,\"height\":296,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:59:46.454Z"
+  },
+  "slug": "la-estrategia-sirve-para-muchos-aspectos-de-ministerio",
+  "title": "La estrategia sirve para muchos aspectos de ministerio",
+  "publishDate": "2013-09-01T00:09:00.000Z",
+  "description": "Evangelismo: Campañas, arenas al aire libre, encuentros personales de los que todos se pueden beneficiar.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4EUFVkyDwPmO1XmhuhtjsC/4b6c00e7f3a24db8129d2e531babf21a/doc-9_2.jpg",
+   "width": 337,
+   "height": 296,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Evangelismo: Campañas, arenas al aire libre, encuentros personales de los que todos se pueden beneficiar. En lugar de un enfoque alfabetizado (tales como información con viñetas, pensamiento analítico, y usar citas Bíblicas), en enfoque oral llevaría al no creyente cronológicamente a través de la Biblia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Discipulado: En lugar de que los estudiantes usen un currículum escrito, es mejor usar un método para estudiar oralmente la Escritura en forma de historia. Por uso las historias, la Palabra de Dios son reveladas y discutidas dentro de un ambiente grupal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entrenamiento del líder: los pastores establecidos, los pastores bi-vocacionales y otros líderes eclesiásticos no tienen que depender de una literatura de nivel universitario para estudiar la palabra de Dios. ¡Los líderes de la iglesia, de hecho, ni si quiera tienen que ser alfabetizados!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Naciones de Acceso Restringido: Ya no se requieren vastas cantidades de literatura impresa para dirigir estudios bíblicos. Por medio de la Oralidad los aprendices apreciarán cómo la Palabra de Dios viajará a través de las fronteras sin esfuerzo llevando un mensaje oportuno de crecimiento espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

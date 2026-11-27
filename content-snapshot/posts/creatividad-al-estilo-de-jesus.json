@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.299Z\"},\"slug\":\"creatividad-al-estilo-de-jesus\",\"title\":\"Creatividad al estilo de Jesús\",\"publishDate\":\"2026-09-01T00:04:00.000Z\",\"description\":\"La Escritura revela que comunicar el Evangelio es un acto profundamente creativo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6k61iSpQirl8gU25Gdwj20/71d2b05b71baf0771a5aff46174abebc/doc-4_3.jpg\",\"width\":267,\"height\":350,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:28.299Z"
+  },
+  "slug": "creatividad-al-estilo-de-jesus",
+  "title": "Creatividad al estilo de Jesús",
+  "publishDate": "2026-09-01T00:04:00.000Z",
+  "description": "La Escritura revela que comunicar el Evangelio es un acto profundamente creativo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6k61iSpQirl8gU25Gdwj20/71d2b05b71baf0771a5aff46174abebc/doc-4_3.jpg",
+   "width": 267,
+   "height": 350,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Escritura revela que comunicar el Evangelio es un acto profundamente creativo. Dios habló en parábolas, metáforas y símbolos; Jesús y los apóstoles siguieron esa misma línea. Hoy la misión continúa este legado: incluso bajo un árbol o frente a una barrera lingüística, la creatividad abre puertas para que el Evangelio sea sembrado en corazones dispuestos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La misión cristiana no consiste únicamente en transmitir información, sino en proclamar un mensaje vivo que transforma vidas. Desde los relatos bíblicos hasta la práctica misionera actual, vemos cómo Dios se revela con creatividad, adaptando su Palabra a culturas y contextos diversos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En mi experiencia personal aprendí que la creatividad es indispensable. Recuerdo programas con niños en los que no teníamos salón ni ambiente preparado; nos reuníamos bajo un árbol, a la intemperie. En otras ocasiones, la barrera del idioma parecía insalvable.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En medio de esas limitaciones descubrí una forma poderosa de comunicar el mensaje: invitar a los niños y adultos a representar a los personajes bíblicos. Al dramatizar las historias, comprendían con facilidad lo que se quería transmitir. La actuación se convirtió en un puente que superaba tanto el espacio precario como la diferencia de lenguas, mostrando que la creatividad abre caminos para que el Evangelio sea entendido y recibido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Amalia Torrez, boliviana sirviendo con SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

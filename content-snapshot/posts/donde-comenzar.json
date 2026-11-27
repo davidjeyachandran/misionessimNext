@@ -1,0 +1,205 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:52.732Z\"},\"slug\":\"donde-comenzar\",\"title\":\"¿Dónde comenzar?\",\"publishDate\":\"2010-08-01T00:04:00.000Z\",\"description\":\"Si crees que Dios te está llamando para ser un biocupacional y no sabes qué hacer, considera estas ideas prácticas que te ayudarán a dar los primeros pasos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5i9JlLhQ4OuFh59Id7owMj/c03e7fcf187f67ee192e8270f6bb7f13/doc-4_3.jpg\",\"width\":557,\"height\":388,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:52.732Z"
+  },
+  "slug": "donde-comenzar",
+  "title": "¿Dónde comenzar?",
+  "publishDate": "2010-08-01T00:04:00.000Z",
+  "description": "Si crees que Dios te está llamando para ser un biocupacional y no sabes qué hacer, considera estas ideas prácticas que te ayudarán a dar los primeros pasos:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5i9JlLhQ4OuFh59Id7owMj/c03e7fcf187f67ee192e8270f6bb7f13/doc-4_3.jpg",
+   "width": 557,
+   "height": 388,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si crees que Dios te está llamando para ser un biocupacional y no sabes qué hacer, considera estas ideas prácticas que te ayudarán a dar los primeros pasos:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Busca primero la voluntad de Dios para encontrar el lugar donde desea que vayas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Reúne información sobre ese lugar y comienza a orar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Busca nuevas oportunidades de trabajo o consigue una transferencia a ese lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Comienza a aprender el idioma de ese país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Construye relaciones con gente del lugar y con tus colegas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Aprende a compartir el Evangelio en maneras prácticas, creativas y efectivas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Únete a grupos de oración o estudios bíblicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Invierte tiempo de calidad e íntimo con Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Desarrolla un carácter personal bueno.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Obtén conocimiento bíblico y conocimiento sobre misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Adquiere/desarrolla talentos por ejemplo: tocar un instrumento musical, practicar un deporte, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Encuentra un buen sistema de apoyo (por ejemplo: una iglesia/ misión/el grupo de oración, etc.). Esto es necesario tanto para tu apoyo de oración, el cuidado pastoral y apoyo financiero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fuente: www.gemsbihar.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  }
+ }
+}

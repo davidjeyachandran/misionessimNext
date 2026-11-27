@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:17.755Z\"},\"slug\":\"un-reencuentro-muy-especial\",\"title\":\"Un reencuentro muy especial\",\"publishDate\":\"2020-10-12T00:00:00.000Z\",\"description\":\"Este año nos tocaba nuestro tiempo de licencia en el Reino Unido para visitar a nuestras familias, iglesias enviadoras, sustentadores y amigos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4lW2o3SvVynOxiRsTLjw3f/17de90d6e9ee3511a68208a9e2246976/pablo-ruth-turner.jpg\",\"width\":912,\"height\":628,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/un-reencuentro-muy-especial\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:55:17.755Z"
+  },
+  "slug": "un-reencuentro-muy-especial",
+  "title": "Un reencuentro muy especial",
+  "publishDate": "2020-10-12T00:00:00.000Z",
+  "description": "Este año nos tocaba nuestro tiempo de licencia en el Reino Unido para visitar a nuestras familias, iglesias enviadoras, sustentadores y amigos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4lW2o3SvVynOxiRsTLjw3f/17de90d6e9ee3511a68208a9e2246976/pablo-ruth-turner.jpg",
+   "width": 912,
+   "height": 628,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/un-reencuentro-muy-especial\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue así que, sin esperarlo, tomamos nuestro vuelo de Lima a Londres unos días después que empezara la cuarentena en Perú. Al llegar a Inglaterra pasamos un lindo primer fin de semana con nuestros amigos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Luego, Ruth voló a Irlanda del Norte para estar con su mamá y yo tomé un tren al norte de Inglaterra para visitar a mi papá. Al despedirnos ese día, no sabíamos cuándo nos volveríamos a ver, ya que por el COVID-19, presentíamos que iba a ser por un largo tiempo. Nos encomendamos al Señor, agradecidos por la oportunidad de apoyar a nuestros padres, aún sabiendo lo difícil que iba a ser el estar separados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A los pocos días de partir, se implementó una cuarentena nacional en el Reino Unido. Pasaron días, semanas y meses, hasta que después de 19 semanas de separación, pude tomar un vuelo a Irlanda del Norte. Fue un reencuentro muy especial, después de tanto tiempo aparte.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Algo que nos ayudó mucho durante el tiempo de separación fue el hablar cada día, por la mañana y por la noche. También orábamos el uno por el otro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fueron las oraciones de otras personas y nuestra dependencia diaria en el Señor la que sostuvo y enriqueció nuestro matrimonio durante estos meses.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En nuestros tiempos libres a veces veíamos la misma película a la misma hora. Como ambos servimos con Latin Link, tuvimos varias oportunidades para vernos en línea. Hemos visitado varias iglesias en el Reino Unido de forma virtual y también seguimos conectados con nuestra iglesia local en Lima. Estamos muy agradecidos a Dios por todo su cuidado y esperamos regresar al Perú a comienzos del próximo año.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pablo Turner, director internacional de Latin Link y Ruth Turner, coordinadora de cuidado integral de Latin Link",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  }
+ }
+}

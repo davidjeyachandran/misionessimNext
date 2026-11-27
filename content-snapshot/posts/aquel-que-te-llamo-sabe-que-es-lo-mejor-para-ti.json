@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.306Z\"},\"slug\":\"aquel-que-te-llamo-sabe-que-es-lo-mejor-para-ti\",\"title\":\"Aquel que te llamó, sabe qué es lo mejor para ti\",\"publishDate\":\"2012-06-01T00:10:00.000Z\",\"description\":\"En medio de una enfermedad, muchas preguntas aparecen en nuestra mente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1kG9e6fni07hi0HBauEfK8/36bf733e91ebd26eceb444e7349c153b/doc-10_4.jpg\",\"width\":343,\"height\":516,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.306Z"
+  },
+  "slug": "aquel-que-te-llamo-sabe-que-es-lo-mejor-para-ti",
+  "title": "Aquel que te llamó, sabe qué es lo mejor para ti",
+  "publishDate": "2012-06-01T00:10:00.000Z",
+  "description": "En medio de una enfermedad, muchas preguntas aparecen en nuestra mente.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1kG9e6fni07hi0HBauEfK8/36bf733e91ebd26eceb444e7349c153b/doc-10_4.jpg",
+   "width": 343,
+   "height": 516,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En medio de una enfermedad, muchas preguntas aparecen en nuestra mente. La enfermedad no sólo afecta el estado físico sino también el estado emocional y espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Myriam Hughes, médica y que sirvió en Nigeria con SIM, dice que no se pueden aislar los problemas físicos de los emocionales y viceversa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Somos seres integrales de modo que cualquier padecimiento que supuestamente inicia como un problema físico, tiene repercusiones en todas las esferas de nuestra vida”, dijo Myriam.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dorothea Kirkendall, misionera de Wycliffe, quien enseña y promueve la salud entre los misioneros, también habla de la relación entre salud física y emocional y la manera en que son afectadas las convicciones del misionero en medio de la enfermedad. “Cuando bajan las fuerzas físicas, se afecta lo que uno puede hacer físicamente. El misionero se desanima y pierde la visión clara de Dios y de las prioridades. Es un ciclo de enfermedad física, emocional y espiritual”, dijo Dorothea.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es en medio de esas circunstancias que las dudas aparecen, incluso en la razón por la que has sido llamado, así lo explica Fiona Hahn, Coordinadora de salud para la misión SIM. “Cuando estamos enfermos y solos, a veces nos preguntamos por qué se nos ocurrió estar tan lejos de casa. En estos momentos, si nuestro llamado misionero no está seguro, vamos a tener la tentación de abandonar las misiones y regresar a casa”, dijo Fiona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es en estas pruebas donde tu confianza en el Señor es desafiada, sólo puedes recurrir al que sabe lo que es mejor para ti y descansar en que, aun la enfermedad tiene un propósito para tu vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:36.098Z\"},\"slug\":\"que-los-ninos-ayuden-a-los-ninos\",\"title\":\"Que los Niños Ayuden a los Niños\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"“Pon a los niños a orar, eso es una buena experiencia. Los niños oran con mucha fe.” Moisés López, movilizador en México\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7f0lJn1pTWTnY6crbsdQK8/83f5987b508b8b5959e874ca097145bc/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":681,\"height\":455,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:59:36.098Z"
+  },
+  "slug": "que-los-ninos-ayuden-a-los-ninos",
+  "title": "Que los Niños Ayuden a los Niños",
+  "publishDate": "2014-04-01T00:00:00.000Z",
+  "description": "“Pon a los niños a orar, eso es una buena experiencia. Los niños oran con mucha fe.” Moisés López, movilizador en México",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7f0lJn1pTWTnY6crbsdQK8/83f5987b508b8b5959e874ca097145bc/2014-04-MovilJuventudVAMOS-pdf.png",
+   "width": 681,
+   "height": 455,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         },
+         {
+          "type": "underline"
+         }
+        ],
+        "value": "Promueve",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " las misiones, invitando a misioneros visitantes que compartan con ellos y que los hijos de los misioneros convivan.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         },
+         {
+          "type": "underline"
+         }
+        ],
+        "value": "Organiza",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": " ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "experiencias transculturales a corto plazo o enviar a sus jóvenes por medio de alguna agencia misionera que los organice.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         },
+         {
+          "type": "underline"
+         }
+        ],
+        "value": "Pon en contacto",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " a los niños con hijos de misioneros en el campo por Skype o por teléfono, carta o e-mail.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Shalom y Shirel son unas misioneritas que están representando a México, en la selva amazónica. Rogamos que las consideren como si fueran sus hijas/hermanas y oraran por ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:32.076Z\"},\"slug\":\"estrategia-divertida-pero-comprometida\",\"title\":\"Estrategia divertida pero comprometida\",\"publishDate\":\"2024-06-01T00:32:00.000Z\",\"description\":\"Lo primero que debemos tener en cuenta y lo más importante en una conferencia misionera o retiro para niños es el ambiente espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ztEXcbZ8C08nEhIeubGRa/62d2fcf07d6b8bd3b8a224ee6ac641eb/doc-32_5.jpg\",\"width\":185,\"height\":261,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:32.076Z"
+  },
+  "slug": "estrategia-divertida-pero-comprometida",
+  "title": "Estrategia divertida pero comprometida",
+  "publishDate": "2024-06-01T00:32:00.000Z",
+  "description": "Lo primero que debemos tener en cuenta y lo más importante en una conferencia misionera o retiro para niños es el ambiente espiritual.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ztEXcbZ8C08nEhIeubGRa/62d2fcf07d6b8bd3b8a224ee6ac641eb/doc-32_5.jpg",
+   "width": 185,
+   "height": 261,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo primero que debemos tener en cuenta y lo más importante en una conferencia misionera o retiro para niños es el ambiente espiritual. El equipo de trabajo debe planificar con anticipación tiempos de oración para definir el propósito, objetivos y metas de la conferencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es importante tener en cuenta que el compromiso del adulto garantiza el éxito de la actividad con los niños, el amor y la pasión que le demos al trabajo. El interés con que se prepara toda la logística permitirá que la presencia del Espíritu Santo ministre a los niños que van a asistir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Le sugiero que puedan tener en cuenta la preparación de estrategias y dinámicas de enseñanza que se apliquen a las diferentes capacidades de los niños, que el propósito siempre sea movilizar a los niños a su participación en La Gran Comisión, que transmitan la visión misionera de una manera estratégica divertida pero comprometida, que cada sesión de la conferencia sea impactante a la vida de los niños.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es recomendable buscar la asesoría y el apoyo de personas que hayan realizado conferencias misioneras para niños y puedan facilitar un taller de preparación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡La Misión de Dios es mucho más grande de lo que pensamos!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

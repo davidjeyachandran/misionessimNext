@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:26.838Z\"},\"slug\":\"un-misionero-atendido-sera-un-misionero-mas-efectivo\",\"title\":\"Un misionero atendido será un misionero más efectivo\",\"publishDate\":\"2011-03-01T00:04:00.000Z\",\"description\":\"Carlotita es una misionera que fue llamada por Dios a servir en Asia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"510YlBAown9qQ3QVl6AJ6i\"},\"slug\":\"/cuidado-pastoral\",\"title\":\"Cuidado Pastoral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5U3EC6MtSA7ZUXoyrd7DfD/58f1e6b554c8bb4791d80ee818a898c1/doc-4_5.jpg\",\"width\":141,\"height\":171,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:26.838Z"
+  },
+  "slug": "un-misionero-atendido-sera-un-misionero-mas-efectivo",
+  "title": "Un misionero atendido será un misionero más efectivo",
+  "publishDate": "2011-03-01T00:04:00.000Z",
+  "description": "Carlotita es una misionera que fue llamada por Dios a servir en Asia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5U3EC6MtSA7ZUXoyrd7DfD/58f1e6b554c8bb4791d80ee818a898c1/doc-4_5.jpg",
+   "width": 141,
+   "height": 171,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carlotita es una misionera que fue llamada por Dios a servir en Asia. Lo comunicó a su iglesia y su liderazgo le recomendó que se capacitara, así que lo hizo con una actitud humilde y además se involucró más en su congregación, sirviendo en donde se le abrieron puertas. Los líderes se sintieron complacidos al ver su respuesta y los miembros del comité de misiones se involucraron en diferentes áreas de su vida. Todos empezaron a trabajar para su envío: iglesia, agencia y equipo de campo. Pronto Carlotita fue al campo por un periodo específico de tiempo y al terminar volvió a su país de origen, esperando regresar al campo para quedarse a largo plazo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A su regreso, vivió un choque transcultural a la inversa. Era un tiempo difícil, a veces había desánimo, confusión y el enemigo quería trabajar en su mente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sin embargo, todo el equipo que la había ayudado para ir continuó alrededor de ella, acompañándola de cerca sin ahogarla.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El tiempo pasó y hoy, ella está lista para volver al campo. Todo su equipo de cuidado pastoral está enterado de cada situación en su vida y cada uno cumple su parte para seguir con el procedimiento, un proceso que continúa con éxito en la vida de una misionera de una Iglesia y que redunda para la Gloria de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En estos tres años han habido dudas, pruebas personales y familiares, presiones por diferentes lados con respecto a poder regresar al campo, en fin… de todo. Lo bueno es que siempre estuvo gente a mí alrededor diciéndome que era parte de un proceso, que debía seguir adelante y buscar a Dios. He aprendido mucho, he crecido, me he fortalecido y las pruebas han sido superadas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidado-pastoral",
+   "title": "Cuidado Pastoral"
+  }
+ }
+}

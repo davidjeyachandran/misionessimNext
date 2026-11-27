@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:15.099Z\"},\"slug\":\"ayudando-a-los-adolescentes\",\"title\":\"Ayudando a los adolescentes\",\"publishDate\":\"2023-12-01T00:36:00.000Z\",\"description\":\"Debes intentar de ver el regreso a través de los ojos de tu adolescente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5TOTrt4Umz1Xcfo2JA4Sqr/410d85799484d4695367606d8dd3e0fe/doc-36_5.jpg\",\"width\":748,\"height\":404,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:15.099Z"
+  },
+  "slug": "ayudando-a-los-adolescentes",
+  "title": "Ayudando a los adolescentes",
+  "publishDate": "2023-12-01T00:36:00.000Z",
+  "description": "Debes intentar de ver el regreso a través de los ojos de tu adolescente.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5TOTrt4Umz1Xcfo2JA4Sqr/410d85799484d4695367606d8dd3e0fe/doc-36_5.jpg",
+   "width": 748,
+   "height": 404,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debes intentar de ver el regreso a través de los ojos de tu adolescente. Puede ser que estén nerviosos y preocupados de entrar a la cultura y muy sensibles de situaciones que para ti no son difíciles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Habla con tu hijo de las cosas que esperas de él en diferentes situaciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Evita poner a tus hijos en la mira. Si te invitan a compartir sobre tu trabajo misionero a una iglesia, avísales con tiempo si quieren que participen. No los llames al frente a última hora.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Si sus amigos vienen a visitarle, haz un esfuerzo por ser sensible y no avergonzarlo. No les hables en otro idioma o cuentes una historia del campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Si tu adolescente se frustra o enoja, no te preocupes, es una parte normal de su proceso de readaptación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• La mejor manera de ayudar a tu adolescente es haciéndole saber que cuenta contigo y que pueden hablar de cualquier cosa que le preocupe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aurora Garza, socióloga en México",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "una parte importante de la vida estar en el extranjero. Ayude a sus hijos a despedirse bien.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recuérdales el por qué. ¿Por qué estamos aquí? ¿Qué estamos haciendo? Recuérdales lo positivo. Recuérdales que Jesús está con ellos y los está utilizando para cosas increíbles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mantente Práctico - Ponte en contacto con sus escuelas. ¿Qué necesitan para cerrar la vieja escuela? ¿Qué necesita la nueva escuela? Papeleo, exámenes, etc. Ropa para las nuevas temporadas en su país de origen. Citas con el médico. Las necesidades prácticas de nuestros hijos misioneros se acumulan rápidamente. Haga listas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Orar por Sabiduría - Necesitamos que Dios nos ayude.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

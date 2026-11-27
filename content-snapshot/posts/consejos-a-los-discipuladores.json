@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:51.500Z\"},\"slug\":\"consejos-a-los-discipuladores\",\"title\":\"Consejos a los discipuladores\",\"publishDate\":\"2025-06-01T00:15:00.000Z\",\"description\":\"Es importante saber qué es lo que estamos haciendo y cómo lo estamos haciendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ZkDy2b4vKQ8uBHoUlBjqs/eb2cbc447f3ecece27eb47027dc18bae/doc-15_3.jpg\",\"width\":357,\"height\":525,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:51.500Z"
+  },
+  "slug": "consejos-a-los-discipuladores",
+  "title": "Consejos a los discipuladores",
+  "publishDate": "2025-06-01T00:15:00.000Z",
+  "description": "Es importante saber qué es lo que estamos haciendo y cómo lo estamos haciendo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4ZkDy2b4vKQ8uBHoUlBjqs/eb2cbc447f3ecece27eb47027dc18bae/doc-15_3.jpg",
+   "width": 357,
+   "height": 525,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es importante saber qué es lo que estamos haciendo y cómo lo estamos haciendo. Mateo 28:19 es muy claro, Jesús dice que vayamos por todo El Mundo y que prediquemos el Evangelio, que hagamos discípulos, que los bauticemos, pero él dice cómo tenemos que hacer discípulos. Hacer discípulos está bien claro, nosotros lo complicamos. Jesús dijo, vayan y enséñenle a vivir las cosas que yo le enseñé a ustedes. Por esta razón mis consejos son: • El discipulado se hace a través de las relaciones, no se hace a través de escuelas. • El discipulado no se hace a través de púlpitos, ni a través de reuniones masivas, se hace personal uno a uno o en grupos muy pequeños. • El discipulado trasmite las enseñanzas de Jesús, pero también cómo se aplican a la vida cuando surgen dificultades. • Debe haber multiplicación de discípulos. Discípulos que hagan discípulos. • El discipulado requiere tiempo, intimidad con el Señor, comunión con quién se discípula, comunicación constante, tratando de vivir la vida juntos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:11.465Z\"},\"slug\":\"solo-nos-queda-obedecer\",\"title\":\"Solo nos queda obedecer\",\"publishDate\":\"2024-09-01T00:05:00.000Z\",\"description\":\"Me llamó la atención un grupo de migrantes haitianos que trabaja en los bateyes azucareros en República Dominicana donde viví ahí con sus familias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4TepkDIXKSW7iCiYpobPYL/062758d3dac9a6f1c28f1a550e1d426b/doc-5_6.jpg\",\"width\":388,\"height\":257,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:11.465Z"
+  },
+  "slug": "solo-nos-queda-obedecer",
+  "title": "Solo nos queda obedecer",
+  "publishDate": "2024-09-01T00:05:00.000Z",
+  "description": "Me llamó la atención un grupo de migrantes haitianos que trabaja en los bateyes azucareros en República Dominicana donde viví ahí con sus familias.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4TepkDIXKSW7iCiYpobPYL/062758d3dac9a6f1c28f1a550e1d426b/doc-5_6.jpg",
+   "width": 388,
+   "height": 257,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me llamó la atención un grupo de migrantes haitianos que trabaja en los bateyes azucareros en República Dominicana donde viví ahí con sus familias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al ser esta comunidad muy vulnerable y necesitada de Dios, me sentí motivado a ayudarles. Desde Santo Domingo, me trasladaba los fines de semana hacia La Romana (provincia del este del país) para ayudar a una pastora a establecer una iglesia, que en sus inicios, estuvo formada más por niños y adolescentes que por adultos, de los cuales solo se perdió uno y los demás, que ya crecieron, se mantienen perseverando en la común fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Considero que no importa la distancia, cuando el llamado es de Dios, solo nos queda obedecer. Hay más segmentos de la población que nos necesitan, que no conocen a Jesucristo, debemos hacer un alto en el camino y detenernos a ver quiénes son, como el Señor que encontró a la mujer samaritana en el pozo de Jacob y a través de ella toda una comunidad fue alcanzada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El reto de visión es nuestro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Francisco Camilo, colaborador del Equipo VAMOS",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

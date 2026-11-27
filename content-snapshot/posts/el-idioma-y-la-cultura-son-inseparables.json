@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:23.418Z\"},\"slug\":\"el-idioma-y-la-cultura-son-inseparables\",\"title\":\"El idioma y la cultura son inseparables\",\"publishDate\":\"2012-12-01T00:06:00.000Z\",\"description\":\"El aprendizaje de un idioma es una actividad social y no únicamente de estudio, que ayudará al misionero a familiarizarse con la gente y su cultura.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59i5xqgI8218p7CdJ76Z67\"},\"slug\":\"/idioma-y-cultura\",\"title\":\"Idioma y Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Ak1WpUfrtpV91HddAHF3H/3e0114522d7bbe9b84f235c386e77b1a/doc-6_3.jpg\",\"width\":537,\"height\":434,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:23.418Z"
+  },
+  "slug": "el-idioma-y-la-cultura-son-inseparables",
+  "title": "El idioma y la cultura son inseparables",
+  "publishDate": "2012-12-01T00:06:00.000Z",
+  "description": "El aprendizaje de un idioma es una actividad social y no únicamente de estudio, que ayudará al misionero a familiarizarse con la gente y su cultura.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3Ak1WpUfrtpV91HddAHF3H/3e0114522d7bbe9b84f235c386e77b1a/doc-6_3.jpg",
+   "width": 537,
+   "height": 434,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El aprendizaje de un idioma es una actividad social y no únicamente de estudio, que ayudará al misionero a familiarizarse con la gente y su cultura. Muchos afirman que la cultura y el idioma van juntos y son inseparables, por eso, necesitas aprender no sólo el idioma sino también la cultura. Cuando aprendas la cultura de las personas y la forma cómo ven el mundo, entenderás mejor el idioma de ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como alguien enviado a transmitir el mensaje de Jesucristo, tu habilidad para comunicarte en medio de un idioma diferente al tuyo, así como llevar dicho mensaje de acuerdo a la cultura que lo recibe, es fundamental.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El misionero colombiano Jesús Londoño dice que los misioneros latinos son reacios a aprender un nuevo idioma, esto es un obstáculo y limita el campo de acción de un misionero.El aprendizaje de una nueva lengua es casi puramente una cuestión de relaciones sociales. Donald Larson escribió: “No podemos explicar cómo es que se intercalan las dos actividades de aprender idiomas y de hacer amigos. Aun no podemos saber cómo es que nuestro aprendizaje del idioma se limita y detiene cuando no tenemos amigos que hablen ese nuevo idioma, y cómo es que nuestra amistad con ellos no crecerá a menos que aprendamos más de su idioma”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "De una manera semejante, Greg Thomson observó: “Hacemos de la lengua un objeto. Actuamos como si esta existiera fuera de la conexión con otros y como si fuera algo que pudiera aprenderse en un contexto aislado de las personas, para luego usarlo en nuestra relación frente a otros”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Según David Rising misionero de Peoples Mission International, la fluidez en un idioma foráneo no consiste sólo en la cantidad de vocabulario o el conocimiento de la gramática que tengas, sino también en la habilidad para comunicar las emociones, los sentimientos y la imaginación. Lo que nutre las emociones se da en la vida cotidiana y en las relaciones sociales normales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura",
+   "title": "Idioma y Cultura"
+  }
+ }
+}

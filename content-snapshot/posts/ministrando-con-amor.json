@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:11.767Z\"},\"slug\":\"ministrando-con-amor\",\"title\":\"Ministrando con amor\",\"publishDate\":\"2010-12-01T00:04:00.000Z\",\"description\":\"En una casa de Costa Rica, se encuentran muchas personas infectadas con el VIH.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3aEGpmSZjUycmoUwu4FBTW/98c72cf54acbec46597ee81ea47e4476/doc-4_5.jpg\",\"width\":173,\"height\":173,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:11.767Z"
+  },
+  "slug": "ministrando-con-amor",
+  "title": "Ministrando con amor",
+  "publishDate": "2010-12-01T00:04:00.000Z",
+  "description": "En una casa de Costa Rica, se encuentran muchas personas infectadas con el VIH.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3aEGpmSZjUycmoUwu4FBTW/98c72cf54acbec46597ee81ea47e4476/doc-4_5.jpg",
+   "width": 173,
+   "height": 173,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En una casa de Costa Rica, se encuentran muchas personas infectadas con el VIH. Han sido rechazados por sus familias, despedidos de sus trabajos y sin un lugar donde ir. A pesar de que el lugar es administrado por católicos, la puerta se abre para Julie junto a su esposo Alex Paniagua. Ellos son representantes de Conexión SIDA Latinoamérica, un ministerio de la misión cristiana OM. Con su equipo de voluntarios visitan el lugar. La gente está necesitada de un amigo y les dan un taller llamado “Canales de Esperanza”, responden a muchas de sus dudas sobre la enfermedad, hacen manualidades, oran, conversan y pasan tiempos juntos; aprovechando para llevarlos al conocimiento de la salvación en Jesucristo. Muchos han fallecido, pero tuvieron la oportunidad de recibir a Jesús y eso es lo que más les anima a seguir trabajando.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué hace Conexión SIDA?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conexión SIDA da un taller llamado “Canales de Esperanza”. Nos enfocamos en dar información básica de la parte médica, social y principios cristianos de cómo ser sal y luz a esta comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Enseñamos un curriculum llamado Encrucijadas. Dura un año y está diseñado para las escuelas. Trata temas de: Cómo valorarse, Tomar buenas decisiones y el tema de VIH y SIDA. También aprovechamos el Día Mundial del SIDA para desarrollar alguna actividad en donde podamos dar información de la enfermedad y una respuesta de cómo marcar una diferencia en la pandemia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Prácticamente trabajamos como voluntarios en hogares donde viven personas con VIH o con grupos de alto riesgo, como trabajadoras de comercio sexual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo desarrollaste pasión y amor por este ministerio?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creo que es un proceso para todos, Dios está en el trabajo de cambiarnos para que seamos más como Él y nuestra perspectiva del mundo y personas se alineen a la suya. Lo que me animó a seguir trabajando ahí es que es un campo listo para cosechar. Son personas que necesitan conocer del amor de Dios, de su perdón y restauración… no solamente físico, porque puede ser que Dios no los sane, pero sí espiritual y emocional.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julie y Alex tienen pasión por este servicio, una pasión que nace del amor por Jesús y lo que Él ha hecho en sus vida. Para ellos, presentar la verdad de Cristo a través de este ministerio es una excelente manera de ingresar a países de acceso creativo y seguir cumpliendo la gran comisión. Las oportunidades de servicio en este campo son innumerables, sólo debes estar dispuesto a obedecer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para los interesados en contactarse con este ministerio, comunicarse con Julie Paniagua, Representante de Conexión SIDA Latinoamérica Julie.paniagua@cr.om.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

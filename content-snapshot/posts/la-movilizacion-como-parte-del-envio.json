@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:34.883Z\"},\"slug\":\"la-movilizacion-como-parte-del-envio\",\"title\":\"La movilización como parte del envío\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“El crecimiento espiritual se mide basado en su conocimiento tanto como en su obediencia; en su caminar con Cristo, tanto como en su compromiso con la\\nmisión de Dios.” David Ruíz, director de la Comisión de Misiones de la Alianza Evangélica Mundial\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h7TQZXedy9rLKyRNg2nhL/54a5cf8b08594a9b4e8b57c6806a217c/pexels-pixabay-41949.jpg\",\"width\":2400,\"height\":1200,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:34.883Z"
+  },
+  "slug": "la-movilizacion-como-parte-del-envio",
+  "title": "La movilización como parte del envío",
+  "publishDate": "2021-12-01T00:00:00.000Z",
+  "description": "“El crecimiento espiritual se mide basado en su conocimiento tanto como en su obediencia; en su caminar con Cristo, tanto como en su compromiso con la\nmisión de Dios.” David Ruíz, director de la Comisión de Misiones de la Alianza Evangélica Mundial",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6h7TQZXedy9rLKyRNg2nhL/54a5cf8b08594a9b4e8b57c6806a217c/pexels-pixabay-41949.jpg",
+   "width": 2400,
+   "height": 1200,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La agencia local le enfatizó a María que no debe salir sin el respaldo de su iglesia, y sin haber formado su equipo apoyo. Es así que ella se dedico casi 3 años en la oración y la movilización de su iglesia. Ella invirtió en algunos cursos misioneros para que sus pastores pudieran ir, también participo de las actividades que la iglesia realizaba para que sus pastor y líderes vieran que ella está con la misma visión de la iglesia. Además, estos espacios le permitían compartir con la congregación de una forma más personal.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Viajó a cada zona del país donde su denominación estaba representada y les presento su proyecto misionero. Un pastor líder del área de misiones fue tocado y desafiado por el curso VAMOS, el pidió replicar este curso en la iglesia, y luego en la directiva de misiones, y en las otras las iglesias. El curso VAMOS ha sido dictado a más de 1000 personas en las diferentes regiones del país. Y ahora vemos a las congregaciones apasionadas y motivadas a la oración, ofrenda y el envío.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "María está ahora en el campo, con el apoyo de su iglesia y con el curso se ha desarrollado la estructura para otros sepan como movilizar a todas las iglesias de su denominación en el país. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Julieta Murillo, directora de SIM Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

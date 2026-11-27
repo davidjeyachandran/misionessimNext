@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:40.756Z\"},\"slug\":\"los-leprosos-del-siglo-xxi\",\"title\":\"Los leprosos del siglo XXI\",\"publishDate\":\"2013-03-01T00:05:00.000Z\",\"description\":\"Quizás la gente miserable en este planeta es aquella que sufre de fístulas obstétricas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13EOHIGgSdEN316UG6nw5V/2bb81b6ac6f9a824114f56ddb13bc9e6/doc-5_3.jpg\",\"width\":508,\"height\":667,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:40.756Z"
+  },
+  "slug": "los-leprosos-del-siglo-xxi",
+  "title": "Los leprosos del siglo XXI",
+  "publishDate": "2013-03-01T00:05:00.000Z",
+  "description": "Quizás la gente miserable en este planeta es aquella que sufre de fístulas obstétricas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/13EOHIGgSdEN316UG6nw5V/2bb81b6ac6f9a824114f56ddb13bc9e6/doc-5_3.jpg",
+   "width": 508,
+   "height": 667,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Quizás la gente miserable en este planeta es aquella que sufre de fístulas obstétricas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta es un mal de nacimiento, frecuentemente sufrido por una adolescente de África o Asia cuya pelvis no está completamente desarrollada. Ella sufre de parto obstruido, no tiene acceso a una cesárea y soporta lesiones internas que la dejan incontinente – constantemente goteando orina y a veces heces por la vagina.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ella apesta. Se vuelve una forastera. Generalmente es abandonada por su esposo y forzada a vivir sola en las afueras de su pueblo. Es objeto de burla, está desconcertada, humillada y desolada, frecuentemente sintiéndose maldecida por Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Son los leprosos del siglo XXI, y existen tres o cuatro millones de ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aterrorizadas, avergonzadas y frecuentemente lamentando la pérdida de un niño nacido muerto, las que sufren de fístulas son echadas de sus matrimonios y hogares. Son incapaces de trabajar, socializar o incluso de alimentarse. Como se podría esperar esta condición es tan devastadora que puede llevar a una severa depresión e incluso al suicidio. La vasta mayoría de ellos son musulmanes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Casi la cosa más feliz que le puede suceder a semejante mujer es un encuentro con el Dr. Lewis Wall, un ginecólogo obstetra de la Universidad Washington de St. Louis. El Dr. Walt ha dedicado su vida a ayudar estas mujeres sin voz, promoviendo cirugías de $300 para reparar las fístulas y generalmente devolverles a las pacientes la salud completa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No hay experiencia más reconfortante que una restauración de fístula exitosa”, reflexiona el Dr. Wall. “Existen muchas operaciones que solucionan un problema, pero esta transforma la vida de muchos que la reciben. Es sorprendente. Tomas a un ser humano que está en el abismo de la desesperación y - ¡bum! – tienes a una mujer transformada. Ella ha recuperado su vida”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En Liberia vi a una mujer que había desarrollado una fístula hace 35 años. Resultó ser una pequeña lesión; en 20 minutos fue restaurada. Por la falta de una operación de 20 minutos, esta mujer había vivido en una piscina de orina por 35 años.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El país del Oeste de África Nigeria recientemente aprobó el plan del Dr. Wall para un hospital de fístulas afiliado a un hospital para la lepra existente dirigido por la misión SIM. Además de restaurar fístulas el hospital también organizará esfuerzos de alcance para promover la salud materna y reducir las muertes a la hora del parto. También promoverá la educación y los esfuerzos de micro-finanzas para capacitar a las mujeres.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fuente: El New York Times",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  }
+ }
+}

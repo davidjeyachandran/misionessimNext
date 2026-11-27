@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:37.558Z\"},\"slug\":\"visa-para-una-mision\",\"title\":\"Visa para una misión\",\"publishDate\":\"2010-05-01T00:03:00.000Z\",\"description\":\"Doris estaba involucrada en su iglesia local en Ecuador sirviendo entre niños y jóvenes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/8qhYTT2rC5qZSCpxfYaTs/2f04a1fe809dffbfbe4767284833a0b0/doc-3_4.jpg\",\"width\":432,\"height\":288,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:37.558Z"
+  },
+  "slug": "visa-para-una-mision",
+  "title": "Visa para una misión",
+  "publishDate": "2010-05-01T00:03:00.000Z",
+  "description": "Doris estaba involucrada en su iglesia local en Ecuador sirviendo entre niños y jóvenes.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/8qhYTT2rC5qZSCpxfYaTs/2f04a1fe809dffbfbe4767284833a0b0/doc-3_4.jpg",
+   "width": 432,
+   "height": 288,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Doris estaba involucrada en su iglesia local en Ecuador sirviendo entre niños y jóvenes. Un día fue a una reunión del ministerio de misiones y su corazón saltó con la idea de ser misionera. Dios había puesto ese sueño en su corazón: que quería usarla en las misiones. Hoy se encuentra como misionera asociada de SIM, trabajando en África entre grupos musulmanes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Siempre tuve un gran interés en las misiones, así que decidí orar y esperar, pero no sin hacer nada. Me mantuve sirviendo en el ministerio de misiones y en otros ministerios de la iglesia. También trabajando en mi profesión, que es Ingeniería Comercial en Productividad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces tardamos mucho en obedecer al llamado por temor a equivocarnos. No queremos hacer nada hasta que los cielos se abran y Dios nos diga en forma audible que nos ha llamado. Otra veces pensamos que tenemos llamado a misiones transculturales y no queremos servir en ningún otro ministerio. Eso definitivamente no da testimonio de haber sido llamado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si estás siendo llamado a la misión: Go for it!. Busca a tu alrededor y aprovecha todas las oportunidades que tengas para aprender y servir con respecto a misiones. He aprendido que Dios usa lo que vivimos para hacernos crecer y si tal vez no eres llamado a misiones pero lo intentaste, habrás aprendido un montón en el proceso y Dios lo utilizará para tu verdadero llamado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  }
+ }
+}

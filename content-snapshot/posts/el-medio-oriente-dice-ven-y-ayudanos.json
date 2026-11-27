@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:13.718Z\"},\"slug\":\"el-medio-oriente-dice-ven-y-ayudanos\",\"title\":\"El Medio Oriente dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:13:00.000Z\",\"description\":\"El Medio Oriente sigue siendo una de las regiones menos alcanzadas del mundo, con comunidades que tienen poco o ningún acceso al evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ByvFBwy8BbP367BQ2vsSI/38890132c49c7e6e362213f4249caee6/doc-13_5.jpg\",\"width\":517,\"height\":1131,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-22T10:27:13.718Z"
+  },
+  "slug": "el-medio-oriente-dice-ven-y-ayudanos",
+  "title": "El Medio Oriente dice: ¡VEN y ayúdanos!",
+  "publishDate": "2026-06-01T00:13:00.000Z",
+  "description": "El Medio Oriente sigue siendo una de las regiones menos alcanzadas del mundo, con comunidades que tienen poco o ningún acceso al evangelio.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6ByvFBwy8BbP367BQ2vsSI/38890132c49c7e6e362213f4249caee6/doc-13_5.jpg",
+   "width": 517,
+   "height": 1131,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Medio Oriente sigue siendo una de las regiones menos alcanzadas del mundo, con comunidades que tienen poco o ningún acceso al evangelio. Las necesidades del evangelio son inmensas, y servir aquí les permite a los obreros participar en un privilegio único: ser parte de lo que Dios está haciendo entre personas que tienen muy pocas oportunidades de escuchar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Por qué los latinos deberían considerar servir en tu región? ¿Qué cualidades especiales aportan?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los obreros latinos aportan varias fortalezas que conectan profundamente con las culturas del Medio Oriente: una forma relacional de interactuar, fuertes valores comunitarios y una hospitalidad que encaja de manera natural con las normas locales. Estas cualidades se alinean muy bien con lo que se necesita para un ministerio a largo plazo basado en la confianza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta región no es una buena opción para quienes tienen dificultad para manejar la ambigüedad. Alguien que esté enfocado únicamente en usar dones específicos, en lugar de servir donde haya necesidad, puede encontrar este contexto difícil, ya que las visas y los roles disponibles pueden cambiar. Además, quienes no puedan o no estén dispuestos a seguir prácticas de seguridad o a aprender el idioma no serían una buena opción para este contexto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo quieren que oremos para que el Señor envíe más obreros a su región?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por favor oren para que el Señor llame a personas con carga por los pueblos no alcanzados, humildes, flexibles y dispuestas a invertir en un servicio a largo plazo. Oren por obreros que puedan mantener una presencia creíble y caminar con sabiduría en contextos sensibles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

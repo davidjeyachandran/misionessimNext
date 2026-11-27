@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:46.204Z\"},\"slug\":\"dios-puso-su-sentir\",\"title\":\"Dios puso su sentir\",\"publishDate\":\"2013-04-01T00:04:00.000Z\",\"description\":\"En el año 2004 mi papá tuvo la oportunidad de viajar para Italia por temas de salud, y luego de un tiempo por allá sintió el llamado misionero para Roma-Italia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/19nfaGbbwA8KG2ZVDM7UOL/67e524104032418a8be0203f416eeed8/doc-4_5.jpg\",\"width\":453,\"height\":520,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:46.204Z"
+  },
+  "slug": "dios-puso-su-sentir",
+  "title": "Dios puso su sentir",
+  "publishDate": "2013-04-01T00:04:00.000Z",
+  "description": "En el año 2004 mi papá tuvo la oportunidad de viajar para Italia por temas de salud, y luego de un tiempo por allá sintió el llamado misionero para Roma-Italia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/19nfaGbbwA8KG2ZVDM7UOL/67e524104032418a8be0203f416eeed8/doc-4_5.jpg",
+   "width": 453,
+   "height": 520,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el año 2004 mi papá tuvo la oportunidad de viajar para Italia por temas de salud, y luego de un tiempo por allá sintió el llamado misionero para Roma-Italia. Al regresar a Perú, nos compartió a mi mamá y a mí su llamado. Fue un proceso de casi dos años para que finalmente, junto a la iglesia donde trabajaba, nos enviarán para Europa. Llegamos en Setiembre del 2006 a Madrid-España estableciéndonos inicialmente ahí por casi 2 años. Siendo hija de pastores y habiendo estudiado siempre en un colegio cristiano, a las 2 semanas de estar en Madrid me matricularon en un instituto del estado. Recuerdo haber entrado al salón de clases y que literalmente todos me vieran como “bicho raro”. El no hablar el español del país, no pronunciar la “z” o no usar el “vale”, marcaron una brecha entre mis compañeros del salón y yo. Me afectó bastante encontrarme en un país tan lejano del cual no me sentía parte, me preguntaba ¿qué estaba haciendo mal?, ¿cómo podía dejar de sentirme así? Conversando con unas personas me explicaron lo “normal” del proceso que estaba atravesando, llamado “choque cultural”. De hecho lo era, mi cultura, valores, creencias frente a un país bastante liberal y reacio a todo lo que trata de Dios. Luego del tiempo en España, nos fuimos para Italia. Un domingo por la noche salió mi avión hacia la ciudad de Roma. Nos establecimos en una casa muy grande y bastante fría en un pueblo muy pintoresco, Monterotondo. El lunes por la mañana mi papá me despertó diciéndome: “Carla tienes que ir a clases”. Mi reacción instantánea fue: ¿Qué? ¿Cómo voy a ir a clases si ni siquiera sé decir hola? Me alisté, fui a la librería y compré un cuaderno. Llegando al instituto, entré a la clase que me tocaba, me senté al lado de una chica “Giulia” bastante amable, le pregunté si hablaba inglés y su respuesta fue cero. Gracias a la ayuda de Dios y a la de mis padres, pude culminar mis estudios secundarios y técnicos satisfactoriamente. Les confieso que fue DURO, hubieron personas, pruebas, caídas pero nada que El Señor no haya podido suplir, ayudar y restablecer. Ahora me encuentro en mi país de origen estudiando una segunda carrera y trabajando como diseñadora gráfica. Las misiones son difíciles, pero TODA obra que sea para Él, tarde o temprano trae frutos para nuestras vidas y sobretodo que en base a nuestras experiencias podemos ayudar otras vidas. Al comienzo no tuve el mismo sentir que mis padres sin embargo, Dios perfeccionó cada área y el sentir en mí hasta que finalmente el llamado misionero a Europa llegó a lo más profundo de mi corazón. “También te di por luz de las naciones, para que seas mi salvación hasta lo postrero de la tierra” Isaias 49:6b",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carla Antinori, hija de misioneros que sirvieron en Italia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/hijos-de-misioneros",
+   "title": "Hijos de Misioneros"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:20.895Z\"},\"slug\":\"cuando-un-misionero-peca\",\"title\":\"Cuando un misionero peca\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Cuando estás fuera de tu país y de la cobertura espiritual de tu iglesia, la tentación es mayor. Satanás está como un león rugiente buscando a quién devorar (1 Pedro 5:18).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Isys4zc7BTa8YoIwIcNko/75904ec3a3340928d833dbfa2aa172d1/pexels-nathan-cowley-897817.jpg\",\"width\":5760,\"height\":3840,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:20.895Z"
+  },
+  "slug": "cuando-un-misionero-peca",
+  "title": "Cuando un misionero peca",
+  "publishDate": "2015-12-01T00:00:00.000Z",
+  "description": "Cuando estás fuera de tu país y de la cobertura espiritual de tu iglesia, la tentación es mayor. Satanás está como un león rugiente buscando a quién devorar (1 Pedro 5:18).",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2Isys4zc7BTa8YoIwIcNko/75904ec3a3340928d833dbfa2aa172d1/pexels-nathan-cowley-897817.jpg",
+   "width": 5760,
+   "height": 3840,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Él ataca continuamente a los misioneros, son sus blancos favoritos. El caer en pecado es algo que les pasa a todos. Eres humano y estás expuesto a muchas tentaciones, tienes mucha presión como un misionero y necesitas preguntarte a ti mismo: ¿Con quién puedo hablar de esto? ¿Cómo lidio con esta situación?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El misionero Luis Ernesto Juárez aconseja, “necesitamos que otros escuchen y caminen con nosotros. Necesitamos el consejo de un amigo comprensivo. Si un misionero ha pecado, se sentirá avergonzado. Aun aunque se haya arrepentido y el Señor lo haya perdonado, él tendrá miedo de los juzgamientos y la desaprobación si lo confiesa a sus líderes. Él necesita decírselo a alguien que pueda aconsejarlo y animarlo. David dice en el Salmo 22: “Cuando me mantuve en silencio, mis huesos se malograron”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es verdad que él dice esto sobre confesarle algo a Dios, pero también hay riqueza en confesárselo a un amigo que sabe cómo escuchar. Ser ese amigo no significa cubrir errores. Significa tratar de entender la situación sin juzgar o acusar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitas tener uno o dos amigos con quien puedas hablar sobre estos asuntos difíciles. Estos son amigos que conocen tu debilidad y tienen permiso para hacer las preguntas incómodas que no dejarías que otros hicieran.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitas gente que esté dispuesta a ayudarte especialmente si has caído en pecado. Deben ser maduros, capaces de darte un buen consejo y que sepan cómo cuidar de ti.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  }
+ }
+}

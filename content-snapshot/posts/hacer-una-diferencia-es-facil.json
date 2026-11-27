@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:22.035Z\"},\"slug\":\"hacer-una-diferencia-es-facil\",\"title\":\"Hacer una diferencia es fácil\",\"publishDate\":\"2022-06-02T00:24:00.000Z\",\"description\":\"Luis Rodas y Liss de Rodas son socios fundadores de Grupo Macro, con más de 5000 empleados en empresas de infraestructura, instalaciones industriales, fábricas \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4KAorl6iC7Bk1GtKoYmxxn/81f529acb151d091c07e561f625af8a3/doc-24_4.jpg\",\"width\":291,\"height\":429,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:22.035Z"
+  },
+  "slug": "hacer-una-diferencia-es-facil",
+  "title": "Hacer una diferencia es fácil",
+  "publishDate": "2022-06-02T00:24:00.000Z",
+  "description": "Luis Rodas y Liss de Rodas son socios fundadores de Grupo Macro, con más de 5000 empleados en empresas de infraestructura, instalaciones industriales, fábricas ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4KAorl6iC7Bk1GtKoYmxxn/81f529acb151d091c07e561f625af8a3/doc-24_4.jpg",
+   "width": 291,
+   "height": 429,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luis Rodas y Liss de Rodas son socios fundadores de Grupo Macro, con más de 5000 empleados en empresas de infraestructura, instalaciones industriales, fábricas y construcción de viviendas y edificios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En negocios donde la gente no honra su palabra, no cumple los plazos, se abusa de los clientes cobrando y sin respetar el valor de los contratos, si tú estás comprometido con tus clientes, pero comprometido con el Señor, a hacer una diferencia es fácil”, dijo Luis.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Siempre contratan a gente cristiana y hacen un discipulado con ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Con colaboradores que tengan estos principios, es más fácil permear en toda nuestra compañía”, Liss dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios les ensenó, aún de novios, por la experiencia en el Congreso de COMIBAM en el 87’ en Sao Paulo, Brasil. Como voluntarios del evento Luis y Liss conocieron muchos misioneros y muchos temas misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Terminando COMIBAM, comienzo la compañía, entendiendo el tema de la empresarialidad como un llamado, uno que exigía el establecimiento de los principios del Reino y ponerlos en práctica en los negocios”, dijo Luis.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tuvieron que enfrentar la mentalidad de la Iglesia,de que hacer negocios era realmente algo mal visto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Pudimos entender que lo que estábamos soñando no estaba mal ni en desacuerdo con la Palabra de Dios, sino que realmente deberíamos de forjar y trabajar por ese sueño. Es lo que hemos hecho hasta ahora, porque el negocio y la empresa que tenemos lo hemos hecho con una dedicación, sabiendo que",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

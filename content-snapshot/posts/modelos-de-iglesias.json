@@ -1,0 +1,203 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:22.300Z\"},\"slug\":\"modelos-de-iglesias\",\"title\":\"Modelos de Iglesias\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"Hay diferentes modelos de iglesias que Dios utiliza para la extensión de Su reino. Cada modelo puede funcionar y adaptarse a diferentes lugares.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ldSLWlFBOAzuKgrhVc2m1/f8608fce71723edb074668f5e869b68b/modelos_de_iglesias.jpg\",\"width\":324,\"height\":96,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/modelos-de-iglesias\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:24:22.300Z"
+  },
+  "slug": "modelos-de-iglesias",
+  "title": "Modelos de Iglesias",
+  "publishDate": "2020-01-30T00:00:00.000Z",
+  "description": "Hay diferentes modelos de iglesias que Dios utiliza para la extensión de Su reino. Cada modelo puede funcionar y adaptarse a diferentes lugares.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/ldSLWlFBOAzuKgrhVc2m1/f8608fce71723edb074668f5e869b68b/modelos_de_iglesias.jpg",
+   "width": 324,
+   "height": 96,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/modelos-de-iglesias\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Según el libro “Sembrando iglesias saludables” existen más de 22 modelos de plantación de iglesias. Mencionamos algunas de las más conocidas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Modelo Madre-Hija:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El método más usado. La iglesia envía a familias y líderes a un nuevo sector y les provee recursos económicos y apoyo, por un tiempo hasta que estén establecidas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Modelo Celular:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Utilizando los grupos pequeños y las reuniones en hogares como el eje central del quehacer de la iglesia. Se anticipa la multiplicación de células y, por ende, de los líderes.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Modelo Pionero Independiente:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "En este modelo la iglesia se establece en un lugar no evangelizado anteriormente. La iglesia es sembrada por un obrero que no posee apoyo institucional alguno. Una vez que la iglesia queda plantada, el pionero suele buscar un nuevo lugar donde plantar otra iglesia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Iglesias en Casas:",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         },
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se parecen a las iglesias célula, pero normalmente no están organizadas bajo una autoridad o jerarquía de autoridades. Son autónomas, con un liderazgo de hermanos con formación teológica y es una iglesia de pocos miembros, pero con identidad propia. Estas iglesias son muy usadas hoy en día en los países donde hay persecución.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

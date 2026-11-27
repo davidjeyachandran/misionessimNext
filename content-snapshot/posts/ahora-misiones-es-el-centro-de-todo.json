@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:19.388Z\"},\"slug\":\"ahora-misiones-es-el-centro-de-todo\",\"title\":\"Ahora misiones es el centro de todo\",\"publishDate\":\"2024-06-01T00:07:00.000Z\",\"description\":\"Siempre había estado activo en todas las actividades de mi iglesia, participando y apoyando en todos los trabajos encomendados, pero no fue hasta que asistí a e\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Wm7e9I9h9aESIpwWR4XaV/8da6c536071b9f8562deccc4c58c8dd9/doc-7_3.jpg\",\"width\":237,\"height\":327,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:19.388Z"
+  },
+  "slug": "ahora-misiones-es-el-centro-de-todo",
+  "title": "Ahora misiones es el centro de todo",
+  "publishDate": "2024-06-01T00:07:00.000Z",
+  "description": "Siempre había estado activo en todas las actividades de mi iglesia, participando y apoyando en todos los trabajos encomendados, pero no fue hasta que asistí a e",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5Wm7e9I9h9aESIpwWR4XaV/8da6c536071b9f8562deccc4c58c8dd9/doc-7_3.jpg",
+   "width": 237,
+   "height": 327,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Siempre había estado activo en todas las actividades de mi iglesia, participando y apoyando en todos los trabajos encomendados, pero no fue hasta que asistí a este evento, un campamento de una semana con enfoque misionero, que cambió mi vida, y misiones vino a ser ahora el centro de todo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Misiones era un tema común como cualquier otro, un ministerio más, pero llegué a estar en medio de la etnia Wixarika, conviviendo con ellos, aprendiendo de su cultura, conociendo su estilo de vida, pero también viendo la gran necesidad que tienen de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vino a mi vida el pasaje, donde menciona que Jesús al ver la multitud sintió compasión de ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dejando Huella Aventura Wixarica, se llevó a cabo en la Sierra del Nayar, en el Estado de Nayarit en México, en agosto del 2021, esto cambió y trasformó mi vida, y me hizo descubrir el llamado de Dios para este tiempo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Actualmente, me encuentro terminando la escuela de misiones y me estoy preparando para servirle en el campo. Creo que todos hemos sido llamados, solo que algunos aún no lo descubren.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

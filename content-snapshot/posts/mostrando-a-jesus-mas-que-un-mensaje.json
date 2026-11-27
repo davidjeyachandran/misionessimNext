@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:17.822Z\"},\"slug\":\"mostrando-a-jesus-mas-que-un-mensaje\",\"title\":\"Mostrando a Jesús más que un mensaje\",\"publishDate\":\"2022-06-02T00:17:00.000Z\",\"description\":\"Los profesionales que contestaron una encuesta con 130 latinos nos cuentan cómo es evangelizar en el trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QztMcJdLSUpxD3MyrBxac/c3d14c050b29fb23619190ecfaa65d04/doc-17_7.jpg\",\"width\":727,\"height\":531,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:17.822Z"
+  },
+  "slug": "mostrando-a-jesus-mas-que-un-mensaje",
+  "title": "Mostrando a Jesús más que un mensaje",
+  "publishDate": "2022-06-02T00:17:00.000Z",
+  "description": "Los profesionales que contestaron una encuesta con 130 latinos nos cuentan cómo es evangelizar en el trabajo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6QztMcJdLSUpxD3MyrBxac/c3d14c050b29fb23619190ecfaa65d04/doc-17_7.jpg",
+   "width": 727,
+   "height": 531,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los profesionales que contestaron una encuesta con 130 latinos nos cuentan cómo es evangelizar en el trabajo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es aprovechar los tiempos de conversación en el almuerzo cuando los compañeros te cuentan sus problemas, ser un verdadero amigo que apoya en todo lo posible. Ser honesto en todo el trabajo que hacemos, respetando los horarios, no maquillando nada, generando confianza”, comentó Katherine de Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Lo hago cada vez que tengo la oportunidad. He compartido Nuevos Testamentos con clientes, y he orado por algunas personas en el ambiente de trabajo”, comentó Daniel de Ecuador.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es muy diferente, no es directo ni en un solo evento, sino estratégicamente relacional a través del tiempo, mostrando a Jesús en nuestra persona más que en un mensaje evangelístico”,",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "24 % Animando, hablando de la Palabra o mi fe",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "comentó Julio de México.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“A veces pienso que mis compañeros son los cerdos o perrillos que rechazan el evangelio. Porque de la nada hacen «chistes» sobre el Dios de la Biblia o la iglesia. ¿Es así en todo sitio secular?” Alex de Ecuador comentó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“He dado testimonio de Dios y he compartido de mi experiencia con Dios. He sembrado, pero no he cosechado. Que sean tierra fértil y otro coseche”, dijo Alex.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No soy buena evangelizando porque me da algo de pánico escénico, pero siempre procuro que mi comportamiento hable más que mis palabras”, comentó Keyla de Colombia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Me gustaría aprender formas de presentar el Evangelio que no sean tan directas, pues causa rechazo muchas veces. Lo intenté y es frustrante, siento que no soy útil para evangelizar en el trabajo”, comentó Marcelo de Bolivia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:31.121Z\"},\"slug\":\"ellos-estan-deslumbrados-por-el-espanol\",\"title\":\"Ellos están deslumbrados por el español\",\"publishDate\":\"2022-06-02T00:39:00.000Z\",\"description\":\"Hoy son cada vez más las personas que buscan aprender español.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4JgNdIeTJAiyRgQHGcczyF/b7f6cd6a648fb987b993350032ad69f7/doc-39_4.jpg\",\"width\":413,\"height\":310,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:31.121Z"
+  },
+  "slug": "ellos-estan-deslumbrados-por-el-espanol",
+  "title": "Ellos están deslumbrados por el español",
+  "publishDate": "2022-06-02T00:39:00.000Z",
+  "description": "Hoy son cada vez más las personas que buscan aprender español.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4JgNdIeTJAiyRgQHGcczyF/b7f6cd6a648fb987b993350032ad69f7/doc-39_4.jpg",
+   "width": 413,
+   "height": 310,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy son cada vez más las personas que buscan aprender español. Esto ha permitido que se abran puertas para los misioneros profesionales en la enseñanza de este idioma. Profesores de español, traductores y más, han encontrado en esta actividad el fundamento para obtener una visa y quedarse en un país de acceso restringido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Karuna, salvadoreña misionera en Asia ha enseñado español durante seis años, vio cómo el español comenzó a ganar popularidad en el continente asiático.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Actualmente tiene mucha demanda como un lenguaje comercial en varios países. Las personas lo buscan como una vía para conseguir empleo o viajar a España o Latinoamérica”, comentó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gabriela y su esposo, argentinos, han servido en Asia durante 15 años, nueve de ellos como profesores. Para este matrimonio, los no hispanohablantes están deslumbrados por el español, lo que representa una gran oportunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Están deslumbrado por nuestras libertades, forma de ser, diversidad cultural a pesar de tener una lengua en común sin violencia. Es algo único en nuestra especie para la concepción asiática. Así que están muy interesados en saber más y también en tener relaciones comerciales y de amistad con nosotros”, mencionaron.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En ambos casos los misioneros comentan que enseñar español es una gran oportunidad para los obreros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sobre todo en países de difícil acceso, es una buena plataforma para permanecer por largo tiempo en el campo porque nos da una identidad ante las autoridades migratorias y con la comunidad también”, finalizó Karuna.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

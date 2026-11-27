@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:26.671Z\"},\"slug\":\"nadie-me-dijo-cuanto-doleria\",\"title\":\"Nadie me dijo cuánto dolería\",\"publishDate\":\"2022-12-01T00:32:00.000Z\",\"description\":\"Cuando decidí ser misionero, sabía que levantar fondos sería un trabajo duro. No es fácil hacer que la gente se separe de su billetera, para ofrendar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3HatVymNdzLX5zj2EJioX4/0dab2d7ce1286329499b35e39fc689e7/doc-32_3.jpg\",\"width\":326,\"height\":190,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:26.671Z"
+  },
+  "slug": "nadie-me-dijo-cuanto-doleria",
+  "title": "Nadie me dijo cuánto dolería",
+  "publishDate": "2022-12-01T00:32:00.000Z",
+  "description": "Cuando decidí ser misionero, sabía que levantar fondos sería un trabajo duro. No es fácil hacer que la gente se separe de su billetera, para ofrendar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3HatVymNdzLX5zj2EJioX4/0dab2d7ce1286329499b35e39fc689e7/doc-32_3.jpg",
+   "width": 326,
+   "height": 190,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando decidí ser misionero, sabía que levantar fondos sería un trabajo duro. No es fácil hacer que la gente se separe de su billetera, para ofrendar. Pero no tenía idea de que levantar fondos fuera una experiencia tan dolorosa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un rechazo que no vino de familia o amigos, más bien de un comité de misiones que cuestionó mi amor por mi familia, aduciendo que como padre no debía de llevar a mis pequeños a un país tan peligroso. Dijeron que tenía una visión muy romántica de las misiones y que no tenía idea de lo que venía. Tal vez daba la impresión de ser inseguro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me alegró saber que mi iglesia me apoyaría, pero cuando supe que solo lo harían con un 3% de mi presupuesto, una cantidad tan pequeña, fue triste. Una iglesia grande donde estuve sirviendo por casi 20 años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mirando mi presupuesto y memorizando lo que faltaba. Un peso sobre mis hombros, una nube sobre mi cabeza que me agotaba. No sabía si llegaría a mi meta en el tiempo pactado. Tal vez debería de cambiar mi fecha de salida y así decepcionar a quienes me apoyaron y perder un pedazo de mi alma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi corazón estaba a punto de explotar. No quería seguir llenando formularios o sentir que era ignorado, sentirme juzgado por aquellos que me decían cómo debía de hacerlo, críticos, sentado esperando una oportunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero, Dios usa esta experiencia para moldearme.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Y sé que lo ha hecho, de rodillas en oración tantas veces. Siento que esto quiebra mi orgullo y necesito confiar en Dios como nunca lo he hecho.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Odio el proceso, pero sé que es necesario, quiero luchar contra Dios toda la noche y finalmente irme con la verdad, porque de otra manera no hubiese podido aprender.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Alex, misionero por salir al campo",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

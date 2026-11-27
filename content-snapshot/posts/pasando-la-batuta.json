@@ -1,0 +1,181 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:42.523Z\"},\"slug\":\"pasando-la-batuta\",\"title\":\"Pasando la batuta\",\"publishDate\":\"2023-03-01T00:02:00.000Z\",\"description\":\"No se enseña tanto sobre ello en los seminarios, tampoco se habla mucho de ello en las escuelas de misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2f7BdZ6IjTlRiOP5lokQcC/a3aed8b0594dc6a8232dcaa56906c575/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:42.523Z"
+  },
+  "slug": "pasando-la-batuta",
+  "title": "Pasando la batuta",
+  "publishDate": "2023-03-01T00:02:00.000Z",
+  "description": "No se enseña tanto sobre ello en los seminarios, tampoco se habla mucho de ello en las escuelas de misiones.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2f7BdZ6IjTlRiOP5lokQcC/a3aed8b0594dc6a8232dcaa56906c575/doc-2_7.jpg",
+   "width": 166,
+   "height": 234,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No se enseña tanto sobre ello en los seminarios, tampoco se habla mucho de ello en las escuelas de misiones. Y aunque se aprenden las lecciones en papel, es difícil ponerlas en práctica en el momento adecuado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es un tema que nos afecta a todos y afecta al ministerio que Dios nos ha llamado a realizar. La forma como entramos y cómo salimos de un ministerio es importante.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La sucesión, o la transferencia de liderazgo, quizás sea una de las cosas más difíciles de hacer en la obra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Anne Graham Lotz, hija del evangelista Billy Graham, dijo: “No es cómo empiezas tu vida lo que cuenta, sino cómo la terminas”, y podemos aplicarlo al ministerio. Importa más cómo terminamos un ministerio que cómo lo empezamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunas de las solicitudes de entrevistas que hicimos para esta edición fueron respondidas con frases como “No sé mucho sobre el tema”, pero gracias a Dios tenemos varios testimonios de personas que sí han vivido situaciones relacionadas al tema.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Según un estudio de 3500 líderes cristianos, solo un tercio terminó de forma correcta. Aun en la Biblia, fueron muchos más los líderes que terminaron mal que aquellos que terminaron bien.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Por qué es tan difícil? Las razones podrían ser: No planificar bien, no comunicar bien, el orgullo, entre otras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestro mayor deseo es que esta edición sirva para educarnos acerca de este tema tan crucial y al mismo tiempo que recibamos inspiración para que cuando llegue el tiempo de finalizar nuestra obra de corto mediano o largo plazo, entreguemos la batuta de la manera correcta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestro servicio es para Dios y para Su gloria. Que nuestra salida también le dé gloria y que al final podamos escuchar “Bien hecho mi buen siervo fiel” (Mateo 25:23).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Oficina de Latinoamérica Directora: Julieta Murillo",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escríbenos a:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para dar una ofrenda:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

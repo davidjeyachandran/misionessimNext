@@ -1,0 +1,159 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:29.926Z\"},\"slug\":\"valores-que-marcan-la-diferencia\",\"title\":\"Valores que marcan la diferencia\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Filemón tenía características propias de una personalidad e identidad en Cristo. Al ver a Filemón, hay características que los jóvenes con llamado deben tener:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4QV7BrcJee4Sgptqqkz3nc/cd7a1cff83f61c4fc05344f44f04148f/valores_que_marcan_la_diferencia.jpg\",\"width\":651,\"height\":327,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/valores-que-marcan-la-diferencia\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:25:29.926Z"
+  },
+  "slug": "valores-que-marcan-la-diferencia",
+  "title": "Valores que marcan la diferencia",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Filemón tenía características propias de una personalidad e identidad en Cristo. Al ver a Filemón, hay características que los jóvenes con llamado deben tener:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4QV7BrcJee4Sgptqqkz3nc/cd7a1cff83f61c4fc05344f44f04148f/valores_que_marcan_la_diferencia.jpg",
+   "width": 651,
+   "height": 327,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/valores-que-marcan-la-diferencia\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un joven colaborador: No solo en la iglesia local, sino en la familia, hogar, estudios y sociedad (Fil. 1:1). ¿Qué clase de colaboración quiere Jesús? Jóvenes diferentes, llenos de Dios y Su santidad, que amen a los perdidos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un joven con gracia: Pablo siempre tenía presente Filemón (Fil. 1:4). Cuán importante es que la gente nos recuerde por nuestras acciones, buena conducta y que hemos hecho la diferencia en el mundo. ¿Cómo quieres ser recordado?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un joven que ama a Dios y a sus compañeros: Pablo dice: “Porque oigo” (Fil. 1:5). La gente hablaba del amor y la fe que Filemón mostraba, no solo con sus palabras sino con sus hechos. Tus hechos deben reflejar a Cristo, ¿lo hacen?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Un joven con conocimiento: El conocimiento de Filemón venía directamente de Cristo (Fil.1:6). Nuestras comunidades claman por jóvenes, llenos del conocimiento de todo lo que es bueno y que conozcan a Dios en la intimidad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dios está convocando en este tiempo a los 'Filemones', jóvenes que muestren el amor de Dios, con una identidad bien definida, ante los demás, ante Dios y ante ellos mismos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Paola Almirón, sirviendo con Especialidades 625, ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://e625.com"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "enlace",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:31.353Z\"},\"slug\":\"puedo-trabajar-para-mi-sustento\",\"title\":\"¿Puedo trabajar para mi sustento?\",\"publishDate\":\"2022-12-01T00:42:00.000Z\",\"description\":\"¡Por supuesto! Siempre y cuando utilices tu trabajo para tener contacto con la gente y hacer evangelismo y discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/XrqN9D0QHNEm1j6mW9EkX/5d069473c97a769ac3da0fa5578eee63/doc-42_4.jpg\",\"width\":330,\"height\":135,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:31.353Z"
+  },
+  "slug": "puedo-trabajar-para-mi-sustento",
+  "title": "¿Puedo trabajar para mi sustento?",
+  "publishDate": "2022-12-01T00:42:00.000Z",
+  "description": "¡Por supuesto! Siempre y cuando utilices tu trabajo para tener contacto con la gente y hacer evangelismo y discipulado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/XrqN9D0QHNEm1j6mW9EkX/5d069473c97a769ac3da0fa5578eee63/doc-42_4.jpg",
+   "width": 330,
+   "height": 135,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Por supuesto! Siempre y cuando utilices tu trabajo para tener contacto con la gente y hacer evangelismo y discipulado. La idea es ser sal y luz donde Dios te ha puesto, no pensar que vas a trabajar y en tus tiempos libres, tener un ministerio. Toda la vida es ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debes ser un gran ejemplo y testimonio en tu trabajo donde sea que estés trabajando, ya sea en tu propio país o en otro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Usar tu profesión no es para evitar levantar fondos, sino porque te da la mejor conexión con la gente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al servir con tu profesión, no siempre hay manera de recibir salario parcial o completo. Será algo para conversar con tu agencia y el lugar en donde quieres servir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es posible que esté orando acerca de la mejor manera de financiar su ministerio. ¿Deberías ser un “fabricante de tiendas de campaña” y trabajar mientras ministras? ¿O deberías recaudar apoyo personal? Ambos son bíblicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

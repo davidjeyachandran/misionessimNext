@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:01.872Z\"},\"slug\":\"camaleones-culturales\",\"title\":\"Camaleones culturales\",\"publishDate\":\"2020-09-21T00:00:00.000Z\",\"description\":\"La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de la tercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/21bamtWS2KQWRjZmiUHElE/83be41d5c6bfc41add8dc3d7a3787c97/ninos_en_nieve.jpg\",\"width\":325,\"height\":337,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/camaleones-culturales\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:19:01.872Z"
+  },
+  "slug": "camaleones-culturales",
+  "title": "Camaleones culturales",
+  "publishDate": "2020-09-21T00:00:00.000Z",
+  "description": "La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de la tercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/21bamtWS2KQWRjZmiUHElE/83be41d5c6bfc41add8dc3d7a3787c97/ninos_en_nieve.jpg",
+   "width": 325,
+   "height": 337,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/camaleones-culturales\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero, pronto aprendió que no importaba la cantidad de países en que había vivido su hija, ella pertenecía a la tercera cultura. Es fácil reconocer a individuos que no pertenecen a nuestra cultura.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Resaltan por sus rasgos, forma de hablar, ademanes y comportamiento. Al ver a un extranjero, nuestra mente puede llegar a categorizarlo como asiático, africano, norteamericano, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, a los de la tercera cultura es difícil reconocerlos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se les denomina como ‘camaleones culturales’ porque pueden mostrar la faceta de una sola cultura cuando en realidad son globales. El HTC pertenece a la cultura de sus padres, pero también a las culturas en donde ha vivido; sin ser dueños de ninguna.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los HTC captan un porcentaje importante de las culturas que llevan en sus corazones, pero siempre tendrán conceptos que no conocen o que no llegan a comprender del todo. Esta tendencia es importante aceptar, al igual que: ¡el HTC ama ser un HTC y le gusta ser un ciudadano global! Laura Shelton, HTC, mamá y abuela de HTC",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

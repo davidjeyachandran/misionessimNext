@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:21.010Z\"},\"slug\":\"mudate-una-vida-encarnada\",\"title\":\"Múdate: una vida encarnada\",\"publishDate\":\"2022-06-02T00:23:00.000Z\",\"description\":\"Múdate es un movimiento se trata de profesionales cristianos que deciden vivir entre personas estigmatizadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6USzDciN65xJMAW4hlSBQf/0eb787b8a181b4693140966319c08f91/doc-23_4.png\",\"width\":173,\"height\":174,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:21.010Z"
+  },
+  "slug": "mudate-una-vida-encarnada",
+  "title": "Múdate: una vida encarnada",
+  "publishDate": "2022-06-02T00:23:00.000Z",
+  "description": "Múdate es un movimiento se trata de profesionales cristianos que deciden vivir entre personas estigmatizadas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6USzDciN65xJMAW4hlSBQf/0eb787b8a181b4693140966319c08f91/doc-23_4.png",
+   "width": 173,
+   "height": 174,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Múdate es un movimiento se trata de profesionales cristianos que deciden vivir entre personas estigmatizadas. El lema de Múdate “Jesús se hizo carne y sangre y vivió entre nosotros.” Se trata de encarnarse en los vecindarios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Este es un trabajo de años, no somos personas que van hacen cosillas y se van, nosotros creemos en un trabajo de años, de estar sembrando, de estar trabajando durante mucho tiempo para poder ver un fruto más genuino, más profundo, un cambio verdadero. Eso lleva algo de tiempo”, Eunice Rodiles, quien sirve con Múdate en México, dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los valores de Múdate: trabajo biocupacional, la oración, y el Cuerpo de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Siempre buscan mudarse en equipo, no solos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Por ejemplo, mi equipo soy yo, mi compañera de casa y una pareja que vive a 4 calles de donde yo vivo. Nuestro compromiso como equipo es juntarnos una vez a la semana a orar por nuestros vecinos y compartimos las historias, lloramos, alabamos a Dios juntos, comemos juntos, tenemos comunidad”, Eunice dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A través de esto, de vivir en un vecindario puedes impactar la vida de tus vecinos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Múdate está disponible en la web www.mudate.org y en las redes sociales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entregan productos de calidad, a tiempo, a un precio razonable y con un servicio excepcional, la reputación va a destacar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

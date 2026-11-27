@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.330Z\"},\"slug\":\"no-solamente-como-un-gancho\",\"title\":\"No solamente como un gancho\",\"publishDate\":\"2026-09-01T00:27:00.000Z\",\"description\":\"En su capacitación básica, Sports Friends busca cambiar la perspectiva de que el ministerio deportivo tiene como única finalidad el evangelismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RrIXWZbvMqtBnwOzFBamJ/41bfcdab356103f1f7eae3371b5b9002/doc-27_3.jpg\",\"width\":718,\"height\":482,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.330Z"
+  },
+  "slug": "no-solamente-como-un-gancho",
+  "title": "No solamente como un gancho",
+  "publishDate": "2026-09-01T00:27:00.000Z",
+  "description": "En su capacitación básica, Sports Friends busca cambiar la perspectiva de que el ministerio deportivo tiene como única finalidad el evangelismo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3RrIXWZbvMqtBnwOzFBamJ/41bfcdab356103f1f7eae3371b5b9002/doc-27_3.jpg",
+   "width": 718,
+   "height": 482,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En su capacitación básica, Sports Friends busca cambiar la perspectiva de que el ministerio deportivo tiene como única finalidad el evangelismo. La idea es comenzar a ver el deporte como una oportunidad de contacto continuo y de seguimiento intencional.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Queremos ver el deporte no solamente como un gancho, sino también como un punto de encuentro común con las personas”, explica Natán, director de Sports Friends Perú. “Se trata de dar más responsabilidad a la iglesia para crear una estructura alrededor del ministerio deportivo, de manera que las personas puedan sentirse parte de la comunidad, bienvenidas e integradas a la iglesia”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Natán comenta que una de las preguntas más frecuentes durante la capacitación básica es: “Hermano, ¿cuántos profesionales se han formado?”. Sin embargo, enfatiza que el verdadero enfoque debe estar en formar discípulos de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También advierte sobre el riesgo de que la competitividad desvíe la atención de la misión principal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ese es el problema del deporte: muy fácilmente nos olvidamos de cuál es la misión final, que es formar discípulos de Cristo, y terminamos enfocándonos más en lo deportivo. No debemos fijarnos solamente en los números o en los partidos ganados, sino en los discípulos que se están formando durante el proceso”, afirma Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además, señala que las iglesias deben comprender el valor de esta herramienta dentro de su contexto y aprender a utilizarla en diferentes ministerios. El objetivo es que haya personas apasionadas, no por el fútbol en sí, sino por la misión de hacer discípulos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jhon, parte del equipo de Sports Friends Perú",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

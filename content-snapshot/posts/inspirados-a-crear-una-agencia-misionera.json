@@ -1,0 +1,173 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.682Z\"},\"slug\":\"inspirados-a-crear-una-agencia-misionera\",\"title\":\"Inspirados a crear una agencia misionera\",\"publishDate\":\"2024-03-11T00:00:00.000Z\",\"description\":\"Aún recuerdo dónde estábamos sentados en mi oficina cuando miré a Sarah, mi esposa, y le dije: \\\"Creo que deberíamos iniciar una agencia misionera\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76L75bI8mPmXEN1zIQxi9f/69de7c64788ad379f65833e205e1a2c7/influencersvamosmar24-pdf.png\",\"width\":451,\"height\":621,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:57.682Z"
+  },
+  "slug": "inspirados-a-crear-una-agencia-misionera",
+  "title": "Inspirados a crear una agencia misionera",
+  "publishDate": "2024-03-11T00:00:00.000Z",
+  "description": "Aún recuerdo dónde estábamos sentados en mi oficina cuando miré a Sarah, mi esposa, y le dije: \"Creo que deberíamos iniciar una agencia misionera\".",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/76L75bI8mPmXEN1zIQxi9f/69de7c64788ad379f65833e205e1a2c7/influencersvamosmar24-pdf.png",
+   "width": 451,
+   "height": 621,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ella me miró preocupada, pensando lo mismo que yo: los candidatos que nos buscarían querían ir a lugares como Afganistán. Si creáramos la agencia que eventualmente los enviaría, seríamos responsables por su preparación, envío, acompañamiento y seguridad en el campo entre otras cosas; una gran responsabilidad, una que no queríamos asumir a la ligera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto fue el inicio de varias conversaciones largas con ella y con otros mentores. Fue una decisión que requirió mucha oración y discernimiento antes de que finalmente decidiéramos formar Reflejo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuatro años después, hemos aprendido mucho. Reflejo representa a 30 obreros y 228 voluntarios en 23 países distintos que han descubierto su rol hacia los no alcanzados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nos falta mucho por recorrer, pero estos primeros años han sido cruciales para que, como organización aprendamos como operar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin embargo, cuando miro el campo aún por alcanzar, me doy cuenta de que necesitamos más ayuda. Oro para que Dios llame a más personas a crear agencias de envío, porque más misioneros efectivos son necesarios para alcanzar a las naciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El libro “Cómo Enviar 100 Misioneros” lo escribí como una guía paso a paso para formar y liderar una agencia misionera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este es el libro que me hubiera gustado poder leer cuando Sarah y yo dimos el primer paso de formar Reflejo y, si tú te encuentras formando o liderando una agencia misionera, espero que te sea de gran bendición.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Te invito a orar conmigo para que más agencias misioneras nazcan y crezcan saludablemente en Latinoamérica, y si Dios te está llamando a ser parte de la respuesta en la formación de una agencia que movilice, entrene, envíe y/o cuide misioneros, te animo a leer: \"Cómo Enviar 100 Misioneros\". Dave Matthews, Reflejo, ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Más información: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "100misioneros.com"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ],
+          "value": "100misioneros.com",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

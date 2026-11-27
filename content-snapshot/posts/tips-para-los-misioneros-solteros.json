@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:23.242Z\"},\"slug\":\"tips-para-los-misioneros-solteros\",\"title\":\"Tips para los misioneros solteros\",\"publishDate\":\"2010-01-01T00:02:00.000Z\",\"description\":\"• Necesitas de “una familia”. Busca un equipo de apoyo en tu país y en el país donde quieres servir. • Necesitas de un equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OAELAtozbORf5xctbuRNv/0db12fe44e0bd587728ea651c675f781/doc-2_3.jpg\",\"width\":439,\"height\":428,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:23.242Z"
+  },
+  "slug": "tips-para-los-misioneros-solteros",
+  "title": "Tips para los misioneros solteros",
+  "publishDate": "2010-01-01T00:02:00.000Z",
+  "description": "• Necesitas de “una familia”. Busca un equipo de apoyo en tu país y en el país donde quieres servir. • Necesitas de un equipo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4OAELAtozbORf5xctbuRNv/0db12fe44e0bd587728ea651c675f781/doc-2_3.jpg",
+   "width": 439,
+   "height": 428,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Necesitas de “una familia”. Busca un equipo de apoyo en tu país y en el país donde quieres servir. • Necesitas de un equipo. Aun más que los casados, debes ir en equipo o formar parte de equipos en el campo. Buscar y encontrar compañerismo o un grupo de amistades para socializar y relacionarse. • Si tienes el deseo de ser padre o madre, puedes expresarlo y asumir en parte ese rol a través del ministerio entre niños o jóvenes. • La lucha quizás más grande en el campo misionero puede ser tu lucha con los otros misioneros. Las personalidades distintas, culturas diferentes, metas y pasiones personales diferentes pueden causar tensión. • Cuida tu testimonio. En tu cultura puede ser apropiado tener amigos del sexo opuesto, pero en tu nueva cultura, puede ser más difícil o imposible. Claro, a veces, las “reglas” de la cultura pueden parecerte tontas. • La tentación sexual es muy real y la soledad también, hay que construir las defensas y los límites sanos. Todos necesitamos a alguien a quien podamos rendir cuentas, quien siempre nos haga las preguntas difíciles. Puede ser alguien en el campo o alguien en tu país que te llame o escriba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-solteria",
+   "title": "La Solteria"
+  }
+ }
+}

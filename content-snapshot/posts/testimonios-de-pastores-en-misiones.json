@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:30.301Z\"},\"slug\":\"testimonios-de-pastores-en-misiones\",\"title\":\"Testimonios de pastores en misiones\",\"publishDate\":\"2012-03-01T00:07:00.000Z\",\"description\":\"“Siempre planté varias iglesias con una visión misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5HQwAIzeMleNwUZEFcj03A/9988af0c7b756dc5fe936f859e6a0452/psApsportada-2012-03.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:30.301Z"
+  },
+  "slug": "testimonios-de-pastores-en-misiones",
+  "title": "Testimonios de pastores en misiones",
+  "publishDate": "2012-03-01T00:07:00.000Z",
+  "description": "“Siempre planté varias iglesias con una visión misionera.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5HQwAIzeMleNwUZEFcj03A/9988af0c7b756dc5fe936f859e6a0452/psApsportada-2012-03.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Siempre planté varias iglesias con una visión misionera. Mi iglesia no tiene un templo sino que alquilamos un espacio en un colegio y ayudamos financieramente a varios proyectos misioneros. En todos los cultos tenemos una ofrenda especial llamada “el Real (moneda del Brasil) misionero”, así la iglesia puede entregar uno o más reales. Además tratamos de darle enfoque misionero a los cultos y orar por nuestros misioneros. Tenemos una pareja de misioneros que están en Italia y se presenta un informe de ellos todos los meses. Cuando hay un pastor misionero de afuera, lo invitamos a que comparta en nuestra iglesia. Siempre intentamos abrir espacios para hablar de misiones y damos ánimo a los pastores a participar en eventos misioneros”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Guy Key, Pastor y misionero por 27 años en Brasil, de la Convención Bautista del Sur",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Algo que me ha facilitado mucho en la movilización de las iglesias es que soy pastor, mi iglesia no es una iglesia misionera, sino una iglesia obediente, obedecemos el plan de Dios. Yo tengo un liderazgo a nivel nacional en Méjico a través de una red llamada Interalianzas Méjico, es una confraternidad de todo el país que está formada por todas las confraternidades de pastores. Tenemos confraternidades en los 32 estados y con la gracia de Dios tenemos un buen tiempo promoviendo la unidad y la koinonía entre esas confraternidades de pastores. Esto a mí me da una plataforma muy buena, porque cuando hablo con los pastores de misiones, yo hablo de misiones desde dentro de la iglesia y no desde afuera”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Antonio Pavón, Pastor por 22 años y hace 11 es Coordinador de la Red de Pastores y ahora está en el área de movilización internacional de COMIBAM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Luego que los misioneros fueron expulsados por el gobierno de Hugo Chávez de las etnias venezolanas, los pastores comenzaron a apoyar a las misiones dentro de Venezuela, dijeron: -nos toca apoyar la obra entre las etnias. Las iglesias empiezan a saborear y experimentar misiones transculturales entre sus propias etnias y ellos sienten que lo pueden hacer. Hacen viajes de corto plazo a las etnias y apoyan a misioneros transculturales, el movimiento misionero está empezando a ganar vuelo.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Guille, Pastor y misionero de la IMB en Venezuela por 20 años",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

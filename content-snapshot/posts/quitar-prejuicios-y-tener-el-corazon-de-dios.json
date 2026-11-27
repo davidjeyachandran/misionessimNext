@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:01.039Z\"},\"slug\":\"quitar-prejuicios-y-tener-el-corazon-de-dios\",\"title\":\"Quitar prejuicios y tener el corazón de Dios\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"Muchas veces sabemos las pautas bíblicas y la forma en que nos gustaría ser tratados, si hubiese un conflicto, pero cuando el conflicto se presenta en nuestras vidas, nos cuesta trabajo lidiar y sobrevivirlo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2mqfdhaz5lm04G8HBDKgeE/0a75b2b2785bf74c18f26fcfbd432f99/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":946,\"height\":503,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:01.039Z"
+  },
+  "slug": "quitar-prejuicios-y-tener-el-corazon-de-dios",
+  "title": "Quitar prejuicios y tener el corazón de Dios",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "Muchas veces sabemos las pautas bíblicas y la forma en que nos gustaría ser tratados, si hubiese un conflicto, pero cuando el conflicto se presenta en nuestras vidas, nos cuesta trabajo lidiar y sobrevivirlo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2mqfdhaz5lm04G8HBDKgeE/0a75b2b2785bf74c18f26fcfbd432f99/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 946,
+   "height": 503,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para trabajar bien en equipo, es importante reconocer nuestros prejuicios y la manera de ver las cosas, es decir, nuestra cosmovisión. Para así poder entrar bien en una nueva cultura de trabajo y una nueva cultura del equipo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Necesitamos aprender a observar, hacer preguntas y ser humildes, para poder entrar en el contexto donde ahora nos encontramos. Es decir, un proceso de adaptación a la nueva realidad y a construir nuevas relaciones”, dijo Nery Torres, sirviendo con SIM en Sudáfrica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Nos vamos a equivocar, pero debemos pedir a Dios su ayuda”, dijo Nery. Es vital desarrollar una relación personal e íntima con el Señor Jesús, antes de salir al campo para servir.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Es lo que nos va a sostener en el campo, así como las oraciones de nuestra familia e iglesia, esto nos va a ayudar para tener la actitud correcta para nuestras relaciones con los equipos”, dijo Nery.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

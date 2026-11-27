@@ -1,0 +1,152 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:30.194Z\"},\"slug\":\"espera-en-accion\",\"title\":\"Espera en acción\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Toma pasos prácticos en tu preparación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3n9S0Q3jpkQMVsHIo74s29/79f66e8d72a4e306590389acc01b25e8/24.jpeg\",\"width\":312,\"height\":419,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:30.194Z"
+  },
+  "slug": "espera-en-accion",
+  "title": "Espera en acción",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Toma pasos prácticos en tu preparación.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3n9S0Q3jpkQMVsHIo74s29/79f66e8d72a4e306590389acc01b25e8/24.jpeg",
+   "width": 312,
+   "height": 419,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque parezca que tu camino va lento, una vez que las puertas se abran, vas a ver lo rápido que te encontrarás en el campo. Prepárate ahora para que estés listo para cuando la puerta se abra. Estudia, ora mucho, mantente activamente sirviendo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La perseverancia es preparación. Si no tomas en serio todo el proceso, ¿cómo vas a ser de una vez que estés en el campo? Cuando necesitas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Iniciativa para guiar el ministerio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Depender en Dios sin tener que alguien te tome de mano y te guíe.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Alimentarte espiritualmente cuando no haya una base de apoyo como tu iglesia local.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Moisés necesitó 40 años en el desierto antes de liderar a los israelitas. Josué, otros 40 años para liderar a los israelitas a la Tierra Prometida. Pablo necesitó varios años desde su experiencia en Damasco hasta que la iglesia de Antioquía lo envió con Bernabé en el primer viaje misionero. ¿Esperas activamente, manteniéndote ocupado, haciendo lo que sabes hacer hasta recibir nuevas instrucciones?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Qué estás haciendo para mejorar tu espera?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

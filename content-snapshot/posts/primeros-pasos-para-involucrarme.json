@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:32.532Z\"},\"slug\":\"primeros-pasos-para-involucrarme\",\"title\":\"Primeros pasos para involucrarme\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Pasar de la parte teórica a la práctica puede ser un gran desafío. Quizás después de leer acerca de la importancia sobre el cuidado a la familia de los misioneros, muchos sientan que quieren hacerlo, que desean empezar a involucrarse.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7y3qTol9yoAjirmA8DqoUW/445b25adf7e40da05005513955abc497/holdinghands.png\",\"width\":919,\"height\":578,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/primeros-pasos-para-involucrarme\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:27:32.532Z"
+  },
+  "slug": "primeros-pasos-para-involucrarme",
+  "title": "Primeros pasos para involucrarme",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "Pasar de la parte teórica a la práctica puede ser un gran desafío. Quizás después de leer acerca de la importancia sobre el cuidado a la familia de los misioneros, muchos sientan que quieren hacerlo, que desean empezar a involucrarse.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7y3qTol9yoAjirmA8DqoUW/445b25adf7e40da05005513955abc497/holdinghands.png",
+   "width": 919,
+   "height": 578,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/primeros-pasos-para-involucrarme\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero se detienen al pensar que se necesitará tener ciertos estudios, pasar por evaluaciones o tener mucho tiempo disponible durante la semana. Debes saber que no es así y que lo más importante, ante todo, es estar dispuesto a hacer algo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entonces, ¿qué puedes hacer para empezar a cuidar de las familias de los obreros que conoces? En primer lugar, organiza una lista de quiénes son. ¿Qué misioneros forman parte de tu mundo? ¿A quiénes conoces? Piensa tanto dentro como fuera de tu iglesia, y luego, piensa en sus familiares.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una vez que los has ubicado, puedes empezar a incluirlos en tus oraciones. Ora por ellos y pide a Dios que prepare tu corazón para estar dispuesto a ayudarles en lo que necesiten.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Luego, empieza a actuar. Pero, ¿qué significa esto? Básicamente, contáctalos. Puedes acercarte a conversar un domingo al finalizar el servicio o darles una llamada durante la semana y preguntar cómo están.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como Jessie Ritchey, consultora de cuidado integral, menciona, a veces solo quieren hablar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muéstrate interesado en cómo se encuentran, pregúntales por sus familiares obreros y, por último, ofrécete a asistirlos en caso de necesitar algo. Recuérdales que estás ahí para ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Continúa orando por ellos y haz que las llamadas o visitas se conviertan en un hábito. Es normal que no puedas hacerlo todas las semanas, pero incluso si lo haces una vez al mes o cada dos meses, estás marcando una gran diferencia. ¡Todos podemos empezar por algo!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  }
+ }
+}

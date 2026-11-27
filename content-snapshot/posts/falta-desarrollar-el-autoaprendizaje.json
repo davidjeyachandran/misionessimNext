@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:24.466Z\"},\"slug\":\"falta-desarrollar-el-autoaprendizaje\",\"title\":\"Falta desarrollar el autoaprendizaje\",\"publishDate\":\"2022-09-01T00:22:00.000Z\",\"description\":\"No es por el maestro ni por el alumno que los latinos están teniendo dificultades para aprender inglés, sino más bien es la filosofía de enseñanza y aprendizaje\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2U3x4l9RyP2cBGzVQQbjYZ/bfdf5348148358a59800a888ec7b32ca/doc-22_5.jpg\",\"width\":289,\"height\":400,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:24.466Z"
+  },
+  "slug": "falta-desarrollar-el-autoaprendizaje",
+  "title": "Falta desarrollar el autoaprendizaje",
+  "publishDate": "2022-09-01T00:22:00.000Z",
+  "description": "No es por el maestro ni por el alumno que los latinos están teniendo dificultades para aprender inglés, sino más bien es la filosofía de enseñanza y aprendizaje",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2U3x4l9RyP2cBGzVQQbjYZ/bfdf5348148358a59800a888ec7b32ca/doc-22_5.jpg",
+   "width": 289,
+   "height": 400,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No es por el maestro ni por el alumno que los latinos están teniendo dificultades para aprender inglés, sino más bien es la filosofía de enseñanza y aprendizaje que existe en Latinoamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No está enfocado en comunicarse, no está enfocado en la pronunciación como tal, no está enfocado a que los estudiantes se expongan al inglés real de hablantes nativos, sino más bien el profesor latinoamericano se dedica nada más a dar una lista de verbos, a poner a los alumnos a traducir y básicamente a enseñar aspectos gramaticales que dista mucho de la comunicación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tampoco existe una cultura del autoaprendizaje, la autonomía en el autoaprendizaje no es algo desarrollado en Latinoamérica y básicamente el mismo alumno tiene esa dificultad, ni la escuela fomenta el autoaprendizaje y pocos alumnos tienen la iniciativa de ser autodidactas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay que reconstruir básicamente una filosofía basada en la comunicación real. Hay que intencionalmente desarrollar una estrategia hacia la autonomía del aprendizaje.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Herberdh Chicas, es asesor profesional para The Bridge",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

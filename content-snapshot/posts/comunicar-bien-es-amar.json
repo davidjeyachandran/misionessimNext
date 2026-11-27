@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:50.607Z\"},\"slug\":\"comunicar-bien-es-amar\",\"title\":\"Comunicar bien es amar\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"Comunicarnos efectivamente es un acto de amor, porque implica hacer un esfuerzo adicional. Por eso es necesario que nosotros desarrollemos mejores niveles de comunicación. Dicho esto, no solo se debe trabajar en cómo mejorar nuestra comunicación, sino también se debe trabajar en ser oidores empáticos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7kcNrjR6nxObFHsehFntlJ/ebab0b4c6482fc8905d645e3d6aac05f/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":470,\"height\":491,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:50.607Z"
+  },
+  "slug": "comunicar-bien-es-amar",
+  "title": "Comunicar bien es amar",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "Comunicarnos efectivamente es un acto de amor, porque implica hacer un esfuerzo adicional. Por eso es necesario que nosotros desarrollemos mejores niveles de comunicación. Dicho esto, no solo se debe trabajar en cómo mejorar nuestra comunicación, sino también se debe trabajar en ser oidores empáticos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7kcNrjR6nxObFHsehFntlJ/ebab0b4c6482fc8905d645e3d6aac05f/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 470,
+   "height": 491,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En otras palabras, esto consiste en escuchar a una persona sin prejuicios, poniéndose en su lugar y prestando una atención total.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Algo que trae problemas en la comunicación efectiva es que al recibir los mensajes no alcanzamos a decodificarlos adecuadamente. Esto por diferentes motivos, ya sean culturales, percepciones diferentes, interferencias internas y/o externas. Por eso es preciso que desarrollemos en nuestras comunicaciones la retroalimentación, pues esto ayudará a aclarar dudas para que el mensaje sea claro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En los equipos de trabajo ministerial la comunicación efectiva es imperativa, para el buen desarrollo de la organización. Por lo tanto, debemos asegurarnos de que nuestra comunicación sea: honesta, dosificada y constructiva. Si estas características no existen, conllevará a problemas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por último, deseo que reflexionemos cómo Jesús nos modela la importancia de la comunicación efectiva. Por ejemplo, cuando él enseñaba por medio de parábolas se creaban incógnitas, y él traía claridad a sus discípulos por medio de ampliar la información (Mt 13:18) para que no hubiera malas interpretaciones. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Agradezcamos a Dios por el don de la comunicación y honrémoslo al ser cada vez más efectivos en esta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Orlando Amor, pastor, conferencista y docente en el Instituto de Desarrollo de Líderes, SEPAL USA",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:53.345Z\"},\"slug\":\"el-metodo-del-camello\",\"title\":\"El método del camello\",\"publishDate\":\"2015-02-01T00:25:00.000Z\",\"description\":\"Existe un método de presentación del Evangelio efectivo llamado “método del camello”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2MP155o1Den0wA4IyMnwOf/e613afde0bd4b42099b8a45bbd81a277/doc-25_2.png\",\"width\":783,\"height\":568,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:53.345Z"
+  },
+  "slug": "el-metodo-del-camello",
+  "title": "El método del camello",
+  "publishDate": "2015-02-01T00:25:00.000Z",
+  "description": "Existe un método de presentación del Evangelio efectivo llamado “método del camello”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2MP155o1Den0wA4IyMnwOf/e613afde0bd4b42099b8a45bbd81a277/doc-25_2.png",
+   "width": 783,
+   "height": 568,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Existe un método de presentación del Evangelio efectivo llamado “método del camello”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los musulmanes dicen que Alá tiene 99 nombres conocidos por el hombre, pero que en el Cielo hay 100, y que la única criatura de la tierra que sabe el último nombre es el camello, por eso tiene los labios curvados hacia arriba, semejando una sonrisa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este método consiste en construir un puente al decir al musulmán: “Nosotros sabemos el centésimo nombre de Dios: es Jesucristo”. Esto es como construir sobre las bases de lo que ellos saben, llevándolos más allá de su camino para que crean en Jesucristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Más musulmanes están llegando a Jesús en estos tiempos que en cualquier otra época de la historia! El método del camello es un puente que ex-musulmanes usan para testificar a sus familiares y amigos acerca de Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Utiliza este manual para conocer cómo compartir el Evangelio con musulmanes, http://bit.ly/MetodoCamello",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  }
+ }
+}

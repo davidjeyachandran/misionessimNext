@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:53.202Z\"},\"slug\":\"ensenando-ingles-y-encendiendo-un-fuego\",\"title\":\"Enseñando inglés y encendiendo un fuego\",\"publishDate\":\"2010-08-01T00:04:00.000Z\",\"description\":\"David de Canadá comenzó a enseñar inglés como segunda lengua, con el deseo de ir para Asia Oriental como biocupacional.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lmMyouCkPS5Z4kq2Qr235/b2baa6cf020f737be28e2562b2ed9f5f/doc-4_3.jpg\",\"width\":557,\"height\":388,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:53.202Z"
+  },
+  "slug": "ensenando-ingles-y-encendiendo-un-fuego",
+  "title": "Enseñando inglés y encendiendo un fuego",
+  "publishDate": "2010-08-01T00:04:00.000Z",
+  "description": "David de Canadá comenzó a enseñar inglés como segunda lengua, con el deseo de ir para Asia Oriental como biocupacional.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/lmMyouCkPS5Z4kq2Qr235/b2baa6cf020f737be28e2562b2ed9f5f/doc-4_3.jpg",
+   "width": 557,
+   "height": 388,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David de Canadá comenzó a enseñar inglés como segunda lengua, con el deseo de ir para Asia Oriental como biocupacional. Esta opción para entrar al país de forma legal y con una profesión reconocida por la comunidad le dio la oportunidad de interactuar con los alumnos y con otros profesores en medio de interesantes conversaciones sobre diversos temas que variaban desde hablar sobre el clima, hasta entrar en profundas conversaciones que llegaron al corazón de sus alumnos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A menudo sus alumnos le preguntaban sobre la importancia de la Biblia o de por qué cree en Dios y terminaban diciendo “háblenos de Jesús…”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David: “Que alegría es poder compartir con ellos el deleite de mi alma. Como profesor cristiano de inglés tengo dos objetivos específicos: ayudar a mis alumnos de la mejor manera posible a mejorar su inglés y llevarlos a contemplar a su Creador por un instante, dejando algunas chispas sobre el propósito de Dios para sus vidas. Es mi oración que esas chispas algún día se conviertan en un gran fuego ardiente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así también, los misioneros latinos podemos usar nuestro idioma, el español para ser maestros de idiomas y entrar a diversos campos misioneros de esa forma, esta es una oportunidad que nos abre las puertas a países de acceso creativo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Creemos que las misiones con biocupacionales nunca deben ser una excusa para que la iglesia local descanse de su responsabilidad en el envío.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Andrés Casanueva, misionero Chileno",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  }
+ }
+}

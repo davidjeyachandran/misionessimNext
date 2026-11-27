@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:30.386Z\"},\"slug\":\"no-dejes-tu-profesion-sino-dale-tu-profesion\",\"title\":\"NO dejes tu profesión, sino DALE tu profesión\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Hay que enseñar en contra de la dicotomía entre lo SACRO y lo SECULAR, dice Dr. Rudy Giron, rector del Instituto Iberoamericano de Estudios Transculturales, www.iibet.org.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1cc5p9PHhjjFrxNbebuWE0/242158d72a5700a8e50ed314db04d350/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":1106,\"height\":299,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:30.386Z"
+  },
+  "slug": "no-dejes-tu-profesion-sino-dale-tu-profesion",
+  "title": "NO dejes tu profesión, sino DALE tu profesión",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Hay que enseñar en contra de la dicotomía entre lo SACRO y lo SECULAR, dice Dr. Rudy Giron, rector del Instituto Iberoamericano de Estudios Transculturales, www.iibet.org.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1cc5p9PHhjjFrxNbebuWE0/242158d72a5700a8e50ed314db04d350/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 1106,
+   "height": 299,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Aunque la Reforma rescató el concepto del sacerdocio de los creyentes, la reacción al concepto de Iglesia y Estado y cómo esa mezcla produjo resultados desastrosos en la historia del cristianismo”, Rudy dijo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Hay un fuerte concepto de que para ser ministro, hay que dejar la profesión, pero no pasó así con Rudy quien recuerda el día que cuando Dios lo llamó diciendo, “DAME TU PROFESIÓN”, no le dijo “DEJA TU PROFESIÓN.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En los últimos 35 años, Rudy ha practicado la fe a través de todo lo que Dios le dio con su profesión y personalidad. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Nunca dejé mi profesión de arquitecto, ya sea porque he estado involucrado en ésta actividad profesional de arquitectura, o bien porque mi aproximación al ministerio es hecha desde la perspectiva de un arquitecto”, Rudy dijo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Conozco muchos médicos, ingenieros, periodistas, psicólogos que han sido llamados a servir al Señor y han ‘dejado su profesión para servir al Señor’ cuando en realidad nunca dejaron de ser lo que profesionalmente el Señor les dio, dijo Rudy.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Lo que han hecho es usar esa formación y servir al Señor con el ADN que adquirieron en su formación profesional. Esto por supuesto, no ha descartado la necesidad de una preparación teológica profesional para cumplir con las demandas del ministerio.”\n",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  }
+ }
+}

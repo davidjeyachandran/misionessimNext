@@ -1,0 +1,89 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:21.510Z\"},\"slug\":\"nuestra-iglesia-nos-apoya-al-100\",\"title\":\"Nuestra iglesia nos apoya al 100%\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"Me llamo Érico y mi esposa Julie, y desde que éramos enamorados Dios puso el deseo de hacer misiones en Latinoamérica. Por eso oramos y se lo comunicamos a los líderes de nuestra iglesia (Nueva Iglesia Bautista en Manaos, Brasil).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5F5qvnpRundVVyFscdfaSZ/c1bb3906f58a09ac4d6f27d9b8752c82/2016-02-FondosVAMOS-pdf.png\",\"width\":674,\"height\":575,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:58:21.510Z"
+  },
+  "slug": "nuestra-iglesia-nos-apoya-al-100",
+  "title": "Nuestra iglesia nos apoya al 100%",
+  "publishDate": "2016-02-01T00:00:00.000Z",
+  "description": "Me llamo Érico y mi esposa Julie, y desde que éramos enamorados Dios puso el deseo de hacer misiones en Latinoamérica. Por eso oramos y se lo comunicamos a los líderes de nuestra iglesia (Nueva Iglesia Bautista en Manaos, Brasil).",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5F5qvnpRundVVyFscdfaSZ/c1bb3906f58a09ac4d6f27d9b8752c82/2016-02-FondosVAMOS-pdf.png",
+   "width": 674,
+   "height": 575,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este tiempo de oración y entrenamiento duró 7 años, hasta que Dios mostró no sólo a nosotros sino también a nuestro pastor que era tiempo de venir a Perú. Como era algo nuevo para nosotros salir de nuestro país como misioneros, no teníamos mucho conocimiento de cómo proceder. Pero a diferencia de la mayoría de misioneros (creo yo), fuimos enviados teniendo el apoyo financiero de nuestra iglesia al 100%, es decir, no fue necesario formar un equipo de apoyo. Estamos muy agradecidos pues el amor y la visión de invertir en la obra de Dios en nuestra iglesia es algo increíble, y además por cuanto Dios ha provisto no sólo a nosotros sino también a ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Gracias a las herramientas tecnológicas tenemos contacto directo con ellos, principalmente con el pastor de misiones, siendo posible mantenerlos informados de cada nuevo paso. Los informes son enviados sin un periodo fijo y muchas de las decisiones son tomadas en conjunto con ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además, nuestro pastor de misiones nos visitó para conocer el campo y cada año regresamos a nuestra ciudad presentando un informe a toda la iglesia. Por lo que hemos vivido, vemos que ha sido una experiencia maravillosa y que es una bendición tener este tipo de apoyo en el trabajo en misiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Érico Furukawa, pastor y misionero de Brasil en Perú",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

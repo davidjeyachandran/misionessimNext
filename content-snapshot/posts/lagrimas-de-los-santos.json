@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:06.771Z\"},\"slug\":\"lagrimas-de-los-santos\",\"title\":\"Lágrimas de los santos\",\"publishDate\":\"2020-10-29T00:00:00.000Z\",\"description\":\"convertirse al cristianismo”, dijo la funcionaria local, Soe Thura Hlaing. Un domingo cerca de 150 monjes budistas, atacaron de manera despiadada a cristianos cuando celebraban su conversión en Yangon, Myanmar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ALCi0xnXNyfj2RwzEf4ij/9ee45ca239ff6385a2e41782b4ea9564/lagrimas.jpg\",\"width\":915,\"height\":799,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/lagrimas-de-los-santos\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:56:06.771Z"
+  },
+  "slug": "lagrimas-de-los-santos",
+  "title": "Lágrimas de los santos",
+  "publishDate": "2020-10-29T00:00:00.000Z",
+  "description": "convertirse al cristianismo”, dijo la funcionaria local, Soe Thura Hlaing. Un domingo cerca de 150 monjes budistas, atacaron de manera despiadada a cristianos cuando celebraban su conversión en Yangon, Myanmar.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2ALCi0xnXNyfj2RwzEf4ij/9ee45ca239ff6385a2e41782b4ea9564/lagrimas.jpg",
+   "width": 915,
+   "height": 799,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/lagrimas-de-los-santos\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con lesiones graves, viviendas destruidas, resultaron los cristianos, pues el gran furor de los monjes hizo que al menos 7 de los recién convertidos salgan con heridas graves. Esta acción tomada por los budistas sería para evitar la propagación de la palabra de Dios y que más de sus aldeanos se conviertan al cristianismo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dos días después, en la aldea de Thi Taw, los mismos monjes lanzaron piedras y destruyeron las casas de dos familia recién convertidas, dejando cuatro mujeres y tres hombres golpeados con heridas de gravedad en diferentes partes del cuerpo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Como es común en Myanmar, los budistas acusan de que los cristianos dan dinero a las familias budistas para convertirse. Con el respaldo de sus autoridades, los monjes intentan presionar a los cristianos recién convertidos para que vuelvan al budismo, haciéndolos elegir entre “reconversión” o ser expulsados del pueblo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La decisión de una persona en pueblos donde solo se puede elegir en ser discriminado, y sufrir por ser “cristiano” es inspirador. Muchos no tenemos la misma valentía, pero elegir orar por aquellos que pasan momentos difíciles debe estar en nuestros corazones como cristianos. Orando unos por otros en todo tiempo, de eso se trata el amor de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

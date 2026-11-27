@@ -1,0 +1,217 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:43.070Z\"},\"slug\":\"reconociendo-sus-necesidades\",\"title\":\"Reconociendo sus necesidades\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Las personas desplazadas llegan con grandes necesidades y buscan la ayuda de las comunidades en las que esperan estar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6O68XRVn3gWvAkgJL4gWWI/371d8168e492dc74ca6e9ce5697d79de/pexels-ahmed-akacha-4959222.jpg\",\"width\":3985,\"height\":2488,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:43.070Z"
+  },
+  "slug": "reconociendo-sus-necesidades",
+  "title": "Reconociendo sus necesidades",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "Las personas desplazadas llegan con grandes necesidades y buscan la ayuda de las comunidades en las que esperan estar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6O68XRVn3gWvAkgJL4gWWI/371d8168e492dc74ca6e9ce5697d79de/pexels-ahmed-akacha-4959222.jpg",
+   "width": 3985,
+   "height": 2488,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sus necesidades inmediatas son:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Básicas: alimento, agua, medicinas; ropa, artículos de higiene personal. Algunos pasan semanas sin comer o se quedaron sin dinero al cruzar fronteras. O pueden sufrir accidentes en el camino.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Refugio seguro: muchos llegan con pocas posesiones después de traicioneros viajes a pie y por mar. Y luego, van a vivir en zonas vulnerables, por el hacinamiento y la inseguridad de las circunstancias.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Descanso: están física y mentalmente agotados. Algunas familias están rotas o separadas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cultural: aprender el nuevo idioma o entender el sistema.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Emocionales: muchos enfrentan el resentimiento y algunos, especialmente en Europa, pueden entrar a visiones extremistas, lo cual sólo empeora su situación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Amistad y cariño: muchas de las personas que llegan de lejos necesitan a un amigo, un verdadero amigo de su grupo de edad para hacer cosas juntos y ya no se sentirse solos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Guía: necesitan madres y/o padres que puedan ser sus consejeros y los guíen en decisiones. Muchos países, tienen la política de Estado de suplir varias de estas necesidades, y hay voluntarios que también prestan su ayuda para encontrar una casa, muebles, oportunidades de estudio, etc.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero, hay otra necesidad inmediata: la vida eterna. ¿Quién les ayudará con el alimento eterno y la esperanza?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Sólo los cristianos comprometidos pueden ayudarlos a encontrar el propósito eterno y esperanza. Podemos ofrecer una oración por ellos, un oído atento a escuchar y un apoyo en su desesperación”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  }
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:08.644Z\"},\"slug\":\"organizaciones-en-contra-el-trafico-humano\",\"title\":\"Organizaciones en contra el tráfico humano\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Organizaciones en contra el tráfico humano\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ihGQhZgAaNR77XcPL9aCY/c8480e2a75005ad0a3fcbfbfeec5c51c/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":694,\"height\":493,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:08.644Z"
+  },
+  "slug": "organizaciones-en-contra-el-trafico-humano",
+  "title": "Organizaciones en contra el tráfico humano",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "Organizaciones en contra el tráfico humano",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ihGQhZgAaNR77XcPL9aCY/c8480e2a75005ad0a3fcbfbfeec5c51c/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 694,
+   "height": 493,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Amnistía Internacional:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Organización que vela por los derechos humanos y trata el tráfico humano a través de sus oficinas en diversos países y junto con la Oficina de los Derechos de la Mujer. www.amnesty.org/es",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Ejército de Salvación:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Su presencia en los EE.UU fue promotora de programas anti-tráfico en dos Departamentos de Justicia. Además, está presente en muchos países. www.ejercitodesalvacion.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Love 146:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Organización internacional que combate el tráfico y explotación de niños a través del rescate, cuidado, educación y empoderamiento en Tailandia, Filipinas, Camboya y Sri Lanka. https://love146.org/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Anti-Slavery International:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " lucha contra la esclavitud contemporánea y abusos relacionados. Es la organización internacional más antigua de derechos humanos y la única caridad anti-esclavitud de Gran Bretaña de esta índole. www.antislavery.org/spanish/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Anti-Slavery Project (Proyecto Anti- esclavitud):",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Organización sin fines de lucro australiana, que lucha por detener el tráfico de mujeres del Este y Sur de Asia (Tailandia, China y Corea) hacia Australia. www.humantrafficking.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "ABC Nepal:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Organización no gubernamental que trabaja contra el tráfico de mujeres y menores de edad en la India y países arábicos. www.abcnepal.org.np",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Destiny Rescue:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Organización cristiana internacional sin fines de lucro, dedicada a rescatar a los niños de la trata de seres humanos y la explotación sexual. Su base es rescatar, restaurar, proteger, empoderar y ser la voz de los que no pueden hablar por sí mismos. Aplican sus programas en cinco países: Tailandia, Camboya, Laos, Filipinas e India. Y cuentan con tres países donantes: Estados Unidos, Australia y Nueva Zelanda. www.destinyrescue.org/us/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

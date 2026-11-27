@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:07.275Z\"},\"slug\":\"sorprendelos-al-recibirlos\",\"title\":\"Sorpréndelos al recibirlos\",\"publishDate\":\"2023-12-01T00:18:00.000Z\",\"description\":\"•Asegúrate de que haya un pequeño grupo en el aeropuerto dándoles la bienvenida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/51bcqgfWWoE0QkiDlEIOx6/de2f14bfb8dd0f21d7375cf378cb6971/doc-18_4.jpg\",\"width\":848,\"height\":1568,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:07.275Z"
+  },
+  "slug": "sorprendelos-al-recibirlos",
+  "title": "Sorpréndelos al recibirlos",
+  "publishDate": "2023-12-01T00:18:00.000Z",
+  "description": "•Asegúrate de que haya un pequeño grupo en el aeropuerto dándoles la bienvenida.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/51bcqgfWWoE0QkiDlEIOx6/de2f14bfb8dd0f21d7375cf378cb6971/doc-18_4.jpg",
+   "width": 848,
+   "height": 1568,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "•Asegúrate de que haya un pequeño grupo en el aeropuerto dándoles la bienvenida. •Ten preparado alojamiento, un lugar donde puedan sentirse cómodos y con todo listo. •Ten un medio de trasporte para que puedan movilizarse. •Provee alimentos para unos cuantos días. •Llévalos de compras. Ayúdales a estar al tanto de las nuevas tendencias de moda pero también",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "respeta sus nuevos estilos de vestir. •Puedes ayudarles a que se hagan exámenes médicos, revisiones de rutina, etc. •Después de un tiempo prudencial, realiza un almuerzo en donde puedan ponerse al día con la",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "gente. Sé sensible, siempre observando si el misionero se siente cómodo o no.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cuáles son los riesgos de no tratar al misionero que está pasando una crisis de readaptación?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yo diría que se trata de desventajas más que de riesgos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si un misionero no reconoce que está pasando por este proceso, puede volverse muy crítico con su cultura, sentirse decepcionado con la iglesia local y no experimentar una total intimidad con su familia. Sus hijos pueden sentirse muy fuera de lugar e incómodos. En su momento, su familia e iglesia pueden incluso llegar a pensar que el misionero está reaccionando de manera extraña. Esto puede provocar malas interpretaciones y una falta de entendimiento de los unos hacia los otros, en lugar de aprovechar el inmenso potencial de ministrarse de formas que pueden ser de bendición mutua para todos los involucrados. En buena medida, los mismos misioneros son los que necesitan ser educados en cuanto a estos procesos de reinserción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo puede ser la iglesia local un lugar sanador para el misionero?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:33.150Z\"},\"slug\":\"los-latinos-y-bam\",\"title\":\"Los latinos y BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Hay negocios de BAM en América Latina, por medio de microcréditos para crear microempresas en lugares muy pobres de algunos países.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4N6OXNgBSn9gW9SidhOOVU/a472ba5dcb35171b9f196dfc13c8a648/doc-4_4.jpg\",\"width\":265,\"height\":196,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:33.150Z"
+  },
+  "slug": "los-latinos-y-bam",
+  "title": "Los latinos y BAM",
+  "publishDate": "2011-05-01T00:04:00.000Z",
+  "description": "Hay negocios de BAM en América Latina, por medio de microcréditos para crear microempresas en lugares muy pobres de algunos países.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4N6OXNgBSn9gW9SidhOOVU/a472ba5dcb35171b9f196dfc13c8a648/doc-4_4.jpg",
+   "width": 265,
+   "height": 196,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay negocios de BAM en América Latina, por medio de microcréditos para crear microempresas en lugares muy pobres de algunos países. En Guatemala por ejemplo, hay proyectos dirigidos a personas de escasos ingresos, con la finalidad de que ellos aprendan a ganar su propio sustento y a crecer en el manejo de sus finanzas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es increíble, que además de bendecir a la gente y abrir puertas de oportunidad para la evangelización de estas comunidades, también se logre crear una fuente legítima de ingresos”. Jesús Londoño, Director de SEPAL España (OC España), Director del Comité de trabajo de “Back to Europe”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Necesitamos seguir el mandato de Cristo e identificar las necesidades reales de otros países, así como afirmar y motivar a las personas de negocios a responder a su llamado entre las naciones del mundo. Para hacer esto necesitamos pensar más hacia afuera (todo lo que está fuera de las paredes de nuestra iglesia) que hacia adentro (todo lo que Dios puede hacer para nuestra iglesia local).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hacer Negocios como Misión es un reconocimiento que Dios puso las riquezas en el mundo para que puedan sostener la vida humana, la dignidad y un mejor mañana. Termina con la dependencia en los dólares del extranjero y la mentalidad de “pobrecito de mí.” Beryl Forrester de las Misiones de Menonitas del Este",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  }
+ }
+}

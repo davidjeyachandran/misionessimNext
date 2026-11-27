@@ -1,0 +1,219 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:26.670Z\"},\"slug\":\"4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica\",\"title\":\"4 puntos claves para  elegir correctamente una  herramienta tecnológica\",\"publishDate\":\"2021-04-18T21:23:32.000Z\",\"description\":\"La tecnología nos permite llegar a lugares donde antes no podíamos y hace que la distancia no sea una limitación. Hoy en día, existen muchas herramientas que pueden ser aprovechadas con el propósito de compartir el Evangelio, desarrollar el ministerio y hacer discípulos. Sin embargo, eso no significa que todas las herramientas sean adecuadas para\",\"categories\":[\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/378S34AGfpGHFw84xpJTQQ/e7ff59668bc492d0bccb6d9b84940e1e/4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:13:26.670Z"
+  },
+  "slug": "4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica",
+  "title": "4 puntos claves para  elegir correctamente una  herramienta tecnológica",
+  "publishDate": "2021-04-18T21:23:32.000Z",
+  "description": "La tecnología nos permite llegar a lugares donde antes no podíamos y hace que la distancia no sea una limitación. Hoy en día, existen muchas herramientas que pueden ser aprovechadas con el propósito de compartir el Evangelio, desarrollar el ministerio y hacer discípulos. Sin embargo, eso no significa que todas las herramientas sean adecuadas para",
+  "categories": [
+   "Medios digitales",
+   "Misión Urbana",
+   "Tecnología"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/378S34AGfpGHFw84xpJTQQ/e7ff59668bc492d0bccb6d9b84940e1e/4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica.jpg",
+   "width": 1280,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La tecnología nos permite llegar a lugares donde antes no podíamos y hace que la distancia no sea una limitación. Hoy en día, existen muchas herramientas que pueden ser aprovechadas con el propósito de compartir el Evangelio, desarrollar el ministerio y hacer discípulos. Sin embargo, eso no significa que todas las herramientas sean adecuadas para ti.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Existen algunos puntos que debes considerar antes de elegir una herramienta tecnológica:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Objetivo de tu acción: ¿Qué es lo que estás buscando? Por ejemplo, si vas a discipular, quizás sería mejor tener una videollamada, donde puedas ver a la persona. Por otro lado, si harás un curso o capacitación, Zoom es una idea interesante.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "A quiénes te diriges: De nada servirá utilizar una herramienta o plataforma que nadie en el grupo al que te diriges conoce o piensa que es muy complicada para usar. Por ejemplo, quieres crear contenido y compartirlo por Instagram, pero toda la iglesia a la que te diriges usa Facebook o peor, ¡no tienen redes sociales y solo usan WhatsApp!",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Costo: Si bien hay muchas alternativas gratuitas, también hay versiones pagadas. Considera qué presupuesto tienes y si la versión que buscas te permite hacer lo que deseas. Si tu presupuesto es limitado, siempre puedes cambiar algunos aspectos para que las versiones gratuitas se ajusten a lo que deseas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Duración de tu actividad: Algunas herramientas o plataformas tienen tiempo límite si la versión es gratuita, por lo que hacer una actividad de mayor duración no sería posible. Por otro lado, también considera el acceso que las personas puedan tener a internet o su disponibilidad. Si haces un evento para mamás y planeas que dure 3 horas, ¿podrán conectarse y estar concentradas al 100% con los niños en casa durante ese tiempo?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Gente inalcanzada en el mundo de la tecnología",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Faithtech busca enseñar a los profesionales de la tecnología cómo ser misioneros y a la iglesia por qué la tecnología es tan importante. “FaithTech es una red de tecnólogos que aman a Jesús y aman seguirlo, y básicamente decimos que se sienten solos y perdidos y poco utilizados en la iglesia global”, dijo James Kelly, fundador y director.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Él dice que los cristianos son algo raros en el campo creciente de la tecnología, algo desafortunado tanto para la iglesia como para los tecnólogos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La tecnología es la industria de más rápido crecimiento en el mundo. Cada año, cientos de miles, incluso millones de personas están graduándose de carreras relacionadas a la tecnología o entrando en ellas, y casi nadie se aparta de esa industria. Y aun así hay muy pocos cristianos”. James ve el campo tecnológico como uno de los grupos más grandes de gente inalcanzada. Eso es un problema, especialmente porque este grupo en particular tiene un impacto enorme en el mundo. La gente pasa su tiempo mayormente frente a una pantalla, y James dice que las 5 compañías más influyentes en el mundo son de tecnología.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si la iglesia puede reconocer eso, puede hacer un plan de acción.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Alex Anhalt en su artículo “Usando la tecnología para las misiones” en mnnonline.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

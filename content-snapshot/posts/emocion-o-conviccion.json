@@ -1,0 +1,321 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:08.204Z\"},\"slug\":\"emocion-o-conviccion\",\"title\":\"¿Emoción o convicción?\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"La mayoría de jóvenes son un poco inconstantes en cuanto a sus sentimientos, ésto los lleva a cometer una serie de errores que, a la larga, dañan su vida espiritual y emocional (Prov. 4:23). Su deseo de salir al campo los lleva a hacer cosas, ya sea por emoción o porque realmente están convencidos de su llamado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tFpAJ9qWLOklIrteREuZw/196fc56bf6d3a937ec5f8b4cc5a148ce/10.jpeg\",\"width\":528,\"height\":112,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:27:08.204Z"
+  },
+  "slug": "emocion-o-conviccion",
+  "title": "¿Emoción o convicción?",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "La mayoría de jóvenes son un poco inconstantes en cuanto a sus sentimientos, ésto los lleva a cometer una serie de errores que, a la larga, dañan su vida espiritual y emocional (Prov. 4:23). Su deseo de salir al campo los lleva a hacer cosas, ya sea por emoción o porque realmente están convencidos de su llamado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5tFpAJ9qWLOklIrteREuZw/196fc56bf6d3a937ec5f8b4cc5a148ce/10.jpeg",
+   "width": 528,
+   "height": 112,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un joven emocionado cometerá un sinfín de errores y todo por creer estar “convencido”. Con esto no afirmamos que un joven no tenga convicciones. Es por eso, que necesitamos entender si realmente lo que muchas veces sienten es: emoción o convicción.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué es estar emocionado?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Emoción:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " es en esencia, un impulso que induce la acción. Alteración del ánimo, intensa y pasajera, agradable o penosa. Una persona emocionada en primer punto, creerá que está “convencido” ya que la emoción que siente lo llevará a eso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Características de un joven emocionado:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No toma en cuenta a Dios. En pocas palabras no le consulta.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No va paso a paso, sino más bien querrá correr.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Es inconstante en sus sentimientos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No sabe lo que quiere, se deja llevar por lo que siente en el momento siente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué es estar convencido?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Convicción:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " es la seguridad que tiene una persona de la verdad o certeza de lo que piensa o siente. Ama a los perdidos sin olvidar que Jesús tiene el primer lugar en su vida. Hay jóvenes que se pasan la vida gritando a los vientos que están convencidos, pero al primer problema dan un paso atrás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Características de un joven convencido:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No dirá de su llamado a nadie, excepto a Dios a quien empezará a orar para que lo guíe.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Es precavido y no se adelanta al proceso de Dios. Pese a sus emociones tendrá dominio propio para esperar en Dios y no adelantarse. Está seguro que Dios le dará una respuesta, ya sea positiva o negativa hacia lo que quiere emprender.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No se deja llevar por ninguna presión y lo primero en su vida será agradar a Dios con su llamado. Desde el principio permitirá que Dios sea el centro de cualquier paso que desee dar.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Dará todo de sí, para que el llamado que tenga, crezca.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Quizás a lo mejor estás emocionado o a lo mejor convencido, pero algo debes de saber: No te debes llevar por la emoción, sino más bien déjate llevar por lo que el Espíritu de Dios quiere para tu vida (Juan \n16:13).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

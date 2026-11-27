@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:11.424Z\"},\"slug\":\"las-redes-sociales-son-sociales-no-discuta\",\"title\":\"Las redes sociales son sociales: no discuta\",\"publishDate\":\"2013-08-01T00:17:00.000Z\",\"description\":\"Si vas a evangelizar a través de las redes sociales, debes de tener muy claro, que las redes sociales, son precisamente eso: sociales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SSIWiXws6TWaWFrJ5dpAB/292d64a208a2b7356363cc16bd6bb7c8/Redesportada__Large_.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:11.424Z"
+  },
+  "slug": "las-redes-sociales-son-sociales-no-discuta",
+  "title": "Las redes sociales son sociales: no discuta",
+  "publishDate": "2013-08-01T00:17:00.000Z",
+  "description": "Si vas a evangelizar a través de las redes sociales, debes de tener muy claro, que las redes sociales, son precisamente eso: sociales.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1SSIWiXws6TWaWFrJ5dpAB/292d64a208a2b7356363cc16bd6bb7c8/Redesportada__Large_.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si vas a evangelizar a través de las redes sociales, debes de tener muy claro, que las redes sociales, son precisamente eso: sociales. No es un compendio de archivos, de textos largos, anuncios o publicaciones. No se trata de publicar mensajes de púlpito, debemos evitar crear barreras de comunicación, debemos traducir el mensaje de la iglesia a un lenguaje social.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las redes sociales son un espacio para conversar, para sociabilizar. Por lo tanto, la comunicación tiene que ser bidireccional y debemos aprender a dialogar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Usa un lenguaje social, cual es un lenguaje donde toda la comunidad puede entender. El aposto Pablo, también nos enseñó a usar correctamente el lenguaje social (ver 1 Corintios 9:20-22).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No se trata de ganar la conversación, se trata de fomentar el diálogo. Al defender la Palabra de Dios o temas sociales relevantes, hágalo con cordura y conocimiento.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ore en su corazón. Trate siempre de conservar la calma. Cuide su testimonio. Recuerde que Usted conversa con un grupo reducido de personas, pero muchos están leyendo lo que escribe, aún sin participar de la conversación. Sea siempre, un ganador de almas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  }
+ }
+}

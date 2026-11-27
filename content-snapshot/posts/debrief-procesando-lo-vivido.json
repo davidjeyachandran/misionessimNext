@@ -1,0 +1,77 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:59.605Z\"},\"slug\":\"debrief-procesando-lo-vivido\",\"title\":\"Debrief: Procesando lo vivido\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Debrief es un desahogo de todas las experiencias vividas durante el trabajo en el campo misionero.\\n• Una manera de evaluarse y expresarse.\\n• Una reunión para analizar las cosas positivas y negativas \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5dKB4ouL10Ex6VajolkfNv/5404529d161bd82d263718c94e120a65/regresoacasavamosdic23-pdf.png\",\"width\":684,\"height\":494,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:39:59.605Z"
+  },
+  "slug": "debrief-procesando-lo-vivido",
+  "title": "Debrief: Procesando lo vivido",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Debrief es un desahogo de todas las experiencias vividas durante el trabajo en el campo misionero.\n• Una manera de evaluarse y expresarse.\n• Una reunión para analizar las cosas positivas y negativas ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5dKB4ouL10Ex6VajolkfNv/5404529d161bd82d263718c94e120a65/regresoacasavamosdic23-pdf.png",
+   "width": 684,
+   "height": 494,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Debrief o desahogarse",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es un tiempo para ayudar a un misionero a reflexionar (a solas y también con alguien más de su iglesia o agencia), enfocándose en el impacto que ha experimentado de su tiempo de servicio. Al autoevaluar su tiempo de una manera integral, su trabajo y vida futura será más efectiva y alegre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Jeanette B., encargada del ministerio de debriefing de MBI (Mission Builders International), comenta cómo Jesús ya aplicaba esta estrategia: Junto a dos discípulos en el camino de Emaús, Jesús escuchó y les dio la revelación y la perspectiva necesaria para que entendieran que Él había hecho exactamente lo que había dicho que haría. Debriefing es tener a alguien que viene a nuestro lado como lo hizo Jesús para facilitar, escuchar, hacer preguntas y ayudarnos a obtener una perspectiva bíblica, un cambio de corazón y una pasión renovada”, dijo ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

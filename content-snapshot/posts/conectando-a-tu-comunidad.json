@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:52:57.470Z\"},\"slug\":\"conectando-a-tu-comunidad\",\"title\":\"Conectando a Tu Comunidad\",\"publishDate\":\"2014-08-01T00:00:00.000Z\",\"description\":\"CYCAS es una organización comprometida a evangelizar y discipular a los jóvenes de manera creativa y relevante.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3qPPHok45zLqqTyww61KE4\"},\"slug\":\"/evangelismo-creativo\",\"title\":\"Evangelismo Creativo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ZKxHs8VjnpPrNbBC2Xdj1/57031e5f4a38bb7272325a850a2f7bef/2014-08-CreatividadVAMOS-pdf.png\",\"width\":542,\"height\":446,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:52:57.470Z"
+  },
+  "slug": "conectando-a-tu-comunidad",
+  "title": "Conectando a Tu Comunidad",
+  "publishDate": "2014-08-01T00:00:00.000Z",
+  "description": "CYCAS es una organización comprometida a evangelizar y discipular a los jóvenes de manera creativa y relevante.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3ZKxHs8VjnpPrNbBC2Xdj1/57031e5f4a38bb7272325a850a2f7bef/2014-08-CreatividadVAMOS-pdf.png",
+   "width": 542,
+   "height": 446,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es una alianza mundial de personas y organizaciones para conectar a los jóvenes en comunidades de alrededor del mundo que se involucren haciendo lo que más les apasiona, entre ellos son los deportes y los juegos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Creatividad para CYCAS significa desarrollar formas basadas en la ética cristiana para alcanzar a las personas con el Evangelio que sean dentro de la ética cristiana. Innovar, buscar oportunidades, desarrollar estrategias en base a la realidad social y temas de actualidad”, dijo Ps. Efrain Medina, facilitador de CYCAS “Comunidad de Jóvenes, Niños y Deporte” Es una red dinámica de decenas de miles de cristianos enérgicos que están sirviendo a Jesucristo a través del ministerio del deporte en todo el mundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una serie de diferentes estrategias que han tenido un gran éxito en los últimos 10 años y han sido fáciles de adaptar a una variedad de culturas y contextos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El objetivo es equipar a la iglesia local para conectarse con su comunidad, trayendo a los jóvenes a la persona de Jesús y luego discipularlos para que lleguen a ser auténticos seguidores fieles de Jesús y que sean líderes en la iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ver más recursos e información, escribir a cycasperu@gmail.com.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/evangelismo-creativo",
+   "title": "Evangelismo Creativo"
+  }
+ }
+}

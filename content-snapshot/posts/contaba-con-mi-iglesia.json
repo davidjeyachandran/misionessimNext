@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:31.710Z\"},\"slug\":\"contaba-con-mi-iglesia\",\"title\":\"Contaba con mi iglesia\",\"publishDate\":\"2024-12-01T00:23:00.000Z\",\"description\":\"En uno de mis viajes, tuve un accidente. Algo que traía seguridad en ese momento, fue recordarme que Dios estaba conmigo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1vlOHJZRMnsZbgwb58QFWu/1502708625314f5c69ad438b1760ffdd/doc-23_4.jpg\",\"width\":535,\"height\":328,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:31.710Z"
+  },
+  "slug": "contaba-con-mi-iglesia",
+  "title": "Contaba con mi iglesia",
+  "publishDate": "2024-12-01T00:23:00.000Z",
+  "description": "En uno de mis viajes, tuve un accidente. Algo que traía seguridad en ese momento, fue recordarme que Dios estaba conmigo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1vlOHJZRMnsZbgwb58QFWu/1502708625314f5c69ad438b1760ffdd/doc-23_4.jpg",
+   "width": 535,
+   "height": 328,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En uno de mis viajes, tuve un accidente. Algo que traía seguridad en ese momento, fue recordarme que Dios estaba conmigo. Quien me había enviado no se ha olvidado de mí, entonces tenía esa fe. Pero algo que me ayudó mucho en ese momento de necesidad, tanto física como económica, fue la relación que cultivé con la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Yo estuve muy seguro de que cuando tenía acceso al cajero, podía estar seguro de que la iglesia había depositado su apoyo económico. Y así era. Pude recibir algunas atenciones médicas, esto me ayudó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo tengo muy bien grabado la importancia de cultivar la relación con la iglesia local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque tenía dolor por el accidente y preocupación de dónde saldrían las finanzas para atenderme, Dios trajo paz pues contaba con el respaldo de la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rodiz Chambi, director de PROCLAMA Santa Cruz en Bolivia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aun",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "las iglesias pequeñas deben buscar la voluntad del Padre y cumplir la Gran Comisión resalta Susy Hernández, directora de Hechos 1:8 Latinoamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los pastores y líderes deben orar y apartar a algunos miembros para la obra de Dios como en Hechos 13. Es importante que la iglesia los acompañe desde sus inicios y participen en su preparación física, mental y espiritual\", Susy dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  }
+ }
+}

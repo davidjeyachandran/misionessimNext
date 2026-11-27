@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:02.281Z\"},\"slug\":\"ideas-para-dar\",\"title\":\"Ideas para dar\",\"publishDate\":\"2010-10-01T00:03:00.000Z\",\"description\":\"Amar a Dios por sobre todas las cosas involucra dar aún cuando no se tenga, como lo hizo aquella viuda pobre que dio tan sólo dos moneditas y fue de agrado para\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4RozkOeAhZWfInoFzC4h6p/ea88593f6f620199313acc156b4dc5f9/doc-3_5.png\",\"width\":216,\"height\":272,\"description\":null},\"revista\":{\"sys\":{\"id\":\"43ds3NT4HhM6DS3Q6lj1bU\"},\"slug\":\"/fondos-y-misiones-orig\",\"title\":\"Fondos y misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:02.281Z"
+  },
+  "slug": "ideas-para-dar",
+  "title": "Ideas para dar",
+  "publishDate": "2010-10-01T00:03:00.000Z",
+  "description": "Amar a Dios por sobre todas las cosas involucra dar aún cuando no se tenga, como lo hizo aquella viuda pobre que dio tan sólo dos moneditas y fue de agrado para",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4RozkOeAhZWfInoFzC4h6p/ea88593f6f620199313acc156b4dc5f9/doc-3_5.png",
+   "width": 216,
+   "height": 272,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Amar a Dios por sobre todas las cosas involucra dar aún cuando no se tenga, como lo hizo aquella viuda pobre que dio tan sólo dos moneditas y fue de agrado para Jesús, porque dio de lo que no tenía.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunas maneras prácticas para juntar fondos y ofrendar a las misiones son las siguientes:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Da seminarios y talleres, enseñando a que ahorren y den para las misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Pide a los hermanos donar artículos en buen estado, para venderlos y donar el dinero para misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Incentiva las primicias misioneras: Un hermano voluntario puede llevar su primer sueldo o cosecha.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Enseña a dar con sacrificio: Una mujer horneaba una torta cada mes y lo que vendía lo ofrendaba para las misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Un domingo al mes realiza un programa especial y luego levanta una ofrenda misionera todo ese día, tanto en los servicios y escuela dominical. También puedes hacer actividades durante ese día para levantar fondos para misioneros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La pasión por las almas involucra mi presupuesto personal y el presupuesto de la iglesia”, David Woodworth, Director de la Dirección Nacional de Misiones Transculturales del Concilio de las Asambleas de Dios de Colombia (DINAMIS).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ese mandato Dios se lo dio a la iglesia, no a la ONU ni a ninguna empresa comercial multinacional”, aseveró Woodworth.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-y-misiones-orig",
+   "title": "Fondos y misiones"
+  }
+ }
+}

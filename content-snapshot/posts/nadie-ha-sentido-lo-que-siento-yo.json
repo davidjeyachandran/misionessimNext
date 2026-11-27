@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:28.623Z\"},\"slug\":\"nadie-ha-sentido-lo-que-siento-yo\",\"title\":\"Nadie ha sentido lo que siento yo\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"El pastor Antonio cayó en un profundo agujero de depresión con pensamientos obsesivos cuando tenía 31 años. Se puso tan mal que no pudo levantarse físicamente del suelo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wngYpdoKSgHR9N1qUg6H7/79d5eb7e2bc546ae64625b51b529f6ac/81890138_10158756315027502_261028759128244224_o.jpg\",\"width\":1920,\"height\":1440,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/nadie-ha-sentido-lo-que-siento-yo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:39:28.623Z"
+  },
+  "slug": "nadie-ha-sentido-lo-que-siento-yo",
+  "title": "Nadie ha sentido lo que siento yo",
+  "publishDate": "2021-02-18T00:00:00.000Z",
+  "description": "El pastor Antonio cayó en un profundo agujero de depresión con pensamientos obsesivos cuando tenía 31 años. Se puso tan mal que no pudo levantarse físicamente del suelo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3wngYpdoKSgHR9N1qUg6H7/79d5eb7e2bc546ae64625b51b529f6ac/81890138_10158756315027502_261028759128244224_o.jpg",
+   "width": 1920,
+   "height": 1440,
+   "description": "Hero blog image for <a href=\"/blog/2021-02/nadie-ha-sentido-lo-que-siento-yo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "\"Empecé a rogar a Dios por alguien que pudiera hablar un vocabulario que predicaba a mi alma, y no encontré a nadie en el mundo cristiano contemporáneo\", dijo Antonio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Antonio, finalmente encontró un libro de un pastor puritano, del siglo XVII, John Bunyan,\ntitulado “Gracia abundante para el mayor de los pecadores”, que habló a su corazón.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los pastores puritanos, que vivían en y entre su rebaño, fueron capaces de describir un espectro de emociones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La terrenalidad y sinceridad de Bunyan, y la de sus contemporáneos, es lo opuesto a la imagen perfecta de Facebook que se espera que proyecten ahora tanto pastores como feligreses”, dijo Antonio. “Si la iglesia quiere avanzar, tiene que retroceder. Una persona deprimida está convencida de que nadie ha sentido lo que siente, por lo que se benefician cuando alguien habla su propio idioma\".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Y esa falta de asertividad es debido al silencio que mantienen las iglesias en torno a los problemas del suicidio y las enfermedades mentales en general.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Según LifeWay, en Estados Unidos, solo una cuarta parte de las iglesias tienen un plan para ayudar a las familias afectadas por enfermedades mentales (27%), y aún menos tienen\nlíderes capacitados sobre cómo reconocer las enfermedades mentales (13%). ¿Cómo estarán esos porcentajes en América Latina?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mientras tanto, aquellos con una enfermedad mental y sus familias quieren que los pastores hablen abiertamente sobre estos temas; pero la mayoría de los seminarios ofrecen poca capacitación en enfermedades mentales o atención pastoral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por eso, Antonio hace énfasis en la necesidad de producir materiales para educar a las iglesias sobre las enfermedades mentales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Designar un área encargada para problemas de salud mental en la iglesia, trabajar con los seminarios para lograr un estándar mínimo de educación sobre enfermedades mentales, desarrollar un sitio web con recursos específicos, son algunas ideas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

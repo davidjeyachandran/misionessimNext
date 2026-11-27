@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:24.564Z\"},\"slug\":\"como-mejorar-la-relacion-con-tu-iglesia\",\"title\":\"¿Cómo mejorar la relación con tu Iglesia?\",\"publishDate\":\"2022-06-02T00:27:00.000Z\",\"description\":\"Es una bendición para las Iglesias contar entre la grey con una pluralidad de profesionales, aunque se hace compleja la realidad cuando la congregación crece y \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MYBKhWrK3WZXkFaueALXi/473a2e1985c3ba2546a359b642f41800/doc-27_4.jpg\",\"width\":428,\"height\":364,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:24.564Z"
+  },
+  "slug": "como-mejorar-la-relacion-con-tu-iglesia",
+  "title": "¿Cómo mejorar la relación con tu Iglesia?",
+  "publishDate": "2022-06-02T00:27:00.000Z",
+  "description": "Es una bendición para las Iglesias contar entre la grey con una pluralidad de profesionales, aunque se hace compleja la realidad cuando la congregación crece y ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4MYBKhWrK3WZXkFaueALXi/473a2e1985c3ba2546a359b642f41800/doc-27_4.jpg",
+   "width": 428,
+   "height": 364,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es una bendición para las Iglesias contar entre la grey con una pluralidad de profesionales, aunque se hace compleja la realidad cuando la congregación crece y el número de los creyentes se hace difuso poder tener definido con quiénes cuenta la Iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una realidad similar atravesó la Iglesia del primer siglo, cuando vieron la necesidad de delegar funciones a algunos creyentes",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No hubiera sido posible si no se conocieran entre ellos y supieran a quiénes sugerir para la labor en la que necesitaban la ayuda. Por lo que aquí les comentamos algunos consejos en el que puedes contribuir en tu iglesia local con tu profesión u oficio:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sé parte de un grupo: Podrás darte a conocer y conocer personas con intereses comunes en los que pueden servir juntos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conoce tus dones: Así será más factible el servicio que puedes dar a la Iglesia. Si no sabes cuáles son, busca un test de dones espirituales o intenta servir en los ministerios en los que tengas mayor afinidad, así descubrirás cuál es el ministerio en el que puedes ser más útil.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Organiza tu tiempo: Todos somos siervos de Dios y el servicio en nuestra Iglesia local implica tiempo, así que decídete por separar el tiempo y compromiso para ello.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  }
+ }
+}

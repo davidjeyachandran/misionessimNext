@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:26.288Z\"},\"slug\":\"representando-a-los-misioneros\",\"title\":\"Representando a los misioneros\",\"publishDate\":\"2024-06-01T00:18:00.000Z\",\"description\":\"Mientras que trabajan en el campo misionero, los misioneros tienen una persona o familia que los representan dentro de la Iglesia Bautista Vida Nueva Arequipa e\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4HZBS9Qepz0MwGr41hJqN5/b6b19d46d8d8cf86a33de0903b779199/doc-18_3.jpg\",\"width\":818,\"height\":450,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:26.288Z"
+  },
+  "slug": "representando-a-los-misioneros",
+  "title": "Representando a los misioneros",
+  "publishDate": "2024-06-01T00:18:00.000Z",
+  "description": "Mientras que trabajan en el campo misionero, los misioneros tienen una persona o familia que los representan dentro de la Iglesia Bautista Vida Nueva Arequipa e",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4HZBS9Qepz0MwGr41hJqN5/b6b19d46d8d8cf86a33de0903b779199/doc-18_3.jpg",
+   "width": 818,
+   "height": 450,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras que trabajan en el campo misionero, los misioneros tienen una persona o familia que los representan dentro de la Iglesia Bautista Vida Nueva Arequipa en el Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Pastor Paul Vargas explica que el representante recibe las cartas y sus pedidos de oración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ellos comparten lo que Dios está haciendo por medio del misionero al que ellos están representando. Presentan sus pedidos de oración, sus necesidades, etc.”, dijo Paul.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comienza la celebración anual con un desfile misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Recibimos a cada invitado especial que está trabajando en misiones con una bienvenida, con aplausos y con vítores. Cuando entran, son introducidos: ‘Demos gloria a Dios por el trabajo que está haciendo nuestra misionera María’, por ejemplo, ‘en la India’ y entraría María vestida representando su país y con su bandera, acompañada de los que le están representando aquí a la iglesia cuando ella no está”, dijo Paul.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada misionero o proyecto también tiene un espacio en la feria misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La iglesia trata de traer a los misioneros, pero si no pueden estar, el representante misionero los representa en el desfile y stand”, dijo Paul.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los representantes ayudan al misionero si está, pero si no, ellos mismos arman y decoran el stand, ponen la foto de los misioneros y los representan en la feria.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“A los misioneros, se les pide que traigan cosas del país donde están, recuerdos, llaveros, decoraciones para que en la feria ellos puedan vender y de esa manera la gente pueda participar comprando”, dijo Paul.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

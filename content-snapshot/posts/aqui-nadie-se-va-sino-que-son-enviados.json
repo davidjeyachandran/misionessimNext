@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:53.188Z\"},\"slug\":\"aqui-nadie-se-va-sino-que-son-enviados\",\"title\":\"Aquí nadie se va, sino que son enviados\",\"publishDate\":\"2025-12-01T00:03:00.000Z\",\"description\":\"Esas fueron las palabras de uno de los pastores de mi iglesia cuando tenía 17 años. Ya había recibido una beca para estudiar en el extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3huh4GmxrtqBqgfwnY7s6R/3b11da3e7ff6455c6a73814884a6e015/doc-3_4.jpg\",\"width\":487,\"height\":517,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:53.188Z"
+  },
+  "slug": "aqui-nadie-se-va-sino-que-son-enviados",
+  "title": "Aquí nadie se va, sino que son enviados",
+  "publishDate": "2025-12-01T00:03:00.000Z",
+  "description": "Esas fueron las palabras de uno de los pastores de mi iglesia cuando tenía 17 años. Ya había recibido una beca para estudiar en el extranjero.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3huh4GmxrtqBqgfwnY7s6R/3b11da3e7ff6455c6a73814884a6e015/doc-3_4.jpg",
+   "width": 487,
+   "height": 517,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esas fueron las palabras de uno de los pastores de mi iglesia cuando tenía 17 años. Ya había recibido una beca para estudiar en el extranjero. Lo que plantó mi pastor ese día ha guiado mi vida por décadas de servicio al Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi iglesia en Guatemala no solo dejaba ir a sus miembros para prosperar en estudios o trabajos en el extranjero, sino que discernía el momento… y los enviaba. Porque ya habían sido preparados. Porque ya estaban sirviendo. Porque había un proceso constante de formación espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando recibí la beca, la iglesia aprovechó el momento. El pastor me llamó al frente, me pidió arrodillarme, y me dedicaron públicamente a la obra del Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me marcó. Fui enviado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ese acto marcó mi vida como joven, como estudiante universitario. Me guardó de muchas tentaciones. Me dio visión. Me impulsó a establecer grupos de oración, estudios bíblicos, dirigir alabanza, compartir en muchas iglesias del área.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No lo veía como algo especial. Era simplemente aquello para lo cual había sido enviado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIMLa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

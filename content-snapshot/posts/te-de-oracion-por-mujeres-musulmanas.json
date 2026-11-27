@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:01.244Z\"},\"slug\":\"te-de-oracion-por-mujeres-musulmanas\",\"title\":\"Té de oración por mujeres musulmanas\",\"publishDate\":\"2015-02-01T00:41:00.000Z\",\"description\":\"Dios ama a las mujeres musulmanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P45WqBopwjQtMm9CVVl3H/fa46bc2fba5e3f9b7d5ba5510447cb34/doc-41_3.png\",\"width\":436,\"height\":469,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:01.244Z"
+  },
+  "slug": "te-de-oracion-por-mujeres-musulmanas",
+  "title": "Té de oración por mujeres musulmanas",
+  "publishDate": "2015-02-01T00:41:00.000Z",
+  "description": "Dios ama a las mujeres musulmanas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5P45WqBopwjQtMm9CVVl3H/fa46bc2fba5e3f9b7d5ba5510447cb34/doc-41_3.png",
+   "width": 436,
+   "height": 469,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios ama a las mujeres musulmanas. Cada una es una creación especial, una combinación singular de características personales, expresadas en un marco étnico y cultural distintivo. Incluye desde la mujer empresaria exitosa hasta la mujer analfabeta que vive en las montañas. Sin embargo, una realidad une a todas las mujeres musulmanas: Tienen poco o ningún acceso a la verdad del amor de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios usa las oraciones de su pueblo para derribar estas barreras y para quitar el velo de incredulidad que ha cegado a las mujeres musulmanas al hecho de que Dios las ama (2 Corintios 4:3-4). Compartir una taza de té antes de orar nos ayudará a identificarnos con nuestras hermanas musulmanas y la hospitalidad que ellas valoran. Dios nos está llamando a orar por ellas, las madres espirituales a través de quienes Él edificará familias del Reino y preparará a líderes futuros provenientes de grupos étnicos musulmanes, para Su gloria.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El material de IMB Guía de participante: http://bit.ly/TeParticipante Guía de líder: http://bit.ly/TeLider",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:04.362Z\"},\"slug\":\"extendiendo-juntos-el-reino-de-dios\",\"title\":\"Extendiendo juntos el Reino de Dios\",\"publishDate\":\"2016-02-01T00:02:00.000Z\",\"description\":\"Muchas veces en la Iglesia, el hablar de fondos, ofrendas y temas económicos, causa cierta incomodidad entre la congregación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1wB8htknvR5ifbeoAsJmqC/a24dbd646bff4075103cc0f66325a6b3/doc-2_9.png\",\"width\":725,\"height\":315,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:04.362Z"
+  },
+  "slug": "extendiendo-juntos-el-reino-de-dios",
+  "title": "Extendiendo juntos el Reino de Dios",
+  "publishDate": "2016-02-01T00:02:00.000Z",
+  "description": "Muchas veces en la Iglesia, el hablar de fondos, ofrendas y temas económicos, causa cierta incomodidad entre la congregación.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1wB8htknvR5ifbeoAsJmqC/a24dbd646bff4075103cc0f66325a6b3/doc-2_9.png",
+   "width": 725,
+   "height": 315,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas veces en la Iglesia, el hablar de fondos, ofrendas y temas económicos, causa cierta incomodidad entre la congregación. Sin embargo, no sería necesario si en la Biblia no se tratara de ese tema, pero sí lo hace.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestra actitud de dar dinero a la misiones cambiaría si también nuestra forma de pensar fuera transformada. Cuando ofrendamos, no estamos dando nuestro dinero a humano alguno. En primer lugar porque no es nuestro dinero, sólo somos administradores. Y segundo, porque ofrendar es dar voluntariamente (recursos) para extender el Reino de Dios. Él es el que ve nuestro corazón y actitud. Y por supuesto que Él provee para Su obra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un versículo que siempre me ha hecho pensar y hasta ponerme los pelos de punta es Romanos 10:14-15 “¿Cómo, pues, invocarán a aquel en el cual no han creído? ¿Y cómo creerán en aquel de quien no han oído? ¿Y cómo oirán sin haber quien les predique? ¿Y cómo predicarán si no fueren enviados?…”. Hay una urgencia de ir, enviar. Quizá muchos no podamos ir a cierto lugar lejano, pero mi hermano, que tuvo que dejar todo, irá. Y si bien no iré físicamente con él, está en mis pensamientos, oraciones y ofrendas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es nuestro deseo que a través de esta edición aprendamos el cómo, para qué, por qué ofrendar y levantar fondos; y sobre todo, extender el Reino de Dios como una sola Iglesia. ¡Seamos parte de la Gran Comisión!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

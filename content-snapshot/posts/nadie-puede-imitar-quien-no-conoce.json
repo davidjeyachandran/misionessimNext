@@ -1,0 +1,69 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:42.138Z\"},\"slug\":\"nadie-puede-imitar-quien-no-conoce\",\"title\":\"Nadie puede imitar a quien no conoce\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Todos disfrutamos de pasar tiempo con quien amamos y con Dios es exactamente lo mismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3V53UZ10eYYcvl3ECPyW4c/f1c26c5d0f0a035450bd399268660b11/branch-of-jesse.jpg\",\"width\":1280,\"height\":852,\"description\":\"Hero blog image for <a href=\\\"/blog/2019-10/nadie-puede-imitar-quien-no-conoce\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:57:42.138Z"
+  },
+  "slug": "nadie-puede-imitar-quien-no-conoce",
+  "title": "Nadie puede imitar a quien no conoce",
+  "publishDate": "2019-10-11T00:00:00.000Z",
+  "description": "Todos disfrutamos de pasar tiempo con quien amamos y con Dios es exactamente lo mismo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3V53UZ10eYYcvl3ECPyW4c/f1c26c5d0f0a035450bd399268660b11/branch-of-jesse.jpg",
+   "width": 1280,
+   "height": 852,
+   "description": "Hero blog image for <a href=\"/blog/2019-10/nadie-puede-imitar-quien-no-conoce\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pasar un tiempo con Él es importante para conocerlo cada vez más. Como cristianos, nuestro anhelo es adorarle e imitarlo, pero nadie puede imitar a quien no conoce. Si queremos compartir de Jesús, primero debemos saber de quién estamos hablando, si queremos reflejar Su amor, primero debemos estar llenos de Él. “Dios es la fuente de nuestro existir como cristianos. Cuando pasamos tiempo a solas con Él a diario, mantenemos lleno nuestro tanque espiritual. Nos acercamos a Él para conocerle mejor, para adorarle, alabarle, aprender de Él, fortalecer nuestra relación con Él y recibir guía e instrucción para nuestra vida y ministerio”, dice Vivian Ochoa, quien sirve en el Occidente de África. Pasar tiempo con el Señor nos lleva a crecer espiritualmente. Este crecimiento es similar al de cualquier ser vivo que necesita alimento para lograr desarrollarse. “Todo ser vivo debe crecer naturalmente y el crecimiento espiritual debe ser también algo natural y parte de nuestro desarrollo integral como seres que hemos nacido de nuevo”, afirma Sergio Galaz, director de ProVisión Chile (",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "http://provision.cl/"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "http://provision.cl/",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ") “Él es la fuente del amor y la Biblia nos enseña que tu relación con Dios se refleja en tu relación con otros. Pienso que es necesario para poder imitar a Dios, para poder expresarlo y darlo a conocer”, dice Miguel, quien sirve en Asia del este. Lo cierto es que mientras más conozcamos a Dios, más fácil se hará la tarea de amar a los demás como a nosotros mismos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
+  }
+ }
+}

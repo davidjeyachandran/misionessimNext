@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:20.387Z\"},\"slug\":\"los-que-siguen-en-la-batalla\",\"title\":\"Los que siguen en la batalla\",\"publishDate\":\"2022-12-01T00:23:00.000Z\",\"description\":\"Al salir del Ecuador como misioneros, Guy y Linda Muse querían mantener un pie en la obra y no dejar abandonados muchos de los proyectos y personas con quienes \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1CCsYsgVYixkD2yrFKwKnP/3e844067f0ea1ca461e8eac21facfc3a/doc-23_7.jpg\",\"width\":160,\"height\":183,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:20.387Z"
+  },
+  "slug": "los-que-siguen-en-la-batalla",
+  "title": "Los que siguen en la batalla",
+  "publishDate": "2022-12-01T00:23:00.000Z",
+  "description": "Al salir del Ecuador como misioneros, Guy y Linda Muse querían mantener un pie en la obra y no dejar abandonados muchos de los proyectos y personas con quienes ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1CCsYsgVYixkD2yrFKwKnP/3e844067f0ea1ca461e8eac21facfc3a/doc-23_7.jpg",
+   "width": 160,
+   "height": 183,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al salir del Ecuador como misioneros, Guy y Linda Muse querían mantener un pie en la obra y no dejar abandonados muchos de los proyectos y personas con quienes antes habían trabajado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fundaron el proyecto “Mobilizing Anywhere2Everywhere” que nació cuando era tiempo de regresar a los Estados Unidos, después de 35 años de servicio, tenían muchos proyectos y necesidades pendientes que no querían abandonar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sabíamos que muchos hermanos quienes nos apoyaron durante los años en el campo misionero no iban a continuar con su apoyo económico al regresar a nuestro país de nacimiento”, dijeron Guy y Linda. “Pero, había la convicción que tendríamos por lo menos algunos que sí iban a continuar con su apoyo conociendo nuestro testimonio y años de servicio”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Dios nos dio la idea de poder seguir con un pie en la obra recaudando fondos y usando estos para los ministerios y personas quienes siguen en la batalla”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Hay mucho miedo al empezar a levantar fondos, el miedo te puede atar o te puede empujar a entregarte en las manos de Dios y empezar la aventura. El miedo muchas veces nos limita, quizás es un área con la que muchos de nosotros batallamos constantemente y aún más cuando se trata de dinero\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Juanita, sirviendo en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

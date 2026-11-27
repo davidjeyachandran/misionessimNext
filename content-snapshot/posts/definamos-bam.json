@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:30.384Z\"},\"slug\":\"definamos-bam\",\"title\":\"Definamos BAM\",\"publishDate\":\"2011-05-01T00:01:00.000Z\",\"description\":\"BAM (Business as Mission), en castellano es Negocios como Misión, es llamado también Negocios del Reino o Negocios para Transformación, es un movimiento misione\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5WwW9auZYc3z7h89o77d4/64e96510e549e7d9da9702027ba2bbdd/doc-1_3.jpg\",\"width\":247,\"height\":250,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:30.384Z"
+  },
+  "slug": "definamos-bam",
+  "title": "Definamos BAM",
+  "publishDate": "2011-05-01T00:01:00.000Z",
+  "description": "BAM (Business as Mission), en castellano es Negocios como Misión, es llamado también Negocios del Reino o Negocios para Transformación, es un movimiento misione",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5WwW9auZYc3z7h89o77d4/64e96510e549e7d9da9702027ba2bbdd/doc-1_3.jpg",
+   "width": 247,
+   "height": 250,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "BAM (Business as Mission), en castellano es Negocios como Misión, es llamado también Negocios del Reino o Negocios para Transformación, es un movimiento misionero que nació ante la inquietud de llevar el Evangelio a países de acceso cerrado y como una forma de llevar un Evangelio completo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Quienes hacen BAM, han recibido un llamado de Dios para hacer negocios reales y por medio de una empresa rentable, sostenible y viable transformar a la gente y a las sociedades en términos espirituales, económicos y sociales, para la mayor gloria de Dios. Haciendo negocios de una forma diferente, según los valores y la ética del reino de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un negocio como BAM abarca varios aspectos: Tiene que ver con la rentabilidad (es el rendimiento, la ganancia que produce una empresa) y los valores del reino de Dios, con la creación de riqueza y la responsabilidad social, trata acerca de productos con valor agregado así como de servicios y el cuidado de la creación, tiene que ver con el mercado y sobre cuidar a las personas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mats Tunehag dice que son más que Responsabilidad Social Corporativa (CSR), es más que la creación de empleo e iniciativa empresarial. (La responsabilidad social corporativa o empresarial significa que las empresas deben mantener una conducta respetuosa y una nueva ética en su actuación en relación a la sociedad, a la solidaridad, la legalidad, la ética, la moral y el medio ambiente.)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "BAM, trata acerca de ser un seguidor de Jesucristo en el mercado de trabajo y negocios. Los negocios de BAM también buscan ver a Cristo revelado y a Dios glorificado entre todas las personas y naciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  }
+ }
+}

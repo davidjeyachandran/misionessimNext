@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:13.423Z\"},\"slug\":\"los-latinos-podemos-responder\",\"title\":\"Los latinos podemos responder\",\"publishDate\":\"2010-12-01T00:06:00.000Z\",\"description\":\"Myriam y David Trott, son una pareja de esposos que trabajan en el ministerio de VIH y SIDA en Angola, África. Ella es argentina y él norteamericano.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png\",\"width\":454,\"height\":642,\"description\":\"SIDA: 2010 diciembre\"},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:13.423Z"
+  },
+  "slug": "los-latinos-podemos-responder",
+  "title": "Los latinos podemos responder",
+  "publishDate": "2010-12-01T00:06:00.000Z",
+  "description": "Myriam y David Trott, son una pareja de esposos que trabajan en el ministerio de VIH y SIDA en Angola, África. Ella es argentina y él norteamericano.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png",
+   "width": 454,
+   "height": 642,
+   "description": "SIDA: 2010 diciembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Myriam y David Trott, son una pareja de esposos que trabajan en el ministerio de VIH y SIDA en Angola, África. Ella es argentina y él norteamericano. Cuando llegaron a Angola se dedicaron a evangelizar y discipular, pero notaron que muchos jóvenes angolanos tenían ideas erradas sobre su identidad en Cristo, las relaciones personales y la sexualidad. Así que decidieron iniciar un programa llamado “Vida Abundante”, enfocado a la educación y prevención en las escuelas e iglesias, para luchar contra la ignorancia que hay con respecto al VIH y SIDA.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En este programa se selecciona y capacita a jóvenes cristianos para que puedan enseñar a sus propios amigos. Es un programa bíblico e integral (incluyendo mente, cuerpo y espíritu). “El ser humano fue creado a la imagen de Dios y el cuerpo es su templo. Cada uno de nosotros es valioso y tiene poder sobre sus decisiones, ese es el mensaje de todo este programa”, dicen Myriam y David Trott. Para ellos, los latinos tienen mucho potencial para trabajar en la problemática del SIDA, ya que son un pueblo comunitario y solidario.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  }
+ }
+}

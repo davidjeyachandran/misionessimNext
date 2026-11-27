@@ -1,0 +1,173 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:53.770Z\"},\"slug\":\"como-se-forma-parte-de-la-tercera-cultura\",\"title\":\"¿Cómo se forma parte de la tercera cultura?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"Para formar parte de la tercera cultura,hay dos características que marcan a sus integrantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71sx6uCuCnubq9JvJHl2OP/f48164f2de6d12e6d9bdf7f92f816c9d/familia_htc.jpg\",\"width\":470,\"height\":328,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/como-se-forma-parte-de-la-tercera-cultura\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:53.770Z"
+  },
+  "slug": "como-se-forma-parte-de-la-tercera-cultura",
+  "title": "¿Cómo se forma parte de la tercera cultura?",
+  "publishDate": "2020-09-22T00:00:00.000Z",
+  "description": "Para formar parte de la tercera cultura,hay dos características que marcan a sus integrantes.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/71sx6uCuCnubq9JvJHl2OP/f48164f2de6d12e6d9bdf7f92f816c9d/familia_htc.jpg",
+   "width": 470,
+   "height": 328,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/como-se-forma-parte-de-la-tercera-cultura\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cada uno de ellos ha pasado una parte significativa de sus años de formación:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "En un país que no es el país de su spadres.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cambiándo varias veces entre dos o más culturas distintas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Hasta qué edad se consideran los “años de formación”? ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Según la Universidad Johns Hopkins, los años de formación llegan hasta los 21 años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Cuánto tiempo hay que vivir en un lugar nuevo para que se considere un cambio a otra cultura y no unas vacaciones? ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para que una mudanza impacte de por vida a un HTC, debe vivir en el nuevo lugar por lo menos 6 meses. Así, él comenzará a absorber y apropiar la cultura local a vida para luego participar en ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Cómo saber si dos culturas sondistintas? ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al comparar dos lugares, uno se puede preguntar: ¿venden los mismos productos en el supermercado?, ¿las reglas del tránsito son diferentes?, ¿utilizan la misma moneda?, ¿hablan otro idioma?, ¿las comidas son distintas?, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Laura Shelton, HTC, mamá y abuela de HTC",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  }
+ }
+}

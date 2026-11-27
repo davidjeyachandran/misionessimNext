@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:20.417Z\"},\"slug\":\"levanto-mi-mirada\",\"title\":\"Levantó mi mirada\",\"publishDate\":\"2024-06-01T00:08:00.000Z\",\"description\":\"No supe por qué me inscribía en este concilio, solo me atrajo el nombre \\\"Concilio Mundial Misionero\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MIPBKvWcN9MVCGiD63A1k/670addf0a7af0701a8f29807ab1091d9/doc-8_4.jpg\",\"width\":462,\"height\":427,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:20.417Z"
+  },
+  "slug": "levanto-mi-mirada",
+  "title": "Levantó mi mirada",
+  "publishDate": "2024-06-01T00:08:00.000Z",
+  "description": "No supe por qué me inscribía en este concilio, solo me atrajo el nombre \"Concilio Mundial Misionero\".",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/MIPBKvWcN9MVCGiD63A1k/670addf0a7af0701a8f29807ab1091d9/doc-8_4.jpg",
+   "width": 462,
+   "height": 427,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No supe por qué me inscribía en este concilio, solo me atrajo el nombre \"Concilio Mundial Misionero\". Ese año (2014) acababa de regresar de un viaje de un año alrededor de Sudamérica y todo lo que tenía que ver con misiones quería tomarlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Grande fue mi sorpresa cuando vi la gran necesidad que presentaban en esta conferencia. ¡Era literalmente Dios levantando mi mirada hacia la cosecha que ya estaba lista! Yo estaba clarificando poco a poco la visión de Dios para mi vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Escuché por primera vez de los musulmanes, aunque no entendí al principio. Fue a finales del 2014 que tuve un viaje de exploración a Europa, y durante esos meses allá vi el \"para qué\" de asistir a este Concilio Mundial. Conocí la gran necesidad y urgencia de ir y enviar misioneros para llegar a este pueblo en un lugar donde no peligraba tu vida al presentarles el Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy movilizo a la iglesia para levantar la mirada, porque aún tenemos mucha tarea.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

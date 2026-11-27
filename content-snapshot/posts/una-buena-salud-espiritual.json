@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:27.859Z\"},\"slug\":\"una-buena-salud-espiritual\",\"title\":\"Una buena salud espiritual\",\"publishDate\":\"2020-09-24T00:00:00.000Z\",\"description\":\"Las misiones no buscan solo ayudara que las personas recuperen su saludfísica y sanen sus dolencias, sino que apuntan a ofrecerles buena salud espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/66NZbMtNH3Ommvt5dTUEqU/9f51ff79cfcba91e63aee9475a623931/chica.jpg\",\"width\":205,\"height\":265,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/una-buena-salud-espiritual\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:27.859Z"
+  },
+  "slug": "una-buena-salud-espiritual",
+  "title": "Una buena salud espiritual",
+  "publishDate": "2020-09-24T00:00:00.000Z",
+  "description": "Las misiones no buscan solo ayudara que las personas recuperen su saludfísica y sanen sus dolencias, sino que apuntan a ofrecerles buena salud espiritual.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/66NZbMtNH3Ommvt5dTUEqU/9f51ff79cfcba91e63aee9475a623931/chica.jpg",
+   "width": 205,
+   "height": 265,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/una-buena-salud-espiritual\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Son una forma de mostrarles cuánto les ama el Padre, cuán atento está a todas sus necesidades al disponer corazones de profesionales, tiempo y recursos para atenderlos”, mencionó Liz Herrera, misionera y odontóloga colombiana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En muchos lugares alrededor del mundo los sistemas de salud colapsan, el servicio es pésimo y los recursos insuficientes. Muchos incluso carecen de acceso a estos servicios, sobre todo los migrantes o refugiados. “Es tanta la necesidad de servicios de salud que hay en el mundo que es necesario que, como la iglesia de Cristo, pongamos a disposición todo nuestro conocimiento y tiempo al servicio de Dios y así mostrar su cuidado y amor a cada país, ciudad, pueblo y persona a la que Dios nos permita llegar”, agregó Liz, quien ha participado en distintas brigadas médicas y se prepara para salir al campo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Es hacer tangible la compasión del Señor por los que sufren, siendo Sus instrumentos”, mencionó Juan José Moreno, pediatra y participante de brigadas médicas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“He trabajado con diversas iglesias y organizaciones misioneras, tanto de mi país como de otros países. La labor ha sido hermosa, hecha con calidad y pasión por las personas que hemos atendido”, finalizó.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
+  }
+ }
+}

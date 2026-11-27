@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:13.865Z\"},\"slug\":\"comunicadores-orales-por-preferencia\",\"title\":\"Comunicadores orales por preferencia\",\"publishDate\":\"2013-09-01T00:03:00.000Z\",\"description\":\"La Narración Bíblica Cronológica es una manera sencilla de compartir historias bíblicas de la forma en que la mayoría de las personas describen un evento notici\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ATgnMJ6ilLWM1S9SOfoSK/5360ce2df4dae024f45a67f1e322480a/doc-3_5.jpg\",\"width\":205,\"height\":275,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:13.865Z"
+  },
+  "slug": "comunicadores-orales-por-preferencia",
+  "title": "Comunicadores orales por preferencia",
+  "publishDate": "2013-09-01T00:03:00.000Z",
+  "description": "La Narración Bíblica Cronológica es una manera sencilla de compartir historias bíblicas de la forma en que la mayoría de las personas describen un evento notici",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ATgnMJ6ilLWM1S9SOfoSK/5360ce2df4dae024f45a67f1e322480a/doc-3_5.jpg",
+   "width": 205,
+   "height": 275,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Narración Bíblica Cronológica es una manera sencilla de compartir historias bíblicas de la forma en que la mayoría de las personas describen un evento noticioso o una película. Con este método, los misioneros pueden llevar a una persona por toda la Biblia, historia tras historia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Si le dices a alguien que escoja entre escuchar un sermón o una historia, la mayoría escogerá una historia”, dijo Grant Lovejoy, director de estrategia de Oralidad de la IMB.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Las personas están mucho más abiertas a escuchar, y es mucho más probable que les cuenten a otros lo que han escuchado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además es algo que captura su imaginación”, dijo Grant. En las “culturas orales” es más probable que la gente comparta información al contarse historias y tener conversaciones informales. Aquí es donde entra en escena la narración bíblica cronológica. Grant señala que “oral” no significa, necesariamente, que sean “analfabetas”. “Por un período de tiempo considerable, siempre nos referíamos al analfabetismo para describir a las culturas orales” –dijo. “Pero hemos aprendido que hay muchas personas que saben leer y escribir, y aún así son comunicadores orales por preferencia”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

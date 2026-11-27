@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:15.547Z\"},\"slug\":\"creando-un-album\",\"title\":\"Creando un álbum\",\"publishDate\":\"2023-12-01T00:37:00.000Z\",\"description\":\"Un álbum puede llegar a ser tu mejor manera de presentación con grupos pequeños o reuniones entre amigos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5afCAn70Cwi0irDO4vfyzl/7d84685e844e42519792b38d189e69cf/doc-37_4.jpg\",\"width\":816,\"height\":515,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:15.547Z"
+  },
+  "slug": "creando-un-album",
+  "title": "Creando un álbum",
+  "publishDate": "2023-12-01T00:37:00.000Z",
+  "description": "Un álbum puede llegar a ser tu mejor manera de presentación con grupos pequeños o reuniones entre amigos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5afCAn70Cwi0irDO4vfyzl/7d84685e844e42519792b38d189e69cf/doc-37_4.jpg",
+   "width": 816,
+   "height": 515,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un álbum puede llegar a ser tu mejor manera de presentación con grupos pequeños o reuniones entre amigos. Es muy bueno para que los hijos de misioneros tengan una herramienta para comunicarse. Los niños quieren mostrar su habitación, su jardín, sus amigos, sus mascotas, etc. Esto ayuda mucho en su proceso de transición y adaptación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se puede hacer un álbum casero, cortando y pegando fotos impresas o hacerlo en la computadora e imprimir las páginas diseñadas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Elige varios temas generales (5-15). Unas ideas de categorías pueden ser: una mirada a la gente del lugar, la comida, religión, animales, cultura, tu ministerio, de algunas personas claves, de tu familia, etc. 2. Busca y agrupa las fotos según el tema. Usa unas pocas fotos por página (5-7 fotos por tema). 3. Escribe poco texto para cada página. 4. Haz el diseño. Puedes crearlo en cualquier programa de diseño e imprimir las páginas. Considera plastificarlas y anillar las hojas. 5. Llévalo contigo siempre. No sabes cuándo ni cuánto te podría servir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:11.195Z\"},\"slug\":\"mike-y-jacky-hammond-coordinadores-en-malawi\",\"title\":\"Mike y Jacky Hammond, coordinadores en Malawi\",\"publishDate\":\"2010-12-01T00:04:00.000Z\",\"description\":\"Mike es un ingeniero químico y Jacky ingeniera electrónica.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2nsiGMLq2RShqoQZfckGwb/0ca6e368cdc1f1bebce5a104fb04ff06/doc-4_4.jpg\",\"width\":155,\"height\":186,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:11.195Z"
+  },
+  "slug": "mike-y-jacky-hammond-coordinadores-en-malawi",
+  "title": "Mike y Jacky Hammond, coordinadores en Malawi",
+  "publishDate": "2010-12-01T00:04:00.000Z",
+  "description": "Mike es un ingeniero químico y Jacky ingeniera electrónica.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2nsiGMLq2RShqoQZfckGwb/0ca6e368cdc1f1bebce5a104fb04ff06/doc-4_4.jpg",
+   "width": 155,
+   "height": 186,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mike es un ingeniero químico y Jacky ingeniera electrónica. Han estado usando sus habilidades desde el 2005 como coordinadores del programa “Esperanza para el SIDA” en Malawi. Establecen estrategias y programas, monitorean finanzas, evalúan el trabajo y fortalecen la comunicación entre todos los involucrados del programa. Además deben entrenar a los nativos para que ellos puedan desarrollar estas mismas habilidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En el 2004, el desastre del tsunami en el océano índico nos recordó el sufrimiento que enfrentamos en nuestro mundo. El SIDA, es como un tsunami invisible, está continuamente inundando el África y Asia con resultados igualmente devastadores. Esta continua crisis es la razón por la que nosotros estamos sirviendo en las misiones en Blantyre, Malawi, un país devastado por la pandemia del VIH-SIDA. Hay alrededor de 1 millón de huérfanos de una población de 15 millones y las necesidades físicas y espirituales son enormes. Nuestro reto es proclamar, y demostrar en palabra y en hecho el amor de Dios, tenemos un mensaje de Buenas Nuevas que ningún gobierno u ONG está dando. La gente necesita saber sobre el ofrecimiento de vida eterna y la realidad de que con Dios realmente puede haber ESPERANZA para el SIDA. Dios nos desafía a usar nuestros dones, habilidades y estar dependiendo de Él”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  }
+ }
+}

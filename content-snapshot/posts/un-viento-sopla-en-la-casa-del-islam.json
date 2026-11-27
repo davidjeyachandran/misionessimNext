@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:56.159Z\"},\"slug\":\"un-viento-sopla-en-la-casa-del-islam\",\"title\":\"Un viento sopla en la casa del Islam\",\"publishDate\":\"2015-02-01T00:31:00.000Z\",\"description\":\"La obra que Dios está haciendo hoy entre los musulmanes es tan histórica y sin precedentes, que me pregunto si alguno de nosotros, puede comprenderlo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4usQApiBCqhee3e1ejOJzj/41c688cf31f249b27d311ea965ba5e34/doc-31_2.png\",\"width\":644,\"height\":384,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:56.159Z"
+  },
+  "slug": "un-viento-sopla-en-la-casa-del-islam",
+  "title": "Un viento sopla en la casa del Islam",
+  "publishDate": "2015-02-01T00:31:00.000Z",
+  "description": "La obra que Dios está haciendo hoy entre los musulmanes es tan histórica y sin precedentes, que me pregunto si alguno de nosotros, puede comprenderlo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4usQApiBCqhee3e1ejOJzj/41c688cf31f249b27d311ea965ba5e34/doc-31_2.png",
+   "width": 644,
+   "height": 384,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La obra que Dios está haciendo hoy entre los musulmanes es tan histórica y sin precedentes, que me pregunto si alguno de nosotros, puede comprenderlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nunca antes en los 1400 años desde la muerte de Mahoma hemos visto tantos musulmanes llegando a la fe en Jesús como su Salvador y Señor. Y no son sólo personas, sino las familias y comunidades enteras. Dr. David Garrison, autor del libro “Un Viento Sopla en la Casa del Islam”, nos cuenta sobre un número sin precedentes de movimientos a Cristo en desarrollo entre las comunidades musulmanas de todo el mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como informa David Garrison, en los primeros 1300 años desde Mahoma, sólo hubo un movimiento voluntario a Cristo entre los musulmanes de 1000 o más creyentes. En los últimos 20 años del siglo 20, hubo 8. Tan sólo en los primeros 12 años del siglo 21, hubo 64. Esto no es un error de imprenta. Hasta el 2012 hubo al menos 64 movimientos documentados a Cristo que tiene lugar entre los musulmanes, cada uno con más de 1000 creyentes bautizados, y el número de estos movimientos sigue creciendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No son los números los que cuentan, sino cada musulmán, sus familias, eventualmente sus aldeas, comunidades enteras, y grupos étnicos que quieren amar y seguir a Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

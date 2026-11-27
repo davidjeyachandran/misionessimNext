@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:59.696Z\"},\"slug\":\"padecer-con-un-proposito\",\"title\":\"Padecer con un propósito\",\"publishDate\":\"2012-08-01T00:08:00.000Z\",\"description\":\"Hay más de 40 países en el mundo donde los cristianos son perseguidos por su fe, según PrisionerAlert.com.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ttBbowF1N1OexlTwEG5eC/2a2f248f89333e4b78bf5753f16532f3/doc-8_3.jpg\",\"width\":319,\"height\":392,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:59.696Z"
+  },
+  "slug": "padecer-con-un-proposito",
+  "title": "Padecer con un propósito",
+  "publishDate": "2012-08-01T00:08:00.000Z",
+  "description": "Hay más de 40 países en el mundo donde los cristianos son perseguidos por su fe, según PrisionerAlert.com.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7ttBbowF1N1OexlTwEG5eC/2a2f248f89333e4b78bf5753f16532f3/doc-8_3.jpg",
+   "width": 319,
+   "height": 392,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay más de 40 países en el mundo donde los cristianos son perseguidos por su fe, según PrisionerAlert.com.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Está prohibido tener una Biblia, compartir tu fe en Cristo, cambiar de religión y enseñarles a los niños sobre Jesús. Una misionera latina enseña español en Asia, dice que es tan peligroso que otros sepan de su verdadera identidad como misionera, que ni siquiera su compañera de cuarto que es cristiana, sabe que ella es misionera; pues si un día fuera interrogada por las autoridades peligraría su vida al estar enterada de las actividades ilegales de su colega latina y no haberla denunciado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El misionero que es enviado a un país de acceso restringido debe saber que por alguna razón Dios lo llamó desde tan lejos, en vez de levantar a alguien local para llevar Su mensaje.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Estamos enviando médicos, dentistas, maestros, arquitectos etc. Es deseable que tengan una formación bíblica, pero lo más importante es que el misionero tenga un valor que aportar a la sociedad para que ellos lo acepten en su comunidad. Los negocios también abren la puerta para el Medio Oriente y vivir su fe cristiana en medio de un mundo que está en las tinieblas”, dijo Rafael Canadá, misionero movilizador.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El misionero Marco dice que los cristianos y la iglesia Latinoamericana le tememos al sufrimiento y nos hemos agarrado por muchos años de todas las promesas de cosas buenas que vendrán a nuestra vida. ¿Y qué de todas aquellas palabras de la Biblia que nos hablan de sufrimiento, persecución, temor, terror y rechazo?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Cuando un misionero sale, ¿qué es lo peor que le puede pasar? tenemos miedo a no volver, qué si me agarran, me deportan. “Si entramos a la cárcel qué, y si no regresamos qué, duele…pero si Jesús dio su vida por nosotros, ¿cómo nosotros como cristianos no podemos hacer lo mismo como una muestra de amor?” dijo Marco.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/trabajo-en-paises-restringidos",
+   "title": "Trabajo en Países Restringidos"
+  }
+ }
+}

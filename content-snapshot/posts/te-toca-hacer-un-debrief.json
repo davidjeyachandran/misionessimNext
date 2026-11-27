@@ -1,0 +1,369 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:58.024Z\"},\"slug\":\"te-toca-hacer-un-debrief\",\"title\":\"Te toca hacer un \\\"debrief\\\"\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Muchos obreros misioneros experimentan niveles significativos de estrés y pueden desarrollar problemas emocionales después de regresar a “casa”. El debriefing es un factor importante para evitar que esto suceda.\\nSe trata del trabajador misionero y deben tener tiempo y libertad para expresarse. El papel del informante es escuchar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2QV5sTnXP21Acivi83Lg8y/a9c51c7ce22850b8b2e6df67b71516a5/regresoacasavamosdic23-pdf.png\",\"width\":855,\"height\":574,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:58.024Z"
+  },
+  "slug": "te-toca-hacer-un-debrief",
+  "title": "Te toca hacer un \"debrief\"",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Muchos obreros misioneros experimentan niveles significativos de estrés y pueden desarrollar problemas emocionales después de regresar a “casa”. El debriefing es un factor importante para evitar que esto suceda.\nSe trata del trabajador misionero y deben tener tiempo y libertad para expresarse. El papel del informante es escuchar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2QV5sTnXP21Acivi83Lg8y/a9c51c7ce22850b8b2e6df67b71516a5/regresoacasavamosdic23-pdf.png",
+   "width": 855,
+   "height": 574,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es un tiempo para reflexionar, enfocándote en el impacto que has experimentado en tu tiempo de servicio. Al evaluar tu tiempo de una manera integral, tu trabajo y vida futura será más efectiva y alegre. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Debrief es un tiempo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "De reflexión en lo que ha pasado durante tu viaje.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "De reconocer lo que Dios está haciendo y ha hecho en tu vida.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "De anticipar la diferencia que esta experiencia podría hacer en tu vida.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Autoevaluación",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Trabaja a través de estos ejercicios de debriefing para ayudar a adaptarte a los cambios hechos mientras has estado ausente. (Usa un cuaderno aparte).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Cómo has cambiado? ¿Cómo podrían otros responder sobre cómo he cambiado?\nFísicamente - Socialmente - Emocionalmente - Espiritualmente ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Lo que me gustó más de mi tiempo afuera fue...",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Lo que me pareció más difícil sobre mi tiempo afuera fue...",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Lo que aprendí sobre mí mismo durante este tiempo fue…",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Lo que aprendí sobre Dios y Su mundo es...",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿Cómo fueron mis relaciones con otros misioneros, la iglesia local y los no creyentes? ¿Qué quisiera mejorar por mi lado?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "¿A quién puedo buscar por apoyo mientras estoy en la adaptación?",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Con quién hablo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es una pregunta que todo misionero tiene al volver a casa, con quién compartir lo que sucedió, como estás ahora, los sentimientos que tienes y el proceso que estás pasando.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Elegir la persona adecuada va a ayudarlos a ir acompañados por esta nueva etapa. ¿Un pastor, una agencia, una amiga o mi familia?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Rocío Pisano, encargada del área de cuidado integral de Pioneros Mexico considera que sería mejor con alguien externo, pero que no sea completamente ajeno, si no alguien que ya te conozca.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ella dijo “Para mí, hacer debriefing sería con un mentor, yo creo que es con la persona que ya conoce todo tu tiempo en el campo y tu regreso. Esa es la persona que mejor te va a entender por qué razones ese choque, por qué razón extrañas tanto esa gente, por qué fue tanto ese dolor de haber dejado ese país, entonces yo creo que mejor con un mentor”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Debriefing, es manejo en crisis y fue algo excelente, porque eres tú realmente siendo vulnerable a abrir tu corazón y procesar todo eso que te pasó, esa crisis o duelo por el que pasaste”, concluyó Rocío.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

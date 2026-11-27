@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:04.820Z\"},\"slug\":\"combina-amor-y-pasatiempos\",\"title\":\"Combina amor y pasatiempos\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Llevamos alrededor de 1 año y medio haciendo evangelismo creativo, nos dedicamos a evangelizar por medio de videos de comedia en internet y también con salidas en nuestra ciudad, repartiendo alimento, abrazos\\ngratis, obras, dando cartas de Dios para ti, nuestro deseo es que la gente conozca a Dios como nosotros lo conocimos: con amor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fAkLF0mpMXst0XDLbmbYn/7ff8b1cb5d4d44dd73c6e45cf03c5ce1/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":902,\"height\":478,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:04.820Z"
+  },
+  "slug": "combina-amor-y-pasatiempos",
+  "title": "Combina amor y pasatiempos",
+  "publishDate": "2016-08-01T00:00:00.000Z",
+  "description": "Llevamos alrededor de 1 año y medio haciendo evangelismo creativo, nos dedicamos a evangelizar por medio de videos de comedia en internet y también con salidas en nuestra ciudad, repartiendo alimento, abrazos\ngratis, obras, dando cartas de Dios para ti, nuestro deseo es que la gente conozca a Dios como nosotros lo conocimos: con amor.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1fAkLF0mpMXst0XDLbmbYn/7ff8b1cb5d4d44dd73c6e45cf03c5ce1/2016-08-EvangelismoVAMOS-pdf.png",
+   "width": 902,
+   "height": 478,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sueña, los sueños son una parte esencial para conocer los propósitos de Dios para nosotros, no te intimides, sé valiente, y sobre todo ama a Dios y ama a la gente cada vez más.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Proyecto Cero surgió en el corazón de 3 chicos de preparatoria, donde apenas estábamos iniciando nuestro caminar con Jesús, pero vimos la gran necesidad en la misma iglesia y nuestra comunidad, por eso tuvimos mucha inquietud.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El proyecto a futuro que tenemos es hacer nuevas áreas en Proyecto Cero para cristianos y simpatizantes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El evangelismo que realizamos es diferente, pues las personas esperan un consejo, palabra de ánimo, siendo cristianas o no, sean de nuestra nación o de otra. Esto ha sido un gran cambio en nuestras vidas pues nuestro tipo de evangelismo es uno que no acaba después de ir a la plaza, o de repartir alimentos. Y es constante, en todo momento, por las redes sociales, es muy divertido pues es combinar nuestro mayor amor (Jesús) y nuestros pasatiempos favoritos: los vídeos e Internet.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Isaí Gonzales, de México",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

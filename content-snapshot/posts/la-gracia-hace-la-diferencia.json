@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:02.269Z\"},\"slug\":\"la-gracia-hace-la-diferencia\",\"title\":\"La gracia hace la diferencia\",\"publishDate\":\"2025-03-01T00:15:00.000Z\",\"description\":\"Ahora todos hablan de cuidado integral; ha sido un boom en estos últimos 10 años en las misiones. Es bueno capacitarse, pero un buen cuidado va más allá.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6UyY37Ov3VrsBdMk5UTLnM/4d0737368f84da2a3492756c682b96df/doc-15_3.jpg\",\"width\":333,\"height\":426,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:02.269Z"
+  },
+  "slug": "la-gracia-hace-la-diferencia",
+  "title": "La gracia hace la diferencia",
+  "publishDate": "2025-03-01T00:15:00.000Z",
+  "description": "Ahora todos hablan de cuidado integral; ha sido un boom en estos últimos 10 años en las misiones. Es bueno capacitarse, pero un buen cuidado va más allá.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6UyY37Ov3VrsBdMk5UTLnM/4d0737368f84da2a3492756c682b96df/doc-15_3.jpg",
+   "width": 333,
+   "height": 426,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora todos hablan de cuidado integral; ha sido un boom en estos últimos 10 años en las misiones. Es bueno capacitarse, pero un buen cuidado va más allá.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"La gracia de Dios es el aceite con el que tratamos las vidas. La gracia hace la diferencia\", dijo Claudia Bustamante, de RAIM en Argentina.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No es para supervisar, ni para auditar. Es para escuchar cualquier cosa que quieran decir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Para mí, la palabra en cuidado es incondicional. Cuanto más humilde, sincero y noble sea el acercamiento, más éxito va a tener el cuidado\", dijo Claudia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En situaciones de máxima prueba, la gente te quiere ayudar, pero no podemos llevar a cada persona el mismo paquete de solución. No se trata de empezar a dar versículos y consejos, sino de dejarlos saber que cuentan con alguien para llorar. No tienen que decirte nada, solo deben saber que estás con ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Claudia misma pasó por la prueba de perder a su esposo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Mi mentora nunca me va a decir 'yo soy tu cuidador' porque durante su vida lo ha hecho siempre sin título, y ella no vino a hablarme, ella vino a cocinar. Me hacía comida saludable y me dejaba comidas en la heladera. ¿Cómo no sentirme amada? Pero no me estaba hablando versículos. No hizo esas cosas porque hubiera un ministerio, lo hizo de manera natural y fue extraordinario\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

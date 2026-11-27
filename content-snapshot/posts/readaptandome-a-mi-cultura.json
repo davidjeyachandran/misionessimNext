@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:16.926Z\"},\"slug\":\"readaptandome-a-mi-cultura\",\"title\":\"Readaptándome a mi cultura\",\"publishDate\":\"2011-01-01T00:01:00.000Z\",\"description\":\"Jorge Aguirre, misionero de la Alianza de Perú, nos cuenta un poco de su experiencia cuando regresó a su país después de trabajar seis largos años en India.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7JOCD9lZgky79WBhUyU7Oh/309a78db4f62b1e2ed48ce13aa213f5c/doc-1_3.jpg\",\"width\":135,\"height\":152,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3lgdtxsbgeUosZzrlQQDmu\"},\"slug\":\"/volviendo-casa\",\"title\":\"Volviendo a casa\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:16.926Z"
+  },
+  "slug": "readaptandome-a-mi-cultura",
+  "title": "Readaptándome a mi cultura",
+  "publishDate": "2011-01-01T00:01:00.000Z",
+  "description": "Jorge Aguirre, misionero de la Alianza de Perú, nos cuenta un poco de su experiencia cuando regresó a su país después de trabajar seis largos años en India.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/volviendo-casa",
+   "title": "Volviendo a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7JOCD9lZgky79WBhUyU7Oh/309a78db4f62b1e2ed48ce13aa213f5c/doc-1_3.jpg",
+   "width": 135,
+   "height": 152,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jorge Aguirre, misionero de la Alianza de Perú, nos cuenta un poco de su experiencia cuando regresó a su país después de trabajar seis largos años en India.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Regresé a mi país pensando que iba a ser bueno para mí y toda mi familia reencontrarnos con nuestra cultura, idioma, y la iglesia que tanto oró por nosotros y nos apoyó económicamente. Además, quería ver a los amigos que dejamos pero, al mismo tiempo, al salir del campo nos despedíamos de otros amigos sin saber si volveríamos a verlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sentí que necesitaba un tiempo de descanso de todo lo que significaba haber estado en India: visas, lidiar con los problemas que implicaba permanecer en ese país, y haber sufrido oposición a mi trabajo en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si bien es cierto que los misioneros aprendemos a adaptarnos a cualquier cultura, volver al país nos hizo vivir nuestro propio choque cultural. Nosotros habíamos cambiados y la gente de mi país también.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nos habíamos acostumbrado a valorar el tiempo de compartir con los hermanos, pero al verlos apurados nos dejaban con ganas de conversar, otros no cumplían sus promesas y para nosotros las palabras tenían mucha importancia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando la gente nos contaba alguna broma, no la entendíamos. Toda esta situación nos exigía adaptarnos nuevamente a nuestra propia cultura”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

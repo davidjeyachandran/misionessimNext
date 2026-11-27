@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:38.021Z\"},\"slug\":\"rendirse-jamas\",\"title\":\"Rendirse jamás\",\"publishDate\":\"2010-05-01T00:03:00.000Z\",\"description\":\"Si estás seguro(a) de tu llamado misionero pero aún no has salido al campo. ¡No te desanimes!\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ptjFTYK1lzYXyjfhRMTZv/c5c639db164887970a21974c9ba92cf5/doc-3_3.jpg\",\"width\":285,\"height\":241,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:38.021Z"
+  },
+  "slug": "rendirse-jamas",
+  "title": "Rendirse jamás",
+  "publishDate": "2010-05-01T00:03:00.000Z",
+  "description": "Si estás seguro(a) de tu llamado misionero pero aún no has salido al campo. ¡No te desanimes!",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/ptjFTYK1lzYXyjfhRMTZv/c5c639db164887970a21974c9ba92cf5/doc-3_3.jpg",
+   "width": 285,
+   "height": 241,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si estás seguro(a) de tu llamado misionero pero aún no has salido al campo. ¡No te desanimes! Aquí hay algunas ideas de cómo animar a tu iglesia para las misiones y mantener el fuego y pasión por tu llamado misionero en el proceso.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Habla acerca de misiones con el equipo pastoral",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto es clave para hacer la labor misionera. Pregúntate qué tanto has ayudado con las misiones a tu pastor o a tu iglesia. Qué otras cosas podrías hacer para animar a que tengan la visión misionera. Si al final no vas por falta de visión misionera en tu iglesia, quizás tu rol es preparar el camino para el próximo candidato.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mira tu actitud",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si entras a las conversaciones disculpándote por haber mencionado misiones, tú mismo tienes una idea incorrecta. Habla acerca de tu llamado misionero con todo el mundo. No asumas que no tengan interés. Anima a la gente a contribuir, no te sientas mal. Tú eres el primer ejemplo de dar con sacrificio. Involúcrate en el ministerio de misiones y mentorea, invirtiendo en otros líderes para despertar su amor por la misión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Misiones no es un ministerio de la iglesia, es EL ministerio de la iglesia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Que la iglesia entera pueda decir “Somos una iglesia misionera”, no que “Somos una iglesia con un programa de misiones.” Dirige a la iglesia con la visión. No dejes que deleguen a un comité lo que la iglesia misma debe hacer. Provee de recursos (estudios bíblicos, powerpoints, revistas, cartas de misioneros - con unas frases marcadas-, etc.) Hazles fácil hablar de las misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "(Christina Conti - misionera de SIM en Perú)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

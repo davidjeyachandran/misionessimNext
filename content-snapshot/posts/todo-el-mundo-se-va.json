@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:30.576Z\"},\"slug\":\"todo-el-mundo-se-va\",\"title\":\"Todo el mundo se va\",\"publishDate\":\"2020-09-23T00:00:00.000Z\",\"description\":\"“He vivido una vida muy privilegiada, pero he experimentado mucha tristeza”, dijo un HTC de 25 años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5gHSEZC56KcoRO7JGUf6VP/b6df140cfc3b53fb6c7d09eca1f2ac98/fin.jpg\",\"width\":636,\"height\":464,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/todo-el-mundo-se-va\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:18:30.576Z"
+  },
+  "slug": "todo-el-mundo-se-va",
+  "title": "Todo el mundo se va",
+  "publishDate": "2020-09-23T00:00:00.000Z",
+  "description": "“He vivido una vida muy privilegiada, pero he experimentado mucha tristeza”, dijo un HTC de 25 años.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5gHSEZC56KcoRO7JGUf6VP/b6df140cfc3b53fb6c7d09eca1f2ac98/fin.jpg",
+   "width": 636,
+   "height": 464,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/todo-el-mundo-se-va\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Por un lado, nunca he perdido a un familiar cercano ni amigo por la muerte, pero sí he tenido que decir adiós a más gente de la que puedo recordar. Invertir tiempo y esfuerzo en amistades solo para perderlas más tarde,una y otra vez, nos apaga. En varias formas, he perdido la perspectiva de que las cosas que perduran”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Hace poco, me mudé para ir a la universidad y una amiga muy cercana se enojó conmigo por alejarme de ella; una acción preventiva para minimizar el dolor que yo sabía que vendría. Honestamente, sigo creyendo que eventualmente vamos a perder el contacto, porque todo el mundo sigue su propio rumbo. Todos se van, es lo que he experimentado”, dijo un HTC de 18 años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Nunca me gustó decir adiós a amigos o familiares como HTC. Siempre fue una lucha e incluso actual mente todavía es un poco difícil para mí. Siempre deja un gran agujero en mi corazón, pero es un sacrificio por el cual los HTC pasan”, dijo una HTC de 19 años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tanya Crossman, autora del libro “Incomprendido: El Impacto de Crecer en el Extranjero en el Siglo XXI”, encontró que la frase más común en los HTC que entrevistó fue: “todo el mundo se va”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos HTC viven un estado constante de condicióntemporal. Los extranjeros adultos pueden estar muy deacuerdo con esto también; sin embargo, en el caso delHTC, es un fundamento emocional.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un sentir transitorio, ya sea por el lugar o por las relaciones interpersonales, o por ambos; es una ley de vida que aprende en su niñez que afecta su entendimiento del mundo entero. Es parte de la realidad que aprendieron durante sus años formativos, y luego como adultos continúa impactando las expectativas que tienen de la vida.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

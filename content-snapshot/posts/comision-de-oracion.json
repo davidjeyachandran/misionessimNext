@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:28.917Z\"},\"slug\":\"comision-de-oracion\",\"title\":\"Comisión de oración\",\"publishDate\":\"2024-06-01T00:25:00.000Z\",\"description\":\"Esta comisión debe organizarse y funcionar tan pronto como se determine la fecha del evento misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3yxqCcdbsxvk8LR6K4kQOY/556a503fabf86cd20335df43fefdcba1/doc-25_4.jpg\",\"width\":862,\"height\":552,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:28.917Z"
+  },
+  "slug": "comision-de-oracion",
+  "title": "Comisión de oración",
+  "publishDate": "2024-06-01T00:25:00.000Z",
+  "description": "Esta comisión debe organizarse y funcionar tan pronto como se determine la fecha del evento misionero.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3yxqCcdbsxvk8LR6K4kQOY/556a503fabf86cd20335df43fefdcba1/doc-25_4.jpg",
+   "width": 862,
+   "height": 552,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta comisión debe organizarse y funcionar tan pronto como se determine la fecha del evento misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Durante las reuniones regulares de oración dentro de la congregación y en los hogares. • Planifique fechas especiales para orar específicamente por el evento. • Convoque al ayuno y oración por lo menos una vez al mes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La información que esta comisión proporcione a la iglesia es vital para el involucramiento de sus miembros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Planifique tener cada último domingo del mes una predicación con énfasis misionero. Comparta desde el púlpito cartas de hermanos misioneros, proyecte por las tardes películas, videos o audiovisuales con temas misioneros. Una recomendación: El último Devorador de Pecados – historia en la que se aprecia el concepto de contextualización.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Anime a sus miembros a: • Formar grupos de oración por las misiones. • Utilizar guías de oración por su país y el mundo. • Dar una lista de peticiones de oración por los misioneros en el boletín de la iglesia. • Organizar cadenas de ayuno y oración por el mundo que no conoce a Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sostenga un misionero, adóptelo, escríbale, visítelo, ofréndele. Tenga una relación de amor y fraternidad con él, su familia y ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mantenga un pizarrón exclusivo para misiones. Muestre fotos, cartas de oraciones, eventos próximos y materiales relacionados con misiones mundiales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Adopte un grupo étnico que aún no ha sido alcanzado con el Evangelio. (Recursos: Revista VAMOS: Los no alcanzados y COMIBAM)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

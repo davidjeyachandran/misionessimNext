@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:09.105Z\"},\"slug\":\"descubre-tu-vocacion\",\"title\":\"Descubre tu vocación\",\"publishDate\":\"2024-03-01T00:24:00.000Z\",\"description\":\"Dios nos creó a cada uno de nosotros para tener una vocación. Entonces, los quiero animar a que no sigan viviendo del trabajo a casa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2A84XTMMHJDknSq28Sanpk/36987e0a2101d071ad9ae7b5ec1030be/doc-24_4.jpg\",\"width\":391,\"height\":527,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:09.105Z"
+  },
+  "slug": "descubre-tu-vocacion",
+  "title": "Descubre tu vocación",
+  "publishDate": "2024-03-01T00:24:00.000Z",
+  "description": "Dios nos creó a cada uno de nosotros para tener una vocación. Entonces, los quiero animar a que no sigan viviendo del trabajo a casa.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2A84XTMMHJDknSq28Sanpk/36987e0a2101d071ad9ae7b5ec1030be/doc-24_4.jpg",
+   "width": 391,
+   "height": 527,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios nos creó a cada uno de nosotros para tener una vocación. Entonces, los quiero animar a que no sigan viviendo del trabajo a casa. Hay algo más grande que tu propia vida y que le da sentido al despertarte cada mañana y es decir “éste es el día que hizo el Señor, me alegro y me regocijo en Él”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Hay un propósito! Ésta es la identidad que tenemos en Cristo que nos da sentido a todo lo que hacemos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Qué descubras cuál es tu vocación si todavía no lo sabes, y cuando lo sepas que vivas a full, plenamente intensamente para la gloria de Dios haciendo lo que hagas donde Dios quiere que lo hagas!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julio Moromisato, de COMHINA (COMIBAM en EE. UU)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Concéntrate más en el desarrollo que en el alivio de una comunidad. • Procura asociarte con los locales y con los misioneros allí. • Considera tu viaje como una pequeña pieza de un gran rompecabezas de la voluntad de Dios para ti. • Capacita a tu equipo antes de ir. • Procesa con el equipo cuando regreses.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

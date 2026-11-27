@@ -1,0 +1,313 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:26.870Z\"},\"slug\":\"descubre-experimenta-cima\",\"title\":\"Descubre + experimenta = CIMA\",\"publishDate\":\"2024-06-01T00:20:00.000Z\",\"description\":\"CIMA se realiza en forma anual y consta de dos partes: Descubre y Experimenta\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RbGJiIYKK3Ka40itUihH2/945dcb4bae924a3bfcbc4addfc237c3a/doc-20_4.jpg\",\"width\":824,\"height\":574,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:26.870Z"
+  },
+  "slug": "descubre-experimenta-cima",
+  "title": "Descubre + experimenta = CIMA",
+  "publishDate": "2024-06-01T00:20:00.000Z",
+  "description": "CIMA se realiza en forma anual y consta de dos partes: Descubre y Experimenta",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/RbGJiIYKK3Ka40itUihH2/945dcb4bae924a3bfcbc4addfc237c3a/doc-20_4.jpg",
+   "width": 824,
+   "height": 574,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "CIMA se realiza en forma anual y consta de dos partes: Descubre y Experimenta",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es un programa intensivo de seis días con las siguientes particularidades:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Plenarias generales: Cada plenaria cuenta con intervenciones artísticas especiales, todas orientadas a afianzar la temática bíblica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gran variedad de Expositores: Entre nuestros invitados tenemos oradores y talleristas que son pastores, misioneros de campo, líderes de jóvenes y cristianos sirviendo en las distintas áreas de nuestra sociedad como el arte, el deporte, niñez, y la educación entre otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Talleres y plenarias a elección: Durante esta semana, cada día, el participante puede elegir plenarias paralelas y talleres prácticos para profundizar en las temáticas que sean de su interés, además de dos plenarias generales diarias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Acompañados por un",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Grupos pequeños: facilitador los jóvenes tienen la oportunidad de compartir la lectura de un libro que se entrega como parte del material para intercambiar pensamientos y reflexiones con el objetivo de crecer y edificarse mutuamente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Operación CIMA: Coordinamos una salida evangelística enviando grupos de jóvenes a los hospitales, hogares de ancianos, hogares de niños, plazas y distintos puntos de la ciudad para hablar del Evangelio. En algunos lugares se planifican ayudas en construcción o limpieza de acuerdo a la necesidad y coordinaciones previas con las autoridades de la ciudad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comienza inmediatamente después de Descubre. Son viajes misioneros de corto plazo en grupos de cinco a diez personas a distintos lugares de la ciudad, otras provincias o fuera del país. Durante este tiempo se realizan tareas de evangelización, ayuda social en zonas marginadas, visita a hogares de niños y de ancianos, hospitales, entre otras. Estas tareas están programadas con anticipación en conjunto con iglesias y organizaciones cristianas que ya están trabajando en el lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "CIMA es un evento único en su tipo, con una amplia diversidad de temáticas, pero también de espacios y experiencias. Al asistir a un CIMA, Dios hablará profundamente a tu corazón a través de su palabra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Por qué un pastor debe considerar enviar a sus jóvenes a la conferencia CIMA?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si como pastor deseas que tus jóvenes amen y valoren la Palabra de Dios y que se comprometan aún más en el servicio a Dios, no dudes en enviarlos a CIMA. Cada conferencia está basada en un libro de la Biblia, el cual analizamos durante los 6 días de Descubre. Y para que no quede solo ahí, los participantes se llevarán material bibliográfico para seguir profundizando.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro punto para destacar es que la gran mayoría de las herramientas que brindamos están pensadas para que el joven las aplique en el entorno de su iglesia local.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Más allá que el programa general está pensado para jóvenes, también se organiza un programa paralelo para pastores y líderes, con temáticas específicas de su interés.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Consideramos que el pastor es la persona que Dios puso para guiar y enseñar a los miembros de su iglesia. Durante CIMA recibirán información relevante, actualizada y útil para guiar a su iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuéntanos sobre un momento en que Dios obró en la vida de un joven.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestra intención es que el CIMA impacte la vida de los jóvenes a largo plazo. Tenemos muchos testimonios que nos cuentan cómo en un CIMA se reencontraron con Jesús, o que tomaron decisiones. Pero, lo más lindo es, cuando luego de algunos años podemos ver el fruto verdadero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Solo por contar dos ejemplos:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un joven participó de un taller sobre la trata de personas y entendió que tenía que hacer algo. Después de un par de meses de coordinaciones, el joven abrió una sede de una organización cristiana que lucha contra la trata de personas en la ciudad en donde vive.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro joven, durante un CIMA, entendió que Dios lo llamaba a servir en el campo musulmán. Se involucró como voluntario de Movida, tomando algunas capacitaciones y preparándose junto a su iglesia. Luego de 4 años hizo un viaje exploratorio y luego salió a largo plazo enviado por su iglesia y una agencia misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Costa Rica:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Córdoba, Argentina 19 al 25 de enero 2025 (se realiza en conjunto con Uruguay, Perú, Chile, Bolivia y Paraguay)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Acelerar la acción colaborativa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

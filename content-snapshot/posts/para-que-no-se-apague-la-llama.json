@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:31.056Z\"},\"slug\":\"para-que-no-se-apague-la-llama\",\"title\":\"Para que no se apague la llama\",\"publishDate\":\"2024-06-01T00:30:00.000Z\",\"description\":\"En la conferencia misionera hubo testimonios misioneros impactantes. Se emocionaron con las fotos e historias.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5lrrTuZKMDjNHkCooZlaAN/dbe35141755c258b58c6443f6ae57268/doc-30_3.jpg\",\"width\":859,\"height\":641,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:31.056Z"
+  },
+  "slug": "para-que-no-se-apague-la-llama",
+  "title": "Para que no se apague la llama",
+  "publishDate": "2024-06-01T00:30:00.000Z",
+  "description": "En la conferencia misionera hubo testimonios misioneros impactantes. Se emocionaron con las fotos e historias.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5lrrTuZKMDjNHkCooZlaAN/dbe35141755c258b58c6443f6ae57268/doc-30_3.jpg",
+   "width": 859,
+   "height": 641,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la conferencia misionera hubo testimonios misioneros impactantes. Se emocionaron con las fotos e historias. Captaron por primera vez algunos versículos que sabían desde escuela dominical. Los jóvenes se apasionaron para actuar en lo aprendido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un misionero les desafió a elegir carreras útiles para el campo misionero. Desde ese día, no pararon de pensar en las misiones, pero en la iglesia…",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nada… silencio…",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aún cuando asistieron más a los cultos y sirvieron con más ánimo en la iglesia, sus intereses estaban en servir en la Gran Comisión ahora y en el futuro. Deseaban ser escuchados, pero faltaba un seguimiento continuo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Uno de los grandes desafíos de la conferencia misionera, es poder mantener el fuego que se ha encendido tanto en los pastores, líderes, futuros candidatos o en la iglesia entera respecto a las misiones mundiales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se necesita mantener el contacto con todos los que mostraron un claro interés por apoyar a las misiones, desde pastores, futuros misioneros, hasta quienes desean comprometerse a orar seriamente por un misionero o etnia no alcanzada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es importante también, que apenas acabe la conferencia se presenten desafíos prácticos, como viajes misioneros a corto plazo, ya sea dentro o fuera del país.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El seguimiento tiene que ver con la canalización de todo el entusiasmo que se haya podido despertar, sobre todo en las áreas de la oración, la ofrenda misionera, pero, principalmente de aquellos hermanos que hayan tomado decisiones para participar en proyectos misioneros locales o globales”, dijo Luís Martí, director de Enfoque Global en Centroamérica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

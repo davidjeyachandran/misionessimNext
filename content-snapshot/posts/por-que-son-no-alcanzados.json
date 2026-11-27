@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:32.140Z\"},\"slug\":\"por-que-son-no-alcanzados\",\"title\":\"¿Por qué son No alcanzados?\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"¿Alguna vez has pensado por qué los no alcanzados son llamados así?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/12bzCAJiWstXazzGOg2C9k/c5d7f38b17d4a0a66d66e55da5d3a390/noalcanzadosvamossep23-pdf.png\",\"width\":514,\"height\":541,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:32.140Z"
+  },
+  "slug": "por-que-son-no-alcanzados",
+  "title": "¿Por qué son No alcanzados?",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "¿Alguna vez has pensado por qué los no alcanzados son llamados así?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/12bzCAJiWstXazzGOg2C9k/c5d7f38b17d4a0a66d66e55da5d3a390/noalcanzadosvamossep23-pdf.png",
+   "width": 514,
+   "height": 541,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Difícil de llegar dónde están",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchos de los no alcanzados viven en lugares de acceso limitado por la visa y también muchos viven en lugares remotos, lejos de las ciudades principales. Llegar y poder quedarse el tiempo necesario para tener un impacto es complicado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Difícil de aprender su idioma",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para los latinos, primero tenemos que aprender el inglés, después el idioma dominante del país, y después, para los menos alcanzados, tenemos que aprender aún otro idioma más. Tenemos que orar para que Dios nos dé habilidades de aprendizaje de los idiomas y la actitud correcta de invertir tiempo en esta tarea tan importante de comunicarnos bien.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Difícil de entender su cosmovisión",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La adaptación cultural es parte del proceso para todo misionero, pero también para entender de forma más profunda, y así llegar a sus corazones, para poder explicarles los conceptos de gracia, amor, salvación, etc. Esto toma mucho tiempo para aprender y reaprender, quitando el obstáculo de siempre pensar desde nuestra propia cosmovisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:27.256Z\"},\"slug\":\"no-hay-limitacion-para-servir-al-senor\",\"title\":\"No hay limitación para servir al Señor\",\"publishDate\":\"2010-03-01T00:03:00.000Z\",\"description\":\"La Familia Arrunátegui sirve en la sierra del Perú, en Quillabamba. Vienen trabajando junto a una naciente iglesia con la misión Alianza.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1LSYoRRBMFH9zqMSEvsbdf/08b3c5b26aa1c09bff5bbfdadcc7c4d7/doc-3_3.jpg\",\"width\":171,\"height\":235,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:27.256Z"
+  },
+  "slug": "no-hay-limitacion-para-servir-al-senor",
+  "title": "No hay limitación para servir al Señor",
+  "publishDate": "2010-03-01T00:03:00.000Z",
+  "description": "La Familia Arrunátegui sirve en la sierra del Perú, en Quillabamba. Vienen trabajando junto a una naciente iglesia con la misión Alianza.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1LSYoRRBMFH9zqMSEvsbdf/08b3c5b26aa1c09bff5bbfdadcc7c4d7/doc-3_3.jpg",
+   "width": 171,
+   "height": 235,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Familia Arrunátegui sirve en la sierra del Perú, en Quillabamba. Vienen trabajando junto a una naciente iglesia con la misión Alianza. A pesar de las dificultades como familia, ellos decidieron obedecer el llamado del Señor y salieron al campo misionero con sus dos pequeños hijos (10 y 13) y una hija de 16 años con parálisis cerebral. Todo un ejemplo de que no importan las limitaciones cuando dispones tu corazón para servir al Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dios puso primero en mi corazón como esposo y padre la carga por el interior de nuestro país. Estuve orando, se lo compartí a mi familia y luego de un tiempo el Señor preparó todo y abrió las puertas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un consejo para los padres es que deben mantener una relación abierta con sus hijos y compartir la palabra de Dios. El testimonio y la seguridad de los padres es fundamental. No olviden que los hijos son parte de las misiones. ¡Inclúyanlos!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque la tarea requiere esfuerzo, amor y perseverancia. Todo ese esfuerzo no se compara con el gozo de ver a tu familia involucrada en la obra del Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  }
+ }
+}

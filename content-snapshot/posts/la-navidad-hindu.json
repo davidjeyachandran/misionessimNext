@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:37.489Z\"},\"slug\":\"la-navidad-hindu\",\"title\":\"La “Navidad” hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"La gente viste ropa nueva, las casas están iluminadas por lámparas de aceite y cadenas de luces brillantes, el olor de comida deliciosa, los dulces y los petardos empieza a esparcirse por el ambiente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13MeAjX7Zpr2IWZlLLh4ap/dd49987bb8dd061501de58e8ba623c4e/sin_titulo_44.png\",\"width\":764,\"height\":586,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:36:37.489Z"
+  },
+  "slug": "la-navidad-hindu",
+  "title": "La “Navidad” hindú",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "La gente viste ropa nueva, las casas están iluminadas por lámparas de aceite y cadenas de luces brillantes, el olor de comida deliciosa, los dulces y los petardos empieza a esparcirse por el ambiente.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/13MeAjX7Zpr2IWZlLLh4ap/dd49987bb8dd061501de58e8ba623c4e/sin_titulo_44.png",
+   "width": 764,
+   "height": 586,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los familiares y amigos se unen para intercambiar regalos, ver los fuegos artificiales y celebrar el festival más importante para los hindúes, el Diwali.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Diwali (o Deepawali), conocido también como el Festival de las Luces, es una de las celebraciones anuales más importantes para los hindúes, dura entre 4 y 5 días y se festeja en octubre o noviembre cada año, dependiendo del ciclo de la luna.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El festival de Diwali trae una atmósfera de celebración que muchos opinan se parece a la\nNavidad. Los hindúes suelen dar a este festival una posición de importancia por sobre los demás y durante Diwali ponen particular énfasis en buscar las bendiciones en sus vidas, siendo una gran oportunidad para el Evangelio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Viviendo en el mundo hindú",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La cultura hindú tiene miles de costumbres y tradiciones que varían de una región a otra, de una casta a otra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La cultura hindú gira en torno al amor y el respeto por los demás. Es vasta y compleja en comparación con la cultura latina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aquí están las listas de algunas de las tradiciones comunes que ayudarán a vivir en la cultura hindú y conocer las diferencias entre las culturas hindú y latina.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Raju y Swathi nos cuentan de varios ejemplos que debemos considerar nuestra preparación, antes de llegar y algunas barreras que podemos enfrentar.\nConócelos en http://bit.ly/ViviendoHindu.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

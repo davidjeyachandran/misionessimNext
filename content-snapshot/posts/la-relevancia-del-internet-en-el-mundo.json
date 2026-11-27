@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:08.736Z\"},\"slug\":\"la-relevancia-del-internet-en-el-mundo\",\"title\":\"La relevancia del internet en el mundo\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"La relevancia del internet en el mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4vvqEFZ41l1Nuwdh46DB4U/28e750fb42f5b41e22b4c73af13b59e5/sin_titulo_10.png\",\"width\":630,\"height\":650,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/la-relevancia-del-internet-en-el-mundo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:57:08.736Z"
+  },
+  "slug": "la-relevancia-del-internet-en-el-mundo",
+  "title": "La relevancia del internet en el mundo",
+  "publishDate": "2021-04-18T00:00:00.000Z",
+  "description": "La relevancia del internet en el mundo",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4vvqEFZ41l1Nuwdh46DB4U/28e750fb42f5b41e22b4c73af13b59e5/sin_titulo_10.png",
+   "width": 630,
+   "height": 650,
+   "description": "Hero blog image for <a href=\"/blog/2021-04/la-relevancia-del-internet-en-el-mundo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La relevancia del internet en el mundo nunca antes había sido mayor que durante 2020, ya que el confinamiento causado por la pandemia y los cambios de hábitos con relación al consumo, trabajo, estudios y relaciones interpersonales se enfocaron en utilizar el internet para satisfacer la mayor parte de las necesidades en todo el planeta. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sin duda fue un año interesante en lo digital a medida que las personas trataban de adaptarse a los nuevos desafíos planteados por el covid-19 mientras que los usuarios existentes se adaptaron a nuevas herramientas digitales y redescubrían viejos favoritos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Todo esto trajo como resultado, tendencias e información relevante",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  }
+ }
+}

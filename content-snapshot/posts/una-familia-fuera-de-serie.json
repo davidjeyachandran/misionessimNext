@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:52.191Z\"},\"slug\":\"una-familia-fuera-de-serie\",\"title\":\"Una familia fuera de serie\",\"publishDate\":\"2010-08-01T00:02:00.000Z\",\"description\":\"Jim y Beth han sido biocupacionales en Japón por cerca de 15 años. Jim trabaja como ingeniero contratado por una corporación de la Fuerza Aérea.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2c1ma87jgk93bqV7lwdniq/038982bcd0d7b0511454d1be7b5f54a1/doc-2_5.jpg\",\"width\":443,\"height\":650,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:52.191Z"
+  },
+  "slug": "una-familia-fuera-de-serie",
+  "title": "Una familia fuera de serie",
+  "publishDate": "2010-08-01T00:02:00.000Z",
+  "description": "Jim y Beth han sido biocupacionales en Japón por cerca de 15 años. Jim trabaja como ingeniero contratado por una corporación de la Fuerza Aérea.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2c1ma87jgk93bqV7lwdniq/038982bcd0d7b0511454d1be7b5f54a1/doc-2_5.jpg",
+   "width": 443,
+   "height": 650,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jim y Beth han sido biocupacionales en Japón por cerca de 15 años. Jim trabaja como ingeniero contratado por una corporación de la Fuerza Aérea. Esto fácilmente los podría haber aislado de los japoneses, pero ellos han centrado deliberadamente sus vidas en alcanzarlos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Su hogar es un desfile constante de amigos japoneses que vienen y van, siete días a la semana. Ellos y sus hijos han abierto sus corazones y su hogar a la gente. Enseñan inglés y la Biblia varias veces por semana. Beth enseña patchwork (manualidad realizada con pedazos de tela unidos para formar un diseño completo para edredones y otras cosas) y tiene un estudio bíblico para mujeres.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jim y Beth han ofrecido amistad y la han recibido de muchos japoneses.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡En estos años, más de 80 se han entregado a Cristo y unido a las iglesias japonesas!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El trabajo de Jim requiere que viaje al Medio Oriente para atender a un equipo de alto nivel técnico aeronáutico. Él ha aprovechado estas oportunidades para hacer a la par el ministerio. Esta familia logró dos cosas muy importantes con la ayuda de Dios: conjugar su trabajo con el ministerio e involucrar a la familia en todo ello.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:59.595Z\"},\"slug\":\"caminando-con-la-familia-extendida\",\"title\":\"Caminando con la Familia Extendida\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Denis y Marcela son una pareja de esposos que sirve en Papúa Guinea. Ellos cuentan la paz que sienten al saber que sus papás forman parte de los grupos que mantiene el Departamento de Cuidado Integral de FEDEMEC, y que están siendo cuidados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1o7phoFBiEazLX3RMG84hw/e69e04f9e56b94594b3ad7a1a892f71a/caminando_con_la_familia_extendida.jpg\",\"width\":650,\"height\":500,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/caminando-con-la-familia-extendida\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:25:59.595Z"
+  },
+  "slug": "caminando-con-la-familia-extendida",
+  "title": "Caminando con la Familia Extendida",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "Denis y Marcela son una pareja de esposos que sirve en Papúa Guinea. Ellos cuentan la paz que sienten al saber que sus papás forman parte de los grupos que mantiene el Departamento de Cuidado Integral de FEDEMEC, y que están siendo cuidados.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1o7phoFBiEazLX3RMG84hw/e69e04f9e56b94594b3ad7a1a892f71a/caminando_con_la_familia_extendida.jpg",
+   "width": 650,
+   "height": 500,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/caminando-con-la-familia-extendida\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Queremos compartir con ustedes cuán importante es ese apoyo a nuestros padres”, mencionan en un video de testimonio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Creemos que ellos sufren cuando nosotros tenemos que irnos y despedirnos, y creemos que es muy importante que se les acompañe.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es una práctica bastante sana y de mucha ayuda, (…) qué bonito es saber que hay alguien velando por nuestras familias, cuidándoles, apoyándoles, entendiendo que no solo somos nosotros los que renuncian, sino que ellos también, es una pérdida bastante grande”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el mismo video, sus papás comentan lo que ha significado para ellos formar parte de estos grupos. “Cada vez que salimos de FEDEMEC nos vamos con ese gozo, de haber compartido con otros papás de misioneros, porque nos entendemos, hemos pasado por las mismas situaciones. Es bonito saber que el Señor está haciendo la obra a través de ellos, y también a través de nosotros”, dicen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mira el video y conoce su testimonio en el siguiente ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://bit.ly/FEDEMECtestimonio"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "enlace",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  }
+ }
+}

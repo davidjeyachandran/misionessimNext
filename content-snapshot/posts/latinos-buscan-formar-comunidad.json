@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:46.777Z\"},\"slug\":\"latinos-buscan-formar-comunidad\",\"title\":\"Latinos buscan formar comunidad\",\"publishDate\":\"2023-06-01T00:11:00.000Z\",\"description\":\"Para los latinos ser equipo es más que solamente trabajar juntos, buscan también una comunidad, una familia, con quien servir y convivir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32kPX4qFwbnqlUGpkDx94T/4919c8f7e57e16b2222df8225b17b7f0/doc-11_4.jpg\",\"width\":579,\"height\":475,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:46.777Z"
+  },
+  "slug": "latinos-buscan-formar-comunidad",
+  "title": "Latinos buscan formar comunidad",
+  "publishDate": "2023-06-01T00:11:00.000Z",
+  "description": "Para los latinos ser equipo es más que solamente trabajar juntos, buscan también una comunidad, una familia, con quien servir y convivir.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/32kPX4qFwbnqlUGpkDx94T/4919c8f7e57e16b2222df8225b17b7f0/doc-11_4.jpg",
+   "width": 579,
+   "height": 475,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para los latinos ser equipo es más que solamente trabajar juntos, buscan también una comunidad, una familia, con quien servir y convivir. Otras culturas podrían aprender la importancia de formar una buena comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunas habilidades naturales de los latinos, que favorecen el trabajo en un equipo multicultural son: • Les gusta conversar en grupos pequeños. • Respetan el liderazgo. • No tienen miedo del trabajo duro para lograr los",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "objetivos. • Son generosos. • Son cálidos y buscan la paz en sus relaciones",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "personales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunas habilidades naturales que no tienen los latinos en comparación con otras culturas (en rasgos generales) son: • No toman iniciativa propia sin autorización del líder. • No son tan organizados. • Muchos paraguayos (latinos) se sienten menos en comparación con otras culturas. • Se callan en vez de opinar para evitar conflicto, aun cuando podría ser importante. • Falta de integridad con el dinero (no confían el uno al otro con respecto al dinero).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Travis Zacharias, sirviendo en Paraguay",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

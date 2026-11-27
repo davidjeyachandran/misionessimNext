@@ -1,0 +1,134 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:56.179Z\"},\"slug\":\"las-3-cs-para-seguir-su-voluntad\",\"title\":\"Las 3 Cs para seguir Su voluntad\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Las 3 Cs para seguir Su voluntad\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6eaBMcSxBz4NeZNKaxCyUQ/0a2bd9fa0b4a0784072dfe758f175d81/praying-2179326_1920.jpg\",\"width\":1920,\"height\":1281,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/las-3-cs-para-seguir-su-voluntad\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:56.179Z"
+  },
+  "slug": "las-3-cs-para-seguir-su-voluntad",
+  "title": "Las 3 Cs para seguir Su voluntad",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Las 3 Cs para seguir Su voluntad",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6eaBMcSxBz4NeZNKaxCyUQ/0a2bd9fa0b4a0784072dfe758f175d81/praying-2179326_1920.jpg",
+   "width": 1920,
+   "height": 1281,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/las-3-cs-para-seguir-su-voluntad\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Convicción:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Ésta viene al estudiar la Biblia, orar, oír sermones, leer material misionero, y concentrarse en el plan de Dios para el mundo y tu parte es cumplirlo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Consejo:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Comparte tus pensamientos con tus líderes espirituales y amigos para recibir oración y sugerencias.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Circunstancias:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Contacta a una agencia misionera, participa en un viaje de corto plazo, y habla con misioneros. Sigue caminando hacia adelante mientras las puertas continúan abriéndose.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No mezcles el orden de arriba. Es decir, no mires las circunstancias antes que la convicción interna y del consejo espiritual.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Merle, misionera con SIM en Etiopía y Sudán",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

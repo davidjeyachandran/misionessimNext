@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:20.915Z\"},\"slug\":\"algunas-conferencias-no-arrancan\",\"title\":\"Algunas conferencias no arrancan\",\"publishDate\":\"2024-06-01T00:08:00.000Z\",\"description\":\"“Se ha comparado a las reuniones misioneras de ciertas iglesias con un automóvil que tiene el motor en marcha, hace mucho ruido, pero no arranca, no se mueve y \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1Hhfwze3JYEPhtMU1luROt/3c1139ebf2ba2c8b1173a1504358e5c2/doc-8_3.jpg\",\"width\":507,\"height\":667,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:20.915Z"
+  },
+  "slug": "algunas-conferencias-no-arrancan",
+  "title": "Algunas conferencias no arrancan",
+  "publishDate": "2024-06-01T00:08:00.000Z",
+  "description": "“Se ha comparado a las reuniones misioneras de ciertas iglesias con un automóvil que tiene el motor en marcha, hace mucho ruido, pero no arranca, no se mueve y ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1Hhfwze3JYEPhtMU1luROt/3c1139ebf2ba2c8b1173a1504358e5c2/doc-8_3.jpg",
+   "width": 507,
+   "height": 667,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Se ha comparado a las reuniones misioneras de ciertas iglesias con un automóvil que tiene el motor en marcha, hace mucho ruido, pero no arranca, no se mueve y por lo tanto, no va a ninguna parte. […] Fijar metas implica la inversión de tiempo, reflexión y concentración, y vale la pena hacerlo. Esto significa que, mediante el diálogo, la meditación y la búsqueda de la voluntad de Dios, la oración y la guía del Espíritu Santo, la comisión o departamento misionero, o grupo dirigente de la iglesia, llega a un acuerdo y presenta en la conferencia misionera anual”, dice Andrés Robert, autor del libro Conciencia Misionera II.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El autor nos da a conocer cuatro metas a tomar en cuenta a la hora de planificar una Conferencia Misionera, las cuales veremos en detalle.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Mirar nuestro alrededor: pensar, orar y planear alcanzar barrios, zonas, pueblos o ciudades que no están lejos del templo, y que todavía no tienen un testimonio evangélico de ninguna denominación. En la conferencia misionera debería abrirse la mente y despertar inquietudes en los miembros, donde pueden convertir una nueva visión en la zona que rodea la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Mirar un poco más lejos: pensar en una ciudad, pueblo o etnia, dentro o fuera del país, y sentir que podría ser alcanzado al enviar a un misionero sostenido totalmente o en parte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Obreros llamados por Dios: una meta sumamente importante es que Dios levante una cantidad definida de obreros para dedicar sus vidas totalmente al ministerio misionero. Todavía siguen vigentes dos declaraciones de las Escrituras. Una: «No tenéis porque no pedís, o pedís mal». La otra: «Rogad al Señor de la mies que envíe obreros a su mies».",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. Una meta de ofrenda mensual: otro desafío de fe es fijar una meta de dinero que los miembros de la iglesia se comprometen a dar como ofrenda mensual. Es útil en este sentido la Promesa de Fe (método que se usa para recaudación de fondos).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estas metas que nos presenta el autor deberían ser consideradas en toda conferencia misionera. Metas que son en torno al llamado como iglesia local, como el llamado a sustentar a quienes trabajan en el campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

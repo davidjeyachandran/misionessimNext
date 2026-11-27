@@ -1,0 +1,253 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.362Z\"},\"slug\":\"viaje-seguro\",\"title\":\"Viaje seguro\",\"publishDate\":\"2013-02-01T00:04:00.000Z\",\"description\":\"La seguridad es un elemento de suma importancia cuando se viaja al extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FRyZLLliCRSZyVzh0cgwJ/b7e7531b31538944f63873651d3b8eea/doc-4_3.jpg\",\"width\":733,\"height\":568,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.362Z"
+  },
+  "slug": "viaje-seguro",
+  "title": "Viaje seguro",
+  "publishDate": "2013-02-01T00:04:00.000Z",
+  "description": "La seguridad es un elemento de suma importancia cuando se viaja al extranjero.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/seguridad-en-el-campo",
+   "title": "Seguridad en el campo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6FRyZLLliCRSZyVzh0cgwJ/b7e7531b31538944f63873651d3b8eea/doc-4_3.jpg",
+   "width": 733,
+   "height": 568,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La seguridad es un elemento de suma importancia cuando se viaja al extranjero. Uno no sabe a ciencia cierta qué es lo que le espera cuando va a otro lugar, por ello es importante tomar todas las precauciones posibles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tal vez estás planificando con tu iglesia un viaje misionero a corto plazo, eres el encargado de liderar a un grupo o eres un nuevo misionero. La misión IMB preparó un material llamado: La Guía Básica para los Viajes Misioneros, con una serie de consejos prácticos y enseñanzas para los voluntarios que van a viajes misioneros de corto plazo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sí",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Siempre lleva tu pasaporte y protégelo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Utiliza un cinturón para llevar tu dinero o algo que sea seguro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Siempre sal acompañado con un amigo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. Mantén tus puertas aseguradas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. Cierra las ventanas del carro o taxi, coloca tu equipaje y cartera en el centro del asiento o debajo de él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. Coloca tarjetas de identificación en todo tu equipaje.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. Lleva una tarjeta que indique la dirección del lugar donde te alojas para que el taxista sepa a dónde llevarte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. No cambies dinero en la calle.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. No utilices joyas ostentosas, aunque sean de fantasía. Trata de no llamar la atención.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. No coloques todo tu dinero en un solo lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. No salgas solo. Siempre ve acompañado de al menos una persona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. No lleves ni exhibas altas sumas de dinero en efectivo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. No coloques tu monedero en el bolsillo de atrás.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. No prometas nada, ni siquiera escribirle una carta a alguien, si no puedes cumplir tu promesa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:45.374Z\"},\"slug\":\"gracia-y-compasion-desde-el-inicio\",\"title\":\"Gracia y compasión desde el inicio\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"El desplazamiento ha sido siempre una realidad desde el principio de los tiempos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NRrI5RhHLWe5MP4n93cY3/a3cff04adee5dab5fe57ff4ab3d87bd0/pexels-pixabay-45842.jpg\",\"width\":3000,\"height\":2400,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:45.374Z"
+  },
+  "slug": "gracia-y-compasion-desde-el-inicio",
+  "title": "Gracia y compasión desde el inicio",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "El desplazamiento ha sido siempre una realidad desde el principio de los tiempos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5NRrI5RhHLWe5MP4n93cY3/a3cff04adee5dab5fe57ff4ab3d87bd0/pexels-pixabay-45842.jpg",
+   "width": 3000,
+   "height": 2400,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Adán y Eva fueron desplazadas del hogar que Dios había creado para ellos a causa de su desobediencia. Caín fue juzgado y expulsado de la zona donde había hecho su hogar a causa de los celos y el asesinato. Siglos más tarde, el Reino del Sur, Judá, fue conquistado y la élite fue llevada al exilio a causa de la idolatría y la injusticia social.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero lo que es notable en cada situación es el carácter de Dios, que extiende Su gracia y favor inmerecido a quienes han sido desplazados, lo que les permite hacer frente a las consecuencias de sus propias acciones, incluso cuando la crisis fue su culpa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el caso de Adán y Eva, Él les proporcionó ropa de modo que puedan hacer frente a las consecuencias de la vergüenza. Incluso estando exiliados de su presencia, Dios nunca los abandonó, los bendijo con hijos (Gén. 4:1) y les permitió adorarle (Gén. 4:3-4). Dios le dio a Caín una marca física, de modo que donde vagara estaría protegido y no le harían daño cuando temiera. Dios nunca abandonó al antiguo Israel en el exilio, y prometió que en el momento justo, Él los restauraría (Jer. 29: 10-14). Él incluso les dio instrucciones de qué hacer para que pudiera bendecirlos en el exilio (Jer. 29: 4-8).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En otra oportunidad, cuando las tribus de Jacob fueron humilladas y esclavizadas en Egipto por cuatrocientos años, lejos de la tierra que habían vivido, Dios escuchó su clamor y les envió un libertador. Tanto si las personas son desplazadas a causa de sus propias acciones o son víctimas de la brutalidad de los otros, Dios se preocupa por su situación y bienestar. Dios nunca abandona a Su creación y en Su justicia cumplirá Su obligación con ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El carácter de Dios demostrado a través de su gracia, la compasión y la justicia es el punto de partida para conocer cómo Dios se relaciona con los refugiados y las personas desplazadas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Rev. Dr. Rupen Das. “Dios y los refugiados: fundación de esperanza”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  }
+ }
+}

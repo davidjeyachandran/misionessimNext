@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:15.857Z\"},\"slug\":\"no-podian-ocultar-su-pecado\",\"title\":\"No podían ocultar su pecado\",\"publishDate\":\"2024-09-01T00:12:00.000Z\",\"description\":\"En tiempos de Cristo, las prostitutas y los recaudadores de impuestos eran considerados los más pecadores de los pecadores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GPrlmBoUXVFS1wFhc12e5/25b916d579d0a226c3a197cc471df1f1/doc-12_4.jpg\",\"width\":417,\"height\":208,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:15.857Z"
+  },
+  "slug": "no-podian-ocultar-su-pecado",
+  "title": "No podían ocultar su pecado",
+  "publishDate": "2024-09-01T00:12:00.000Z",
+  "description": "En tiempos de Cristo, las prostitutas y los recaudadores de impuestos eran considerados los más pecadores de los pecadores.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2GPrlmBoUXVFS1wFhc12e5/25b916d579d0a226c3a197cc471df1f1/doc-12_4.jpg",
+   "width": 417,
+   "height": 208,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En tiempos de Cristo, las prostitutas y los recaudadores de impuestos eran considerados los más pecadores de los pecadores. Una prostituta capitalizaba el más bajo y primitivo de los deseos humanos -la lujuria- para ganarse la vida. También se pensaba que los recaudadores de impuestos cambiaban su moral por dinero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No podían ocultar que eran pecadores. Todo el mundo se daría cuenta de quienes iban y venían de la casa de una prostituta. Todo el mundo tendría que pagarle los impuestos al recaudador en algún momento.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Obsérvese que las prostitutas y los recaudadores de impuestos con los que se relaciona Jesús lo buscaban activamente (Lucas 15:1) o se alegrían de Su presencia (Lucas 19:5-6).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Quizá la mejor prueba de ello sea el acto de arrepentimiento de Zaqueo: \"¡Mira, Señor! Aquí y ahora doy la mitad de mis bienes a los pobres, y si he estafado a alguien en algo, le devolveré cuatro veces la cantidad\" (Lucas 19:8).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los líderes religiosos -y los individuos religiosos- que se enfrentan a Jesús, por otro lado, son pecadores que están contentos con sus pecados. En general, este contentamiento es causado por un rechazo a reconocer su naturaleza pecaminosa en primer lugar (Mateo 21:31-33).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  }
+ }
+}

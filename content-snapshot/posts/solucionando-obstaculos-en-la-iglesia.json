@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:27.855Z\"},\"slug\":\"solucionando-obstaculos-en-la-iglesia\",\"title\":\"Solucionando obstáculos en la Iglesia\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Siempre hay problemas comunes entre los pastores y hermanos; he aquí unas soluciones prácticas para mantener la comunión dentro de la Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QHiRMERSeRRk0Xsvhr5Rf/e39968b0a781c61a276c7a7398d2d1c5/pexels-andrea-piacquadio-3763878.jpg\",\"width\":7680,\"height\":5120,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:55:27.855Z"
+  },
+  "slug": "solucionando-obstaculos-en-la-iglesia",
+  "title": "Solucionando obstáculos en la Iglesia",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Siempre hay problemas comunes entre los pastores y hermanos; he aquí unas soluciones prácticas para mantener la comunión dentro de la Iglesia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6QHiRMERSeRRk0Xsvhr5Rf/e39968b0a781c61a276c7a7398d2d1c5/pexels-andrea-piacquadio-3763878.jpg",
+   "width": 7680,
+   "height": 5120,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {
+       "target": {
+        "sys": {
+         "id": "5vv6QcTaJT4B45P7njrfg8",
+         "type": "Link",
+         "linkType": "Asset"
+        }
+       }
+      },
+      "content": [],
+      "nodeType": "embedded-asset-block"
+     },
+     {
+      "data": {
+       "target": {
+        "sys": {
+         "id": "6mBjUk4mO0iWGlAzuNEBBz",
+         "type": "Link",
+         "linkType": "Asset"
+        }
+       }
+      },
+      "content": [],
+      "nodeType": "embedded-asset-block"
+     },
+     {
+      "data": {
+       "target": {
+        "sys": {
+         "id": "6mBjUk4mO0iWGlAzuNEBBz",
+         "type": "Link",
+         "linkType": "Asset"
+        }
+       }
+      },
+      "content": [],
+      "nodeType": "embedded-asset-block"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": [
+      {
+       "sys": {
+        "id": "5vv6QcTaJT4B45P7njrfg8"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/5vv6QcTaJT4B45P7njrfg8/d5714ad97434bf0049082e1efc9fb16f/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+       "width": 781,
+       "height": 567,
+       "title": "2015-04-UsandoTuTrabajoVAMOS-pdf",
+       "description": ""
+      },
+      {
+       "sys": {
+        "id": "6mBjUk4mO0iWGlAzuNEBBz"
+       },
+       "url": "https://images.ctfassets.net/i46buyptg48q/6mBjUk4mO0iWGlAzuNEBBz/95c795d2a6cb5bb44c6c74bb995d8939/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+       "width": 927,
+       "height": 528,
+       "title": "2015-04-UsandoTuTrabajoVAMOS-pdf",
+       "description": ""
+      }
+     ]
+    }
+   }
+  }
+ }
+}

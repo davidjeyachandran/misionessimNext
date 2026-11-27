@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:58.341Z\"},\"slug\":\"una-evacuacion-inesperada\",\"title\":\"Una evacuación inesperada\",\"publishDate\":\"2021-01-05T00:00:00.000Z\",\"description\":\"en Guatemala, algo que todavía los tiene asombrados es que luego de un año de capacitación misionera y de un largo proceso de trámites para obtener la visa para servir a largo plazo, Dios interrumpió sus planes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1yuDGyObXqhHwzEFr92KGV/9e3c633098f682e87f5de728e756bc60/sin_titulo_5.png\",\"width\":1126,\"height\":1067,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-01/una-evacuacion-inesperada\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:56:58.341Z"
+  },
+  "slug": "una-evacuacion-inesperada",
+  "title": "Una evacuación inesperada",
+  "publishDate": "2021-01-05T00:00:00.000Z",
+  "description": "en Guatemala, algo que todavía los tiene asombrados es que luego de un año de capacitación misionera y de un largo proceso de trámites para obtener la visa para servir a largo plazo, Dios interrumpió sus planes.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/misiones-en-tiempos-de-crisis",
+   "title": "Misiones en tiempos de crisis"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1yuDGyObXqhHwzEFr92KGV/9e3c633098f682e87f5de728e756bc60/sin_titulo_5.png",
+   "width": 1126,
+   "height": 1067,
+   "description": "Hero blog image for <a href=\"/blog/2021-01/una-evacuacion-inesperada\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Al principio nos causó frustración, ya que al estar en un corto  período en el campo tuvimos que evacuar milagrosamente y con una  aceleración que no entendíamos, volvimos a nuestro país en un vuelo nesperado y milagrosamente reunimos las finanzas para nuestros boletos y los nuestros hijos.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es así como el día de año nuevo, llegaron a la Ciudad de Guatemala.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Pasados los meses y con la llegada del COVID-19 entendimos claramente que Dios nos había evacuado amorosa y milagrosamente para pasar la cuarentena de una mejor manera, ya que en el campo nuestras circunstancias hubieran sido más difíciles como familia por muchas y variadas razones”, dijo Karen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para ellos, el estar de vuelta y rodeados de su familia sanguínea y espiritual, les recuerda a la historia de Lot, cuando Dios lo sacó huyendo junto a su familia de la destrucción que vendría sobre Sodoma y Gomorra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Dios literalmente nos arrastró y nos sacó de prisa, huyendo del virus y nos trasladó en un ambiente más seguro y confortable, Dios nos ha mostrado así una vez más Su cuidado y protección como familia misionera”, finalizó Pedro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

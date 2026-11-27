@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:14.847Z\"},\"slug\":\"son-los-mismos-y-a-la-vez-no-lo-son\",\"title\":\"Son los mismos y a la vez no lo son\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"El tiempo pasa más rápido de lo pensado y antes de que nos demos cuenta, nuestro obrero está de vuelta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6K3yvRDWbrLKJltBYpSn6j/f03a44346109b902462c9360cfde3f8f/pexels-jo_o-jesus-2480072.jpg\",\"width\":6720,\"height\":4480,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:40:14.847Z"
+  },
+  "slug": "son-los-mismos-y-a-la-vez-no-lo-son",
+  "title": "Son los mismos y a la vez no lo son",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "El tiempo pasa más rápido de lo pensado y antes de que nos demos cuenta, nuestro obrero está de vuelta.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6K3yvRDWbrLKJltBYpSn6j/f03a44346109b902462c9360cfde3f8f/pexels-jo_o-jesus-2480072.jpg",
+   "width": 6720,
+   "height": 4480,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡Cuánto gozo trae a la iglesia al recibir de nuevo a un miembro de la familia! Sin embargo, debemos tener presente que quienes regresan, no son las mismas personas que salieron.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Han aprendido, han crecido y han experimentado muchas cosas que los han marcado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“El apoyo pastoral es necesario también cuando los misioneros regresan a sus hogares. Vuelven a su cultura de origen y a veces quedan tan consternados como cuando llegaron la primera vez al campo de labor”, dice Rudy Girón, expresidente de COMIBAM Internacional. El proceso de retorno no es fácil; así que, no debemos sorprendernos que estén emocionalmente sensibles o confundidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Necesitamos sintonizar nuestro corazón, actitudes, palabras, expresiones, miradas y expectativas. NO a lo que nosotros sentimos sino a cómo ellos necesitan ser recibidos”, dice Claudia Bustamante, autora de Cuidado Integral. Pregúntales, conversen, qué prefieren hacer, qué les gustaría. No dejen de recibirlos en el aeropuerto y hacerles saber que el tiempo sí pasó pero ustedes siguen estando allí, queriéndolos como el primer día.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Cuando el obrero vuelve a su país necesita ser escuchado. No solo cinco minutos en un culto del domingo, sino en varias oportunidades. El misionero necesita contar sus historias a las personas interesadas. Hay que hacerle sentir que la obra no es solo de él, sino de toda la iglesia y la agencia. El ser escuchado ayuda al misionero a procesar sus experiencias y a aprender de ellas”, dice Mario Loss, quien sirvió en Uruguay.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ron y Bonnie Koteskey, autores de Regresando a casa dicen: “La transición del retorno”, que el proceso de readaptación de los misioneros dura semanas o incluso meses, durante los cuales ellos se sienten como extranjeros, como si todavía no estuvieran “en casa”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es por eso que obtener el apoyo por parte de quienes los reciben es fundamental. La comprensión, amor y las ganas de escuchar son necesarios cuando recibimos de vuelta a nuestros preciados obreros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

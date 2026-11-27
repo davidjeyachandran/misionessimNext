@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:10.173Z\"},\"slug\":\"amor-y-ayuda-practica-los-llevara-a-dios\",\"title\":\"Amor y ayuda práctica los llevará a Dios\",\"publishDate\":\"2010-12-01T00:03:00.000Z\",\"description\":\"Nery Torres, misionera peruana, tuvo la oportunidad de trabajar con la misión SIM y ver el ministerio de SIDA en África.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/51ADC27Pn2fw8wqJ1amq6o/71b0fd8569a458182a26e0de92316621/doc-3_2.jpg\",\"width\":178,\"height\":138,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:10.173Z"
+  },
+  "slug": "amor-y-ayuda-practica-los-llevara-a-dios",
+  "title": "Amor y ayuda práctica los llevará a Dios",
+  "publishDate": "2010-12-01T00:03:00.000Z",
+  "description": "Nery Torres, misionera peruana, tuvo la oportunidad de trabajar con la misión SIM y ver el ministerio de SIDA en África.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/51ADC27Pn2fw8wqJ1amq6o/71b0fd8569a458182a26e0de92316621/doc-3_2.jpg",
+   "width": 178,
+   "height": 138,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nery Torres, misionera peruana, tuvo la oportunidad de trabajar con la misión SIM y ver el ministerio de SIDA en África. Esto le sirvió para entender mejor lo que Dios la estaba llamando a hacer y cómo los latinos pueden ser útiles en este ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El temor a ser infectado es un gran prejuicio y obstáculo para no querer servir en este campo. A pesar de que hay mucha información sobre el VIH/SIDA, todavía muchos ignoran y no se interesan en conocer sobre esta realidad ya que la consideran muy lejana, pero la verdad es que vivimos en una generación que está afectada e infectada por el SIDA.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estuve 3 meses en Sudáfrica y pude conocer a una joven de 20 años llamada Thando-que significa “Amor” en Zulu-. Ella tenía una enfermedad venérea y la seriedad de sus heridas me impactaron mucho. Había miles de niños portadores del VIH que eran huérfanos ya que sus padres habían muerto de SIDA y mucha gente infectada, había sido abandonada y rechazada por su propia familia. Todo esto me llenaba de tristeza pero a la vez, tenía una mayor convicción de que necesitaban conocer el amor de Dios y la esperanza viva que sólo tenemos en Jesucristo. Yo debía mostrárselos con amor y ayuda práctica. Enseñarles a que tengan una relación viva y personal con Jesucristo, conociendo la esperanza que tenemos en Él, para esta vida pero también para la eternidad. Cuando conozcan esto y lo experimenten sus vidas serán cambiadas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

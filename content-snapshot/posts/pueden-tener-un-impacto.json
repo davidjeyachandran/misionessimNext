@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:12.219Z\"},\"slug\":\"pueden-tener-un-impacto\",\"title\":\"Pueden tener un impacto\",\"publishDate\":\"2022-06-02T00:08:00.000Z\",\"description\":\"En Latinoamérica están entendiendo cada vez más la idea de que uno puede tener un impacto por medio de su trabajo o empresa, contribuyendo realmente para el Rei\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2HcW7K0Tgs2S3AEpu22TQY/710cbf48e0da392aad8006ab1e15fc4e/doc-8_8.jpg\",\"width\":129,\"height\":182,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:12.219Z"
+  },
+  "slug": "pueden-tener-un-impacto",
+  "title": "Pueden tener un impacto",
+  "publishDate": "2022-06-02T00:08:00.000Z",
+  "description": "En Latinoamérica están entendiendo cada vez más la idea de que uno puede tener un impacto por medio de su trabajo o empresa, contribuyendo realmente para el Rei",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2HcW7K0Tgs2S3AEpu22TQY/710cbf48e0da392aad8006ab1e15fc4e/doc-8_8.jpg",
+   "width": 129,
+   "height": 182,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Latinoamérica están entendiendo cada vez más la idea de que uno puede tener un impacto por medio de su trabajo o empresa, contribuyendo realmente para el Reino de Jesús. No necesariamente tenemos que ser misioneros o pastores para tener un impacto para Dios. Podemos contribuir con nuestras ofrendas, pero también podemos impactar desde nuestros trabajos o profesiones. Los profesionales se entusiasman al saber que dentro de lo que hacen día a día pueden servir a Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jack Benjamin, director de Global Enterprise Network de Navegantes",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Usando tu ocupación para el Reino”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sitios web recomendados",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Agentes de cambio desde nuestro lugar de trabajo. Seamos agentes de cambio en nuestro contexto de estudio, vida y trabajo. Teniendo la iglesia local como matriz de desarrollo y plataforma de misión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La visión del Proyecto de la Teología del Trabajo es que todos los cristianos estén preparados y comprometidos con su trabajo como Dios lo demanda.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

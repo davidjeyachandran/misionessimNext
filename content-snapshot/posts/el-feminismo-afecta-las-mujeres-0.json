@@ -1,0 +1,89 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:08.216Z\"},\"slug\":\"el-feminismo-afecta-las-mujeres-0\",\"title\":\"¿El feminismo afecta a las mujeres?\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"¿El feminismo afecta a las mujeres? \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1PVlaoOifB8Sgku6oJFMlG/76c83575bd9502841089e047dff3c159/imagen_8.jpg\",\"width\":227,\"height\":331,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-feminismo-afecta-las-mujeres-0\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:22:08.216Z"
+  },
+  "slug": "el-feminismo-afecta-las-mujeres-0",
+  "title": "¿El feminismo afecta a las mujeres?",
+  "publishDate": "2020-01-16T00:00:00.000Z",
+  "description": "¿El feminismo afecta a las mujeres? ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1PVlaoOifB8Sgku6oJFMlG/76c83575bd9502841089e047dff3c159/imagen_8.jpg",
+   "width": 227,
+   "height": 331,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/el-feminismo-afecta-las-mujeres-0\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Se piensa frecuentemente que la teología solo la deben estudiar los pastores y los misioneros, pero la teología tiene que tener un valor importante en las vidas debido a que cada creyente necesita comprender lo que Dios ha revelado en Su Palabra, las mujeres necesitamos la teología para ser esposas, madres, siervas, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitamos ser mujeres de la Palabra, es importante que en la iglesia local exista enseñanza tanto para hombres como para mujeres. Unas pasan el legado a otras haciendo misiones, ya sea en la iglesia local o en el campo misionero al que son llamadas a servir.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Impactemos en obediencia desde nuestra casa, que es nuestro primer campo misionero, en nuestra iglesia local, trabajo, escuelas, universidades. Viviendo la feminidad bíblica, impactaremos a otros de la manera que el Señor lo ha establecido en Su Palabra. (Tito 2:3-5)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Liliana Llambés, misionera IMB",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:04.904Z\"},\"slug\":\"mas-que-un-cuento-de-hadas\",\"title\":\"Más que un cuento de hadas\",\"publishDate\":\"2012-09-01T00:04:00.000Z\",\"description\":\"Todos los cuentos que nos contaban de niños tenían un final feliz, lleno de ilusiones. Pero sabemos que la realidad no es un cuento de hadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/qgqpMyOjliUn2Sgqc5aOH/86a697a86642df5efa48c92383d854f9/doc-4_3.jpg\",\"width\":332,\"height\":415,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:04.904Z"
+  },
+  "slug": "mas-que-un-cuento-de-hadas",
+  "title": "Más que un cuento de hadas",
+  "publishDate": "2012-09-01T00:04:00.000Z",
+  "description": "Todos los cuentos que nos contaban de niños tenían un final feliz, lleno de ilusiones. Pero sabemos que la realidad no es un cuento de hadas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/qgqpMyOjliUn2Sgqc5aOH/86a697a86642df5efa48c92383d854f9/doc-4_3.jpg",
+   "width": 332,
+   "height": 415,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todos los cuentos que nos contaban de niños tenían un final feliz, lleno de ilusiones. Pero sabemos que la realidad no es un cuento de hadas. En las misiones, también ronda una idea muy romántica, que muchas veces no ayuda en el caminar misionero dice Karen Carlson, misionera de SIM. “Ideas románticas de misiones y expectativas equivocadas, por esta razón, no pueden aguantar y perseverar”, dijo Karen.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tim Kunkel, misionero de la misión IMB en Paraguay afirma lo mismo sobre estas ideas románticas que no están acorde con la realidad. “Cuando yo era joven en nuestra iglesia cantaban una canción que decía -están esperando al otro lado del mar para que vayas-. Cuando fui al campo misionero la realidad no era así. Fui tratado con menosprecio, sospechas de pastores y nadie estaba alegre porque había llegado”, contó Tim.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ser misionero no es una tarea fácil, requiere de total dependencia del Señor y seguir enfocado en el camino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es necesario que tengas una perspectiva realista y recuerdes los ejemplos de grandes hombres de Dios, que a pesar de las dificultades, continuaron.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Busca orientación de otros misioneros que hayan trabajado en el campo. Evalúa tus motivaciones y cuida tu corazón. Aprovecha toda oportunidad para poner en práctica tu llamado, y recuerda velar y cuidarte, porque siempre estará satanás, tratando de desanimarte de los propósitos de Dios. “Ninguno de los deseos de Dios son fáciles, cualquier cosa que tenga un valor para Él encontrará retos o tentaciones de parte de satanás, pero no hay mayor recompensa que guiar a la gente a Jesús”, dijo Phillip Kesler, misionero de la misión IMB en Brasil.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

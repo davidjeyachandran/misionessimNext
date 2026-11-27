@@ -1,0 +1,139 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:08.359Z\"},\"slug\":\"no-deberia-ser-un-trabajo-asignado\",\"title\":\"No debería ser un trabajo asignado\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"No debería ser un trabajo asignado, sino uno consciente\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5G52cZPz3lkvFDMwOr6OXe/c41e468a43e153903b8ff36ef57ae574/familia.png\",\"width\":669,\"height\":683,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/no-deberia-ser-un-trabajo-asignado\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:08.359Z"
+  },
+  "slug": "no-deberia-ser-un-trabajo-asignado",
+  "title": "No debería ser un trabajo asignado",
+  "publishDate": "2020-01-23T00:00:00.000Z",
+  "description": "No debería ser un trabajo asignado, sino uno consciente",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5G52cZPz3lkvFDMwOr6OXe/c41e468a43e153903b8ff36ef57ae574/familia.png",
+   "width": 669,
+   "height": 683,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/no-deberia-ser-un-trabajo-asignado\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Idealmente, si el obrero o la obrera pertenecen a una iglesia, son miembros y todos los conocen, ese sería el grupo ideal para realizar el cuidado a la familia, porque ya el lazo es natural. Es el deber y el trabajo de toda la iglesia. No debería ser un trabajo asignado, sino que uno debería estar al tanto de manera consciente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pensar “Uy, mi hermana acaba de enviar a su hija al campo, qué tal si la invito a tomar un café”. Debería nacer naturalmente, como una iniciativa de todos los hermanos en la iglesia. Nadie quiere sentir que alguien fue dirigido, obligado o pagado para hacer ese trabajo. Tiene que ser algo basado en relación, un deseo natural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dra. Jessie Scarrow Ritchey, consultora de cuidado integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Conoces a alguien en tu iglesia, o fuera de ella, con un hijo o familiar cercano que recientemente salió al campo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Anímate a escribirles un mensaje de aliento, o simplemente acercarte a preguntar cómo están. ¡Verás que marca la diferencia!",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Adicionalmente, puedes escribir al misionero que tuviste oportunidad de compartir con su familia. Esto traerá paz a su corazón.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

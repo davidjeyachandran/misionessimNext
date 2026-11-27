@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:49.607Z\"},\"slug\":\"empoderando-y-equipando\",\"title\":\"Empoderando y equipando\",\"publishDate\":\"2025-06-01T00:10:00.000Z\",\"description\":\"El discipulado cristiano es un proceso integral que busca formar seguidores de Cristo comprometidos y maduros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5hLcxLdqJNXxsK9oiVFId9/164b0eceb8483a94594dcae4dc8b02ba/doc-10_4.jpg\",\"width\":866,\"height\":619,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:49.607Z"
+  },
+  "slug": "empoderando-y-equipando",
+  "title": "Empoderando y equipando",
+  "publishDate": "2025-06-01T00:10:00.000Z",
+  "description": "El discipulado cristiano es un proceso integral que busca formar seguidores de Cristo comprometidos y maduros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5hLcxLdqJNXxsK9oiVFId9/164b0eceb8483a94594dcae4dc8b02ba/doc-10_4.jpg",
+   "width": 866,
+   "height": 619,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El discipulado cristiano es un proceso integral que busca formar seguidores de Cristo comprometidos y maduros. Aquí te presento algunos de los puntos más importantes: 1. Relación personal con Cristo: El fundamento del discipulado es una relación íntima y personal con Jesús. 2. Estudio de la Biblia: Conocer y aplicar las Escrituras es esencial para el crecimiento espiritual. 3. Oración: La comunicación constante con Dios fortalece la fe y guía en el camino cristiano. 4. Obediencia: Seguir los mandamientos de Dios y vivir conforme a Su voluntad. 5. Comunión con otros creyentes: La comunidad cristiana proporciona apoyo, ánimo y rendición de cuentas. 6. Evangelización: Compartir la fe con otros y hacer nuevos discípulos. 7. Servicio: Ayudar y servir a los demás, siguiendo el ejemplo de Jesús. 8. Transformación del carácter: Permitir que el Espíritu Santo transforme nuestras vidas para reflejar a Cristo. 9. Mentoría: Guiar y ser guiado por otros en el camino de la fe. 10. Perseverancia: Mantenerse firme en la fe a pesar de las dificultades y pruebas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

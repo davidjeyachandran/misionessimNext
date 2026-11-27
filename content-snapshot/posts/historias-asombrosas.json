@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:12.310Z\"},\"slug\":\"historias-asombrosas\",\"title\":\"Historias asombrosas\",\"publishDate\":\"2010-12-01T00:05:00.000Z\",\"description\":\"El ministerio “Esperanza para el SIDA” está siendo de mucha bendición en los distintos lugares donde viene funcionando como una respuesta práctica a los problem\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FEakgiGeOAM7wzu0ujHux/af227848781d6146128b17912e856b75/doc-5_4.jpg\",\"width\":530,\"height\":350,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:12.310Z"
+  },
+  "slug": "historias-asombrosas",
+  "title": "Historias asombrosas",
+  "publishDate": "2010-12-01T00:05:00.000Z",
+  "description": "El ministerio “Esperanza para el SIDA” está siendo de mucha bendición en los distintos lugares donde viene funcionando como una respuesta práctica a los problem",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6FEakgiGeOAM7wzu0ujHux/af227848781d6146128b17912e856b75/doc-5_4.jpg",
+   "width": 530,
+   "height": 350,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El ministerio “Esperanza para el SIDA” está siendo de mucha bendición en los distintos lugares donde viene funcionando como una respuesta práctica a los problemas cotidianos de la gente. Hay diversos ministerios en los que se puede ir a servir y son una muestra de las cosas que Dios puede hacer cuando su pueblo decide ser útil en Sus manos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Namibia, África-comunidad de Katutura",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Realmente me gusta este lugar, me ayudan con mis tareas, mis trabajos de inglés y matemáticas”, dice Tingaitjita.- “Y cantar, ¡me gusta cantar!”- grita su pequeña hermana Hijitevi. Tingaitjta está en cuarto grado y Hijitevi en tercero. La madre de los niños murió el año pasado y ellos se quedaron con su padre y hermana quienes trabajan y estudian sin posibilidad de cuidarlos cuando regresan de clases. Los niños han estado asistiendo al programa “Después del Colegio” por dos meses y hoy su hermana está feliz con el progreso: “A Tingaitijta y Hitijtevi les gusta y han encontrado mucha ayuda… tienen todas sus tareas hechas y ahora estoy esperando ver los resultados en los reportes de su escuela al terminar el año”, dice la hermana mayor de los pequeños.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este programa nació para aquellos niños que dejan la escuela por falta de recursos económicos o no tienen espacio en las aulas. Ahí se les ayuda con sus estudios y se orienta a los niños y familias a prever el riesgo de infección de VIH.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

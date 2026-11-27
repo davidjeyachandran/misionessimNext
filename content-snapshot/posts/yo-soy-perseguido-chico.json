@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:40.498Z\"},\"slug\":\"yo-soy-perseguido-chico\",\"title\":\"¡Yo soy perseguido, chico!\",\"publishDate\":\"2014-05-01T00:11:00.000Z\",\"description\":\"Aunque la situación en Cuba ha mejorado, un pastor sufrió interrogaciones, golpes y amenazas, más de 20 veces.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6PWBEC2sDacccZ1UUkYbu5/dfb335e799f0d26aca19b6945a318f4d/doc-11_4.jpg\",\"width\":800,\"height\":359,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:40.498Z"
+  },
+  "slug": "yo-soy-perseguido-chico",
+  "title": "¡Yo soy perseguido, chico!",
+  "publishDate": "2014-05-01T00:11:00.000Z",
+  "description": "Aunque la situación en Cuba ha mejorado, un pastor sufrió interrogaciones, golpes y amenazas, más de 20 veces.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6PWBEC2sDacccZ1UUkYbu5/dfb335e799f0d26aca19b6945a318f4d/doc-11_4.jpg",
+   "width": 800,
+   "height": 359,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque la situación en Cuba ha mejorado, un pastor sufrió interrogaciones, golpes y amenazas, más de 20 veces.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Siempre me acusaron de utilizar ’métodos de adoctrinamiento secreto’ de los Estados Unidos para el crecimiento de la iglesia, por eso fui condenado a trabajar durante seis meses limpiando retretes públicos”, dijo David, pastor cubano.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Durante más de cuatro años David no pudo conseguir permiso para salir de la isla. “Los funcionarios siempre me daban diferentes excusas como: ‘Hemos perdido los papeles’ o ‘No nos llegó su solicitud’. Un día, recibí una llamada de la oficina de seguridad del Estado, advirtiéndome: ‘Podemos hacer que algo le suceda, si queremos’”, dijo David.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro obrero cristiano en la isla caracteriza la persecución como “discreta”. “A pesar de los cambios, el gobierno cubano aún maltrata y margina a los cristianos, la situación es delicada para la iglesia ya que a veces se infiltran informadores del gobierno”, dijo el obrero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También reconoce que desde que el gobierno redefinió Cuba como una nación laica en lugar de atea, los evangélicos han experimentado una era de tolerancia. “Pueden reunirse sin permiso, pero son ignorados por el gobierno”, dijo David.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pese a lo que han pasado, la persecución les ayudó a moldearlos y a multiplicarlos, una iglesia de unos 1000 miembros, ha dado a luz a 18 iglesias en casas independientes. Estas nuevas congregaciones varían en tamaño desde 300 hasta 700 personas. Es increíble seguir escuchando que la Iglesia cubana canta a toda voz: ¡Creo en Dios! Haz clic aquí para escuchar la canción.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

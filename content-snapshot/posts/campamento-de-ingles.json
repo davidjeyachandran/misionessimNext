@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:23.976Z\"},\"slug\":\"campamento-de-ingles\",\"title\":\"Campamento de inglés\",\"publishDate\":\"2022-09-01T00:21:00.000Z\",\"description\":\"Hace algunos años, hicimos un retiro en inglés para candidatos de diferentes agencias en Lima, Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/43mV4sjTDd3u19ScwowQaA/29255829f68a7029aea025f9d04a85b8/doc-21_4.jpg\",\"width\":721,\"height\":551,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:23.976Z"
+  },
+  "slug": "campamento-de-ingles",
+  "title": "Campamento de inglés",
+  "publishDate": "2022-09-01T00:21:00.000Z",
+  "description": "Hace algunos años, hicimos un retiro en inglés para candidatos de diferentes agencias en Lima, Perú.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/43mV4sjTDd3u19ScwowQaA/29255829f68a7029aea025f9d04a85b8/doc-21_4.jpg",
+   "width": 721,
+   "height": 551,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hace algunos años, hicimos un retiro en inglés para candidatos de diferentes agencias en Lima, Perú. Pasaron un fin de semana en inmersión de inglés con temas misioneros y dinámicas para entender otras culturas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue una capacitación misionera entera completamente en inglés. Tuvimos tiempos de alabanza, enseñanza, devocionales personales, y cada comida fue de un lugar distinto en el mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También hubo momentos para trabajar su inglés directamente con clases de pronunciación, redacción de su testimonio, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esperamos poder hacer otros eventos como este en los próximos años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Christina Conti, movilizadora SIM en el Perú, profesora",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "English Village es una escuela de Adquisición de Idiomas, realizada en un ambiente de inmersión en inglés y diseñada para personas que estarán trabajando en un contexto transcultural. Son 10 días intensivos e internados, durante los cuales los estudiantes aprenderán herramientas de adquisición de idiomas que son útiles para aprender cualquier idioma, mientras participan en una comunidad con nativo-hablantes del inglés, con quienes tendrán la oportunidad de practicar las nuevas herramientas aprendidas para mejorar su entendimiento del inglés.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

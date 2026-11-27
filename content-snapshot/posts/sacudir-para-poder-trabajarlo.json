@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:27.613Z\"},\"slug\":\"sacudir-para-poder-trabajarlo\",\"title\":\"Sacudir para poder trabajarlo\",\"publishDate\":\"2024-12-01T00:15:00.000Z\",\"description\":\"La vida de una persona es como un vaso de agua con sedimento en el fondo. En nuestro país y con nuestra familia, el agua parece limpia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WMy2vbfJ02Z3JQKNsjM4K/c68a69a36ce74781e91443928aee26f2/doc-15_3.jpg\",\"width\":622,\"height\":382,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:27.613Z"
+  },
+  "slug": "sacudir-para-poder-trabajarlo",
+  "title": "Sacudir para poder trabajarlo",
+  "publishDate": "2024-12-01T00:15:00.000Z",
+  "description": "La vida de una persona es como un vaso de agua con sedimento en el fondo. En nuestro país y con nuestra familia, el agua parece limpia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6WMy2vbfJ02Z3JQKNsjM4K/c68a69a36ce74781e91443928aee26f2/doc-15_3.jpg",
+   "width": 622,
+   "height": 382,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La vida de una persona es como un vaso de agua con sedimento en el fondo. En nuestro país y con nuestra familia, el agua parece limpia. Pero al llegar al campo misionero, el sedimento se levanta y el agua se enturbia. Esto pasa con los candidatos cuando llegan al campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay sedimento en todas nuestras vidas, y en el momento de llegar al campo misionero van a ver tantas y tantas circunstancias de estrés que nos van a mover y cuando se mueve (sacude) ese vaso, ya no está transparente el agua y a eso le llamo yo “el desplegar el carácter”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Entonces trabajar el carácter del obrero que va a salir es sumamente importante poder hacerlo en el país de origen es mucho más sencillo que pretender lidiar con las consecuencias de tratar de mejorar el carácter cuando uno ya está en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio Pineda, director de SIM Latinoamerica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Para disfrutar de ser equipo, tenemos que superar la inmadurez (creerse superior a alguien porque vienes de un país desarrollado o menos porque vienes de un país subdesarrollado)”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Grace, quien trabaja en Afganistán",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Flexibilidad y disposición:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  }
+ }
+}

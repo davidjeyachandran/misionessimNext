@@ -1,0 +1,191 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:08.801Z\"},\"slug\":\"las-agencias-misioneras-acompanan-al-obrero-y-a-su-iglesia\",\"title\":\"Las agencias misioneras acompañan al obrero y a su iglesia\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Estas son las formas como las agencias pueden ayudar a los misioneros retornados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lif9gixpXAhzEM6FMfTuK/2c28822d3edac0b07743985ea9785cde/regresoacasavamosdic23-pdf.png\",\"width\":814,\"height\":543,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:40:08.801Z"
+  },
+  "slug": "las-agencias-misioneras-acompanan-al-obrero-y-a-su-iglesia",
+  "title": "Las agencias misioneras acompañan al obrero y a su iglesia",
+  "publishDate": "2023-12-01T00:00:00.000Z",
+  "description": "Estas son las formas como las agencias pueden ayudar a los misioneros retornados.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3lif9gixpXAhzEM6FMfTuK/2c28822d3edac0b07743985ea9785cde/regresoacasavamosdic23-pdf.png",
+   "width": 814,
+   "height": 543,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Comunicarse con frecuencia. ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Informe a los misioneros sobre las políticas y procedimientos de la agencia en el proceso de transición. La comunicación constante es uno de los medios críticos para aliviar el estrés, reafirmar el valor de los misioneros para la agencia y construir la confianza en una etapa inestable.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Proporcione información sobre los retos del reingreso. ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los seminarios de formación, la literatura y escuchar las experiencias de otros misioneros quiénes han experimentado un reingreso son útiles. Ayúdalos a equilibrar su tiempo en casa con visitas, informes, descanso, así como con la formación continua necesaria.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Los cuidadores deben mantener el contacto ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "con los misioneros durante toda la transición. Al brindar atención, recuerde cuidar a toda la familia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Ayude a los misioneros a formular un plan",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " para sus próximos pasos. ¿Qué harán a su regreso? Si continúan en la agencia, ¿Cuáles serán sus responsabilidades? ¿Cómo cambiará su presupuesto?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Proporcione reportes.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Dependiendo de la necesidad del trabajador, cree espacios para discutir el ministerio, la salud emocional y espiritual. Si es necesario, sugiera otros momentos para realizar reportes con consejeros o líderes de la iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Camine con la iglesia local",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " de los misioneros proporcionando información y orientación sobre los desafíos únicos del reingreso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Reciba la evaluación",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " de los líderes del campo y hable con el misionero y su iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

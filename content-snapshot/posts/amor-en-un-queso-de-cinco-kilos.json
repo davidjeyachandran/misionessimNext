@@ -1,0 +1,149 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:31.393Z\"},\"slug\":\"amor-en-un-queso-de-cinco-kilos\",\"title\":\"Amor en un queso de cinco kilos\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Siete mujeres, un hombre y seis ciudades en caminatas de oración: Pune, Bombay, Varanasi, Calcuta, Darjeeling, Kalimpong. En todas ellas visitamos obreros, llevamos valijas de regalos y algunos pedidos puntuales que nos hicieron. También incluía regalos y atenciones para obreros nacionales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5KelTjiNfAUgZ2V92m3Oix/a9880f2f4cead7bf8b4d1aef6c746224/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":517,\"height\":380,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:31.393Z"
+  },
+  "slug": "amor-en-un-queso-de-cinco-kilos",
+  "title": "Amor en un queso de cinco kilos",
+  "publishDate": "2015-12-01T00:00:00.000Z",
+  "description": "Siete mujeres, un hombre y seis ciudades en caminatas de oración: Pune, Bombay, Varanasi, Calcuta, Darjeeling, Kalimpong. En todas ellas visitamos obreros, llevamos valijas de regalos y algunos pedidos puntuales que nos hicieron. También incluía regalos y atenciones para obreros nacionales.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5KelTjiNfAUgZ2V92m3Oix/a9880f2f4cead7bf8b4d1aef6c746224/2015-12-CuidadoIntegralVAMOS-pdf.png",
+   "width": 517,
+   "height": 380,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando recibían algún regalo, en especial de su familia, como una horma de queso de 5 kilos, lo olían como si fuera un perfume importado, lo abrazaban y lo sostenían por largo tiempo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entendí que al oler, y cerrar sus ojos, allí estaba su familia, su sangre, su casa, sus ciudad, su país, sus recuerdos, sus momentos gratos. No pude dejar de llorar al ver eso. Aún tengo esa imagen viva en mi mente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los abrazos a veces duraban muchos minutos. Hacía mucho tiempo que no podían abrazar en confianza, desahogarse, llorar. No había que decir nada, sólo sostenerlos abrazados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Recuerdo que una obrera, luego de un momento así, se sentó “a upa”, sobre la falda de la hermana que la sostuvo, como si fuera una niña en el regazo de su madre.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esta hermana ocupó el lugar simbólicode su madre y le daba palabras de afirmación, consuelo y amor.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Lloró demasiado… pero revivió. Invitarlos a cenar en algún restaurante en su ciudad era algo como un cumpleaños. Estaban felices pues hacía tiempo que no tenían esa oportunidad por falta de finanzas. Orar con ellos por cosas específicas levantaba gran carga de sus hombros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "También, confesar, remitir pecados, restaurar con palabras de dirección, según lo que el Espíritu Santo nos daba en particular a cada uno. Eso fue reanimante y reparador de su vida espiritual.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La risa, las bromas, eran parte de la sanidad, podían reír sin ser mal interpretados en la cultura porque lo hacían con su familia de país de origen.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Claudia Bustamante, del Ministerio Red de Apoyo Integral al Misionero (RAIM) en Argentina. Desde 2001 viaja realizando visitas a los obreros en el campo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

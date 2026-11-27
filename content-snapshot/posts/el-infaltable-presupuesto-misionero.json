@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:07.580Z\"},\"slug\":\"el-infaltable-presupuesto-misionero\",\"title\":\"El infaltable presupuesto misionero\",\"publishDate\":\"2016-02-01T00:26:00.000Z\",\"description\":\"Antes de comenzar a reunir los fondos para nuestra misión, es necesario que sepamos cuánto necesitamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4E0LY9mWXfFJfKzHnOpiAm/dd6104bd3ae755e9c25304ec15a8a3ca/doc-26_4.png\",\"width\":1733,\"height\":895,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:07.580Z"
+  },
+  "slug": "el-infaltable-presupuesto-misionero",
+  "title": "El infaltable presupuesto misionero",
+  "publishDate": "2016-02-01T00:26:00.000Z",
+  "description": "Antes de comenzar a reunir los fondos para nuestra misión, es necesario que sepamos cuánto necesitamos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4E0LY9mWXfFJfKzHnOpiAm/dd6104bd3ae755e9c25304ec15a8a3ca/doc-26_4.png",
+   "width": 1733,
+   "height": 895,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Antes de comenzar a reunir los fondos para nuestra misión, es necesario que sepamos cuánto necesitamos. Un error grande que muchos latinos cometen es no pedir lo suficiente en su presupuesto y después, ir al campo con un presupuesto limitado, que ni siquiera está totalmente cubierto. En el campo ellos, su familia y la obra sufren.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algo muy importante es conversar con alguien que viva allá, ya sea una agencia o algún otro hermano de la iglesia, para que puedan orientarnos, ya que el costo de vida del país al que viajaremos no siempre es igual al nuestro y puede haber algunos “costos escondidos” o costumbres financieras diferentes a las tuyas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "- Alquiler de vivienda - Transporte público o alquiler de auto - Comida en un restaurante promedio - Alimentos básicos - Servicios (agua, luz, teléfono e internet) - Seguro de salud - Vacaciones - Costos de aprendizaje del idioma",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No olvides considerar también tu diezmo u ofrenda y un extra para las visitas que harás a tu llegada a los misioneros que se encuentran allí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Suma todos los montos y el resultado es un aproximado de lo que necesitarías mensualmente, pero siempre es recomendable aumentarle entre un 15% más que servirá para cubrir otros gastos que no sean constantes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

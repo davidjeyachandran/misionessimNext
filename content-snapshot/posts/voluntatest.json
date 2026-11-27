@@ -1,0 +1,137 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:49.663Z\"},\"slug\":\"voluntatest\",\"title\":\"VoluntaTest\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Seguro que hay una casilla con la que más te identifiques, o eres una combinación de algunas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zcILFgdAV1ohcsKciCAiV/1c49d6d4255bf9fd309b489f46716a35/duda.jpg\",\"width\":833,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/voluntatest\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:55:49.663Z"
+  },
+  "slug": "voluntatest",
+  "title": "VoluntaTest",
+  "publishDate": "2020-10-27T00:00:00.000Z",
+  "description": "Seguro que hay una casilla con la que más te identifiques, o eres una combinación de algunas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/zcILFgdAV1ohcsKciCAiV/1c49d6d4255bf9fd309b489f46716a35/duda.jpg",
+   "width": 833,
+   "height": 798,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/voluntatest\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cada uno de nosotros nos encontramos en diferentes partes del camino del servicio y voluntariado. Dios nos permita seguir conociendo y capacitándonos para tomar una decisión de forma segura respecto a empezar, continuar o mejorar nuestro voluntariado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "1.- Estoy sentado en las tribunas, pensándolo y repensándolo:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Has sido invitado muchas veces a participar, has visto muchos anuncios, afiches, el boletín de la iglesia… ¡te persiguen! Pero así aún te preguntas: ¿Ser o no ser voluntario? Suena un poco aterrador… “¿qué pasa si no me gusta? ¿Si me quedo atrapado haciendo algo que no me gusta? ¿Si alguien pregunta algo que no sé contestar o no les agrado? O quizás aún Jesús no me requiere; aún no descubro en mí talentos, creatividad, energía y dones especiales para usarlos para Él.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "2.- ¡Déjenme participar! No puedo esperar por comenzar:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Has visto toda la emoción en la iglesia, has escuchado a tus amigos contar anécdotas increíbles sobre el voluntariado, y estás dispuesto a ser parte de la acción. Pero tienes un problema: “¿Por dónde empiezo? ¿Ministerio de niños, siendo ujier, con los jóvenes, los ancianos, en el grupo de alabanza…? ¿Cuál es el correcto para mí? Hay muchas y variadas opciones.” ¿Sabes?, cuando empieces a servir, ¡lo vas a amar!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "3.-No he encontrado el lugar correcto, quizá no me necesitan: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "“He intentado varias veces, pero las cosas no han funcionado. Para ser honesto, el voluntariado se siente más como una carga que como una experiencia alentadora.” Aún no has encontrado tu lugar exacto, pero realmente deseas ser voluntario, regresar. Aún estás en la búsqueda del papel perfecto para ti, el que amarás y que será significativo para los que servirás, para ti y para Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "4.- Soy voluntario veterano: ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Has estado practicado el voluntariado desde años atrás y aún lo amas. Hubieron tiempos difíciles, pero has visto a Dios hacer cosas maravillosas a través de ti y otros voluntarios. No te imaginas no ser voluntario, te hace sentir vivo: te acerca a Dios, a los que sirves y con los que sirves. Probablemente, ya te han ofrecido o elegido como líder de un grupo de voluntarios y te encuentras en esa tarea dura.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  }
+ }
+}

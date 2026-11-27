@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:30.704Z\"},\"slug\":\"una-esperanza-en-medio-de-la-tragedia\",\"title\":\"Una esperanza en medio de la tragedia\",\"publishDate\":\"2010-04-01T00:01:00.000Z\",\"description\":\"Estuvo atrapado debajo de una pared por 15 horas, entre los escombros de una casona antigua donde trabajaba (un canal de televisión católico), escuchó impotente\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18JqPOWeKkDGYPkH04OBdL/51b23941e368965f033c0f30025a673f/doc-1_2.jpg\",\"width\":419,\"height\":283,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:30.704Z"
+  },
+  "slug": "una-esperanza-en-medio-de-la-tragedia",
+  "title": "Una esperanza en medio de la tragedia",
+  "publishDate": "2010-04-01T00:01:00.000Z",
+  "description": "Estuvo atrapado debajo de una pared por 15 horas, entre los escombros de una casona antigua donde trabajaba (un canal de televisión católico), escuchó impotente",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/18JqPOWeKkDGYPkH04OBdL/51b23941e368965f033c0f30025a673f/doc-1_2.jpg",
+   "width": 419,
+   "height": 283,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estuvo atrapado debajo de una pared por 15 horas, entre los escombros de una casona antigua donde trabajaba (un canal de televisión católico), escuchó impotente, cómo la vida de su compañero de trabajo se apagaba lentamente cerca de donde él se encontraba y no pudo ayudarlo, porque otra pared los separaba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Su esposa recorrió la ciudad por cuatro días sin poder hallarlo y en su país, Perú, lo daban por desaparecido. Él es Luís Carazas, un periodista peruano que sobrevivió al terrible terremoto de Haití, el pasado 12 de Enero, y luego que una brigada de médicos norteamericanos determinaran que se le debía amputar una pierna, un equipo de médicos peruanos luchó hasta salvársela. Pero cuando le preguntaron que pensaba de este increíble rescate de su vida y de su pierna, Carazas sólo movió la cabeza en señal de interrogación sin poder reconocer la mano de Dios en este asombroso milagro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hubiera sido interesante que alguno de nosotros que conocemos a Cristo de una manera personal, le hubiéramos dado una palabra de consuelo y esperanza luego de aquella experiencia tan traumática por la que Luís pasó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Enrique Montenegro médico en zona de emergencia (Haití) comentó: “Estamos situados frente al palacio de gobierno. Desde aquí vemos, como el 80% de los edificios están tumbados, mientras que los demás, están a punto de caer. Estuvimos casi incomunicados, Tuvimos 7 médicos trabajando y 8 paramédicos. Atendimos a más de 200 heridos por día. La mayoría con amputaciones debido al tiempo que han pasado sin ser atendidos, y por la gangrena formada. Todos los hospitales son un caos. Hay cadáveres en las calles, gente deambulando y hay más pacientes en el asfalto. ES UN CAOS TOTAL!! Hacen falta doctores, enfermeros, medicamentos…”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Doctor Abel Vallejos médico en la zona de tragedia  dijo: “la totalidad de los enfermos, tanto niños, bebes, mujeres, hombres y ancianos que atendemos, tienen traumatismos en el cuerpo por los pedazos de cemento y piedras que les cayeron encima. Las heridas son enormes y no han sido tratadas a tiempo. La catástrofe se hace cada día mayor por la pobreza que vive el país.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El pasado 27 de Febrero un terremoto de 8.8 en la escala de Richter azotó la zona del Maule y del Bio Bio en Chile dejando más de 1000 kilómetros de zona costera afectada. Cientos de muertos es el resultado de este desastre a menos de 2 meses del terremoto de Haití.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Médicos sin Fronteras (MSF) está preparando un equipo de sicólogos para prestar ayuda en salud mental: “ya que nuestro personal ha visto a muchas personas traumatizadas por el terremoto y las numerosas réplicas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-en-zonas-de-conflicto",
+   "title": "Misiones en zonas de conflicto"
+  }
+ }
+}

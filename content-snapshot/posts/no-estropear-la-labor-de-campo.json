@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:19.797Z\"},\"slug\":\"no-estropear-la-labor-de-campo\",\"title\":\"No Estropear la Labor de Campo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"En África occidental, un joven voluntario de misión a corto plazo, trabajó un tiempo con un misionero, que también era doctor e iniciador de nuevas iglesias\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GspMASlAJklv5jnWzNf3M/b7b2e65cc318c113488ff5a3f8e608ae/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":605,\"height\":531,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:59:19.797Z"
+  },
+  "slug": "no-estropear-la-labor-de-campo",
+  "title": "No Estropear la Labor de Campo",
+  "publishDate": "2014-03-01T00:00:00.000Z",
+  "description": "En África occidental, un joven voluntario de misión a corto plazo, trabajó un tiempo con un misionero, que también era doctor e iniciador de nuevas iglesias",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4GspMASlAJklv5jnWzNf3M/b7b2e65cc318c113488ff5a3f8e608ae/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
+   "width": 605,
+   "height": 531,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En esa época, el misionero había estado animando a la congregación africana a involucrarse en el área de evangelismo y misiones mundiales.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un día, el pastor africano le contó emocionado al misionero que la ofrenda misionera había aumentado de cuarenta y cinco dólares anuales a sesenta y un dólares. La congregación se gozó mucho. La respuesta a ese llamado, sirvió para motivar a la congregación para levantar otra congregación hija, en un pueblo vecino a unos kilómetros de distancia. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ante este hecho, el joven voluntario se sintió tan conmovido por el pastor y la congregación local, que haciendo un gran sacrificio, con un corazón bondadoso, les dio un donativo de $6,800.00 dólares para construir un nuevo edificio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Y lo que resultó fue terrible: el pastor africano quitó sus ojos de lo que su congregación había hecho y empezó a buscar más donativos grandes de parte de extranjeros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El misionero fue desbastado cuando vio fracasar su esfuerzo de promover el auto financiamiento de la iglesia local.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es necesario que los que están involucrados en misiones a corto plazo entiendan la importancia de ser y no sólo de hacer.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuente: Glenn J. Schwartz, World Mission Associates",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

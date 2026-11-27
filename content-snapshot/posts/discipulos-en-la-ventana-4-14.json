@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:46.211Z\"},\"slug\":\"discipulos-en-la-ventana-4-14\",\"title\":\"Discípulos en la Ventana 4/14\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"“La ventana 4/14 es la edad que ofrece las oportunidades doradas para transformar el mundo”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cheYVPju9rLfM3Cwad8n2/07aa0e599199f8b2b091a8f766d2941c/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":438,\"height\":366,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:46.211Z"
+  },
+  "slug": "discipulos-en-la-ventana-4-14",
+  "title": "Discípulos en la Ventana 4/14",
+  "publishDate": "2014-01-01T00:00:00.000Z",
+  "description": "“La ventana 4/14 es la edad que ofrece las oportunidades doradas para transformar el mundo”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6cheYVPju9rLfM3Cwad8n2/07aa0e599199f8b2b091a8f766d2941c/2014-01-DiscipuladoVAMOS-pdf.png",
+   "width": 438,
+   "height": 366,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La ventana 4/14 es el grupo demográfico a nivel mundial que comprende a los niños y adolescentes entre los 4 a 14 años de edad, que por lo regular es el grupo social más abierto y receptivo al desarrollo de su vida espiritual.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Del mismo modo que discipulamos a otros alrededor del mundo, debemos enfocarnos en el discipulado de este grupo porque ellos son lo que algún día cambiarán o empeorarán las sociedades, comunidades y las naciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si no discipulamos a la ventana 4/14 no tendremos una próxima generación de hombres y mujeres que amen a Dios con todo lo que son y hagan discípulos hasta lo último de la tierra, hasta el fin del mundo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si simplemente dejamos que sean discipulados por ministerio infantil o el de adolescentes, los perdemos, porque los maestros no tendrían abasto para discipular a la gran cantidad de personas. El mandato de Dios es para todos, pero la tarea de instruir y guiar a los niños es de los padres (Deuteronomio 6:5-9/Efesios 6:4/Salmo 78:5-7), pero a la misma vez debemos estar listos para adoptar hijos espirituales que no cuentan con el modelo de padres de acuerdo a la voluntad de Dios. Tenemos que enfocarnos en los niños y adolescentes por el bien de la próxima generación, antes de que llegue ese “tsunami” con materialismo, secularismo, islamismo o cualquier otra corriente y los arrase con todo (Efesios 4:13-14).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

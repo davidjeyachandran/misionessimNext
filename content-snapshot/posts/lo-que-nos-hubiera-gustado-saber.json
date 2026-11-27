@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:23.839Z\"},\"slug\":\"lo-que-nos-hubiera-gustado-saber\",\"title\":\"Lo que nos hubiera gustado saber\",\"publishDate\":\"2022-12-01T00:29:00.000Z\",\"description\":\"Todo candidato a misiones se encontrará en algún punto de su proceso con el levantamiento de fondos. Vale la pena preguntarse: ¿Por dónde debemos empezar?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2O1LZl42LuMVKQ0jeFL24e/b8419bc1e4bdd575801b8a3f8054db46/doc-29_4.jpg\",\"width\":277,\"height\":257,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:23.839Z"
+  },
+  "slug": "lo-que-nos-hubiera-gustado-saber",
+  "title": "Lo que nos hubiera gustado saber",
+  "publishDate": "2022-12-01T00:29:00.000Z",
+  "description": "Todo candidato a misiones se encontrará en algún punto de su proceso con el levantamiento de fondos. Vale la pena preguntarse: ¿Por dónde debemos empezar?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2O1LZl42LuMVKQ0jeFL24e/b8419bc1e4bdd575801b8a3f8054db46/doc-29_4.jpg",
+   "width": 277,
+   "height": 257,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todo candidato a misiones se encontrará en algún punto de su proceso con el levantamiento de fondos. Vale la pena preguntarse: ¿Por dónde debemos empezar? ¿Cuál es la manera correcta de hacerlo? Muchos inician con temores y desconociendo como hacerlo, sin embargo, nunca es tarde para aprender. “Nos hubiera gustado saber cómo crear conexiones con iglesias y pastores de manera correcta, donde ellos no interpretaran que solo los buscábamos para tener sustento, sino que ellos se vieran como parte de la misión de Dios, pero en otro lugar”, dijo Misael Molina, salvadoreño, sirviendo en Perú. Tristemente por razones como la anterior, los candidatos han sido mal vistos al buscar sostenimiento, Misael da a conocer algunos errores que ha notado: 1. No se debe buscar a las personas solo por necesidad, es decir, porque quiero apoyo. Se debe crear amistad, no llamar solo cuando la ofrenda urge, sino mandar mensajes o llamar para saludar eventualmente. 2. No ser transparente con los socios. Muchos de ellos no piden cuentas, sin embargo, sería bueno rendir cuentas en lo que se está utilizando sus recursos. La falta de esto ha causado recelo en las iglesias, por la incorrecta administración del candidato. 3. No servir en la iglesia local, antes de salir al campo. El candidato quiere ser apoyado por la iglesia local u organización, pero nunca ha servido, la iglesia no lo conoce, no lo ha visto liderar. 4. No ser íntegros con los diezmos y ofrendas. Aunque el obrero no tenga una entrada financiera estable o segura, debe estar dispuesto a dar sacrificialmente. El levantamiento de fondos, luce distinto para cada misionero, lo cierto es que, no solo se debe centrar en querer alcanzar la meta, sino en buscar relaciones profundas y de amistad. “Ellos deben preocuparse por la necesidad de sus socios, no me refiero a las económicas, sino emocionales y espirituales. Debe conocerlos, orar e interesarse por ellos. Se va a ganar algo más valioso que una cantidad mensual, se ganará una amistad que estará en los momentos más difíciles para apoyarlos”, dijo Misael.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

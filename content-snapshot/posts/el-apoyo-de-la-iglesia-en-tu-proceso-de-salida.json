@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:33.779Z\"},\"slug\":\"el-apoyo-de-la-iglesia-en-tu-proceso-de-salida\",\"title\":\"El apoyo de la iglesia en tu proceso de salida\",\"publishDate\":\"2013-01-01T00:10:00.000Z\",\"description\":\"La iglesia que te envía, cumple un papel muy importante en tu salida al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Antes de Ir: 2013 enero\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:33.779Z"
+  },
+  "slug": "el-apoyo-de-la-iglesia-en-tu-proceso-de-salida",
+  "title": "El apoyo de la iglesia en tu proceso de salida",
+  "publishDate": "2013-01-01T00:10:00.000Z",
+  "description": "La iglesia que te envía, cumple un papel muy importante en tu salida al campo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg",
+   "width": 763,
+   "height": 1080,
+   "description": "Antes de Ir: 2013 enero"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La iglesia que te envía, cumple un papel muy importante en tu salida al campo. Porque aparte de ser la encargada de proveer las oportunidades ministeriales que te permitirán descubrir tus dones y llamado a un trabajo específico en el campo, la que te provee el entrenamiento que necesitas para salir, es parte de tu equipo de apoyo que va a orar y ofrendar por ti. La iglesia es la encargada de ser una familia que va a ocuparse de cosas muy prácticas como: • Preguntarte constantemente cómo vas en tu proceso de salida. • Animarte con detalles como una llamada, una tarjeta. • Ofrecerse a cuidar a tus hijos mientras realizas las gestiones y trámites que necesitas hacer. • Ayudarte a empacar tus maletas y regalarte alguna si la necesitaras. • Ofrecer llevarte al aeropuerto cuando te vas y recogerte cuando regresas. • Tomar nota de tu cumpleaños y el de tus hijos para hacerte llegar un regalito al campo. • Preguntar lo que te gusta de tu país y enviar cada cierto tiempo esos antojitos que te harán recordar a tu tierra. • Velar por tu salud espiritual y emocional antes que salgas y durante el tiempo que estés en el campo. • Orar por cada detalle que va surgiendo en tu proceso de salida: visa, documentos, exámenes médicos, venta de cosas, etc. Todos estos detalles no son responsabilidad únicamente del pastor de la iglesia o del ministerio de misiones, sino de toda la iglesia, porque son cosas que animan al misionero, le hacen sentir que no ha sido abandonado por su iglesia y sobretodo; son una muestra de AMOR. La misionera latina Giannina Posner de Kids Alive, dice que en ese momento de transición es muy importante el apoyo y preocupación de la iglesia que te envía.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  }
+ }
+}

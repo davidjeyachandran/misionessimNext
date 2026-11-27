@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:35.833Z\"},\"slug\":\"que-hacemos-con-el-riesgo\",\"title\":\"¿Qué hacemos con el riesgo?\",\"publishDate\":\"2024-12-01T00:31:00.000Z\",\"description\":\"Si pudiera sentarse 10 minutos con cada obrero misionero, ¿qué medidas o lecciones de seguridad le enseñaría?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5m1mIT04fkKrrlpk5ULaXt/8598e8d7acb32ad37ed3f28cee634751/doc-31_3.jpg\",\"width\":1053,\"height\":720,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:35.833Z"
+  },
+  "slug": "que-hacemos-con-el-riesgo",
+  "title": "¿Qué hacemos con el riesgo?",
+  "publishDate": "2024-12-01T00:31:00.000Z",
+  "description": "Si pudiera sentarse 10 minutos con cada obrero misionero, ¿qué medidas o lecciones de seguridad le enseñaría?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5m1mIT04fkKrrlpk5ULaXt/8598e8d7acb32ad37ed3f28cee634751/doc-31_3.jpg",
+   "width": 1053,
+   "height": 720,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si pudiera sentarse 10 minutos con cada obrero misionero, ¿qué medidas o lecciones de seguridad le enseñaría?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me centraría en hablar de nuestro principio fundamental de riesgo y seguridad: «confiar en Dios y actuar con prudencia». Cuando leo las Escrituras, veo a personas que consiguen este equilibrio y toman las mejores decisiones ministeriales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una de mis favoritas es la historia de Pablo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es importante que los obreros puedan superar barreras para vivir y prestar servicio en lugares a menudo difíciles. Esto significa evaluar con oración lo que sucede a su alrededor, estar alerta a cualquier cambio, confiar en sus instintos y en la guía del Espíritu Santo, buscar fuentes confiables de información local y anticipar los problemas antes de que surjan”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros sirven en contextos cada vez más hostiles y violentos donde se producen desastres naturales o emergencias. Todos los obreros deben desarrollar una conciencia del entorno en el que viven y trabajan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Hechos 9:19-31, Pablo tiene que retirarse, porque el riesgo para su vida era demasiado grande. Un par de capítulos después, en Hechos 18:1-11, Pablo se queda en Corinto, aunque su vida corre peligro. En ambos casos, vemos cómo se difunde la Palabra de Dios y aumenta el número de creyentes. Me gustaría pedir a los obreros misioneros que consideren cómo se aplica esto a su trabajo y a la forma de cómo enfocan su ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sarah Dorman, Consultora de Seguridad Internacional de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:51.619Z\"},\"slug\":\"levantate-profesional\",\"title\":\"Levántate, profesional\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"Levántate, profesional\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2b2x5Glan6yBe2tlHtfzCL/f860ab0eca210fcadbdfb3d4941db27b/oficina.jpg\",\"width\":453,\"height\":313,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/levantate-profesional\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:17:51.619Z"
+  },
+  "slug": "levantate-profesional",
+  "title": "Levántate, profesional",
+  "publishDate": "2020-09-25T00:00:00.000Z",
+  "description": "Levántate, profesional",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2b2x5Glan6yBe2tlHtfzCL/f860ab0eca210fcadbdfb3d4941db27b/oficina.jpg",
+   "width": 453,
+   "height": 313,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/levantate-profesional\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Pastores, queremos animarles",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " a que muevan a los profesionales de su congregación, más que con los recursos financieros, lo pueden hacer al discipularlos en su trabajo de acuerdo a su profesión y guiar a la iglesia a hacer discípulos con su profesión, y conocimientos acompañando a la nueva generación de estudiantes.Realizar el sueño de Dios en sus vidas de ser iglesia en su comunidad, cada profesional cristiano haciendo discípulos en su trabajo, en su medio, que la gente vea a cada profesional que tiene a Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Anima a los jóvenes",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " a estudiar carreras que sirvan para la gloria de Dios, a que la Iglesia sea luz en medio de las tinieblas. Es tiempo de levantar la voz como Iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Levántate profesional",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ", y pastores, animen a su iglesia a ser mejores cada día con lo que hacen como herramienta del evangelio. Seamos luz y sal a las naciones, que la gente vea pequeños cristos en nosotros, dando de comer al que no tiene y guiando con sus profesiones para darle la honra y gloria Cristo. Por Julieta Murillo, directora de SIM Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

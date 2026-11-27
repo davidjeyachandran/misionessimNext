@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:14.160Z\"},\"slug\":\"214-embarazos\",\"title\":\"214 embarazos\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La violencia a la mujer en África\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2eyAjPHiPs7gwPv1PSrM51/772b9797321fdb5746bf7c64a25958b7/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":898,\"height\":576,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:14.160Z"
+  },
+  "slug": "214-embarazos",
+  "title": "214 embarazos",
+  "publishDate": "2015-08-01T00:00:00.000Z",
+  "description": "La violencia a la mujer en África",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2eyAjPHiPs7gwPv1PSrM51/772b9797321fdb5746bf7c64a25958b7/2015-08-TraficohumanoVAMOS-pdf.png",
+   "width": 898,
+   "height": 576,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al menos 214 mujeres y niñas, de entre el millar de rehenes que han sido rescatados de las manos de Boko Haram en el noreste de Nigeria a inicios de mayo de este año, están embarazadas, según ha asegurado a los medios de comunicación el doctor Babatunde Osotimehin, director ejecutivo del Fondo de Población de Naciones Unidas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Algunas están visiblemente embarazadas y otras han dado positivo en las pruebas”, añadió el alto funcionario, quien también reveló que la mayoría de ellas requieren de atención médica y psicológica urgente y especializada pues han estado sometidas a un enorme estrés.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas de ellas tuvieron que ver cómo los miembros de Boko Haram asesinaban a sus maridos o padres delante de ellas. Y luego ser objeto de violación continua por sus captores.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un reciente informe de Amnistía Internacional reveló que unas 2.000 mujeres y niñas han sido secuestradas por Boko Haram en el útimo año, usadas por los terroristas como esclavas sexuales, cocineras, obligadas a casarse con los combatientes o bien vendidas para matrimonios forzosos. Incluso algunas de ellas fueron forzadas a combatir. Naciones Unidas y el Gobierno nigeriano, que ya ha abierto un nuevo campo para acoger a las mujeres y niños recientemente liberados, están trabajando ya en un programa específico para ayudarlas a superar el trauma psicosocial que han vivido antes de reintegrarlas de nuevo en la sociedad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Adaptado de http://internacional.elpais.com",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

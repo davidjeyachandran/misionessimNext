@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:58.754Z\"},\"slug\":\"aprendiendo-de-las-ofensas\",\"title\":\"Aprendiendo de las ofensas\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"En mis inicios en el campo viví por 3 meses con mis colegas de Taiwán, una cultura muy diferente a la nuestra. Ellos eran reservados, bien organizados, poca conversación y maneras distintas de enfocar el ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4snI4EMeZwbpScBbaYEvFl/924666ca20e1ccbbb7117e23ceb312db/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":450,\"height\":592,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:41:58.754Z"
+  },
+  "slug": "aprendiendo-de-las-ofensas",
+  "title": "Aprendiendo de las ofensas",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "En mis inicios en el campo viví por 3 meses con mis colegas de Taiwán, una cultura muy diferente a la nuestra. Ellos eran reservados, bien organizados, poca conversación y maneras distintas de enfocar el ministerio.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4snI4EMeZwbpScBbaYEvFl/924666ca20e1ccbbb7117e23ceb312db/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 450,
+   "height": 592,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Yo estaba en shock por algunas maneras de vestirse de las jóvenes zulúes, cuando venían a la iglesia, con la ropa bien apretada y escotes. Entonces, yo les hacía preguntas y ellos no me explicaban mucho, más bien me decían: “no juzgues, eso es así por su cultura”. Y la mayoría de las respuestas eran, “esa es su cultura”. Por ende, yo comencé a sentirme mal y a dejar de preguntar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tuvimos algunas diferencias, donde mis reacciones y actitudes les ofendieron y yo también me sentí ofendida por algunas acciones de ellos. Claro, sus acciones eran más disimuladas y las mías eran más expresivas y esto es por nuestras culturas y personalidades.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ellos me escribieron una carta para decirme cómo se sentían y lo que pensaban de mí. No me llamaron para hablar, yo hubiera querido hacerlo cara a cara. Pero me di cuenta que esa era su forma de comunicarse en esa situación, entonces la acepté y más adelante tuvimos la oportunidad de hablar otra vez. Ellos se dieron cuenta que mis reacciones no eran intencionales y que era parte de mi adaptación, del choque cultural (porque ellos ya tenían un poco más de años en Sudáfrica que yo).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ahora tenemos una buena relación, gracias a Dios. Y cuando necesito apoyo, ellos están dispuestos para ayudarme, y cuando ellos lo necesitan yo también los ayudo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nery Torres, sirviendo con SIM en Sudáfrica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

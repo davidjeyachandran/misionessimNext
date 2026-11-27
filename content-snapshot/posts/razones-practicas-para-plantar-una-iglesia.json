@@ -1,0 +1,202 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:52.932Z\"},\"slug\":\"razones-practicas-para-plantar-una-iglesia\",\"title\":\"Razones prácticas para plantar una iglesia\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\" Razones prácticas para plantar una iglesia \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/dtYZHDQ4hFxqu14sCx4vi/fb996492ae17e1c90a7295e82f831c8e/8.jpeg\",\"width\":223,\"height\":222,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:23:52.932Z"
+  },
+  "slug": "razones-practicas-para-plantar-una-iglesia",
+  "title": "Razones prácticas para plantar una iglesia",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": " Razones prácticas para plantar una iglesia ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias",
+   "title": "Plantación de Iglesias"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/dtYZHDQ4hFxqu14sCx4vi/fb996492ae17e1c90a7295e82f831c8e/8.jpeg",
+   "width": 223,
+   "height": 222,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Crecimiento demográfico.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " El aumento de puntos de predicación debe continuar. Si no cuidamos esto, perderemos presencia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Estar cerca de los perdidos.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Mayor posibilidad de que las personas asistan a la iglesia si esta se reúne cerca a ellas.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Imposible que una sola iglesia alcance a todos",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": ". Debemos comenzar nuevas congregaciones en lugares donde está la mayor concentración de población.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Desarrollo de líderes rápidamente.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Por las mismas necesidades la tendencia es a procurar la formación de nuevo liderazgo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "La cercanía ayuda al discipulado.",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " La cercanía posibilita reuniones semanales y los nuevos se verán involucrados.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         },
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Por Ps. Carlos Alberto Paz Gracia Urbana Trujillo, Peru",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.721Z\"},\"slug\":\"llevando-paz-a-nuestra-comunidad\",\"title\":\"Llevando paz a nuestra comunidad\",\"publishDate\":\"2024-04-17T00:00:00.000Z\",\"description\":\"Tenemos un impacto en la comunidad\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62d959LbcjT2ASFIEhhG3q/6ea5854e6c81db8910d3352d0bd1a84a/influencersvamosmar24-pdf.png\",\"width\":939,\"height\":563,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:57.721Z"
+  },
+  "slug": "llevando-paz-a-nuestra-comunidad",
+  "title": "Llevando paz a nuestra comunidad",
+  "publishDate": "2024-04-17T00:00:00.000Z",
+  "description": "Tenemos un impacto en la comunidad",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/62d959LbcjT2ASFIEhhG3q/6ea5854e6c81db8910d3352d0bd1a84a/influencersvamosmar24-pdf.png",
+   "width": 939,
+   "height": 563,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "ctualmente tenemos la asociación civil llamada Verlos Sonreír A.C., donde se atienden niños de escasos recursos, principalmente en Monterrey y Nuevo León, un lugar llamado \"el cinturón de la pobreza\". A través de comedores llegamos a ellos con desayunos y también en fechas específicas como el 30 de abril que es el Día del Niño (en México) donde se les organiza fiestas infantiles con regalos y juguetes de buena calidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Y cada diciembre en Shalom Casa de Paz organizamos “Para que sus pies no tengan frío”, donde la iglesia va a diferentes lugares y rancherías del Estado de Nuevo León y San Luis Potosí a entregar zapatos, ropa y juguetes a los más necesitados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La iglesia Shalom Casa de Paz, cada viernes sale al Hospital a bendecir con palabra de Dios y alimento. Y cada miércoles es el día para compartir la palabra de vida al Centro de Rehabilitación Mujer Renovada, esto entre otras cosas. Cada año la iglesia se propone hacer más y con la ayuda de Dios y de quienes aportan se ha logrado, esta es Casa y Familia Shalom donde todos son bienvenidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Alma Nora Reyna",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

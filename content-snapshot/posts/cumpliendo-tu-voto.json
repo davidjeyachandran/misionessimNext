@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:22.472Z\"},\"slug\":\"cumpliendo-tu-voto\",\"title\":\"Cumpliendo tu voto\",\"publishDate\":\"2024-06-01T00:12:00.000Z\",\"description\":\"¡Qué emocionantes son las conferencias misioneras!\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4U19n3YZ8sHteGGTXFqEkF/9a05754d675f0fa82b4d7d561af11ea3/doc-12_4.jpg\",\"width\":1007,\"height\":696,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:22.472Z"
+  },
+  "slug": "cumpliendo-tu-voto",
+  "title": "Cumpliendo tu voto",
+  "publishDate": "2024-06-01T00:12:00.000Z",
+  "description": "¡Qué emocionantes son las conferencias misioneras!",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4U19n3YZ8sHteGGTXFqEkF/9a05754d675f0fa82b4d7d561af11ea3/doc-12_4.jpg",
+   "width": 1007,
+   "height": 696,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Qué emocionantes son las conferencias misioneras! Ni que hablar de los campamentos, los conciertos de oración, recibir a los misioneros en nuestras casas o en nuestras reuniones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Seguro que al oír todos los testimonios, el corazón se nos conmueve y decimos “a partir de ahora” voy a dar para ellos, o yo les prometo que cada mes les enviaré y depositaré mi compromiso, cuando reciba esa deuda pendiente daré algo especial para ustedes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Ay! ¡Cuántas promesas hemos hecho y hemos comprometido nuestra palabra! Ellos se fueron animados por encontrar a un compañero más para el ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hicieron un presupuesto basado en nuestra promesa y se fueron confiados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Parece que los Corintios tenían un problema similar, deseaban hacerlo, hablaban de hacerlo, pero pasaba el tiempo y no se concretaba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Apóstol Pablo usó el testimonio de los macedonios que eran paupérrimos, para darles una lección de que no se trata de tener mucho dinero, sino se trata de obedecer y cumplir la palabra que damos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La ley espiritual es esta, primero decidimos, luego Dios proveerá a tiempo, finalmente cumplimos lo prometido en fe.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Claudia Bustamante, con RAIM en Argentina",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:25.309Z\"},\"slug\":\"siervos-verdaderos\",\"title\":\"Siervos verdaderos\",\"publishDate\":\"2013-11-01T00:03:00.000Z\",\"description\":\"Los siervos verdaderos no se quejan de las injusticias, no viven lamentándose ni se resienten con quienes están sirviendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4YZ0vMWJlZJp8UUY3A7vgT/42c15a8549dd5db39b90111f51964d74/Portadaliderazgo__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:25.309Z"
+  },
+  "slug": "siervos-verdaderos",
+  "title": "Siervos verdaderos",
+  "publishDate": "2013-11-01T00:03:00.000Z",
+  "description": "Los siervos verdaderos no se quejan de las injusticias, no viven lamentándose ni se resienten con quienes están sirviendo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4YZ0vMWJlZJp8UUY3A7vgT/42c15a8549dd5db39b90111f51964d74/Portadaliderazgo__Medium_.jpg",
+   "width": 543,
+   "height": 768,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los siervos verdaderos no se quejan de las injusticias, no viven lamentándose ni se resienten con quienes están sirviendo. Solo confían en Dios y se mantienen sirviendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Los verdaderos siervos no usan a Dios para sus propósitos. Dejan que Él los use para los Suyos. Dios está más interesado en por qué hacemos las cosas que en lo que hacemos. Las actitudes cuentan más que los hechos”, dijo Hans Ziefle director del ministerio Sal Global en Chile.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mientras sirves como Jesús, puedes esperar ser criticado. A Dios le encanta usar a los débiles y también siempre tenemos un sinfín de circunstancias incontrolables que nos debilitan y nos hacen vulnerables como por ejemplo las relaciones o las limitaciones financieras, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En momentos de crisis, dificultades y problemas admite tus imperfecciones. Deja de pretender que tienes todo bajo control y sé honesto contigo mismo. En vez de vivir negando o dando excusas, toma tiempo para identificar tus debilidades personales, puedes hacer una lista de ellas y confesarlas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:31.244Z\"},\"slug\":\"el-rol-de-la-iglesia\",\"title\":\"El rol de la iglesia\",\"publishDate\":\"2024-12-01T00:23:00.000Z\",\"description\":\"Las iglesias enviadoras tienen un papel clave en la preparación espiritual, emocional y práctica de los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ZvcLeJiLpLlCXhmYTIUME/359ac1ef8c27b470f3d5c222393c8a19/doc-23_3.jpg\",\"width\":331,\"height\":356,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:31.244Z"
+  },
+  "slug": "el-rol-de-la-iglesia",
+  "title": "El rol de la iglesia",
+  "publishDate": "2024-12-01T00:23:00.000Z",
+  "description": "Las iglesias enviadoras tienen un papel clave en la preparación espiritual, emocional y práctica de los misioneros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3ZvcLeJiLpLlCXhmYTIUME/359ac1ef8c27b470f3d5c222393c8a19/doc-23_3.jpg",
+   "width": 331,
+   "height": 356,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las iglesias enviadoras tienen un papel clave en la preparación espiritual, emocional y práctica de los misioneros. Algunas maneras de hacerlo incluyen: Asegurarse de Discernimiento espiritual: que los candidatos tienen un llamado claro y una madurez espiritual sólida. Mentoría y apoyo pastoral: Proveer acompañamiento y mentoría pastoral antes y durante la misión, asegurando que los misioneros no estén solos en su proceso de adaptación. Entrenamiento práctico: Capacitar a los misioneros en habilidades prácticas como evangelismo intercultural, idiomas y cómo vivir en entornos de riesgo o con necesidades básicas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Rocío Pizano García, facilitadora de Cuidado Integral para PIMEX (Pioneros de México)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Añade que este proceso debe ser \"un trabajo en conjunto\", donde la iglesia busque dirección divina para saber \"a que campo deben ir, a qué seminario deben prepararse\" y si deben colaborar con una agencia misionera. Además, resalta la necesidad de finalizar estudios, prepararse financieramente y contar con \"un equipo de cuidado integral\" que los apoye antes, durante y después de su tiempo en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:46.288Z\"},\"slug\":\"consejos-para-los-equipos\",\"title\":\"Consejos para los equipos\",\"publishDate\":\"2023-06-01T00:09:00.000Z\",\"description\":\"• Entender que todos somos iguales delante de Dios, somos sus hijos y nos ha llamado para servirle.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lQFLEDynreyBKOur6ensx/f5752916219bca36a0e763e43478cc45/EquiposMulticulturalesVAMOSportada__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:14:46.288Z"
+  },
+  "slug": "consejos-para-los-equipos",
+  "title": "Consejos para los equipos",
+  "publishDate": "2023-06-01T00:09:00.000Z",
+  "description": "• Entender que todos somos iguales delante de Dios, somos sus hijos y nos ha llamado para servirle.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7lQFLEDynreyBKOur6ensx/f5752916219bca36a0e763e43478cc45/EquiposMulticulturalesVAMOSportada__Medium_.jpg",
+   "width": 543,
+   "height": 768,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Entender que todos somos iguales delante de Dios, somos sus hijos y nos ha llamado para servirle.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Entender que crecimos en culturas distintas, pero, estamos persiguiendo la misma meta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• No juzgar de manera inmediata costumbres o comidas que a nuestro parecer son extrañas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Ser directo cuando se va a dar una pregunta. Contestar lo que se nos pidió y no dar una gran explicación que no tiene importancia, o que no agrega valor a lo que se está diciendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Es importante hacer preguntas personales, cuando conocemos a otra persona de otro trasfondo cultural, claro que no invadan la comodidad, pero al hacer preguntas como: ¿qué tal está tu familia? ¿cómo fue que conociste a Jesucristo?, eso enriquecerá la amistad que está a punto de formarse.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Ser vulnerable con uno mismo, luego ser vulnerable con los demás. Esto nos ayuda a ser sinceros y presentarnos tal como somos, personas débiles, que tiene defectos; es así como ganamos amistades sinceras y verdaderas que es lo que se busca en el campo, necesitamos nuevos hermanos y amistades, que van a estar siempre.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Evitar ser personas pasivas-agresivas. Los latinos solemos guardar el número de veces que otros nos han ofendido, actuamos como una olla presión para luego explotar. Es mejor tener una conversación con quien creemos que nos ofendió, para aclarar dudas en cuanto al mensaje recibido. Esto hará que las relaciones sean sinceras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

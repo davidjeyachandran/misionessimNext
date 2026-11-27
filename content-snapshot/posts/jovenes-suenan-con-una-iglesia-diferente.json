@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.631Z\"},\"slug\":\"jovenes-suenan-con-una-iglesia-diferente\",\"title\":\"Jóvenes sueñan con una iglesia diferente\",\"publishDate\":\"2026-09-01T00:16:00.000Z\",\"description\":\"A fines de los 90 y principios de los 2000, un fanzine llamado Crazy Head logró conectar con muchos jóvenes gracias a su lenguaje irreverente y sus temas tabú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gsF9vElgpsG177sVMKkRe/92e0dabde1f7c6e344bbf49aa2296698/doc-16_3.jpg\",\"width\":1092,\"height\":403,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.631Z"
+  },
+  "slug": "jovenes-suenan-con-una-iglesia-diferente",
+  "title": "Jóvenes sueñan con una iglesia diferente",
+  "publishDate": "2026-09-01T00:16:00.000Z",
+  "description": "A fines de los 90 y principios de los 2000, un fanzine llamado Crazy Head logró conectar con muchos jóvenes gracias a su lenguaje irreverente y sus temas tabú.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2gsF9vElgpsG177sVMKkRe/92e0dabde1f7c6e344bbf49aa2296698/doc-16_3.jpg",
+   "width": 1092,
+   "height": 403,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A fines de los 90 y principios de los 2000, un fanzine llamado Crazy Head logró conectar con muchos jóvenes gracias a su lenguaje irreverente y sus temas tabú. Aquello se convirtió en un movimiento llamado Regenerados y más tarde en la iglesia Adhulam. A través de exposiciones, conciertos y labor misionera, alcanzaron a toda una generación. Lamentablemente, esa iglesia cerró hace algunos años y nadie ha tomado realmente la posta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy existen iniciativas como ICafé, con un enfoque en las artes más tradicionales y hasta con su propia galería de arte o La Comunidad xAlgo en común (Instagram: la_ comunidad_algo_en_comun/) que se reúne en casas, con sana doctrina y amor por el arte en todas sus formas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Desde mi experiencia en Adhulam aprendí que cerrarse solo a “los nuestros” es un error. Al principio llegábamos principalmente a artistas, pero cuando comenzaron a llegar familias, la iglesia creció y todos aprendimos unos de otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sueño con un espacio —pequeño o en casas— que vuelva a conectar con los jóvenes a través del arte, tanto tradicional como contracultural. Un lugar donde mayores y jóvenes se encuentren, donde se usen los medios digitales con inteligencia y donde nadie sea rechazado por su apariencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sueño con exposiciones, conciertos y misiones urbanas. Hay tanto por hacer, pero hacen falta personas dispuestas a decir: “Heme aquí”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sueño con una iglesia que, desde la sana doctrina, pueda corregir y enseñar a los jóvenes sin contaminarse con el espíritu de esta época. Una iglesia que quizá sea distinta externamente, pero internamente apasionada por Dios y Su misión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sé que hay jóvenes con mucho talento y corazones dispuestos a servir al Señor, pero que por falta de oportunidades no logran desarrollarse. Yo estoy dispuesto. Si tú también tienes pasión por esto, contáctame. Podemos conversar con un café de por medio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

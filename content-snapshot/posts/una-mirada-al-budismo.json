@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:12.619Z\"},\"slug\":\"una-mirada-al-budismo\",\"title\":\"Una mirada al budismo\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"El budismo es una religión oriental, originaría de la India, que se concentra principalmente en el sufrimiento.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1NMa9cFCy0qfYlB4QaURL1/62b4e4e5d6f51e98ef12de208e69869b/b3.png\",\"width\":345,\"height\":360,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-mirada-al-budismo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:24:12.619Z"
+  },
+  "slug": "una-mirada-al-budismo",
+  "title": "Una mirada al budismo",
+  "publishDate": "2020-01-30T00:00:00.000Z",
+  "description": "El budismo es una religión oriental, originaría de la India, que se concentra principalmente en el sufrimiento.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1NMa9cFCy0qfYlB4QaURL1/62b4e4e5d6f51e98ef12de208e69869b/b3.png",
+   "width": 345,
+   "height": 360,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/una-mirada-al-budismo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“El budismo, a pesar de ser descendiente del hinduismo, contiene algunos aspectos doctrinales muy diferentes. Siddhartha ataca el sistema de castas, rechaza todas las formas de especulación en las que había caído el hinduismo y se revela contra su ritual, la superstición y el ocultismo”, dijo Moisés Mejía, docente del Seminario Teológico Centroamericano, en Guatemala.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su fundador fue Siddartha Guatama (posteriormente llamado Buda, que es de donde viene la palabra budismo). Nació cerca de 600 años antes de Cristo. Un día, en su juventud, decidió viajar por su país. Observó el sufrimiento de la gente común, y eso le dio mucha pena.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desesperadamente, quiso hacer algo para aliviarlo, así que, comenzó a estudiar la escritura hindú bajo la tutela de los sacerdotes hindúes, pero sintió que no encontraba en su estudio maneras para ayudar a la gente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Eventualmente dejó de orar a los dioses hindúes y, abandonando su hogar, comenzó a mendigar y sobrevivir gracias a la caridad de la gente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Durante los años siguientes, se entregó por completo a la negación de sí mismo y a la meditación, pensando que esa era la manera de conseguir la paz y aliviar el sufrimiento. También creía que gracias a esas prácticas podría alcanzar un estado divino que se llama nirvana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entonces decidió que su misión en la vida era predicar su mensaje dondequiera que él fuera –y haciendo esto, llegó a ser conocido como “el iluminado” o “Buda”. Se calcula que hay 1.3 mil millones de budistas en todo el mundo. Y aunque esta religión tiene muchas ramas diferentes, el budismo es el único término apropiado, que abarca todas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Sus adherentes, no importa cómo difieran en sus creencias, están felices de ser reconocidos como budistas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  }
+ }
+}

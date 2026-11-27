@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:28:02.094Z\"},\"slug\":\"los-miedos-nos-manejan\",\"title\":\"Los miedos nos manejan\",\"publishDate\":\"2026-06-01T00:25:00.000Z\",\"description\":\"Muchas veces los miedos dirigen nuestras decisiones y nos alejan de aquello en lo que podríamos fallar, ser rechazados o sentirnos incómodos o inseguros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JuGJ3kJ3IpFWnfIwNe4Ic/1a381573802482844807c38467fcd50d/doc-25_4.jpg\",\"width\":926,\"height\":390,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-22T10:28:02.094Z"
+  },
+  "slug": "los-miedos-nos-manejan",
+  "title": "Los miedos nos manejan",
+  "publishDate": "2026-06-01T00:25:00.000Z",
+  "description": "Muchas veces los miedos dirigen nuestras decisiones y nos alejan de aquello en lo que podríamos fallar, ser rechazados o sentirnos incómodos o inseguros.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2JuGJ3kJ3IpFWnfIwNe4Ic/1a381573802482844807c38467fcd50d/doc-25_4.jpg",
+   "width": 926,
+   "height": 390,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas veces los miedos dirigen nuestras decisiones y nos alejan de aquello en lo que podríamos fallar, ser rechazados o sentirnos incómodos o inseguros. Sin darnos cuenta, terminan limitando nuestro crecimiento personal y las oportunidades que podríamos descubrir. Sin embargo, el miedo no siempre es negativo. También puede ser una señal de que estamos saliendo de nuestra zona de confort y acercándonos a algo que realmente importa. Aprender a reconocerlo y enfrentarlo poco a poco nos permite avanzar, aun con incertidumbre. Miedos comunes incluyen: • Vivir tan lejos de la familia • Comunicarse en un nuevo idioma • La incertidumbre de lo que puede pasar A pesar de estos miedos, cada pequeño paso hacia adelante es una oportunidad para crecer, aprender y fortalecernos. El valor no es la ausencia de miedo, sino la decisión de seguir adelante a pesar de él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aletta Bell, quien servió con SIM en la India por más de 35 año",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "seguridad establecidos, que nos permiten vivir y servir con confianza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"La seguridad aquí no se trata de la ausencia de riesgo, sino de tomar precauciones sabias mientras confiamos en Dios y servimos de manera responsable\", dijo Angela, líder en el Medio Oriente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Servir en estas áreas requiere obreros que sean resilientes y estén preparados para asumir riesgos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Debemos reconocer que no existe ningún lugar en el mundo sin riesgo, y que asumir riesgos claros y calculados por el Reino de Jesús es algo que le agrada\", dijo Sara.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La tarea que tienes por delante nunca es mayor que el poder que está detrás de ti.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:18.473Z\"},\"slug\":\"advertencia-en-formar-alianzas\",\"title\":\"Advertencia en Formar Alianzas\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"Los latinoamericanos, enfocados en el poder económico y tecnológico, responden con una mezcla de brazos abiertos y rechazo que confunde y frustra a los líderes de agencias misioneras internacionales. David D. Ruiz M. Relaciones Y Alianzas Con Agencias Misioneras Internacionales\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4cd3TVvkDA2xVqa4WrhaBG/d1b5e1470c955f54846bfb897222d1cd/pexels-fauxels-3184418.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:01:18.473Z"
+  },
+  "slug": "advertencia-en-formar-alianzas",
+  "title": "Advertencia en Formar Alianzas",
+  "publishDate": "2014-07-01T00:00:00.000Z",
+  "description": "Los latinoamericanos, enfocados en el poder económico y tecnológico, responden con una mezcla de brazos abiertos y rechazo que confunde y frustra a los líderes de agencias misioneras internacionales. David D. Ruiz M. Relaciones Y Alianzas Con Agencias Misioneras Internacionales",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4cd3TVvkDA2xVqa4WrhaBG/d1b5e1470c955f54846bfb897222d1cd/pexels-fauxels-3184418.jpg",
+   "width": 6000,
+   "height": 4000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El movimiento misionero latinoamericano s e enfoca mucho en colaborar con otras organizaciones, lo cual puede ser de mucho beneficio, pero la Dra. Jessie Scarrow de Ritchey, quien realizó un estudio de obreros latinos tiene unas advertencias que debemos considerar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Uno de los puntos débiles de este tipo de acuerdos radica en asumir que alguien más está a cargo de las cosas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Casi la tercera parte señaló que ‘han caído en el olvido’ y de alguna manera se han sentido\nperdidos entre las argumentaciones de la iglesia enviadora, la organización enviadora y la organización que los recibe,” dijo Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aun cuando existen acuerdos por escrito debidamente firmados, las conversaciones con los obreros misioneros muestran que hay que ser cuidadosos para evitar malentendidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Los obreros transculturales han mencionado situaciones en las que en medio de la confusión, se dirigieron a la entidad equivocada, no se comunicaron con las personas correctas y fueron calificados de rebeldes”, dijo Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La buena y continua comunicación entre todas las entidades y el misionero es necesaria para tener una alianza en las misiones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Debemos ser cuidadosos para que los obreros no se conviertan en empleados batallando en medio de luchas de poder entre distintas entidades, añadiendo un estrés innecesario a sus vidas”, dijo Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:40.864Z\"},\"slug\":\"por-que-dejar-la-familia-es-tan-dificil\",\"title\":\"¿Por qué dejar a la familia es tan difícil?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Por qué dejar a la familia es tan difícil?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FSj49fs19Kna8eKLg0B7v/5b516d225f00b20e71cb4dbb1fb5e568/por_que_dejar_a_la_familia_es_tan_dificil.jpg\",\"width\":548,\"height\":536,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/por-que-dejar-la-familia-es-tan-dificil\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:25:40.864Z"
+  },
+  "slug": "por-que-dejar-la-familia-es-tan-dificil",
+  "title": "¿Por qué dejar a la familia es tan difícil?",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "¿Por qué dejar a la familia es tan difícil?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4FSj49fs19Kna8eKLg0B7v/5b516d225f00b20e71cb4dbb1fb5e568/por_que_dejar_a_la_familia_es_tan_dificil.jpg",
+   "width": 548,
+   "height": 536,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/por-que-dejar-la-familia-es-tan-dificil\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La familia es el primer ambiente que conoce el ser humano. Mamá y papá son los primeros con los que se relaciona, luego están los hermanos, tíos, abuelos, y toda la familia extendida. Conforme crecen, muchas cosas cambian: el cuerpo, la personalidad, la escuela, incluso el lugar donde viven, pero la familia es lo permanente. Una mamá nunca deja de ser mamá, lo mismo sucede con un papá, con un hermano, etc. Y cuando, años más tarde, estos hombres y mujeres reciben el llamado para salir de casa y perseguir su verdadero propósito bajo los ojos de Dios, hay gran emoción, pero también pena.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Muchas veces podemos preguntarnos por qué dejar a la familia puede representar un reto tan difícil, no solo para los misioneros, sino para cualquiera, y la respuesta se muestra claramente en la historia del misionero: los cumpleaños, navidades y otras festividades, las muestras de amor, los momentos especiales con sus seres queridos, y más.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Lo miremos por donde lo miremos, es una situación difícil para cualquiera, y mientras más rápido lo entendamos, más pronto comprenderemos la importancia del cuidado hacia la familia que se queda y cuánto alivia esto el corazón del obrero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

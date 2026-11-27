@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:48.890Z\"},\"slug\":\"por-que-enfocarnos-en-los-nomadas\",\"title\":\"¿Por qué enfocarnos en los nómadas?\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"Mientras el resto del mundo mira con receloa los nómadas como personas problemáticas,pobres y desafortunadas, ellos se ven a símismos como personas orgullosas, libres y capaces de vivir en desiertos y tundras o enlas alturas más aterradoras. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/XyI3N89O61wUG6pkZbqXv/4c6958e0144c1461b5522758b8522966/nomadas.jpg\",\"width\":500,\"height\":382,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/por-que-enfocarnos-en-los-nomadas\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:17:48.890Z"
+  },
+  "slug": "por-que-enfocarnos-en-los-nomadas",
+  "title": "¿Por qué enfocarnos en los nómadas?",
+  "publishDate": "2020-09-26T00:00:00.000Z",
+  "description": "Mientras el resto del mundo mira con receloa los nómadas como personas problemáticas,pobres y desafortunadas, ellos se ven a símismos como personas orgullosas, libres y capaces de vivir en desiertos y tundras o enlas alturas más aterradoras. ",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/XyI3N89O61wUG6pkZbqXv/4c6958e0144c1461b5522758b8522966/nomadas.jpg",
+   "width": 500,
+   "height": 382,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/por-que-enfocarnos-en-los-nomadas\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No somos como el resto del mundo. Estamos llamados a ver alos pueblos desde la perspectiva de Jesús, suMesías, y está claro que Él ama a los nómadas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El gran pacto de Dios fue hecho con Abraham, un nómada. Las personas que descendieron de Abraham permanecieron nómadas durante siglos. Entonces Dios eligió a Moisés, que se había convertido en un pastor nómada mientras estaba en el exilio. Había aprendidoa no sentirse amenazado por el desierto. Dios usó esto para infundir confianza en la gente mientras caminaban por el Mar Rojo. Dios tiene un lugar en Su Reino para los nómadas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los nómadas se diferencian lo suficiente de los pueblos sedentarios \ncomo para merecer una atención misiológica separada. Los que trabajan con \nnómadas necesitan lidiar con las realidades del discipulado y laiglesia \nentre ellos y hacerlo con Biblias en sus manos. Cuando los trabajadores \ncomparan susexperiencias, son el hierro con el que se afila otro hierro \nen aras de la formación de la Iglesia entre los nómadas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Oremos por los nómadas, oremos para que el Señor movilice a las \niglesias de todo el mundo, que los podamos conocer mejor, que los amemos y\n enviemos trabajadores capacitados para ministrarlos con eficacia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Caleb Rome, ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "http://www.missionfrontiers.org"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ],
+          "value": "www.missionfrontiers.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

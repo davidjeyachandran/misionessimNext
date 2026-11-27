@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:40.180Z\"},\"slug\":\"orando-por-el-mundo-hindu\",\"title\":\"Orando por el mundo hindú \",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"La obra misionera se lleva a cabo primero de rodillas, ora\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3F1GXDyZm8XTgulE7wl0Va/17f8966e332f812f89c9e833f32435b9/sin_titulo_54.png\",\"width\":521,\"height\":512,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:40.180Z"
+  },
+  "slug": "orando-por-el-mundo-hindu",
+  "title": "Orando por el mundo hindú ",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "La obra misionera se lleva a cabo primero de rodillas, ora",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3F1GXDyZm8XTgulE7wl0Va/17f8966e332f812f89c9e833f32435b9/sin_titulo_54.png",
+   "width": 521,
+   "height": 512,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La obra misionera se lleva a cabo primero de rodillas, ora:\n",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Para que los 2508 grupos no alcanzados (joshuaproject.net/religions/5) lleguen a Cristo. La mayoría de hindúes viven en la India, comprometiendo alrededor 94% de la población global hindú de 1.2 mil de millones, pero una gran población hindú también vive en Nepal, Mauricio, Bangladesh, Pakistán eIndonesia.\n",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Para que los hindúes tengan un encuentro con Cristo que cambie sus vidas mientras\nestán en peregrinación y buscan de Dios, a menudo cada año durante el Diwali.\n",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Por los obreros que trabajan en Asia. Muchos de ellos trabajan directamente con hindúes.\n",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Por la traducción de la Biblia y los esfuerzos de distribución en el mundo hindú, y la erradicación de la pobreza bíblica. Muchos cristianos con trasfondo hindú no tienen acceso a las Escrituras en su idioma o no tienen acceso a la Biblia o la educación\nbíblica de forma significativa. La Biblia es el obrero que nunca duerme, nunca se cansa, no requiere ayuda y siempre lleva fruto.\n",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Para que Dios comience más movimientos de hindúes que se vuelvan a Él en todo tipo de comunidades hindúes.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:15.432Z\"},\"slug\":\"iniciando-una-compania-de-informacion-y-tecnologia-it\",\"title\":\"Iniciando una compañía de Información y Tecnología (IT)\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Martín y Jorge co-fundaron un negocio de IT en una ciudad pequeña de India, y durante los últimos 14 años su entendimiento sobre cómo Dios puede utilizar los negocios ha evolucionado y se ha expandido significativamente, junto con su modelo de negocio. Le pedimos a Martín que comparta algunas de sus experiencias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uzEk9mLf1kMQiCVXghEm7/919ca0e7c7a6c37660445b22b4852c6b/2015-10-BAMVAMOS-pdf.png\",\"width\":848,\"height\":567,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:15.432Z"
+  },
+  "slug": "iniciando-una-compania-de-informacion-y-tecnologia-it",
+  "title": "Iniciando una compañía de Información y Tecnología (IT)",
+  "publishDate": "2015-10-01T00:00:00.000Z",
+  "description": "Martín y Jorge co-fundaron un negocio de IT en una ciudad pequeña de India, y durante los últimos 14 años su entendimiento sobre cómo Dios puede utilizar los negocios ha evolucionado y se ha expandido significativamente, junto con su modelo de negocio. Le pedimos a Martín que comparta algunas de sus experiencias.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6uzEk9mLf1kMQiCVXghEm7/919ca0e7c7a6c37660445b22b4852c6b/2015-10-BAMVAMOS-pdf.png",
+   "width": 848,
+   "height": 567,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Cuál es la meta de tu compañía?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Decimos que nuestra misión es ser la mejor compañía de IT en la región. Nuestra meta es hacer todo con excelencia, superar las expectativas de nuestros clientes a un costo que podamos asumir y que nuestro personal vea su trabajo como algo de lo que pueden enorgullecerse. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además queremos es tener un impacto integral en nuestro personal, ser capaces de hablar sobre la vida y la familia, y llevarlos a Cristo en medio de eso. Confiamos en que Dios usará la manera en que hacemos los negocios y construimos relaciones cada día en nuestra compañía.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Por qué elegiste la industria del IT?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Vimos la necesidad del Evangelio en esta ciudad así que exploramos la pregunta, ¿qué sería una oportunidad aquí? Vimos que los jóvenes estaban educándose en IT pero luego dejaban la ciudad y sus familias para encontrar mejores trabajos en ciudades grandes. Así que decidimos construir un negocio para darle a la gente una forma de quedarse en la ciudad con su familia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Cuál ha sido el mayor reto del negocio y la mayor satisfacción?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tener un canal de ventas consistente ha sido el reto más duro y ha tomado mucho tiempo. Contratar y entrenar al equipo de ventas ha sido un reto desde el principio y no hay respuestas fáciles. Ahora, el ciclo de ventas está tomando más y más tiempo, así que cerrar un proyecto puede tomar varios meses y eso puede ser un reto en la administración del negocio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestra mayor satisfacción es oír a nuestros clientes decir cuán felices están con nuestro trabajo. Estos comentarios nos llevan a adorar a Jesús porque Él es quien nos hizo mayordomos de esta compañía.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

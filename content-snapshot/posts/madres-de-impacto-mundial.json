@@ -1,0 +1,128 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:08.750Z\"},\"slug\":\"madres-de-impacto-mundial\",\"title\":\"Madres de Impacto Mundial\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Cuando la hermana Julieta Murillo y la hermana María Lola Moreno nos hablaron de Madres de Impacto, no me imaginé lo que Dios nos enviaba a hacer: Reunirse con las mamas de nuestros candidatos y misioneros en el campo. La primera convocatoria la armamos en 2012, con cinco madres.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2zqplYsmMXPYQkvCx9daTa/2783090e0989f4dd506a759413d4ee87/madres_de_impacto_mundial.jpg\",\"width\":500,\"height\":333,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/madres-de-impacto-mundial\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:08.750Z"
+  },
+  "slug": "madres-de-impacto-mundial",
+  "title": "Madres de Impacto Mundial",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "Cuando la hermana Julieta Murillo y la hermana María Lola Moreno nos hablaron de Madres de Impacto, no me imaginé lo que Dios nos enviaba a hacer: Reunirse con las mamas de nuestros candidatos y misioneros en el campo. La primera convocatoria la armamos en 2012, con cinco madres.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2zqplYsmMXPYQkvCx9daTa/2783090e0989f4dd506a759413d4ee87/madres_de_impacto_mundial.jpg",
+   "width": 500,
+   "height": 333,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/madres-de-impacto-mundial\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Oramos y les explicamos que habíamos sido llamadas para cubrir en oración y levantar un cayado por la visión que el Señor había puesto en el corazón de la hermana Julieta y todas las demás personas que se estaban reuniendo con ella para hacer realidad la organización misionera Impacto Mundial.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Luego de esa reunión quedamos en hacerlo una vez por mes, pero la verdad no fue posible. Desde ahí me quedé con eso en el corazón y con pena pues cuando nos queríamos reunir, no podían.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entonces pensé, “si no podemos reunirnos, buscaré otra manera de hacerlo”. Pedí que por favor me envíen fecha de nacimiento, el nombre de su mamá, número de teléfono y el nombre de cada uno de los chicos que ya estaban involucrados en el llamado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A través de una llamada me ponía a las órdenes de cada una de ellas y me identificaba. Hasta ahora lo hago y eso me ha permitido conocer sus inquietudes, temores, tristezas y alguna cosa que les esté robando la paz. La confianza ha ido creciendo en cada llamada y de esa manera Dios me ha abierto la puerta para tener ese tiempo con ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con cada llamada el Señor me dice “continúa, lo que te he enviado a hacer no es en vano”, y sé que Él está con nosotros. En mayo tuve la oportunidad de conocer a los padres de nuestros hermanos que fueron al viaje exploratorio que se organiza cada año y el país fue Cuba.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Les acompañé al aeropuerto, compartimos ese momento de emociones y pude conocerlos, tratarlos y animarlos. Seguiré haciéndolo porque Dios así lo demanda ya que siendo madre de hijos que tienen el llamado, sé lo que ellas sienten.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Eva Briones, Coordinadora del departamento de Madres de Impacto Mundial en Ecuador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:13.326Z\"},\"slug\":\"nuevos-horizontes\",\"title\":\"Nuevos Horizontes\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"El Instituto Misionero Transcultural de Nuevos Horizontes te equipa con las herramientas que necesitas. Capacitación especializada para el evangelismo y plantación de iglesias entre gente tribal sin acceso al Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1BvGUCRkVuvGQHT9Flx697/138b6585ff597650140d64a01c293899/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":825,\"height\":394,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:13.326Z"
+  },
+  "slug": "nuevos-horizontes",
+  "title": "Nuevos Horizontes",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "El Instituto Misionero Transcultural de Nuevos Horizontes te equipa con las herramientas que necesitas. Capacitación especializada para el evangelismo y plantación de iglesias entre gente tribal sin acceso al Evangelio.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1BvGUCRkVuvGQHT9Flx697/138b6585ff597650140d64a01c293899/2016-06-CapactiacionVAMOS-pdf.png",
+   "width": 825,
+   "height": 394,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Testimonio:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Creo que la capacitación misionera es muy buena e interesante, ya que Dios permite que los profesores trabajen mucho con nuestras vidas. Ya que no podemos ir a una tribu sin ninguna herramienta, es eso lo que nos brinda y nos ayuda el Instituto: a tener herramientas para adquirir una cultura diferente, de cómo vivir en medio de personas que tienen una idiosincrasia y una cosmovisión del mundo diferente a la nuestra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cocinar, realizar trabajos varios tres veces por semana, discipulados personales y grupales dirigidos por las esposas de los misioneros, además participamos en actividades sociales donde podemos conocer más de nuestras culturas; son algunas de las actividades que forman parte del entrenamiento para moldear nuestro carácter, enseñarnos a vivir en comunidad y a trabajar en equipo.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Milta Escobedo, estudiante de misiones transculturales La capacitación misionera para mí significa mucho, ya que puedo ver a Dios desde una perspectiva distinta. He aprendido a estudiar la palabra de Dios cronológicamente lo cual es satisfactorio porque el podemos ver cuán perfecto es nuestro Dios. Además, aprendemos a amar otras culturas, a cambiar aspectos de nuestra vida, nos enseña a vivir en comunidad, nos enseña a orar por quien no nos llevamos bien, a perdonar y ver que Dios es el que obra, sana y reestablece relaciones. Me enseña a enamorarme más de Dios, a orar por personas que no son de mi agrado, a estudiar más de la Palabra de Dios, a tener una comunicación más hermosa con Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Eric F. Quiñonez González, estudiante de misiones",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

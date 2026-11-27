@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:03.885Z\"},\"slug\":\"Discipulando-con-el-manual-vamos\",\"title\":\"Discipulando con el Manual VAMOS\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"Una de mis pasiones es discipular jovencitas que están en el proceso de encontrar el propósito de sus vidas y descubrir la voluntad de Dios para ellas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/vwPuF8hzF1jV8PcloiS79/ace1a3268fafe1cf3c30fafc2ed24f75/screenshot_2021-09-17_at_17-41-55_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":574,\"height\":326,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:30:03.885Z"
+  },
+  "slug": "Discipulando-con-el-manual-vamos",
+  "title": "Discipulando con el Manual VAMOS",
+  "publishDate": "2021-08-01T00:00:00.000Z",
+  "description": "Una de mis pasiones es discipular jovencitas que están en el proceso de encontrar el propósito de sus vidas y descubrir la voluntad de Dios para ellas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/vwPuF8hzF1jV8PcloiS79/ace1a3268fafe1cf3c30fafc2ed24f75/screenshot_2021-09-17_at_17-41-55_movilizacionesdiscipuladovamosjago21_pdf.png",
+   "width": 574,
+   "height": 326,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una de mis pasiones es discipular jovencitas que están en el proceso de encontrar el propósito de sus vidas y descubrir la voluntad de Dios para ellas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mientras servía en Cochabamba, Bolivia, las muchachas de mi grupo de estudio bíblico me hacían preguntas sobre mi llamado, mi vida como misionera, mi experiencia sirviendo en Angola con niños y muchas otras preguntas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Durante estas largas charlas, podía percibir que Dios las estaba llamando y que estaban curiosas de conocer sobre lo que son las misiones transculturales y todas las implicaciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con agrado aceptaron el desafío de estudiar juntas el Curso VAMOS, ya que en él no solo aprenderían sobre la vida misionera sino los principios bíblicos y la contribución de muchos otros misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nunca imaginé el impacto que tendría en la vida de estas muchachas y que tres de ellas tendrían la oportunidad de experimentar lo aprendido en lugares distantes haciendo discípulas para Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Claudia, desde España, recuerda lo práctico de los consejos en la preparación del misionero. Estoy convencida que el Curso VAMOS es un excelente recurso para movilizar a la Iglesia a través de grupos de discipulados.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Myriam Trott, misionera de SIM en Argentina",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  }
+ }
+}

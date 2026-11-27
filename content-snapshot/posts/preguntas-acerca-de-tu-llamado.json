@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:52.942Z\"},\"slug\":\"preguntas-acerca-de-tu-llamado\",\"title\":\"Preguntas acerca de tu llamado\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"¿Cómo saber si tengo llamado a las misiones?\\n\\n¿cómo saber si mi llamado es del todo genuino?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1HnRBPg7aQFr1duddSlITS/487384011f9c92e8168b8c4425791f3c/decision.jpg\",\"width\":800,\"height\":533,\"description\":\"Hero blog image for <a href=\\\"/content/preguntas-acerca-de-tu-llamado\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:52.942Z"
+  },
+  "slug": "preguntas-acerca-de-tu-llamado",
+  "title": "Preguntas acerca de tu llamado",
+  "publishDate": "2019-10-11T00:00:00.000Z",
+  "description": "¿Cómo saber si tengo llamado a las misiones?\n\n¿cómo saber si mi llamado es del todo genuino?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1HnRBPg7aQFr1duddSlITS/487384011f9c92e8168b8c4425791f3c/decision.jpg",
+   "width": 800,
+   "height": 533,
+   "description": "Hero blog image for <a href=\"/content/preguntas-acerca-de-tu-llamado\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Siempre los animo, más bien, a responderse a ellos mismos través de estas preguntas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué te ha hecho pensar que tienes el llamado a las misiones?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cómo te sientes cuando lees los pasajes en la Biblia que nos llama a IR? ¿Cuando ves tu historia personal en qué momento fue que te sentiste más desafíado a dedicar tu vida a las misiones y por qué? Todas estas preguntas ayudan a los aspirantes en vez de buscar algo de afuera, encontrar algo (interno) y es eso que el Espíritu Santo ha ido sembrando en sus vidas desde hace mucho tiempo, antes de que les habláramos. Es un llamado si: Dios te está guiando y preparando a participar en proyectos misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si tienes interés en servir a Dios en un contexto transcultural. Si tienes interés en servir a otras etnias. Si es más que sentimientos pasajeros y algo que va creciendo y profundizando.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/llamado-y-voluntad-de-dios",
+   "title": "Llamado y Voluntad de Dios"
+  }
+ }
+}

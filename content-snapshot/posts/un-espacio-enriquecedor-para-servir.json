@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:56.481Z\"},\"slug\":\"un-espacio-enriquecedor-para-servir\",\"title\":\"Un espacio enriquecedor para servir\",\"publishDate\":\"2025-12-01T00:09:00.000Z\",\"description\":\"Decidí servir con SIM porque lo vi como un espacio muy enriquecedor, tanto para mi vida personal como para mi carrera en publicidad y redes sociales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5TF6QgIlLLknWNyh0Br8Po/9848cead0afc850f1282c35160ede233/doc-9_3.jpg\",\"width\":833,\"height\":473,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:56.481Z"
+  },
+  "slug": "un-espacio-enriquecedor-para-servir",
+  "title": "Un espacio enriquecedor para servir",
+  "publishDate": "2025-12-01T00:09:00.000Z",
+  "description": "Decidí servir con SIM porque lo vi como un espacio muy enriquecedor, tanto para mi vida personal como para mi carrera en publicidad y redes sociales.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5TF6QgIlLLknWNyh0Br8Po/9848cead0afc850f1282c35160ede233/doc-9_3.jpg",
+   "width": 833,
+   "height": 473,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Decidí servir con SIM porque lo vi como un espacio muy enriquecedor, tanto para mi vida personal como para mi carrera en publicidad y redes sociales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Encontrar un rol en el área de comunicaciones fue exactamente lo que necesitaba para dar mis siguientes pasos en fe y servicio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Durante estos más de ocho años en el área de comunicaciones, he estado a cargo del contenido digital para redes sociales y la web. Ha sido un tiempo de mucho aprendizaje, de crecimiento profesional y personal, y de un cambio profundo en la forma en que veo mi carrera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este camino también me ha permitido conocer de cerca la realidad del mundo misionero a través de mi trabajo con contenido, conectar con misioneros, líderes y pastores de toda Latinoamérica, y sumar pasos importantes a mi vida ministerial actual como misionera en una organización llamada Movida, participando en la plantación de una iglesia y enfocándome en creación de contenido y recursos digitales también para otros ministerios y contextos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jessica Bastidas, peruana, sirviendo en el área de comunicaciones SIMLa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

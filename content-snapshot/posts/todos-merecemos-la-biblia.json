@@ -1,0 +1,209 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:20.126Z\"},\"slug\":\"todos-merecemos-la-biblia\",\"title\":\"Todos merecemos la biblia\",\"publishDate\":\"2020-10-30T00:00:00.000Z\",\"description\":\"La Biblia es la Palabra de Dios y todos merecemos leerla en nuestra propia lengua\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3AH08KIHkX9cEIKXDCtsMs\"},\"slug\":\"/traduccion-bibilica\",\"title\":\"Traducción Biblica\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1uGL0kCf2LIb1qgwnZedQ5/59bcccef70864f7773faa1dfb7ad53e5/traduccion.jpg\",\"width\":1018,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/todos-merecemos-la-biblia\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:56:20.126Z"
+  },
+  "slug": "todos-merecemos-la-biblia",
+  "title": "Todos merecemos la biblia",
+  "publishDate": "2020-10-30T00:00:00.000Z",
+  "description": "La Biblia es la Palabra de Dios y todos merecemos leerla en nuestra propia lengua",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/traduccion-bibilica",
+   "title": "Traducción Biblica"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1uGL0kCf2LIb1qgwnZedQ5/59bcccef70864f7773faa1dfb7ad53e5/traduccion.jpg",
+   "width": 1018,
+   "height": 798,
+   "description": "Hero blog image for <a href=\"/blog/2020-10/todos-merecemos-la-biblia\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Biblia es la Palabra de Dios y todos merecemos leerla en nuestra propia lengua; pero no todos tienen la misma oportunidad. Hay 1,800 comunidades lingüísticas que no tienen la traducción de la Biblia en su propia lengua; lo asombroso es que cuando la tienen; sus vidas cambian de una manera asombrosa.Vemos vidas transformadas que han podido perdonar, y por consiguiente; sus relaciones han sido transformadas porque miran a Jesucristo y tienen una relación correcta con Dios.Por tal motivo, seguiremos adelante hasta que todos los pueblos tengan la Biblia en su propia lengua.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Extraído de Wycliffe Internacional",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "No hay Escrituras en la lengua o lenguas que las personas de una comunidad entienden bien y aceptan como medios de comunicación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras existentes no son adecuadas porque no se tradujeron de una manera acertada, natural y comunicativa.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras existentes no son adecuadas porque se tradujeron hace muchos años y la lengua ha cambiado significativamente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras existentes no son adecuadas porque no atienden las necesidades espirituales básicas de la comunidad",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras existentes no son adecuadas porque no reflejan una investigación académica adecuada.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras existentes están en una lengua que usa la comunidad, pero un segmento significativo de la población de la comunidad no entiende bien esa lengua.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Las Escrituras existentes están en una lengua que la población de la comunidad entiende bien, pero que no aceptan como un medio de comunicación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

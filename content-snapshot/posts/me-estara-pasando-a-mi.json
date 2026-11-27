@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:50.828Z\"},\"slug\":\"me-estara-pasando-a-mi\",\"title\":\"¿Me estará pasando a mí?\",\"publishDate\":\"2012-07-01T00:03:00.000Z\",\"description\":\"Sentirse cansado y no querer ir a trabajar puede ser parte del agotamiento, pero hay más que solamente esto. Los tres mayores síntomas son:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/gWVjRsCJA3fv8bvPOqBdU/56b08a0851d8c88455e382225f5383c8/doc-3_5.jpg\",\"width\":357,\"height\":280,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:50.828Z"
+  },
+  "slug": "me-estara-pasando-a-mi",
+  "title": "¿Me estará pasando a mí?",
+  "publishDate": "2012-07-01T00:03:00.000Z",
+  "description": "Sentirse cansado y no querer ir a trabajar puede ser parte del agotamiento, pero hay más que solamente esto. Los tres mayores síntomas son:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/gWVjRsCJA3fv8bvPOqBdU/56b08a0851d8c88455e382225f5383c8/doc-3_5.jpg",
+   "width": 357,
+   "height": 280,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sentirse cansado y no querer ir a trabajar puede ser parte del agotamiento, pero hay más que solamente esto. Los tres mayores síntomas son:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Agotamiento emocional intenso: El agotamiento más que físico, es emocional. Te sientes gastado, consumido, abrumado por las necesidades con las que la gente viene. No es que no quieras ayudarlos, simplemente no tienes lo necesario para continuar haciéndolo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Despersonalización: Para protegerte a ti mismo, empiezas a alejarte de los demás. Empiezas a ignorar a la gente local que necesita ayuda. Ignoras sus pedidos y empiezas a ser descortés con la gente que viene a servir contigo. Tiendes a convertirte en una persona severa, dura y cínica, poniendo a la gente local por debajo. Quieras o no, ves a las personas como objetos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Falta de realización personal: Quieras o no, empiezas a volverte inefectivo y te sientes así. Empiezas a sentirte como la clase de persona a la que la gente no le agrada. Solías ser sensible y bondadoso, pero te das cuenta que ahora eres frío e indiferente. Ves como si no estuvieras cumpliendo lo que Dios te ha llamado a hacer, y te preguntas si aún lo escuchas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El agotamiento extremo es el resultado de un continuo estrés por un largo periodo de tiempo. No pasa de la noche a la mañana, pero te consume sin que te des cuenta. Otros misioneros, lo pueden notar antes que tú, pero si te hicieras una revisión periódicamente, lo podrías detectar. “Burnout” no es un desorden psiquiátrico, pero es un fenómeno que reducirá grandemente tu efectividad como misionero además de lo que le hace a tu persona y familia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fuente: “What a Missionaries Ought to know about Burnout”, Ronald Koteskey Member Care Consultant. Ver el artículo completo, haz clic aquí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La palabra burnout procede de la ciencia de la cohetería y se refiere al punto en que el combustible del misil se ha consumido completamente. Utilizando este concepto, no creo que sea la voluntad de Dios, para ninguno de nosotros, que lleguemos al agotamiento durante nuestro peregrinaje en esta tierra”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fatiga profunda, sensibilidad e insatisfacción en el trabajo o el ministerio, sensaciones no realistas de fracaso, dificultad para tratar los problemas con otros, sensaciones de vacío y agotamiento, poco o nada de gozo en el ministerio, relacionarse con la gente es cada vez más difícil, entre otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La palabra en inglés para detenerte es HALT: Hungry (hambre); Angry (molesto), Lonely (soledad), Tired (cansado). Cuando estás con estas emociones necesitas PARAR. Estás en situación de peligro y tienes que admitirlo no sólo contigo sino comunicándoselo al equipo que te envió”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Joseph Watson, misionero de JuCUM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

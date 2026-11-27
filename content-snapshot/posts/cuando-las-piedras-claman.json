@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:56.620Z\"},\"slug\":\"cuando-las-piedras-claman\",\"title\":\"Cuando las piedras claman\",\"publishDate\":\"2015-02-01T00:31:00.000Z\",\"description\":\"Soy líder de jóvenes en mi iglesia local, me encontraba de viaje exploratorio al sur del continente viven muchos musulmanes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/61nBd78hBrOScJfkIBl21n/943d3962ae588a80034d3482de60ed66/doc-31_3.png\",\"width\":202,\"height\":362,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:56.620Z"
+  },
+  "slug": "cuando-las-piedras-claman",
+  "title": "Cuando las piedras claman",
+  "publishDate": "2015-02-01T00:31:00.000Z",
+  "description": "Soy líder de jóvenes en mi iglesia local, me encontraba de viaje exploratorio al sur del continente viven muchos musulmanes.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/61nBd78hBrOScJfkIBl21n/943d3962ae588a80034d3482de60ed66/doc-31_3.png",
+   "width": 202,
+   "height": 362,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Soy líder de jóvenes en mi iglesia local, me encontraba de viaje exploratorio al sur del continente viven muchos musulmanes. Fue una experiencia única, hasta que el Señor me confrontó, conocí a un hombre cuya conversión no podía creer, por más que antes había escuchado testimonios parecidos, Rakin, un musulmán que vino a Sudamérica por negocios, quien “disfrutaba” de la vida (iba a discotecas, tenía varias novias, etc) un día llegó cansado a casa y se fue a dormir, cuando de repente un hombre con túnicas blancas y rostro brillante se le apareció en sueños y le dijo que él era Suyo, este hombre respondió que era Isa, cuando Rakin le preguntó por su nombre. Desde ese entonces su vida cambió, en sus pocos meses de convertido se había leído la Biblia entera, y ahora estaba buscando la oportunidad de regresar a su país para compartir el Evangelio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Me sentía impactado por el testimonio, llegué a casa preocupado y avergonzado al ver la pasión de Rakin, una pasión que yo no tenía cuando me convertí. No podía tampoco creer que habiendo tantas iglesias en la zona donde estábamos, ningún cristiano nunca le había compartido el Evangelio a Rakin. ¡Nunca pensé que estás historias de sueños y visiones sucedieran en el continente dónde el Evangelio abunda! Con muchas interrogantes pasé a la Palabra de Dios y mi corazón se quebrantó cuando el Señor me mostró Lucas 19, Jesús entraba a Jerusalén y era aclamado por sus seguidores, cuando los maestros de la Ley los quiso callar, Jesús respondió y dijo: “Os digo que si estos callaran las piedras clamarían.” En ese momento sentí que Dios me decía que como cristianos, empezando desde mi vida, habíamos callado al predicar el Evangelio, tanto que las piedras (sueños y visiones) empezaron a clamar, incluso aquí en el continente. Llegué conmovido a mi país y empecé a movilizar a un grupo de jóvenes con el fin de orar y alcanzar a los musulmanes, ahora me encuentro preparándome para salir pronto al campo, ¡Iglesia es tiempo que despertemos! No dejemos que las piedras tomen nuestro lugar en la labor que se nos ha sido dado por gracia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Gabriel, obrero panameño entre musulmanes",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  }
+ }
+}

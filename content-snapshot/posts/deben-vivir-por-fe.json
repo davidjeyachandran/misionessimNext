@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:19.344Z\"},\"slug\":\"deben-vivir-por-fe\",\"title\":\"Deben “vivir por fe”\",\"publishDate\":\"2022-12-01T00:21:00.000Z\",\"description\":\"Vivir por fe es confiar en que Dios proveerá, pero existen ideas distintas de cómo se expresa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tr8e4kJT2ZrxhPUrfHDVA/5da3fcc6f1a4b9e8dca973674fc1f9a3/doc-21_3.jpg\",\"width\":307,\"height\":215,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:19.344Z"
+  },
+  "slug": "deben-vivir-por-fe",
+  "title": "Deben “vivir por fe”",
+  "publishDate": "2022-12-01T00:21:00.000Z",
+  "description": "Vivir por fe es confiar en que Dios proveerá, pero existen ideas distintas de cómo se expresa.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5tr8e4kJT2ZrxhPUrfHDVA/5da3fcc6f1a4b9e8dca973674fc1f9a3/doc-21_3.jpg",
+   "width": 307,
+   "height": 215,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vivir por fe es confiar en que Dios proveerá, pero existen ideas distintas de cómo se expresa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay personas que piensan que significa no planear, no pedir, solo ir al campo y confiar en Dios para poder quedarse. Hay otros que dicen que es responsable planear e incluir a su gente en la Gran Comisión, dándoles oportunidades para participar con las finanzas tanto como con sus oraciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No es menos espiritual saber a donde vamos, contar con un equipo para recibir orientación, tener fondos para vivir y servir, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es prudente prepararnos y prevenir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos dicen que no contar con un seguro médico es vivir por fe o que muchos latinos no cuentan con seguro en sus países. Es verdad, pero si algo te pasa en tu barrio, cuentas con tu familia y amigos, aun tus vecinos te prestarían dinero o harías eventos para recaudar fondos. Hay formas de conseguir lo que necesitas dentro de tu ambiente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero, ¿qué pasaría si estuvieras en el campo, donde no conoces a nadie?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aun si no cuentas con seguro, sabes el sistema de tu cultura sobre cómo conseguir algo de atención médica. En otros países será muy distinto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un proyecto misionero no es tan diferente que un proyecto de construcción y podemos aplicar Lucas 14: “se sienta primero a calcular los costos, para ver si tiene todo lo que necesita para terminarla.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

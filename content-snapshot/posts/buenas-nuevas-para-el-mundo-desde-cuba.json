@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:12.387Z\"},\"slug\":\"buenas-nuevas-para-el-mundo-desde-cuba\",\"title\":\"Buenas nuevas para el mundo desde Cuba\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Es bien sabido que, por mucho tiempo, nuestro hermano país de Cuba, ha estado bajo un régimen que hacía muy difícil la propagación del evangelio; más aún el ingreso de misioneros era limitado casi nulo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RQ6QznM7y9Q0Dk3BRGdCw/866ca9fceac2249182217992761cbe9c/2017-08-MediosenMisionVAMOS.png\",\"width\":719,\"height\":408,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:12.387Z"
+  },
+  "slug": "buenas-nuevas-para-el-mundo-desde-cuba",
+  "title": "Buenas nuevas para el mundo desde Cuba",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "Es bien sabido que, por mucho tiempo, nuestro hermano país de Cuba, ha estado bajo un régimen que hacía muy difícil la propagación del evangelio; más aún el ingreso de misioneros era limitado casi nulo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/RQ6QznM7y9Q0Dk3BRGdCw/866ca9fceac2249182217992761cbe9c/2017-08-MediosenMisionVAMOS.png",
+   "width": 719,
+   "height": 408,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Todos podríamos pensar que sería muy difícil levantar un ministerio de comunicaciones en\neste lugar. Pero eso no es el caso del Ministerio Audiovisual de la Alianza Misionera Cristocentro Internacional, que está cumpliendo 9 años desde que inició. Todo empezó como una curiosidad, ganas de servir. “En nuestro país, los medios de comunicación no están abiertos al pueblo de manera que podamos influir en la radio, la prensa, y la televisión. Esto no ha sido un limitante para que Dios pueda utilizar esta vía, como un medio de evangelismo. La reproducción de materiales audio visuales, como música, películas, prédicas, audiovisuales, etc., son una de las vías más utilizadas en nuestro país para el evangelismo, en los medios de comunicación” nos dice Inialberto Marin director del ministerio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Ministerio Audiovisual de la Alianza Misionera Cristocentro Internacional, tiene como propósito documentar y publicar lo que Dios hace y está haciendo dentro y fuera de Cuba. Videos promocionales a ministerios, documentar actividades de la organización, grabación de estudios bíblicos y predicaciones, cortos educativos, entre otros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Todo esto es puesto en manos de las iglesias asociadas, pastores y misioneros, a través de memorias, CDs, DVDs. “Utilizamos una revista impresa donde informamos sobre próximas actividades, noticias más recientes, frases, misiones transculturales, etc. En varias ocasiones hemos utilizado información de la revista VAMOS. Dios está obrando y hay hermanos sirviendo al Señor por todo el mundo y es importante que el pueblo cristiano lo conozca”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Quisiera decirles que no se desanimen, que le echen ganas a lo que están haciendo; sin importar cuáles sea los recursos que tienen en sus manos, Dios puede hacer milagros, y pruebas de este tipo están en la biblia, tanto como golpear la piedra con una vara, y brotar agua, levantar la vara y abrirse el mar, matar a mil con solo la quijada de un asno. Dios hace de algo increíble, lo creíble y puede hacerlo contigo pues lo ha hecho conmigo, y lo seguirá haciendo”, dijo Inialberto.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

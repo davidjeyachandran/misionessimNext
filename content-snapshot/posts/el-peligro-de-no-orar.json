@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:00:43.562Z\"},\"slug\":\"el-peligro-de-no-orar\",\"title\":\"El Peligro de No Orar\",\"publishDate\":\"2014-06-01T00:00:00.000Z\",\"description\":\"“La apostasía casi siempre comienza cuando la oración es descuidada y olvidada. Dedica bastante tiempo a la comunión secreta con Dios. Ese es el secreto que enriquece al cristiano. Ora solo. Permite que la Oración sea la llave que abra tu día por la mañana y el cerrojo que cierre por la noche. La mejor manera de luchar contra el pecado es luchar sobre nuestras rodillas.” Philip Henry (1631-1696)\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5aeASA47TVmn5aGlxCuY1m\"},\"slug\":\"/la-oracion\",\"title\":\"La Oración\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vuQ07IuSqwcU1p5TGqkCp/fb4a52778b2fb7e55718606334936a18/pexels-ron-lach-8264248.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:00:43.562Z"
+  },
+  "slug": "el-peligro-de-no-orar",
+  "title": "El Peligro de No Orar",
+  "publishDate": "2014-06-01T00:00:00.000Z",
+  "description": "“La apostasía casi siempre comienza cuando la oración es descuidada y olvidada. Dedica bastante tiempo a la comunión secreta con Dios. Ese es el secreto que enriquece al cristiano. Ora solo. Permite que la Oración sea la llave que abra tu día por la mañana y el cerrojo que cierre por la noche. La mejor manera de luchar contra el pecado es luchar sobre nuestras rodillas.” Philip Henry (1631-1696)",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oración"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6vuQ07IuSqwcU1p5TGqkCp/fb4a52778b2fb7e55718606334936a18/pexels-ron-lach-8264248.jpg",
+   "width": 6000,
+   "height": 4000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pregúntenle a un cristiano, que vive en un país cerrado al Evangelio, si cree que puede pasar un minuto de su vida sin orar. Su respuesta será un rotundo ¡No!, ¿Por qué? porque ellos día a día viven la descripción tal cual del mundo como la Biblia lo dice. Ellos ven al mundo caído desde la perspectiva bíblica, son conscientes de que libramos a diario una batalla espiritual, esto es una gran diferencia con el “cristiano” de occidente, pues muchas veces la iglesia occidental no es consciente de esto. “Una de las llaves de la oración, es el lugar secreto, lo que Dios nos dice allí”, dijo María Fernández, coordinadora de Intercesión de COMIBAM.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestros hermanos que viven en Medio Oriente, en países cerrados al Evangelio, se levantan y oran dándole gracias a Dios porque han podido despertar con vida. Cuando comen oran y dan gracias a Dios por Su provisión. Son conscientes que pueden ser tomados en cualquier momento prisioneros o alguien los puede delatar e incluso matar. En el Medio Oriente, a ninguno de los creyentes se le pasaría por alto dejar de orar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El ser consciente y vivir intencional nos permite crecer en fe. No orar es una muestra de falta de fe, desobediencia y resistirse a la dependencia en Dios, pues al no cultivar una vida de oración demostramos que confiamos en lo que tenemos y en lo que somos y esta actitud no es la de un verdadero discípulo de Cristo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

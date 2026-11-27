@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:31.651Z\"},\"slug\":\"convivir-para-conocerlos-mejor\",\"title\":\"Convivir para conocerlos mejor\",\"publishDate\":\"2022-09-01T00:32:00.000Z\",\"description\":\"La cultura es muy importante en las sociedades y está completamente ligada con el idioma, y para compartir la palabra es necesario llegar al corazón de las pers\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/B5lkClteBlox4R78hvUof/132683e742a3ebe8684fa8823179359c/doc-32_3.jpg\",\"width\":479,\"height\":340,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:31.651Z"
+  },
+  "slug": "convivir-para-conocerlos-mejor",
+  "title": "Convivir para conocerlos mejor",
+  "publishDate": "2022-09-01T00:32:00.000Z",
+  "description": "La cultura es muy importante en las sociedades y está completamente ligada con el idioma, y para compartir la palabra es necesario llegar al corazón de las pers",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/B5lkClteBlox4R78hvUof/132683e742a3ebe8684fa8823179359c/doc-32_3.jpg",
+   "width": 479,
+   "height": 340,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La cultura es muy importante en las sociedades y está completamente ligada con el idioma, y para compartir la palabra es necesario llegar al corazón de las personas, donde encontraremos también su cultura y el idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julio Ramírez y Nadya López, entrenadores del Instituto Misionero Nuevos Horizontes-Colombia, nos explican la importancia del estudio de la cultura y el idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Aprender un nuevo idioma es importante porque estamos llegando a esas personas que tienen otro idioma, tienen otra cultura y queremos que esa palabra, ese mensaje, llegue a su corazón”, dijeron Julio y Nadya.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos entender cómo funciona la cultura de un lugar aprendiendo el idioma, pues el idioma muestra o enseña características que permiten obtener información para saber cómo piensan o qué creen las personas. El convivir con ellos ayuda a conocer sus historias, fabulas, mitos y estilos de expresarse, lo cual no basta solo con leerlos en libros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Al estar aprendiendo el idioma teníamos textos de la gente, pero a medida que íbamos aprendiendo más y más del idioma, esos textos nos revelaban más y más la cultura, temas que de alguna u otra manera nosotros no hubiéramos conocido”, dijo Julio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es por esa razón que la cultura es el idioma del corazón y su lenguaje e idioma son muestra de su cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es muy importante llegar al corazón de la persona y ¿cómo llegamos al corazón de la persona? Llegando al idioma de su corazón. Por eso es muy importante conocer el idioma y tenerlo junto con la cultura”, comentaron Julio y Nadya.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Merari García, colaboradora de la Revista VAMOS",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  }
+ }
+}

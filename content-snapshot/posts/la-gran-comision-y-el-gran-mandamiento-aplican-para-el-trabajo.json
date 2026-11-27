@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:12.441Z\"},\"slug\":\"la-gran-comision-y-el-gran-mandamiento-aplican-para-el-trabajo\",\"title\":\"La Gran Comisión y el Gran Mandamiento aplican para el trabajo\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Hemos sido mandados a amar a Dios con todo nuestro ser. ¿Por qué imaginaríamos que hay una excepción para esto en lo que hacemos profesionalmente?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/9Eq7PSy96gSqcjzdQYOoS/6669c030274846931332518924fe1d3c/2015-10-BAMVAMOS-pdf.png\",\"width\":818,\"height\":575,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:12.441Z"
+  },
+  "slug": "la-gran-comision-y-el-gran-mandamiento-aplican-para-el-trabajo",
+  "title": "La Gran Comisión y el Gran Mandamiento aplican para el trabajo",
+  "publishDate": "2015-10-01T00:00:00.000Z",
+  "description": "Hemos sido mandados a amar a Dios con todo nuestro ser. ¿Por qué imaginaríamos que hay una excepción para esto en lo que hacemos profesionalmente?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/9Eq7PSy96gSqcjzdQYOoS/6669c030274846931332518924fe1d3c/2015-10-BAMVAMOS-pdf.png",
+   "width": 818,
+   "height": 575,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Necesitamos pensar profundamente sobre cómo expresamos el hecho de que uno de nuestros principales objetivos de la vida es amar a Dios totalmente aun con nuestras actitudes y comportamiento en el trabajo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cómo podemos decir amar a nuestro prójimo si eso no incluye a la persona de tu cubículo de al lado?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Jesús nos mandó a ir a todo el mundo para hacer discípulos de todas las naciones y compartir el evangelio. Esto no sólo es un tema geográfico. Incluye todo lugar que vayas, sea el bus, el tren o tu lugar de trabajo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para algunas personas, quizás nosotros seamos los únicos cristianos que alguna vez conozcan de cerca y de forma personal.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

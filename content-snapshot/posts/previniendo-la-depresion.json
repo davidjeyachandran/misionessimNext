@@ -1,0 +1,187 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:55.123Z\"},\"slug\":\"previniendo-la-depresion\",\"title\":\"Previniendo la depresión\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"No hay una forma segura de prevenir un trastorno. Las personas heredan ciertas tendencias hacia ciertos trastornos y si la depresión está presente en tu historia familiar, eres un candidato más proclive a padecerla.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7LAV5tk6Y0fd8i3kejsh9a/dfea45aaa2b5870556f0ed23dbc07690/sin_titulo_14.png\",\"width\":687,\"height\":457,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/previniendo-la-depresion\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:38:55.123Z"
+  },
+  "slug": "previniendo-la-depresion",
+  "title": "Previniendo la depresión",
+  "publishDate": "2021-02-18T00:00:00.000Z",
+  "description": "No hay una forma segura de prevenir un trastorno. Las personas heredan ciertas tendencias hacia ciertos trastornos y si la depresión está presente en tu historia familiar, eres un candidato más proclive a padecerla.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7LAV5tk6Y0fd8i3kejsh9a/dfea45aaa2b5870556f0ed23dbc07690/sin_titulo_14.png",
+   "width": 687,
+   "height": 457,
+   "description": "Hero blog image for <a href=\"/blog/2021-02/previniendo-la-depresion\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "hay algunos pasos que puedes seguir para hacer que la depresión se vuelva menos probable. La medida más útil que puedes tomar es ¡reducir el estrés lo más posible! Por supuesto, decirle a un obrero transcultural que evite el estrés es casi como decirle que renuncie; pero afortunadamente, los factores que incrementan la felicidad también tienden a reducir el estrés. Las personas felices tienden a tener:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Sana autoestima: Recuerda que fuiste creado a imagen de Dios.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Optimismo: Cambia tu enfoque y tus pensamientos para encontrar lo bueno en cada situación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Amistades cercanas (o un matrimonio satisfactorio): Eres parte del cuerpo de Cristo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Fe y trabajo significativo: Eres una parte del plan de Dios que busca la redención del mundo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Descanso y ejercicio adecuados: Aunque parezca no estar relacionado, no cuidar físicamente de ti mismo conduce a la depresión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Actividades agradables: Haz actividades divertidas con regularidad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque la depresión es muy común puedes tomar algunas medidas que te ayuden a prevenirla y a recuperarte de ella. Es posible encontrar alegría y esperanza otra vez.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para más información, visita: crossculturalworkers.com",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  }
+ }
+}

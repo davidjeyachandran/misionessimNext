@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:33.511Z\"},\"slug\":\"forum-detonante-para-movilizar-a-la-iglesia\",\"title\":\"Fórum detonante para movilizar a la iglesia\",\"publishDate\":\"2024-06-01T00:34:00.000Z\",\"description\":\"Cristian Castro, director ejecutivo de COMIBAM, está emocionado con la convocatoria de 160 pastores de 20 países para el Fórum misionero de pastores en Lima Per\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tfwzvVXweJEwFhto57kUE/76e3755ccd8d2ef7d71827942c194da8/doc-34_4.jpg\",\"width\":999,\"height\":728,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:33.511Z"
+  },
+  "slug": "forum-detonante-para-movilizar-a-la-iglesia",
+  "title": "Fórum detonante para movilizar a la iglesia",
+  "publishDate": "2024-06-01T00:34:00.000Z",
+  "description": "Cristian Castro, director ejecutivo de COMIBAM, está emocionado con la convocatoria de 160 pastores de 20 países para el Fórum misionero de pastores en Lima Per",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5tfwzvVXweJEwFhto57kUE/76e3755ccd8d2ef7d71827942c194da8/doc-34_4.jpg",
+   "width": 999,
+   "height": 728,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cristian Castro, director ejecutivo de COMIBAM, está emocionado con la convocatoria de 160 pastores de 20 países para el Fórum misionero de pastores en Lima Perú del 14 a 16 de mayo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Ha sido un tiempo muy lindo para escuchar la Palabra de Dios, escuchar testimonios de iglesias que están en la misión global de Dios y para ser desafiados como pastores y líderes”, dijo Cristian.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los pastores fueron animados a ver que sus iglesias también pueden participar en la Misión global de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sí se puede, sí podemos. No importa el tamaño de la iglesia, no importa el tamaño económico o donde esté la iglesia, lo que hemos escuchado es que todos como pastores tenemos una responsabilidad de movilizar a nuestras iglesias”, Cristian dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El evento incluyó tiempos de trabajo en mesas, una feria misionera donde agencias presentaron las oportunidades y recursos, y, sobre todo, muchos desafíos bíblicos sobre cómo involucrarse más.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Lo que ha empezado en esta conferencia será detonante o el inicio de muchas otras cosas para",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "la iglesia evangélica en latinoamerica”, dijo Cristian. Los participantes ya saben los siguientes pasos porque para cada país, los pastores escribieron un plan de trabajo para desarrollar en sus países. “Además, estamos motivando que participen en COMIBAM 2025 en Panamá, donde 800 pastores estarán para animarse y para aprender de uno al otro”, dijo Cristian. También COMIBAM espera crear un equipo de pastores que movilice a otros pastores en toda Latinoamérica, desarrollando experiencias como este foro, conferencias misioneras y encuentros pastorales. “Queremos conectar la pastoral con ministerios y organizaciones que los van a acompañar en los quehaceres en sus iglesias”, dijo Cristian.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:26.274Z\"},\"slug\":\"a-traves-de-las-ondas-radiales\",\"title\":\"A través de las ondas radiales\",\"publishDate\":\"2010-03-01T00:01:00.000Z\",\"description\":\"Todos los sábados una vocecita se apodera de los micrófonos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/29rn2Am2YZ1PTq074zUS7G/1777d98a4cd72724a7005473f94d88ba/doc-1_2.jpg\",\"width\":441,\"height\":301,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:26.274Z"
+  },
+  "slug": "a-traves-de-las-ondas-radiales",
+  "title": "A través de las ondas radiales",
+  "publishDate": "2010-03-01T00:01:00.000Z",
+  "description": "Todos los sábados una vocecita se apodera de los micrófonos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/29rn2Am2YZ1PTq074zUS7G/1777d98a4cd72724a7005473f94d88ba/doc-1_2.jpg",
+   "width": 441,
+   "height": 301,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todos los sábados una vocecita se apodera de los micrófonos. Se sienta frente a su consola, contesta las llamadas, y a través de la radio, anima con música a niños y adolescentes de la ciudad de Loja. Es Alison Martínez, una jovencita que tiene un programa llamado Rainbow en la estación radial cristiana “Ondas de Esperanza”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ella es una de las hijas de David y Rocío Martínez, misioneros de SIM que se encuentran en Loja, Ecuador. Alison empezó este proyecto junto a su hermana menor, Abigail, cuando tenían 8 y 6 años de edad. Primero lanzaron un programa de 30 minutos con un par de canciones y una historia de la Biblia. Luego, fueron invitando amigos de su edad para colaborar y el programa creció. Hoy Alison y Abigail tienen 15 y 13 años. Alison continúa con el programa radial y Abigail apoya en otros servicios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por otro lado está Wendy, la mayor de las hermanas. Ella empezó a los 15 años de edad. “Estaba estudiando Comunicación Social cuando mi papá me pidió involucrarme en el ministerio de radio y apoyar con mis conocimientos.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy Wendy tiene 27 años, es esposa, madre y conductora de un programa magazine. Desde que empezó a trabajar en la radio no ha parado de servir a Dios con esfuerzo y alegría, volcando todo lo aprendido en sus programas radiales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sus padres las involucraron en el ministerio desde que eran muy pequeñas y les dejaron colaborar en el servicio con sus dones y talentos. “Siempre me he sentido muy contenta, de tener un hogar diferente, de servir a Dios, de conocer mucha gente, muchos lugares y ayudar a los demás”, dice Wendy Martinez. El ejemplo de ellos nos enseña que sí se puede servir a Dios como familia y enseñar a los hijos que el servicio trae gozo a pesar de las adversidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No importa lo duro que parezca ni lo que digan los demás, la mejor recompensa es la que Dios nos da”, dice Alison Martínez.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Creo que ser misionero significa que vas a dejar a tu familia, a tus amigos, que vas a comer lo que te den, que vas a estar dispuesto a ayudar en lo que sea, dormir en donde sea. Si lo hacemos para Dios no importa lo que tengamos que hacer”, Abigail dice.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

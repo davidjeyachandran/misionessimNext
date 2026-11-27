@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:22.933Z\"},\"slug\":\"nuestra-respuesta\",\"title\":\"Nuestra respuesta\",\"publishDate\":\"2011-02-01T00:06:00.000Z\",\"description\":\"La respuesta de nosotros los latinos ante los viajes misioneros a corto plazo está cambiando, porque hemos dejado de decir que no podemos o que no tenemos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7n5DLwImfkGfIUiBB4hk8K/e19fba441689f88471c05f75ef1ca118/doc-6_7.jpg\",\"width\":192,\"height\":144,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:22.933Z"
+  },
+  "slug": "nuestra-respuesta",
+  "title": "Nuestra respuesta",
+  "publishDate": "2011-02-01T00:06:00.000Z",
+  "description": "La respuesta de nosotros los latinos ante los viajes misioneros a corto plazo está cambiando, porque hemos dejado de decir que no podemos o que no tenemos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7n5DLwImfkGfIUiBB4hk8K/e19fba441689f88471c05f75ef1ca118/doc-6_7.jpg",
+   "width": 192,
+   "height": 144,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La respuesta de nosotros los latinos ante los viajes misioneros a corto plazo está cambiando, porque hemos dejado de decir que no podemos o que no tenemos. Nuestros jóvenes son más globales, por eso ven al mundo pequeño.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Necesitamos hablarles sobre las oportunidades para invertir de su tiempo y recursos en un viaje misionero a corto plazo, esta es una responsabilidad de las iglesias y de las agencias misioneras.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos salir de nuestra ciudad o fuera del país llevando a un equipo misionero de corto plazo y empezar nuestro involucramiento en las misiones. Dijo el misionero chileno Héctor Muñoz, que trabaja para CIMA.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No se trata de llevar solamente ropa o comida, etc, se trata también de llevarles el mensaje de Jesucristo, demostrado a través de un amor genuino por las personas en todo lo realizado durante el viaje misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No hay una edad para salir a estos viajes a corto plazo, no es por nuestras fuerzas, ni por el dinero. Es el Señor que nos da todo. No debemos confundirnos, los viajes misioneros a corto plazo, no son sólo para los jóvenes, es para todas las edades, porque TODOS fuimos llamados a cumplir la Gran Comisión a TODA la iglesia de Jesucristo” continuó diciendo Muñoz.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las misiones de corto plazo con una visión a largo plazo son bíblicas, fructíferas, y pueden causar un gran impacto en la Iglesia a favor del reino de Dios. Cosechen una bendición y asegúrense de que su iglesia se ocupe activamente en las misiones a largo plazo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  }
+ }
+}

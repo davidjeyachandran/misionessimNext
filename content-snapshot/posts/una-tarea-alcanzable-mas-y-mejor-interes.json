@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:49.236Z\"},\"slug\":\"una-tarea-alcanzable-mas-y-mejor-interes\",\"title\":\"Una tarea alcanzable: Más y mejor interés\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"La movilización misionera ha logrado cambios en mi propia vida y la de las iglesias donde he visitado. El centro radica en dar un acompañamiento pleno y efectivo a las congregaciones y sus pastores, haciéndoles notar la necesidad de ir a los no alcanzados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MqhmuYzy3LufR7gdJ3Nue/b2f81ab51d736d2b184079ab315633b3/noalcanzadosvamossep23-pdf.png\",\"width\":501,\"height\":478,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:40:49.236Z"
+  },
+  "slug": "una-tarea-alcanzable-mas-y-mejor-interes",
+  "title": "Una tarea alcanzable: Más y mejor interés",
+  "publishDate": "2023-09-01T00:00:00.000Z",
+  "description": "La movilización misionera ha logrado cambios en mi propia vida y la de las iglesias donde he visitado. El centro radica en dar un acompañamiento pleno y efectivo a las congregaciones y sus pastores, haciéndoles notar la necesidad de ir a los no alcanzados.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/MqhmuYzy3LufR7gdJ3Nue/b2f81ab51d736d2b184079ab315633b3/noalcanzadosvamossep23-pdf.png",
+   "width": 501,
+   "height": 478,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Actualmente en Ecuador notamos que son cada vez más las denominaciones y organizaciones denominacionales uniéndose a esta gran causa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tienen más interés en la movilización, despertando hacia un discipulado con visión de alcance global. El Espíritu Santo los está moviendo y motivando a la oración, a ofrendar y apoyar envíos transculturales, establecer comités misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Puedo notar un gran avance en la tarea de alcanzar a los no alcanzados. Notamos más instituciones cristianas deseando incluirse en este llamado.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Empieza a notarse una reproducción de movilizadores, de facilitadores de recursos, de jóvenes dispuestos a usar sus profesiones, dones y talentos al servicio de Dios. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Más hijos de Dios desean encontrar su rol en la Gran Comisión y unirse a lo que Dios ya está haciendo. Este trabajo está dando frutos al ver cómo de a poco se añaden\nmás obreros a Su mies. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fanny Roca, Coordinadora Nacional de Movilización con Impacto Mundial - Ecuador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

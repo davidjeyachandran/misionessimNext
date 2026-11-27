@@ -1,0 +1,127 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:20.910Z\"},\"slug\":\"4-formas-de-hacer-de-tu-hogar-un-refugio\",\"title\":\"4 formas de hacer de tu hogar, un refugio \",\"publishDate\":\"2020-06-23T00:00:00.000Z\",\"description\":\"4 formas de hacer de tu hogar, un refugio\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/329lMMQXIVcRZA1LUdGwxM/27ea20c75d00f135e930b6a11264b849/nicoalvarado.jpg\",\"width\":1024,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-06/4-formas-de-hacer-de-tu-hogar-un-refugio\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:38:20.910Z"
+  },
+  "slug": "4-formas-de-hacer-de-tu-hogar-un-refugio",
+  "title": "4 formas de hacer de tu hogar, un refugio ",
+  "publishDate": "2020-06-23T00:00:00.000Z",
+  "description": "4 formas de hacer de tu hogar, un refugio",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/329lMMQXIVcRZA1LUdGwxM/27ea20c75d00f135e930b6a11264b849/nicoalvarado.jpg",
+   "width": 1024,
+   "height": 768,
+   "description": "Hero blog image for <a href=\"/blog/2020-06/4-formas-de-hacer-de-tu-hogar-un-refugio\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Que las palabras de tu hijo, tanto en vocabulario como en el acento, sean aceptados sin comentarios que humillen al niño. Puede ser que tu hijo siempre vaya a tener un acento diferente; que su hogar sea donde siempre lo comprendan. ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Que los arrebatos emocionales sean entendidos como señal de momentos difíciles o frustraciones. Que los comentarios súper negativos o súper positivos que el hijo haga en cuanto a la cultura, sean una oportunidad para que como padres pregunten y aprendan más sobre las experiencias únicas de tu hijo. ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Que lo auténtico sea valorado en vez de ser corregido o disciplinado.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Que las mezclas culturales sean aceptadas. Ya sea en sus formas de comer o vestir, también en las disciplinas espirituales. Es cierto que un hogar cristiano tendrá la instrucción cuidadosa, intencional y consistente en la ética bíblica, pero los padres deben de reconocer que sus HTC van a desarrollar sus propias preferencias y prácticas culturales. Cualquier práctica bíblica, mientras sea consistente, es aceptable. ",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

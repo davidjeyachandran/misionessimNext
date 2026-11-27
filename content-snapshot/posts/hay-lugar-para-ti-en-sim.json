@@ -1,0 +1,105 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:43.918Z\"},\"slug\":\"hay-lugar-para-ti-en-sim\",\"title\":\"Hay lugar para ti en SIM\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Hay lugar para ti en SIM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3NLlU0IGv964aHb1CPCb1B/8ecdf86b37a5cbc56723be10d0c379c1/imagen_1_0.jpg\",\"width\":564,\"height\":436,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/hay-lugar-para-ti-en-sim\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:26:43.918Z"
+  },
+  "slug": "hay-lugar-para-ti-en-sim",
+  "title": "Hay lugar para ti en SIM",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Hay lugar para ti en SIM",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3NLlU0IGv964aHb1CPCb1B/8ecdf86b37a5cbc56723be10d0c379c1/imagen_1_0.jpg",
+   "width": 564,
+   "height": 436,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/hay-lugar-para-ti-en-sim\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¡Existen más de 800 puestos para los más de 70 países en donde servimos! Y aun con esto, estamos dispuestos a conversar de cómo tu llamado y experiencias serán usadas. Si tienes un país, grupo étnico, o un ministerio con el que buscas servir, escríbenos para empezar la conversación. Escríbenos a ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://misionessim.org/blog/2020-01/sim.preguntas@sim.org"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "sim.preguntas@sim.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El apoyo financiero de los misioneros con SIM",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los misioneros de SIM reciben apoyo en oración y financiero de sus iglesias, amigos, y otros que están apasionados por su ministerio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El nivel de apoyo necesitado para cada misionero o familia depende de varios factores como el lugar donde alguien esté sirviendo y el tipo de ministerio en el que estés involucrado cambiará tus necesidades financieras. Trabajamos con nuestros misioneros para determinar cuáles son sus necesidades individuales, y después confiamos juntos que Dios va a proveer. Oremos con nosotros por nuestros misioneros.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/aniversario-de-sim",
+   "title": "Aniversario de SIM"
+  }
+ }
+}

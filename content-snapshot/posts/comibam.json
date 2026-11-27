@@ -1,0 +1,125 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:07.887Z\"},\"slug\":\"comibam\",\"title\":\"COMIBAM\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"COOPERACIÓN MISIONERA IBEROAMERICANA\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3OcCSnvd6yfq3JSv7TzOef/197c216085155f0e515b9bc6deb29a57/2014-07-AlianzasVAMOS-pdf.png\",\"width\":416,\"height\":124,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:01:07.887Z"
+  },
+  "slug": "comibam",
+  "title": "COMIBAM",
+  "publishDate": "2014-07-01T00:00:00.000Z",
+  "description": "COOPERACIÓN MISIONERA IBEROAMERICANA",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3OcCSnvd6yfq3JSv7TzOef/197c216085155f0e515b9bc6deb29a57/2014-07-AlianzasVAMOS-pdf.png",
+   "width": 416,
+   "height": 124,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Cooperación Misionera Iberoamericana (COMIBAM) es una red de apoyo misionero latinoamericano que agrupa a diversas denominaciones, organismos y agencias evangélicas de representación nacional.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue creada a instancias de la Confraternidad Evangélica Latinoamericana (CONELA) en diciembre de 1984. Bajo el lema “De campo misionero a fuerza misionera” que se realizó en San Pablo, Brasil, del 23 al 29 de Noviembre de 1987, el primer congreso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pese a que ya se habían realizado fuerzas misioneras en Latinoamérica previos a COMIBAM 1987, este congreso fue el primero en lograr tan amplia respuesta de la comunidad evangélica en la región. Al respecto, René Padilla explica que “la convocatoria de COMIBAM es indiscutiblemente más amplia y más ambiciosa... es una pequeña señal de un fenómeno que se está dando en el mundo de los dos tercios: El despertar de la vocación misionera de las iglesias evangélicas”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "COMIBAM se ha mantenido como el concepto de una red de cooperación en la región, por lo que en la actualidad está conformada por “25 entidades nacionales que reúnen a aproximadamente 300 agencias misioneras, departamentos de misiones denominacionales, iglesias enviadoras y centros de capacitación. Estas iglesias y organizaciones representan actualmente unos 12.000 misioneros iberoamericanos que sirven en casi 200 países”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "De esta manera, se hicieron ajustes a las declaraciones estratégicas de la red de cooperación, para incluir un aspecto más global en la colaboración y no sólo a nivel iberoamericano, y se hace un énfasis mayor en la capacitación de iglesias locales, pastores y líderes, agencias misioneras nacionales y centros de entrenamiento, así como en los procesos de campo para facilitar la formación de redes de misioneros iberoamericanos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Decio de Carvalho, actual Director Ejecutivo de la organización, afirma: “Ya sabemos, Dios es creativo, soberano, poderoso; el mundo cambia con el paso del tiempo, y actualmente cambia muy rápidamente. Así, COMIBAM debe ir haciendo con rapidez los cambios necesarios para que pueda cumplir la visión y misión con la que todo el movimiento le ha investido.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Felipe Morales",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  }
+ }
+}

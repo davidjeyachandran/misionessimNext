@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:20.919Z\"},\"slug\":\"falta-de-constancia-y-compromiso\",\"title\":\"Falta de constancia y compromiso\",\"publishDate\":\"2022-12-01T00:24:00.000Z\",\"description\":\"Hay casos en que iglesias prometen apoyarlos y después de tres meses, por una razón u otra, dejan de enviar su apoyo. Esto pone una gran carga en los obreros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LQ1e43PetGwuK9F6R76qZ/fa6ad4c9d3dc80382141cc4037624bc5/doc-24_5.jpg\",\"width\":279,\"height\":156,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:20.919Z"
+  },
+  "slug": "falta-de-constancia-y-compromiso",
+  "title": "Falta de constancia y compromiso",
+  "publishDate": "2022-12-01T00:24:00.000Z",
+  "description": "Hay casos en que iglesias prometen apoyarlos y después de tres meses, por una razón u otra, dejan de enviar su apoyo. Esto pone una gran carga en los obreros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4LQ1e43PetGwuK9F6R76qZ/fa6ad4c9d3dc80382141cc4037624bc5/doc-24_5.jpg",
+   "width": 279,
+   "height": 156,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay casos en que iglesias prometen apoyarlos y después de tres meses, por una razón u otra, dejan de enviar su apoyo. Esto pone una gran carga en los obreros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es una fuente de estrés no saber si el próximo mes o la próxima semana el obrero tendrá lo suficiente para alimentar a su familia, o si debe poner gasolina en el auto para hacer el viaje a la aldea.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos obreros han tenido que buscar trabajos en su país de destino para sostenerse, luego reciben críticas de parte de la iglesia al no dar el fruto ministerial que propusieron en su proyecto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otros hasta han tenido que retirar a sus hijos de la escuela. Algunos han trabajado duro por muchos meses, quizá años, y necesitan desesperadamente unas vacaciones, pero al no llegar el sostenimiento adecuado, no tienen acceso a un tiempo de descanso fuera del lugar de donde sirven.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vivian, sirviendo con el Equipo Móvil de Cuidado de Misioneros",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

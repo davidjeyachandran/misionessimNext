@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:47.934Z\"},\"slug\":\"no-se-acaba-en-el-aeropuerto\",\"title\":\"No se acaba en el aeropuerto\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"La principal tarea es no olvidarlos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/70Cbf7EojMFa2CELvfxUnv/ac9a158f9fc290e6307a4ec0522d1756/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":776,\"height\":565,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:57:47.934Z"
+  },
+  "slug": "no-se-acaba-en-el-aeropuerto",
+  "title": "No se acaba en el aeropuerto",
+  "publishDate": "2015-12-01T00:00:00.000Z",
+  "description": "La principal tarea es no olvidarlos",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/70Cbf7EojMFa2CELvfxUnv/ac9a158f9fc290e6307a4ec0522d1756/2015-12-CuidadoIntegralVAMOS-pdf.png",
+   "width": 776,
+   "height": 565,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando un misionero es enviado por una iglesia, muchos pastores consideran que hasta ahí llegó su tarea, se comunicarán una vez al año y se volverán a encontrar a su regreso. Nada más equivocado que eso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“De la misma manera que un miembro de la iglesia local necesita nuestra atención, saludo, preguntas, oración, interés y abrazo de su pastor, cuánto más lo necesita aquel que viviendo a la distancia sigue considerando a su pastor como su padre y cobertura espiritual”, dice Claudia Bustamante, autora de Cuidado Integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No se acaba en el aeropuerto La principal tarea es no olvidarlos Sentirse olvidado es uno de los peores sentimientos que aquellos que están en el campo pueden experimentar. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué pasó con quienes los enviaron? “La realidad de la vida del misionero es marcada por cambios constantes, con consecuencias, muchas veces trágicas, para la continuidad de la obra misionera”, dice Mario Loss, quien sirvió muchos años en Uruguay, por lo que una comunicación fuerte y constante con su equipo de apoyo y con su pastor es fundamental para renovar los ánimos y continuar fortalecidos en la obra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Proverbios 27:23-24 dice: “Mantente al tanto de tus ovejas, preocúpate por tus rebaños”. Así que pastor, no olvides a tu obrero. Las distancias son cada vez menores gracias a la tecnología: Un correo electrónico, una videoconferencia por Skype, una tarjeta virtual, un libro online, hay tantas opciones que los kilómetros que los separan ya no son una excusa para no saber cómo está el misionero que enviaste.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  }
+ }
+}

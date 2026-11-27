@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.284Z\"},\"slug\":\"haz-tu-propia-investigacion\",\"title\":\"Haz tu propia investigación\",\"publishDate\":\"2012-06-01T00:09:00.000Z\",\"description\":\"Los misioneros recomiendan que antes de salir consideres lo siguiente:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1IXYP2NUMczpQJCptllfjq/616c0baf0c654f43c97a576072684415/doc-9_3.jpg\",\"width\":424,\"height\":283,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:25.284Z"
+  },
+  "slug": "haz-tu-propia-investigacion",
+  "title": "Haz tu propia investigación",
+  "publishDate": "2012-06-01T00:09:00.000Z",
+  "description": "Los misioneros recomiendan que antes de salir consideres lo siguiente:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1IXYP2NUMczpQJCptllfjq/616c0baf0c654f43c97a576072684415/doc-9_3.jpg",
+   "width": 424,
+   "height": 283,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros recomiendan que antes de salir consideres lo siguiente:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tu Estado Físico: Hazte un examen físico completo (dientes y ojos también). Conoce bien tu estado de salud y antecedentes clínicos familiares.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si sufres de alguna enfermedad que requiere medicinas (hipertensión, diabetes, etc.) ¿Encontrarás esas medicinas y atención médica en ese lugar? ¿Se te podrá tratar en dicha zona? ¿El lugar perjudicará tu salud?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Atención Médica y Medicinas: Algún botiquín general con medicamentos básicos para los primeros meses. ¿Qué medicinas necesitas llevar de tu propio país?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lugares donde puedes atenderte en caso de enfermedades y/o emergencias. ¿A dónde van los misioneros que necesitan tratamiento? ¿Cuesta mucho la atención médica/medicinas en ese país? ¿Cuál es la forma de pago? ¿Si tengo una enfermedad o accidente grave y debo volver a mi país, cuál es el proceso? Investigar las vacunas y medicamentos que se necesitan en el país de destino, algunos de ellos deben empezar a tomarlos semanas antes de salir al campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El País al que Vas: ¿Cuáles son las enfermedades comunes de la zona? ¿Cómo se contraen, cuáles son los síntomas y cómo evitarlas? ¿Hay alguna enfermedad poco conocida que exista en ese lugar, cómo identificarla?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las condiciones climáticas, condiciones del agua. ¿Cómo purificar el agua, en qué aguas no bañarse? La comida disponible. ¿En qué consiste la dieta del país? Tal vez no coman carne animal y deberás buscar que otro alimento o sustancias suplan esa proteína.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conocimientos Generales: Aprender primeros auxilios. Reconocer emergencias. Tener materiales escritos que te ayuden a interpretar síntomas de enfermedades y tratamientos. Temas de salubridad y cómo mantener la salubridad en tu hogar y ambiente. Si vas con tu cónyuge debes tener conocimiento básico de proceso de embarazo normal y desarrollo del bebé y las señales que indican si debes buscar ayuda durante el embarazo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

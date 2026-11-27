@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:00.979Z\"},\"slug\":\"lo-que-muchos-judios-anhelan\",\"title\":\"Lo que muchos judíos anhelan\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Rut creció en un hogar judío, asistió a una escuela judía y vivió en un mundo predominantemente judío. Pero incluso con toda esta atención a su fe, no se sentía cerca de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LBv5ufGjmSUJ7sfB86QVJ/9428ea4d2180549d172203c1ff7481f2/violin_0.png\",\"width\":184,\"height\":213,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/lo-que-muchos-judios-anhelan\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:29:00.979Z"
+  },
+  "slug": "lo-que-muchos-judios-anhelan",
+  "title": "Lo que muchos judíos anhelan",
+  "publishDate": "2020-01-29T00:00:00.000Z",
+  "description": "Rut creció en un hogar judío, asistió a una escuela judía y vivió en un mundo predominantemente judío. Pero incluso con toda esta atención a su fe, no se sentía cerca de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4LBv5ufGjmSUJ7sfB86QVJ/9428ea4d2180549d172203c1ff7481f2/violin_0.png",
+   "width": 184,
+   "height": 213,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/lo-que-muchos-judios-anhelan\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Anhelaba una intimidad. \"Había rituales en nuestro hogar, pero no relación. En mi juventud, los rituales, las vacaciones, la escuela hebrea, ir a los servicios no significaban mucho. Dios parecía estar perdido. Empecé a pensar más y más sobre Dios y a hablar con Él. Tener estas ‘conversaciones’ me ayudó en mi viaje de buscar lugares alternativos en dónde encontrarlo desesperadamente. Sabía que algo faltaba en mi fe, pero no sabía lo que era”, dijo Rut.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La primera vez que Rut escuchó sobre Jesús fue de sus amigas de la infancia. No se le permitía hablar sobre Jesús en su hogar, pero ella anhelaba saber más acerca de Él. “Después de haber estudiado religiones del mundo en la universidad como una materia optativa, descubrí que estaba leyendo más sobre religiones alternativas y seguí el camino de la nueva era. Mis experiencias en ese momento todavía no llenaban el vacío espiritual que sentía y parecían alentar un egocentrismo que siempre me molestaba. Pero, ¿cuáles eran mis otras opciones?”, exclamó ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Con los años, sus amigos la comenzaron a invitar a sus iglesias y compartieron su fe con ella. Las semillas fueron plantadas. “Al escuchar y creer en Jesús, mi corazón se conmovió y comencé a sentir algo dentro que nunca antes había experimentado, aunque todavía no lo entendía del todo. Empecé a hacer preguntas más específicas sobre el cristianismo y un pastor fue fundamental para ayudarme a pensar acerca de la idea de que Jesús era el Mesías”, dijo ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A pesar que el camino no le fue fácil, como le es para la mayoría de judíos, Rut encontró lo que tanto había anhelado toda su vida “¡una relación personal con el Padre Celestial! Estoy más agradecida con Dios por haberme puesto ese deseo en el corazón desde que era una niña. Ahora soy una judía completa”, exclamó ella.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Aprende más sobre la contextualización en esta edición VAMOS: ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://misionessim.org/la-revista/la-contextualizacion"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "https://misionessim.org/la-revista/la-contextualizacion",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

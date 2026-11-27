@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:22.430Z\"},\"slug\":\"un-curso-de-inmersion-en-rio-grande\",\"title\":\"Un curso de inmersión en Rio Grande\",\"publishDate\":\"2022-09-01T00:18:00.000Z\",\"description\":\"El Instituto Bíblico de Rio Grande, Texas, está en plena planificación y redacción de un curso de Inmersión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1RKKlESWLnTOvoP4zhd1Vd/2a3e48762beb3cb30ce37f017aed5aa1/doc-18_3.png\",\"width\":553,\"height\":874,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:22.430Z"
+  },
+  "slug": "un-curso-de-inmersion-en-rio-grande",
+  "title": "Un curso de inmersión en Rio Grande",
+  "publishDate": "2022-09-01T00:18:00.000Z",
+  "description": "El Instituto Bíblico de Rio Grande, Texas, está en plena planificación y redacción de un curso de Inmersión.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1RKKlESWLnTOvoP4zhd1Vd/2a3e48762beb3cb30ce37f017aed5aa1/doc-18_3.png",
+   "width": 553,
+   "height": 874,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Instituto Bíblico de Rio Grande, Texas, está en plena planificación y redacción de un curso de Inmersión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conversamos con Mark Lans, el encargado de este proyecto, y nos mencionó mucho de este curso de primer año del Instituto que tiene la idea inicial de tener el nombre de Crosspaths, con tentativa de inicio para agosto del 2023.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Está dirigido a candidatos latinos o hispanohablantes, que van a todo el mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Instituto brinda carreras misionales de 4 años, como Estudios Interculturales. El primer año base sería de aprendizaje del inglés para todos; en los siguientes años, los alumnos podrían tomar sus cursos en español e inglés o algún otro; y el cuarto año, la propuesta es que se tomen todos los cursos en inglés. Así el candidato se sumerge en el idioma y cultura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mark mencionó 3 razones importantes de aprender e introducir el aprendizaje del inglés en un instituto bíblico. 1. Pedidos de pastores bilingües en",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "EE. UU para atender mejor a las congregaciones 2. Misioneros que hablen inglés",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "como parte de un equipo enviado, para mejor comunicación, en el",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "campo 3. Requisito de las agencias misioneras",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El curso de inglés será acreditado en EE. UU, de parte del Instituto, y aún se está explorando la idea de que sea presencial y online.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  }
+ }
+}

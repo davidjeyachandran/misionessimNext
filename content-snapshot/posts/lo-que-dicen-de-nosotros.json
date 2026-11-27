@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:44.687Z\"},\"slug\":\"lo-que-dicen-de-nosotros\",\"title\":\"Lo que dicen de nosotros\",\"publishDate\":\"2011-07-01T00:06:00.000Z\",\"description\":\"Debbie, misionera taiwanesa que envía misioneros desde noreste de India, nos contó la historia de otra misionera que impactó su vida y la de su equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2R772eW9hpjgYts96Ynn3A/0ce2999d3b2a06aa1ae524caa86a288c/doc-6_5.jpg\",\"width\":374,\"height\":322,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:44.687Z"
+  },
+  "slug": "lo-que-dicen-de-nosotros",
+  "title": "Lo que dicen de nosotros",
+  "publishDate": "2011-07-01T00:06:00.000Z",
+  "description": "Debbie, misionera taiwanesa que envía misioneros desde noreste de India, nos contó la historia de otra misionera que impactó su vida y la de su equipo.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/equipos-multiculturales",
+   "title": "Equipos Multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2R772eW9hpjgYts96Ynn3A/0ce2999d3b2a06aa1ae524caa86a288c/doc-6_5.jpg",
+   "width": 374,
+   "height": 322,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debbie, misionera taiwanesa que envía misioneros desde noreste de India, nos contó la historia de otra misionera que impactó su vida y la de su equipo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recientemente tuvimos una misionera que regresó a su país después de su primer periodo de servicio. Sus colegas y líderes nos dijeron:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es maravilloso tener una misionera del noreste de India. Ella ha traído un tremendo impacto dentro del equipo y su principal aporte fue que nos enseñó a relacionarnos en amor”. El primer día que llegó a Sudán se le veía tan feliz, y al segundo día, ya estaba organizando grupos de la calle, trabajando hombro a hombro con los grupos nacionales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¡Nunca había visto a otro misionero hacer eso! Ella fue a la casa de todos y los amó, a jóvenes y a grandes. Así que, cuando se fue en su primer período, todos dijeron: ¡Oh, ella ama tanto y nosotros la amamos tanto!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esto trajo la pregunta a los otros miembros del equipo, en especial a los miembros occidentales: ¿Cuándo dejemos el campo, la gente dirá de nosotros: ¡John nos amaba tanto!, o ¡Sarah nos amaba tanto!.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Queremos oír eso de nosotros, como lo dijeron de la misionera india. Y en esta manera, aprendemos los unos de los otros y no sólo de los misioneros de India, sino también de los misioneros occidentales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es una experiencia maravillosa, complementarnos los unos a los otros y ayudarnos a hacer el ministerio más efectivo como equipo transcultural.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Así va a ser el cielo, todos de diferentes lugares y lo diferente no es malo. Debemos ir al campo con esta mente abierta de que aunque todos somos diferentes, somos partes del cuerpo de Cristo. Y esta es la parte más bonita, que cada uno de nosotros está dispuesto a aceptarse los unos a los otros y no estar con ideas preconcebidas de que esta cultura es así o asa, sino que somos el cuerpo de Cristo…”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Kim Teo, de Singapur trabajando en Asia con SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

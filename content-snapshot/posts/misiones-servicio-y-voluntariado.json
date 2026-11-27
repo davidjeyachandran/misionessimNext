@@ -1,0 +1,115 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:02.505Z\"},\"slug\":\"misiones-servicio-y-voluntariado\",\"title\":\"Misiones, servicio y voluntariado\",\"publishDate\":\"2020-09-28T00:00:00.000Z\",\"description\":\"Las misiones, en palabras sencillas, son el encargo que Jesucristo nos dejó antes de Su ascensión al cielo. Se basa en la Gran Comisión de Mateo 28:19-20. El servicio, es el ejemplo que Cristo nos dejó. Los cristianos llamamos ‘servicio’ a todo trabajo o ayuda brindada a otros, sabiendo que lo hacemos como para Dios.\\n\\nY ¿el voluntariado?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MdvkirWjDPixMu6ayuh9L/563142940dae845bd8dda4ee8a09834c/reunion.jpg\",\"width\":617,\"height\":569,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/misiones-servicio-y-voluntariado\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:55:02.505Z"
+  },
+  "slug": "misiones-servicio-y-voluntariado",
+  "title": "Misiones, servicio y voluntariado",
+  "publishDate": "2020-09-28T00:00:00.000Z",
+  "description": "Las misiones, en palabras sencillas, son el encargo que Jesucristo nos dejó antes de Su ascensión al cielo. Se basa en la Gran Comisión de Mateo 28:19-20. El servicio, es el ejemplo que Cristo nos dejó. Los cristianos llamamos ‘servicio’ a todo trabajo o ayuda brindada a otros, sabiendo que lo hacemos como para Dios.\n\nY ¿el voluntariado?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/MdvkirWjDPixMu6ayuh9L/563142940dae845bd8dda4ee8a09834c/reunion.jpg",
+   "width": 617,
+   "height": 569,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/misiones-servicio-y-voluntariado\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La palabra voluntariado procede de ‘voluntad’, relacionado a la decisión propia y libre para hacer algo. Entonces, ¿seremos voluntarios cuando vamos de misiones o servimos en un ministerio de la iglesia? La respuesta es sí, si no hay nadie que nos obliga a hacerlo. Sin embargo, es necesario dejar sobre la mesa algunos conceptos tácitos establecidos socialmente:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Servicio:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Sucede a nivel de la iglesia local, es la palabra usada y entendida entre la congregación. Difícilmente alguien de afuera va a entender a qué te refieres si le dices que sirves con los niños en la escuela dominical. “Es el voluntariado que se da en la iglesia para el desarrollo y crecimiento, pero el servicio es lo que hacemos para nuestros hermanos de la congregación”, dijo Jonshon Acuña, movilizador y tallerista",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Voluntariado:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Sucede en la iglesia local pero también fuera en la comunidad, sea con una organización pública o privada. Es una palabra de amplio uso y está relacionada mayormente a ayuda asistencial. Para las personas que no creen en Dios, pero practican voluntariado, la meta es aliviar el dolor o pena inmediata de la persona. Para los cristianos, es además ayudar a la persona a acercarse más a Dios. “... podemos llevar una comida, ropa, corte de cabello, pero siempre con una Biblia.”, dijeron Alejandro Poma y Marisel Rojas, misioneros con JuCUM Ecuador",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Misiones a corto plazo:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Alivian necesidades inmediatas, al igual que el voluntariado. “No es posible discipular a alguien en tres días o en una semana, las misiones a corto plazo solo te permiten preparar el camino para que alguien venga a largo plazo, tal como lo dice 1 Corintios 3:6”, dijo Gino Ferruzo, peruano sirviendo con VAMOS. La diferencia principal radica en que misiones se realizan comúnmente a nivel general dentro de la iglesia, con el envío oficial por parte de las autoridades; mientras los grupos de voluntariado suelen conformarse por los grupos humanos de la iglesia, de maneras específicas ante necesidades espontáneas, surgidas en la comunidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

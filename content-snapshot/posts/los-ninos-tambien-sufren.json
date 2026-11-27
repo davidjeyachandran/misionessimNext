@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:38.980Z\"},\"slug\":\"los-ninos-tambien-sufren\",\"title\":\"Los niños también sufren\",\"publishDate\":\"2014-05-01T00:10:00.000Z\",\"description\":\"En India fue encontrado en un estanque el cuerpo de un niño de 7 años de edad, con signos de haber sido cruelmente golpeado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ifxPLXcKTpURudEDyXSiU/f9e70a904ab6a8681600cf7f2abad635/doc-10_2.jpg\",\"width\":470,\"height\":363,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-29T09:08:38.980Z"
+  },
+  "slug": "los-ninos-tambien-sufren",
+  "title": "Los niños también sufren",
+  "publishDate": "2014-05-01T00:10:00.000Z",
+  "description": "En India fue encontrado en un estanque el cuerpo de un niño de 7 años de edad, con signos de haber sido cruelmente golpeado.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ifxPLXcKTpURudEDyXSiU/f9e70a904ab6a8681600cf7f2abad635/doc-10_2.jpg",
+   "width": 470,
+   "height": 363,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En India fue encontrado en un estanque el cuerpo de un niño de 7 años de edad, con signos de haber sido cruelmente golpeado. El niño se llamaba Anmol y era hijo de un cristiano.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Anmol desapareció el pasado 17 de noviembre después de haber asistido a la escuela dominical y su cuerpo fue encontrado al día siguiente. Dadas las amenazas que su familia había recibido en los últimos tiempos así como la persecución que se vive en la región se presume que fue asesinado por su fe en Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La tortura sin precedentes y la muerte de este niño inocente entristece nuestros corazones”, dijo K.P. Yohannan, director de Evangelio para Asia. “La persecución contra cristianos ocurre semanalmente, pero nunca nos podríamos haber imaginado que un niño pudiese ser el objetivo de esta brutalidad”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La última vez que los familiares vieron a Anmol fue cuando salió de su casa para la escuela dominical. Teniendo después que reconocer al día siguiente el cuerpo del niño en un hospital.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El rostro de Anmol estaba quemado, le cortaron las manos que fueron destruidas por el fuego. Se evidenció que su boca había sido amordazada. Además los asesinos pusieron fragmentos calientes de carbón en su abdomen. La autopsia reveló que Anmol finalmente murió por ahogamiento”, dijeron sus padres.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:48.574Z\"},\"slug\":\"un-lider-es-un-padre\",\"title\":\"Un líder es un padre\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Un líder es un padre\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7bmMU5C6c9Sh6x0WPJV3Ai/2dc16b45f913413aeac097c1583fdd5f/mi9.png\",\"width\":875,\"height\":588,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/un-lider-es-un-padre\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:48.574Z"
+  },
+  "slug": "un-lider-es-un-padre",
+  "title": "Un líder es un padre",
+  "publishDate": "2020-01-28T00:00:00.000Z",
+  "description": "Un líder es un padre",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7bmMU5C6c9Sh6x0WPJV3Ai/2dc16b45f913413aeac097c1583fdd5f/mi9.png",
+   "width": 875,
+   "height": 588,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/un-lider-es-un-padre\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una analogía que puedo dar sobre ser un gran líder, es la de ser padre. Si piensan qué significa ser un buen padre de familia, ¿qué se les pasa por la cabeza? ¿qué desean los padres? ¿qué hace a un padre uno bueno? Probablemente se le venga a la mente, que los padres queremos dar a nuestros hijos las oportunidades, la educación, la disciplina cuando sea necesaria, todo para que puedan crecer y lograr más de lo que logramos nosotros. Los grandes líderes quieren exactamente lo mismo. Quieren brindar a su equipo las oportunidades, la educación, la disciplina, construir su confianza, darles las oportunidades de intentar y fallar, todo para que puedan lograr más de lo que podríamos imaginar para nosotros mismos. Los grandes líderes nunca sacrificarían a las personas para salvar los números. Antes sacrificarían los números para salvar a las personas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Simon Sinek, escritor y motivador inglés",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:33.694Z\"},\"slug\":\"lo-que-esta-haciendo-sim-con-bam\",\"title\":\"Lo que está haciendo SIM con BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Muchas (probablemente la mayoría) de las actividades de BAM, con SIM se están haciendo relativamente en pequeña escala.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Ixwk4TdhZFMfxfovAri11/d29f85fc875114fea3caafeaf2717bb2/doc-4_6.jpg\",\"width\":425,\"height\":270,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:33.694Z"
+  },
+  "slug": "lo-que-esta-haciendo-sim-con-bam",
+  "title": "Lo que está haciendo SIM con BAM",
+  "publishDate": "2011-05-01T00:04:00.000Z",
+  "description": "Muchas (probablemente la mayoría) de las actividades de BAM, con SIM se están haciendo relativamente en pequeña escala.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/Ixwk4TdhZFMfxfovAri11/d29f85fc875114fea3caafeaf2717bb2/doc-4_6.jpg",
+   "width": 425,
+   "height": 270,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas (probablemente la mayoría) de las actividades de BAM, con SIM se están haciendo relativamente en pequeña escala. Tenemos unos pocos misioneros, que están ejecutando actividades empresariales, que requieren de una gran inversión de capital. Por lo general se emplean unas 20 personas locales. Estas empresas están casi siempre centradas en transformar a los individuos y a sus comunidades al proporcionarles un ingreso. La gente local es capaz de aprender cómo los cristianos viven y hacen negocios mediante la observación de los que dirigen el negocio. Los empleados y sus familias tienen la oportunidad de escuchar el Evangelio y ser evangelizados por una relación de amistad y así, las personas vienen a Cristo de esta manera. Acá hay algunos ejemplos de las actividades de BAM que ya se están realizando, asociadas con SIM: • Dictando clases de idiomas (español, inglés, hindi, chino mandarín). • Fabricando productos de artesanía (juguetes, joyas, recuerdos de madera). • Una empresa para el desarrollo de tecnologías de información (sitios web y bases de datos). • Cafeterías para estudiantes universitarios. • Consultorías en educación y negocios. • Agencias de viaje. • Programas para micro-créditos. • Equipo para servicios bancarios. • Fábrica de alimentos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aquellos que deseen servir en los ministerios de BAM como estos, necesitan experiencia en negocios y en el ministerio. Por encima de todo, necesitan una pasión para servir a Cristo en contextos interculturales y de ser parte de su maravillosa “agenda” del Reino para construir su iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  }
+ }
+}

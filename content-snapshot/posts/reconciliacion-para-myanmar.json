@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:54.920Z\"},\"slug\":\"reconciliacion-para-myanmar\",\"title\":\"Reconciliación para Myanmar\",\"publishDate\":\"2013-06-01T00:08:00.000Z\",\"description\":\"La facilitación de leyes de importación ha inundado a Yangon con nuevos carros y más tráfico.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2iTgnGKaWR7tlKIhyw2JYZ/1a79b8f9ea2ddefe45de363da5f06471/doc-8_3.jpg\",\"width\":541,\"height\":290,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:54.920Z"
+  },
+  "slug": "reconciliacion-para-myanmar",
+  "title": "Reconciliación para Myanmar",
+  "publishDate": "2013-06-01T00:08:00.000Z",
+  "description": "La facilitación de leyes de importación ha inundado a Yangon con nuevos carros y más tráfico.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2iTgnGKaWR7tlKIhyw2JYZ/1a79b8f9ea2ddefe45de363da5f06471/doc-8_3.jpg",
+   "width": 541,
+   "height": 290,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La facilitación de leyes de importación ha inundado a Yangon con nuevos carros y más tráfico. Muchos de los jóvenes experimentan usando ropas o cortes de cabello con estilo coreano u occidental. Los celulares que una vez eran un signo de una clase de elite ahora son más ampliamente comprados por la clase trabajadora. Incluso los vendedores callejeros de jugo de caña de azúcar se han actualizando, del uso de las máquinas manuales a las eléctricas con generadores.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cuál será el resultado de esta inundación de cambios? Solo el tiempo lo dirá. Una cosa permanecerá igual. La gente aquí es esencialmente la misma como en todas partes. Necesitan que su corazón de piedra se torne en un corazón de carne por el poder del Espíritu Santo. Incluso mientras escribo hay noticias de nuevos disturbios alrededor del país y ello va en aumento. El odio profundamente arraigado permanece latente hasta que una pequeña chispa se convierte en una llama incontrolable. El efecto es la destrucción de las relaciones y las comunidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Qué podemos hacer frente a semejante odio en ambas partes? ¿Cómo pueden los vecinos que han quemado los hogares de los otros reconciliarse? Nos sentimos impotentes ante nuestra propia incapacidad. Nuestro dominio del lenguaje está solo a un nivel funcional, ni siquiera cerca de poder abordar el problema del corazón.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estamos confiados en que Dios nos ha traído aquí en este momento para ser ministros de reconciliación entre Dios y los hombres. Estamos convencidos de que por las oraciones de sus hijos Dios reconciliará a la gente con Él mismo y entre ellos, en Myanmar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Juan",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  }
+ }
+}

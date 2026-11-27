@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:12.585Z\"},\"slug\":\"la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\",\"title\":\"La capacitación tecnológica es  necesaria para los misioneros\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Los candidatos misioneros deben cumplir con cierto perfil, de acuerdo con el área de servicio en la que se vayan a desempeñar. Pero, junto con la capacitación bíblica, de liderazgo y manejo de equipos, ¿será importante que se capaciten también en el uso de la tecnología?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32rqQIMtAEgdFs2VL3tDYK/349cb9c357b2b37bbc5b4a67b412274d/sin_titulo_16.png\",\"width\":696,\"height\":609,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:57:12.585Z"
+  },
+  "slug": "la-capacitacion-tecnologica-es-necesaria-para-los-misioneros",
+  "title": "La capacitación tecnológica es  necesaria para los misioneros",
+  "publishDate": "2021-04-18T00:00:00.000Z",
+  "description": "Los candidatos misioneros deben cumplir con cierto perfil, de acuerdo con el área de servicio en la que se vayan a desempeñar. Pero, junto con la capacitación bíblica, de liderazgo y manejo de equipos, ¿será importante que se capaciten también en el uso de la tecnología?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/32rqQIMtAEgdFs2VL3tDYK/349cb9c357b2b37bbc5b4a67b412274d/sin_titulo_16.png",
+   "width": 696,
+   "height": 609,
+   "description": "Hero blog image for <a href=\"/blog/2021-04/la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para Jean Paul Gotopo, Director de la Escuela Nacional de Misiones de Las Asambleas de Dios del Perú y profesor en el Curso Internacional de Lingüística, Traducción y Alfabetización (CILTA), esta capacitación sí debe darse, pues lo exige la era en la que vivimos y va de acuerdo con la capacidad de adaptación que necesita el misionero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“El papel y la escritura en tiempos de Pablo, era un recurso tecnológico muy vanguardista, y Pablo usó ese recurso, adaptándose a este, para hacer llegar el mensaje a muchas iglesias, y muchas de esas cartas la tenemos actualmente con nosotros gracias a la perdurabilidad de esa tecnología. De esta manera, al adaptarnos a la tecnología, podemos generar mucho provecho”, comentó Jean Paul.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Pero esa adaptabilidad no es la única razón. Por su parte, Ivette Dueñas, movilizadora en el ministerio con niños y creadora de la página @Ive_Kids en Instagram, considera que esto aportar en el trabajo con las nuevas generaciones, quienes son las que más se relacionan con las nuevas tecnologías y las aprovechan al máximo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Los misioneros deben ser capacitados en el manejo de la tecnología. Esto aportaría en el trabajo con nuevas generaciones. A donde quieras que vayas habrá niños, por ende, padres de familia, niñeras que forman parte de una comunidad, de un país, y los alcanzamos a todos”, mencionó.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para Javier Peralta, la capacitación en la tecnología es importante porque nos ayudará a\nalcanzar los objetivos misioneros. “La tecnología es una vía más, así como la música es una vía más, la fotografía, en todas las áreas. Es una vía más para llevar el evangelio en una forma más rápida y eficaz”, agregó Javier, ingeniero de sonido de Hosanna Woodlands, Director de Alabanza y músico.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  }
+ }
+}

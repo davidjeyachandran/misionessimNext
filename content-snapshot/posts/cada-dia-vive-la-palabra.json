@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:08.143Z\"},\"slug\":\"cada-dia-vive-la-palabra\",\"title\":\"Cada día vive la Palabra\",\"publishDate\":\"2024-03-01T00:22:00.000Z\",\"description\":\"Juana de la Cruz es una mujer que quiere ver cambios en los niños a través del mensaje de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6MgS73H2m4bTpH4kYlCeDn/2627ba318e650528e1ada2b9b8093a58/doc-22_6.jpg\",\"width\":702,\"height\":494,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:08.143Z"
+  },
+  "slug": "cada-dia-vive-la-palabra",
+  "title": "Cada día vive la Palabra",
+  "publishDate": "2024-03-01T00:22:00.000Z",
+  "description": "Juana de la Cruz es una mujer que quiere ver cambios en los niños a través del mensaje de Cristo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6MgS73H2m4bTpH4kYlCeDn/2627ba318e650528e1ada2b9b8093a58/doc-22_6.jpg",
+   "width": 702,
+   "height": 494,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Juana de la Cruz es una mujer que quiere ver cambios en los niños a través del mensaje de Cristo. Ella tuvo el sueño de plantar un Colegio Evangélico en San Juan Cotzal, El Quiché, Guatemala, y hoy es la directora de esta institución. ¿Cómo puedes influenciar a otros a través de tu fe?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A través de nuestro testimonio, procurando cada día vivir la Palabra de Dios. ¿Qué cosas prácticas haces para vivir tu fe?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ser coherente con nuestras palabras y actos/hechos. Trabajar con responsabilidad, honradez y pasión tratando de agradar a Dios. ¿Cómo debe ser el impacto de vivir tu fe en tus círculos sociales?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ganar el respeto de las personas, confianza, sobre todo los estudiantes y padres de familia que se acercan para consejería. ¿Has sentido en más de alguna ocasión la presión de decidir cómo mantenerte firme en vivir tu fe ante un tema ético?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En una reunión con padres de familia, uno tomó la palabra y con mucha autoridad ordenó que se desfilara en la feria patronal del municipio. En ese momento, me asusté, pero no podía permitirlo. Gracias a Dios, yo tenía mi Biblia cerca y con todo respeto, les expliqué que el Centro Educativo es cristiano y que la máxima autoridad es la Biblia, El Señor me dio valor para decir que si no estaban de acuerdo podían retirar a sus hijos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando lo escucharon, casi todos en una sola voz dijeron: respetamos la filosofía del Colegio. Cuando explico esta experiencia siento gozo. La gloria y la honra sean para Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

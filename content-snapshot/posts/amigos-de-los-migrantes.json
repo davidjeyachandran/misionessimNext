@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:34.568Z\"},\"slug\":\"amigos-de-los-migrantes\",\"title\":\"Amigos de los migrantes\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Se estima que hay más de 6.7 millones de migrantes en Malasia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/K48qemLAWso7mftfZNva0/86623b1c0437f095e449d83ab1759425/pexels-marcelo-renda-4213026.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:34.568Z"
+  },
+  "slug": "amigos-de-los-migrantes",
+  "title": "Amigos de los migrantes",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "Se estima que hay más de 6.7 millones de migrantes en Malasia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/K48qemLAWso7mftfZNva0/86623b1c0437f095e449d83ab1759425/pexels-marcelo-renda-4213026.jpg",
+   "width": 5472,
+   "height": 3648,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Migrant Ministry Klang (MMK) comenzó hace 15 años con la misión de amar a Dios y amar al prójimo como ellos mismos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su objetivo era llevar el Evangelio a los trabajadores migrantes que vivían en la zona de Klang. Sin embargo, a lo largo de los años, han extendido su ayuda hasta los refugiados y los que están en necesidad.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“No hay seres humanos ilegales en el mundo porque todos son creados a imagen de Dios. Nuestros objetivos son el rescate, alivio, recuperación y rehabilitación”, dijo Andrew Ng, presidente fundador de MMK.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "MMK cuenta con un centro de acogida donde cuidan de los refugiados que llegan sin sus padres. También tienen una escuela de refugiados apoyado por el ACNUR. Hasta la fecha asisten unos 430 estudiantes de seis países diferentes, como Birmania, Pakistán, Sri Lanka, Bangladesh e Indonesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esta escuela es para niños y adolescentes de 4 a 17 años, y ofrecen clases semanalmente, con la meta de ayudarles a formar su carácter, en las que las historias bíblicas constituyen los principales materiales Amigos de los migrantes didácticos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al convertirse estos niños en adultos jóvenes, se inicia ‘proyectos de habilidades para la vida’ como acuaponía (integración del cultivo de pescado e hidroponía), agricultura urbana (cultivo de hortalizas en tambores para aumentar la densidad de plantas), “Tiendas de las Segundas Oportunidades” (donde se venden bienes usados) y jabones “Toque de la Naturaleza” (jabones especiales hechos a mano).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Andrew Ng finaliza: “nos comprometemos con estos migrantes, establecemos una relación de confianza y en su momento oportuno, se les comparte el mensaje de salvación y se hacen discípulos”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

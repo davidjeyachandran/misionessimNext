@@ -1,0 +1,131 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:12.504Z\"},\"slug\":\"que-es-el-nomadismo\",\"title\":\"¿Qué es el nomadismo? Definición y los 3 tipos de nómadas\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"El nomadismo no se define solo por moverse de lugar, sino por una cosmovisión. Conoce los tres tipos de pueblos nómadas: pastores, cazadores-recolectores e itinerantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/366Reb8q2djvkCDfNtNHLf/a844891f00529d2ae82be5c60db863f0/nomadas_0.jpg\",\"width\":780,\"height\":439,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/que-es-el-nomadismo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-16T03:19:12.504Z"
+  },
+  "slug": "que-es-el-nomadismo",
+  "title": "¿Qué es el nomadismo? Definición y los 3 tipos de nómadas",
+  "publishDate": "2020-09-26T00:00:00.000Z",
+  "description": "El nomadismo no se define solo por moverse de lugar, sino por una cosmovisión. Conoce los tres tipos de pueblos nómadas: pastores, cazadores-recolectores e itinerantes.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/366Reb8q2djvkCDfNtNHLf/a844891f00529d2ae82be5c60db863f0/nomadas_0.jpg",
+   "width": 780,
+   "height": 439,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/que-es-el-nomadismo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Esto quiere decir que no todos los que están en movimiento (emigrantes y refugiados, por ejemplo) sean nómadas. También significa que algunos pueblos establecidos en realidad son nómadas",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Tres tipos de nomadismo",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "pastores:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " los que poseen rebaños de ovejas, ganado, camellos, yaks, renos u otros animales. Son personas que viven y se mueven con sus animales y dependen de ellos para su sustento.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Cazadores-recolectores:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " aquellos que se mantienen en movimiento y viven de la caza de animales, recolección de bayas, semillas y otras plantas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Peripatético (itinerante) o \"nomadismo de servicio\":",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " se establecen por una temporada o más en un área ofreciendo servicios a través de ciertas habilidades que poseen, creando una relación simbiótica con las comunidades sedentarias. Estos pueden ser comerciantes de caballos, artesanos, herreros, o poseen toda una amplia gama de habilidades y servicios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

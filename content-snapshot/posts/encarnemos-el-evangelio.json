@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:44.971Z\"},\"slug\":\"encarnemos-el-evangelio\",\"title\":\"Encarnemos el Evangelio\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"La contextualización es presentar el evangelio de una manera relevante sin cambiar las verdades bíblicas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3gTULjZGkQZ1g4XfmIqAFR/965d1c56be76662cf3a29c614ecb89c0/pexels-pixabay-220326.jpg\",\"width\":4470,\"height\":3352,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:44.971Z"
+  },
+  "slug": "encarnemos-el-evangelio",
+  "title": "Encarnemos el Evangelio",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "La contextualización es presentar el evangelio de una manera relevante sin cambiar las verdades bíblicas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3gTULjZGkQZ1g4XfmIqAFR/965d1c56be76662cf3a29c614ecb89c0/pexels-pixabay-220326.jpg",
+   "width": 4470,
+   "height": 3352,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Probablemente de la manera en que aprendemos las verdades bíblicas será la manera en que las enseñemos a otros. Esto puede ser problemático. “Para que el evangelio reciba una respuesta inteligente, ya sea positiva o negativa, debe haber comunicación efectiva.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Comunicación que tenga en consideración el punto de contacto entre el mensaje y la cultura de los oyentes. No puede existir una verdadera evangelización a menos que el evangelio confronte valores culturales y esquemas de pensamiento”, dice René Padilla, teólogo y autor.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El deseo de Dios es que Su Palabra se haga carne en la iglesia y, a través de ella, en cada contexto cultural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Debemos entrar en un proceso de hacer el Evangelio entendible y accesible dentro de un contexto cultural en particular, sin perder la verdad y la integridad del mensaje original. A este proceso se llama, contextualización.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nosotros deberíamos buscar cuidadosamente la diferencia entre el Verdadero Evangelio y Tradición Cultural. Siguiendo el ejemplo de Jesús, sus discípulos deben encarnar el Evangelio en todos los pueblos y culturas de la tierra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El obrero no debe presentar equivocadamente su cultura como si fuera un modelo de Evangelio, cada pueblo tiene una cultura y una historia diferente.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Aprende a apreciar a la gente en sus propias formas, aunque sea un hombre viejo y sin dientes. Escucha y aprende hasta que descubras las cosas en su folklore, religión y cultura para ayudarles a comunicar mejor el Evangelio” dice George Patterson, autor y teólogo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Presentemos la verdad del evangelio en todo el mundo dentro del contexto de cada cultura.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

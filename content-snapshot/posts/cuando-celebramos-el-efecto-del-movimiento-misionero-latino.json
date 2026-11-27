@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:39:00.926Z\"},\"slug\":\"cuando-celebramos-el-efecto-del-movimiento-misionero-latino\",\"title\":\"¿Cuándo celebramos el efecto del movimiento misionero latino?\",\"publishDate\":\"2025-06-01T00:34:00.000Z\",\"description\":\"A veces creemos que el gran triunfo es cuando un misionero sale al campo, la iglesia celebra y dice, ya lo logramos, pero ese sólo es el principio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31POyxqRChRz0OJ0qsJE9r/92776855b62510bd3ccf836b6fdd271b/doc-34_3.jpg\",\"width\":770,\"height\":856,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:39:00.926Z"
+  },
+  "slug": "cuando-celebramos-el-efecto-del-movimiento-misionero-latino",
+  "title": "¿Cuándo celebramos el efecto del movimiento misionero latino?",
+  "publishDate": "2025-06-01T00:34:00.000Z",
+  "description": "A veces creemos que el gran triunfo es cuando un misionero sale al campo, la iglesia celebra y dice, ya lo logramos, pero ese sólo es el principio.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/31POyxqRChRz0OJ0qsJE9r/92776855b62510bd3ccf836b6fdd271b/doc-34_3.jpg",
+   "width": 770,
+   "height": 856,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces creemos que el gran triunfo es cuando un misionero sale al campo, la iglesia celebra y dice, ya lo logramos, pero ese sólo es el principio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces celebramos cuando el misionero ya ha logrado estar en el campo algunos años, un par de años, cuando aprendió el idioma y está bien, hay que celebrarlo, pero eso sólo es el arranque.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luego, se logran algunos creyentes o se establece una iglesia o algo así y ese es un gran avance, pero realmente no es la meta final.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero cuando los nuevos creyentes comparten el evangelio con otros que llegan a Cristo y que hacen discípulos de otros y se multiplican los discípulos más y más, una especie de efecto dominó que no se puede parar. La multiplicación de discípulos en medio de los no alcanzados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director SIM Latinoamerica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Haz discípulos construyendo",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "relaciones auténticas y utilizando tus profesiones, habilidades y pasatiempos en uno de los 70 países donde tenemos equipos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Administración y liderazgo • Agricultura y cuidado del Ganado • Artes Creativas • Desarrollo comunitario • Consejería • Construcción y Mantenimiento • Contabilidad y Finanzas • Deportes • Discipulado • Educación • Educación Teológica • Emprendimiento y negocios misionales • Evangelismo • Salud • Ingeniería • Justicia Social • Medios y Comunicaciones • Ministerio Infantil • Ministerios de Compasión y Refugiados • Movilización • Música • Narración de Historias • Pastoreo • Plantación de Iglesias • Tecnología de la Información • Trabajo con Jóvenes",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

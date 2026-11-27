@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.395Z\"},\"slug\":\"ideas-para-prepararte-mejor-y-aprovechar-las-oportunidades-que-dios-nos-da\",\"title\":\"Ideas para prepararte mejor y aprovechar las oportunidades que Dios nos da\",\"publishDate\":\"2026-09-01T00:23:00.000Z\",\"description\":\"1. Caminatas de oración: Visita barrios y ora por quienes aún no conocen a Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/19Ew7lkWHC3p4kU8ohsBZI/66f38ac70df7c63bd31ad877ba8df0c6/conectando-con-la-comunidad-portada.jpg\",\"width\":768,\"height\":1087,\"description\":\"Portada de la edición «Conectando con la comunidad» de la Revista VAMOS.\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.395Z"
+  },
+  "slug": "ideas-para-prepararte-mejor-y-aprovechar-las-oportunidades-que-dios-nos-da",
+  "title": "Ideas para prepararte mejor y aprovechar las oportunidades que Dios nos da",
+  "publishDate": "2026-09-01T00:23:00.000Z",
+  "description": "1. Caminatas de oración: Visita barrios y ora por quienes aún no conocen a Cristo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/19Ew7lkWHC3p4kU8ohsBZI/66f38ac70df7c63bd31ad877ba8df0c6/conectando-con-la-comunidad-portada.jpg",
+   "width": 768,
+   "height": 1087,
+   "description": "Portada de la edición «Conectando con la comunidad» de la Revista VAMOS."
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Caminatas de oración: Visita barrios y ora por quienes aún no conocen a Cristo. 2. Simulación de conversaciones: Practica cómo compartir el Evangelio en situaciones cotidianas, con gracia y claridad. 3. Aprender a compartir con claridad y amor: Supera el miedo y el rechazo confiando en el poder del Espíritu Santo. 4. Ver a las personas como individuos amados: No como “proyectos”, sino como seres creados a imagen de Dios. 5. Orar intencionalmente por amigos, compañeros o vecinos: Intercede por ellos para que conozcan a Cristo. 6. Escuchar con atención: Construye confianza y comparte el Evangelio con humildad y sencillez. 7. Usar tus hobbies y contactos: Aprovecha tus pasiones (deporte, música, arte, tecnología) como puentes para relacionarte y abrir conversaciones sobre la fe. 8. Conocer a las personas y cuidar de ellas: La cercanía genuina despierta interés y abre corazones. 9. Buscar puertas abiertas y ser fiel: Sé sensible a las oportunidades que Dios pone delante de ti y responde con obediencia, aunque sean pasos pequeños.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

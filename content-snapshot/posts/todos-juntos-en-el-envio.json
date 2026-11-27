@@ -1,0 +1,391 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:15.592Z\"},\"slug\":\"todos-juntos-en-el-envio\",\"title\":\"Todos Juntos en el Envío\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"La Iglesia Enviando Juntamente con la Agencia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4lETZEjpZJqn4uIb4Yd5Gz/1de26b76ba58ffb73dddcff33fff3a42/pexels-fauxels-3184398.jpg\",\"width\":6000,\"height\":3887,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:01:15.592Z"
+  },
+  "slug": "todos-juntos-en-el-envio",
+  "title": "Todos Juntos en el Envío",
+  "publishDate": "2014-07-01T00:00:00.000Z",
+  "description": "La Iglesia Enviando Juntamente con la Agencia",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4lETZEjpZJqn4uIb4Yd5Gz/1de26b76ba58ffb73dddcff33fff3a42/pexels-fauxels-3184398.jpg",
+   "width": 6000,
+   "height": 3887,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Participación de la Iglesia Local",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La iglesia local es la que envía (cobertura moral, espiritual y económico total) al misionero, esto es responsabilidad de la Iglesia, no de la agencia. El misionero no deja de ser oveja del pastor y miembro de la iglesia local, el misionero es una extensión de su iglesia, es una parte en el cumplimiento de la Gran Comisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su responsabilidad hacia el misionero es:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Nunca Olvidarlo (ni en oración, ni financieramente). Es trabajo en equipo, el misionero nunca logrará nada sin el apoyo de la iglesia local.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Recibirá por parte del misionero un reporte mensual, para que estén informados a detalle de la situación que está viviendo y el avance en el campo de trabajo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Debe brindar apoyo desde el momento en que reconozca su llamado.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Se responsabiliza de darle una buena preparación.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Esta entidad es más activo cuando el misionero se encuentra en su país de origen, pero siempre es importante mantener contacto de lejos también.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Participación de la Agencia",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una agencia es una entidad que trabaja con la iglesia local para ayudarle a que el candidato llegue al campo. La agencia solo envía con la bendición y colaboración de la iglesia local.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Su principal función es proveer la logística necesaria para la llegada del obrero al campo y poner a su disposición los recursos (humanos y de trabajo) con lo que cuente, para el desarrollo efectivo del misionero y la misión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dará supervisión y cuidado pastoral en el campo, pero esto no invalida la posibilidad que la iglesia enviadora lo haga.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Marcará la estrategia a seguir, de acuerdo a su conocimiento del campo, la que considere más conveniente.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Dará la asesoría en cuanto a las situaciones legales que se pudieran presentar, así como todo tipo de trámite y papeleo. Ayuda con los detalles prácticos de establecerse en el nuevo país y ministerio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Tiene informes y entrevistas periódicas, talleres, y retiros espirituales para renovar el ánimo espiritual y emocional. Ofrece el sentido de familia o equipo con los misioneros en el campo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Participación del Misionero",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Hay una dimensión personal que le corresponde en cuanto a su propio cuidado: Debe mantener a la agencia, equipo e iglesia enviadora informados de sus necesidades.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cultivar su espiritualidad de tal forma que pueda sobrevivir por largos períodos de tiempo sin el apoyo al que estaba acostumbrado en su iglesia local.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Debe formar un grupo cercano de apoyo con los que podrá compartir con mayor libertad sus necesidades y buscar ayuda cuando la necesite.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Debe tomar iniciativa en todos los pasos en su envío y su servicio en el campo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  }
+ }
+}

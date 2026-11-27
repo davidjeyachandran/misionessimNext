@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:20.203Z\"},\"slug\":\"vayan-pronto\",\"title\":\"Vayan pronto\",\"publishDate\":\"2024-09-01T00:19:00.000Z\",\"description\":\"Jesús dijo “vayan” muchas veces, pero solo una vez dijo “vayan pronto”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/TocyA09eHUB9uhirEdMJx/1a916fbbc224ff494b098fb1364e4ce2/doc-19_4.jpg\",\"width\":423,\"height\":318,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:20.203Z"
+  },
+  "slug": "vayan-pronto",
+  "title": "Vayan pronto",
+  "publishDate": "2024-09-01T00:19:00.000Z",
+  "description": "Jesús dijo “vayan” muchas veces, pero solo una vez dijo “vayan pronto”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/TocyA09eHUB9uhirEdMJx/1a916fbbc224ff494b098fb1364e4ce2/doc-19_4.jpg",
+   "width": 423,
+   "height": 318,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jesús dijo “vayan” muchas veces, pero solo una vez dijo “vayan pronto”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Cuando el siervo regresó, le comunicó todo esto a su señor. Entonces el dueño de la casa se enojó, y le dijo a su siervo: “Ve enseguida por las plazas y por las calles de la ciudad, y trae acá a los pobres, a los mancos, a los cojos y a los ciegos.” Lucas 14:21",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Consideremos lo siguiente en nuestro trabajo misional. Las personas con alguna discapacitad necesitan del Evangelio a través del toque práctico y compasivo. Pero también requieren ser empoderados con un discipulado que les permita desarrollar sus dones para edificar el Reino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestra Misión: Buscamos desafiar a la iglesia y entrenarla para ser inclusiva, tocando y empoderando de manera más efectiva a familias afectadas por discapacidades, ayudándoles de manera integral.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como el hombre que estaba esperando que alguien lo tocara y lo llevara al pozo (Juan 5:6-9), CARE Inclusion tiene como objetivo tocar y abrazar a los más vulnerables para satisfacer sus necesidades integrales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  }
+ }
+}

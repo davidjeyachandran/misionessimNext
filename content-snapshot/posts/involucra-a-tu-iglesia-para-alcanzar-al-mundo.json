@@ -1,0 +1,173 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:07.329Z\"},\"slug\":\"involucra-a-tu-iglesia-para-alcanzar-al-mundo\",\"title\":\"Involucra a Tu Iglesia para Alcanzar al Mundo\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"“No son menos que nosotros, sino son nuestros hermanos menores, y la Palabra es clara cuando dice que si hacemos algo por nuestros menores, lo estamos haciendo por el Señor (Mateo 25:35-40).” Elizabeth Takury, sirviendo en Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iI2B9zq5hL79d5myWfzmU/443b3691b78cd3855f9bcbcae1bd58ec/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":983,\"height\":535,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:07.329Z"
+  },
+  "slug": "involucra-a-tu-iglesia-para-alcanzar-al-mundo",
+  "title": "Involucra a Tu Iglesia para Alcanzar al Mundo",
+  "publishDate": "2014-11-01T00:00:00.000Z",
+  "description": "“No son menos que nosotros, sino son nuestros hermanos menores, y la Palabra es clara cuando dice que si hacemos algo por nuestros menores, lo estamos haciendo por el Señor (Mateo 25:35-40).” Elizabeth Takury, sirviendo en Perú.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5iI2B9zq5hL79d5myWfzmU/443b3691b78cd3855f9bcbcae1bd58ec/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
+   "width": 983,
+   "height": 535,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Iglesia de Cristo sin duda necesita estar involucrada en estos temas. En este sentido, hay ideas prácticas que podemos desarrollar en la iglesia para promover el involucramiento de hermanos con discapacidad en el llamado de Dios, tales como:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Reuniones dominicales especiales que contengan este enfoque del ministerio a las personas con discapacidad en tu país y el mundo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Invitar a discípulos, pastores o misioneros con discapacidad para que compartan su testimonio con la Iglesia.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Organizar actividades especiales en las iglesias (deportivas, culturales, evangelísticas) cuyos invitados principales sean personas con discapacidad y sus familiares.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Organizar a la Iglesia para llevar a cabo visitas a las agencias misioneras, ministerios y organizaciones que trabajan especializadamente en la atención a personas con discapacidad.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Participar en las actividades y eventos organizados por estas instituciones a través del voluntariado, patrocinio o programas de apadrinamiento.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Aziel Figueroa, intérprete de señas en Venezuela.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

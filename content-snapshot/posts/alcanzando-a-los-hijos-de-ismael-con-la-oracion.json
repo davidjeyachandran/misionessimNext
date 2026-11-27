@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:58.889Z\"},\"slug\":\"alcanzando-a-los-hijos-de-ismael-con-la-oracion\",\"title\":\"Alcanzando a los hijos de Ismael con la oración\",\"publishDate\":\"2015-02-01T00:36:00.000Z\",\"description\":\"Un día salimos para nuestra caminata de oración como lo hacíamos todas las mañanas, por diferentes zonas de la ciudad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg\",\"width\":543,\"height\":768,\"description\":\"Conociendo el Mundo Musulmán: 2015 febrero\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:58.889Z"
+  },
+  "slug": "alcanzando-a-los-hijos-de-ismael-con-la-oracion",
+  "title": "Alcanzando a los hijos de Ismael con la oración",
+  "publishDate": "2015-02-01T00:36:00.000Z",
+  "description": "Un día salimos para nuestra caminata de oración como lo hacíamos todas las mañanas, por diferentes zonas de la ciudad.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg",
+   "width": 543,
+   "height": 768,
+   "description": "Conociendo el Mundo Musulmán: 2015 febrero"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un día salimos para nuestra caminata de oración como lo hacíamos todas las mañanas, por diferentes zonas de la ciudad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ese día fuimos a un mercado donde venden todo tipo de mercadería y al pasar por un almacén de telas, un niño se me acercó diciendo que su malik (jefe) me mandó a llamar, estaba sorprendida por qué los hombres musulmanes no hablan con las mujeres, mucho menos extrañas a su familia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fuimos al almacén y le preguntamos por qué me mandó a llamar, él nos dijo que había estado orando a Dios por su hija enferma. Su casa estaba en una aldea a más de 7 horas de viaje, él iría ese fin de semana, pero temía que ella muera antes de que él vuelva a su casa ese día.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando me vió pasar, él me dijo que sintió que Dios le dijo que yo debía orar por su hija. Le dije que oraría en el nombre de Jesús, él aceptó, luego nos pidió el número de teléfono y a los 2 días nos llamó diciéndonos que llegó a su pueblo y encontró a su hija sana. Él y toda su familia querían conocer más de Jesús. Así fue como empezamos una iglesia en su casa y él y toda su familia empezaron a seguir a Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por Julieta, ecuatoriana quien sirvió en el Sudeste Asiático",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

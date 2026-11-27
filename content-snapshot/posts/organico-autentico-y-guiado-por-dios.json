@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.253Z\"},\"slug\":\"organico-autentico-y-guiado-por-dios\",\"title\":\"Orgánico, auténtico y guiado por Dios\",\"publishDate\":\"2026-09-01T00:31:00.000Z\",\"description\":\"Este año se visitó una comunidad que había sido desplazada después de que una fuerte inundación del río Ucayali destruyera su asentamiento original.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/38NVat5EUBBdhhJsAG1tOI/5344f736884885ef9a40b148554413c7/doc-31_3.jpg\",\"width\":988,\"height\":552,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.253Z"
+  },
+  "slug": "organico-autentico-y-guiado-por-dios",
+  "title": "Orgánico, auténtico y guiado por Dios",
+  "publishDate": "2026-09-01T00:31:00.000Z",
+  "description": "Este año se visitó una comunidad que había sido desplazada después de que una fuerte inundación del río Ucayali destruyera su asentamiento original.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/38NVat5EUBBdhhJsAG1tOI/5344f736884885ef9a40b148554413c7/doc-31_3.jpg",
+   "width": 988,
+   "height": 552,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Este año se visitó una comunidad que había sido desplazada después de que una fuerte inundación del río Ucayali destruyera su asentamiento original. Tras trasladarse a una nueva ubicación, la comunidad quedó sin iglesia y con escasa infraestructura comunitaria. Una jornada médica realizada en el lugar permitió el primer acercamiento y abrió las puertas para establecer relaciones de confianza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A partir de esa experiencia, la comunidad mostró una actitud receptiva hacia el apoyo recibido y solicitó orientación a los creyentes de Pucallpa sobre cómo trabajar con los niños. Un mes después, dieron un paso significativo al comprometerse a enviar participantes para capacitarse con Sport Friends, a pesar de que aún no eran cristianos. Entre los enviados había un niño de 10 años y dos adolescentes de 14 y 15 años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Fue difícil porque nos preguntamos cómo estos niños iban a ir a predicar o ser el inicio de la plantación de una iglesia. Pero pensamos: ‘Bueno, la capacitación es una oportunidad’”, comentó Natán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La decisión pronto mostró resultados inesperados. El niño de 10 años regresó a su comunidad profundamente motivado y comenzó a reunir a otros niños. Poco tiempo después, se acercó al pastor y le dijo: “Pastor, tengo un grupo de 15 niños; venga y entrénelos”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con el paso de las visitas, el entusiasmo de la comunidad siguió creciendo. Actualmente, los líderes locales se han comprometido a involucrar también a adultos en el proceso, y ya se están realizando planes para que, en el futuro, pueda establecerse una iglesia en la comunidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para Natán, esta experiencia demuestra la importancia de permitir que el ministerio surja de manera natural dentro de cada contexto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Tenemos que interesarnos y salirnos un poquito de la estructura de que tiene que ser un adulto o tiene que ser de cierta manera. Debemos permitir que cada comunidad crezca en su propia forma, de manera orgánica, de acuerdo con su contexto, y no imponer cómo creemos nosotros que debería ser”, afirmó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

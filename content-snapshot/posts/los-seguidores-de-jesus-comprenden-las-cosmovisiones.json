@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:56.019Z\"},\"slug\":\"los-seguidores-de-jesus-comprenden-las-cosmovisiones\",\"title\":\"Los seguidores de Jesús comprenden las cosmovisiones\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"¿Qué entendemos por cosmovisión? Probablemente un concepto desafiante para algunos cristianos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/xuIjtyPF4lK8Xdqa1WyTS/3f4179dd5a5a2f7a5fa5d1aede5a96ad/screenshot_2021-10-28_at_15-20-22_apolgeticavamosoct21_pdf.png\",\"width\":469,\"height\":327,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:29:56.019Z"
+  },
+  "slug": "los-seguidores-de-jesus-comprenden-las-cosmovisiones",
+  "title": "Los seguidores de Jesús comprenden las cosmovisiones",
+  "publishDate": "2021-10-01T00:00:00.000Z",
+  "description": "¿Qué entendemos por cosmovisión? Probablemente un concepto desafiante para algunos cristianos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/xuIjtyPF4lK8Xdqa1WyTS/3f4179dd5a5a2f7a5fa5d1aede5a96ad/screenshot_2021-10-28_at_15-20-22_apolgeticavamosoct21_pdf.png",
+   "width": 469,
+   "height": 327,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Qué entendemos por cosmovisión? Probablemente un concepto desafiante para \nalgunos cristianos. Se le podría considerar como un conjunto de ideas o creencias que permiten poder interpretar el mundo: “Es la manera de ver el mundo, pero es bueno enfatizar que esto ya está allí antes de ver o escuchar algo, es la red de nuestras presuposiciones” define Josh Parsley, misionero con SIM Ecuador.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Todos cargamos con una serie de convicciones que contienen nuestras grandes columnas que estabilizan nuestra vida, los seguidores de Jesús tenemos la responsabilidad de desarrollar una cosmovisión cristiana, basada en la palabra de Dios, y así todas las personas desarrollan un sistema de creencias que impulsan sus propias historias y moldean así las ideas de los demás.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando hablamos de apologética y la importancia de la defensa de la fe en estos tiempos, es importante entender que es vital poder examinar las diferentes cosmovisiones para ser efectivos al momento de ser partes del diálogo: “antes de dar evidencias, tenemos que entender que no todos comparten nuestra cosmovisión. Van a reinterpretar la evidencia según su propia cosmovisión”, dijo Josh.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La cosmovisión cristiana es contracultural, lo cual nos lleva a ser parte de una gran batalla desde la mente y entender la importancia de abordar basados en una cosmovisión sólida nos ayudará a entenderla como una gran tarea de, no solo de cada cristiano de manera individual; sino, de toda la Iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

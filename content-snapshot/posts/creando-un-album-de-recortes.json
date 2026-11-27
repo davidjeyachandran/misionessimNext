@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:12.497Z\"},\"slug\":\"creando-un-album-de-recortes\",\"title\":\"Creando un álbum de recortes\",\"publishDate\":\"2011-12-01T00:07:00.000Z\",\"description\":\"Un álbum puede llegar a ser tu mejor manera de presentación con grupos pequeños o reuniones entre amigos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7CmOX4DHcim3PO2yYmXHue/cd29a59176cc6d08b1ece64b982103ae/doc-7_4.jpg\",\"width\":258,\"height\":269,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:12.497Z"
+  },
+  "slug": "creando-un-album-de-recortes",
+  "title": "Creando un álbum de recortes",
+  "publishDate": "2011-12-01T00:07:00.000Z",
+  "description": "Un álbum puede llegar a ser tu mejor manera de presentación con grupos pequeños o reuniones entre amigos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7CmOX4DHcim3PO2yYmXHue/cd29a59176cc6d08b1ece64b982103ae/doc-7_4.jpg",
+   "width": 258,
+   "height": 269,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un álbum puede llegar a ser tu mejor manera de presentación con grupos pequeños o reuniones entre amigos. Los álbumes de fotos han sido efectivos cuando un misionero regresa a casa, tanto como para llevar al campo cuando hace amigos. También es muy bueno para que los hijos de misioneros tengan una herramienta para comunicarse. Los niños quieren mostrar su habitación, su jardín, sus amigos, sus mascotas, etc. Esto ayuda mucho en su proceso de la transición y adaptación. Se puede hacer un álbum casero, cortando y pegando fotos impresas o hacerlo en la computadora e imprimir las páginas diseñadas. Pasos para hacer un álbum 1. Elige varios temas generales (5-15). Unas ideas de categorías pueden ser: una mirada a la gente del lugar, la comida, religión, animales, cultura, tu ministerio, de algunas personas claves, de tu familia, etc. 2. Busca y agrupa las fotos según el tema y ponlos en carpetas diferentes. Usa unas pocas fotos por página (5-7 fotos por tema), para que no pierdas amigos antes de tenerlos. 3. Escribe poco texto que irá en cada página. 4. Puedes crearlo en cualquier programa de diseño y imprimir las páginas. Considera plastificarlas y anillar las hojas. 5. Llévalo contigo siempre. No sabes cuándo ni cuánto te va a servir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

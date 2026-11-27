@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:07.472Z\"},\"slug\":\"el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\",\"title\":\"El trabajo en equipo en la Biblia: Un modelo efectivo\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Noé, Moisés, Aarón y Jur: ejemplos bíblicos de trabajo en equipo y lo que enseñan sobre cumplir juntos la misión de Dios. «Mejor dos que uno» (Eclesiastés 4:9).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tPXh9Lj9vRxWA2QInKEXG/5b4e962fcd58d2e94e79b3a52d8ea191/mi5.png\",\"width\":509,\"height\":274,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-16T03:19:07.472Z"
+  },
+  "slug": "el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo",
+  "title": "El trabajo en equipo en la Biblia: Un modelo efectivo",
+  "publishDate": "2020-01-21T00:00:00.000Z",
+  "description": "Noé, Moisés, Aarón y Jur: ejemplos bíblicos de trabajo en equipo y lo que enseñan sobre cumplir juntos la misión de Dios. «Mejor dos que uno» (Eclesiastés 4:9).",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3tPXh9Lj9vRxWA2QInKEXG/5b4e962fcd58d2e94e79b3a52d8ea191/mi5.png",
+   "width": 509,
+   "height": 274,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al conocer sus historias vemos que, si bien muchas veces había dificultades, trabajar en equipo hacía que las posibilidades de cumplir la meta aumentaran.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En el Antiguo Testamento encontramos a Noé, trabajando con su familia para lograr la construcción del Arca. Jamás lo hubiera podido hacer solo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue necesario contar con cada mano y pie que participó, y juntos lograr hacer realidad la voluntad de Dios (Génesis 6:8-7, 10). Otro de los ejemplos es Moisés. En Números 11:14-17, Moisés le cuenta a Dios lo difícil que era guiar a Israel solo. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El Señor lo sabía, y le pide que reúna a 70 hombres de entre los ancianos, que a partir de ese momento lo asistirían. El trabajo en equipo ayuda a dividir las cargas y hacerlas más ligeras. De igual manera, en Éxodo 17, vemos que mientras Moisés mantuviera los brazos arriba, Israel derrotaría a los amalecitas. En plena batalla, Moisés estaba cansado y no podía solo. Pero Aarón y Jur lo ayudaron, sosteniendo sus brazos y fueron una parte fundamental para lograr la victoria. Estos personajes nos han mostrado que, aunque no siempre es fácil, trabajar en equipo lo hace todo mejor, reconforta el alma y nos recuerda que no estamos solos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Mejor dos que uno, pues obtienen mayor recompensa en sus fatigas. Porque, si caen, uno levantará al otro. Pero, ¡ay si uno cae sin tener a nadie que lo levante!”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Eclesiastés 4:9-10",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-4"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

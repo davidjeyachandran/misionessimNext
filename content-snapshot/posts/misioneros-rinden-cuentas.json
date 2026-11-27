@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:42.181Z\"},\"slug\":\"misioneros-rinden-cuentas\",\"title\":\"Misioneros rinden cuentas\",\"publishDate\":\"2012-05-01T00:08:00.000Z\",\"description\":\"Generalmente el misionero no tiene a un supervisor que está verificando cada una de sus tareas y labores en el campo, ni tampoco alguien que revisa si sus objet\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6JAZcyJG9F5oCdfxsKgS0W\"},\"slug\":\"/mentoria\",\"title\":\"Mentoría\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2jsPVzHyEoy6IljWXj5OQp/89dd1dfa4497a8334369ac9c2cfc478d/doc-8_3.jpg\",\"width\":181,\"height\":197,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:42.181Z"
+  },
+  "slug": "misioneros-rinden-cuentas",
+  "title": "Misioneros rinden cuentas",
+  "publishDate": "2012-05-01T00:08:00.000Z",
+  "description": "Generalmente el misionero no tiene a un supervisor que está verificando cada una de sus tareas y labores en el campo, ni tampoco alguien que revisa si sus objet",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2jsPVzHyEoy6IljWXj5OQp/89dd1dfa4497a8334369ac9c2cfc478d/doc-8_3.jpg",
+   "width": 181,
+   "height": 197,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Generalmente el misionero no tiene a un supervisor que está verificando cada una de sus tareas y labores en el campo, ni tampoco alguien que revisa si sus objetivos se están cumpliendo. Necesitamos recordar siempre que como seres humanos hay una propensión a perder el rumbo y a usar el tiempo en cosas que no son necesariamente la razón por la cual estás en ese país. Por eso, necesitas el apoyo de otros para hacer avanzar el Reino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "David Bredeman, misionero de la EFI (Evangelical Fellowship Internacional) que trabaja en mentoreo y cuidado pastoral de misioneros y pastores, dice que rendir cuentas es sumamente importante, porque hay algo que sucede en el campo misionero que es un arma de doble filo, mayormente el misionero tiene bastante libertad. “Pero con esa libertad no hay mucha supervisión, tenemos que disciplinarnos, abrir nuestro corazón a otros para no caer en la tentación de tomar nuestro propio camino que no está acorde con la voluntad de Dios. Poder rendir cuentas con un mentor: con un amigo, nos ayuda a mantener esa disciplina que nos podría faltar”, dijo Bredeman.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La rendición de cuentas es necesaria no solo en una sino en cada área de la vida del misionero. Rendir cuentas es hablar con otro de una manera sincera sobre lo que está sucediendo en nuestra vida, nuestras dudas, luchas, preocupaciones, derrotas, tentaciones, etc. Antonio Pavón, Director de Movilización Internacional de COMIBAM, dice que la rendición de cuentas ayuda a evitar problemas futuros, detectar alguna luz amarilla que se puede estar prendiendo por ahí, y esto debe hacerse aun desde antes de salir al campo. En todas las áreas, espiritual, moral, sexual, la familia, el dinero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El mentor al cual le rendimos cuentas es alguien de mucha confianza a quien le es permitido hacer las preguntas difíciles, que a nadie le permitiríamos hacer. Pero que nos ayudarán a salir adelante, porque esta persona escuchará con toda sinceridad de parte del misionero, cómo está comportándose y superando situaciones difíciles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mentoria",
+   "title": "Mentoría"
+  }
+ }
+}

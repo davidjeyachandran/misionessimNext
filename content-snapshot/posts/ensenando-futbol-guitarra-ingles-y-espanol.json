@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.512Z\"},\"slug\":\"ensenando-futbol-guitarra-ingles-y-espanol\",\"title\":\"Enseñando fútbol, guitarra, inglés y español\",\"publishDate\":\"2026-09-01T00:17:00.000Z\",\"description\":\"Por siete años participé —y luego involucré a otros obreros— en el alcance de una ONG bien establecida en la comunidad musulmana donde vivíamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Eet95pKibTDT4I4KEH8u1/7c1bece6174b974e79801ef253ad9ac3/doc-17_4.jpg\",\"width\":417,\"height\":574,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:27.512Z"
+  },
+  "slug": "ensenando-futbol-guitarra-ingles-y-espanol",
+  "title": "Enseñando fútbol, guitarra, inglés y español",
+  "publishDate": "2026-09-01T00:17:00.000Z",
+  "description": "Por siete años participé —y luego involucré a otros obreros— en el alcance de una ONG bien establecida en la comunidad musulmana donde vivíamos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/Eet95pKibTDT4I4KEH8u1/7c1bece6174b974e79801ef253ad9ac3/doc-17_4.jpg",
+   "width": 417,
+   "height": 574,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por siete años participé —y luego involucré a otros obreros— en el alcance de una ONG bien establecida en la comunidad musulmana donde vivíamos. A través de este trabajo voluntario logré conocer a muchas familias del área. Inicié como voluntario enseñando inglés y, con el tiempo, se abrieron puertas para enseñar también español, guitarra y fútbol.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lo interesante de esta cooperación es que la ONG era musulmana. Me confiaron el trabajo con jóvenes, niños y adultos. Al inicio pensé que habría problemas por la base bíblica que daba a mis enseñanzas, pero apreciaban el apoyo y la forma respetuosa en que comunicaba verdades bíblicas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces debemos vencer nuestros propios temores para poder servir. La meta de este ministerio en cooperación con la ONG musulmana era establecer contactos de confianza con familias de la comunidad y compartir el amor de Dios en Cristo. Todos sabían que yo y quienes me acompañaban éramos seguidores de Isa al Masih.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamerica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  }
+ }
+}

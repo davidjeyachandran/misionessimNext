@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:35.786Z\"},\"slug\":\"un-desafio-por-cumplir\",\"title\":\"Un desafío por cumplir\",\"publishDate\":\"2010-05-01T00:01:00.000Z\",\"description\":\"En el año 1995 viajaron a Cochabamba, Bolivia como parte de su formación misionera en el seminario bíblico.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3gkthRDRgy5ZcMScDsskmp/246363040398e31866ffba5a8f6001ae/doc-1_4.jpg\",\"width\":222,\"height\":169,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:35.786Z"
+  },
+  "slug": "un-desafio-por-cumplir",
+  "title": "Un desafío por cumplir",
+  "publishDate": "2010-05-01T00:01:00.000Z",
+  "description": "En el año 1995 viajaron a Cochabamba, Bolivia como parte de su formación misionera en el seminario bíblico.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3gkthRDRgy5ZcMScDsskmp/246363040398e31866ffba5a8f6001ae/doc-1_4.jpg",
+   "width": 222,
+   "height": 169,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el año 1995 viajaron a Cochabamba, Bolivia como parte de su formación misionera en el seminario bíblico. No imaginaron que 14 años después, Dios los llamaría nuevamente a Bolivia, pero esta vez, para empezar una obra misionera en la ciudad de Santa Cruz. Luis Ernesto, Yolanda y su hija Noelia dedicaban sus vidas al servicio pastoral en una iglesia local del Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Habían salido de su ciudad natal para ir a la capital y apoyar como pastores en distintos ministerios. Uno de ellos fue el ministerio de misiones. A medida que servían empezaron a conocer más a fondo a los misioneros y sus necesidades. De pronto, el Señor les mostró que estaban siendo llamados a ir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Nunca pensamos ser misioneros adrede, pero lo fuimos sin darnos cuenta. Viajábamos a otros lugares de Perú durante varios años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En la última iglesia estuve a cargo del Ministerio de Misiones, lo cual me permitió recordar la urgencia de enviar obreros, y renovar mi compromiso con Dios para servirle. Los viajes que realizamos al interior del país contribuyeron para evaluar mi cómoda posición de líder eclesial frente a la necesidad. Ahora, Dios nos ha sorprendido con un llamado diferente en un nuevo lugar. Nosotros no lo elegimos, Dios lo eligió”. Dijo Luis Ernesto Juárez, misionero de NED-ACYM, Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  }
+ }
+}

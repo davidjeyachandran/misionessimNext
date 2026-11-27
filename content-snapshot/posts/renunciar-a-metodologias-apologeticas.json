@@ -1,0 +1,105 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:24.773Z\"},\"slug\":\"renunciar-a-metodologias-apologeticas\",\"title\":\"Renunciar a metodologías apologéticas\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Conversamos con el hermano Edgar Surenian, argentino, de origen armenio, director Manarah Latino. http://manarahiberoamericano.org Rector del Programa de Entrenamiento Misionero Biocupacional y Ministerial (PEMByM): “Mientras sirvo me capacito”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QCnSmwE5tB7qRnWP8wz8m/ec11c83774d9c54ac4621febf22c4660/2016-10-ContextualizacionVAMOS-pdf.png\",\"width\":299,\"height\":428,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:00:24.773Z"
+  },
+  "slug": "renunciar-a-metodologias-apologeticas",
+  "title": "Renunciar a metodologías apologéticas",
+  "publishDate": "2016-10-01T00:00:00.000Z",
+  "description": "Conversamos con el hermano Edgar Surenian, argentino, de origen armenio, director Manarah Latino. http://manarahiberoamericano.org Rector del Programa de Entrenamiento Misionero Biocupacional y Ministerial (PEMByM): “Mientras sirvo me capacito”.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5QCnSmwE5tB7qRnWP8wz8m/ec11c83774d9c54ac4621febf22c4660/2016-10-ContextualizacionVAMOS-pdf.png",
+   "width": 299,
+   "height": 428,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Ve la contextualización como algo necesario en el evangelismo y/o discipulado?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Entre los métodos para alcanzar a los musulmanes, la contextualización juega un rol muy importante, pues requiere cambios en el estilo de vida del obrero, en las formas de adoración, en los términos teológicos y en la estrategia. Algunos aspectos tácticos: El contacto inicial, debe ser amigable con los líderes musulmanes, para reducir la posibilidad de oposición abierta. El modelo de confrontación muy usado en occidente provoca al interlocutor. Es posible ganar un argumento y no lograr alcanzar la meta. El obrero debe estar dispuesto a renunciar a metodologías apologéticas (defensa de la fe).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El foco inicial de conversión deben ser las familias, parientes y grupos de amigos, no el individuo. Y solo los conceptos básicos deben ser presentados en un primer momento. El obrero debe saber que los musulmanes rechazarán toda conversación o amistad en la cual se sientan presionados a cambiar sus creencias, su religión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¿Tiene recomendaciones para alguien que quiere mejorar la contextualización donde sirve?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El obrero debe adaptar sus enseñanzas a la cultura del pueblo al que sirve. Por ejemplo, contar historias puede ser más útil que predicar. Cualquiera sea el modelo de alcance, debe ser caracterizado por amor y oración por los musulmanes. Conocer las diferentes culturas de los países que componen el entramado mundo islámico. Conocerla diferencia entre cultura y religión hará que nuestra contextualización sea más efectiva.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:33.783Z\"},\"slug\":\"se-buscan-obreros-humildes-y-flexibles\",\"title\":\"Se buscan obreros humildes y flexibles\",\"publishDate\":\"2025-09-01T00:05:00.000Z\",\"description\":\"Se han realizado muchas entrevistas a misioneros latinos que han trabajado durante años en distintas partes del mundo con diversas agencias misioneras.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3DVNQ5B4KPiqOQloMng2Uo/6ecf9ceee7ad4dcc8223806d46e314bc/doc-5_3.jpg\",\"width\":632,\"height\":1041,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:33.783Z"
+  },
+  "slug": "se-buscan-obreros-humildes-y-flexibles",
+  "title": "Se buscan obreros humildes y flexibles",
+  "publishDate": "2025-09-01T00:05:00.000Z",
+  "description": "Se han realizado muchas entrevistas a misioneros latinos que han trabajado durante años en distintas partes del mundo con diversas agencias misioneras.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3DVNQ5B4KPiqOQloMng2Uo/6ecf9ceee7ad4dcc8223806d46e314bc/doc-5_3.jpg",
+   "width": 632,
+   "height": 1041,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se han realizado muchas entrevistas a misioneros latinos que han trabajado durante años en distintas partes del mundo con diversas agencias misioneras. Todos ellos concuerdan, casi sin excepción, en que una característica esencial del carácter que un misionero debe desarrollar es la flexibilidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La flexibilidad es fundamental para el misionero. Muchas veces llegamos al campo con nuestras propias ideas y planes sobre lo que pensamos hacer, o con expectativas muy altas. Pero al llegar, todo cambia: Dios nos muestra que no haremos nada de lo que habíamos estado planeando.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las mejores cualidades de un misionero no dependen tanto de sus habilidades naturales, conocimientos personales o destrezas, sino principalmente de su relación con Dios, su humildad y su disposición para aprender.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nuestra parte es construir un fundamento firme con la Palabra y la oración; la obra de transformación le corresponde a Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La humildad es la base de la mayoría de estas características. Sin humildad, el misionero tendrá dificultades en su caminar con Dios, en sus relaciones con el equipo y también con las personas locales. El aprendizaje se detiene cuando cree que ya tiene todas las respuestas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como dice 1 Pedro 5:5: “Dios se muestra favorable a los humildes.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Un carácter malformado puede llevar al misionero a cometer muchos errores en su trato con las personas, dañar la obra y causar grandes dificultades. Si como hijo de Dios no tienes un carácter maduro y semejante al de Cristo, podrías causar problemas serios en el campo misionero. El misionero con un carácter maduro estará dispuesto a mostrar perseverancia, paciencia, amor, compasión y perdón cada día. Estas virtudes son esenciales en el ministerio misionero, ya que la soledad, la dureza y la indiferencia hacia el Evangelio forman parte de sus desafíos.\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jeanine Martínez, sirviendo en Guatemala",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  }
+ }
+}

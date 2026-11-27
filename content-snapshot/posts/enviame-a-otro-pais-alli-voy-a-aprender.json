@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:18.027Z\"},\"slug\":\"enviame-a-otro-pais-alli-voy-a-aprender\",\"title\":\"“Envíame a otro país, allí voy a aprender”\",\"publishDate\":\"2022-09-01T00:12:00.000Z\",\"description\":\"Estar inmerso en un idioma te ayudará a aprender mejor. Sin embargo, ir a otro país no siempre significa que aprenderás más.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30fDXQzKmJOTIJAirgJwD1/cadfa3aec00a836dcaf13977f76baca9/doc-12_4.jpg\",\"width\":831,\"height\":447,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:18.027Z"
+  },
+  "slug": "enviame-a-otro-pais-alli-voy-a-aprender",
+  "title": "“Envíame a otro país, allí voy a aprender”",
+  "publishDate": "2022-09-01T00:12:00.000Z",
+  "description": "Estar inmerso en un idioma te ayudará a aprender mejor. Sin embargo, ir a otro país no siempre significa que aprenderás más.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/30fDXQzKmJOTIJAirgJwD1/cadfa3aec00a836dcaf13977f76baca9/doc-12_4.jpg",
+   "width": 831,
+   "height": 447,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estar inmerso en un idioma te ayudará a aprender mejor. Sin embargo, ir a otro país no siempre significa que aprenderás más. Con demasiada frecuencia, las personas piensan que pueden cruzar la frontera y aprender un idioma y luego descubren que su inglés no mejoró. A veces, las iglesias envían a un candidato a una iglesia hermana en un país de habla inglesa, pero a menos que el aprendizaje sea intencional, es posible que no tenga éxito. Aquí hay algunas preguntas que se puede hacer si desea aprovechar al máximo este tipo de oportunidad: 1. ¿Dónde vivirás? ¿Será propicio para la práctica diaria del inglés? (una familia con niños o una pareja mayor que sale todos los días a trabajar, dejándote solo) 2. ¿Es accesible el transporte público? 3. ¿Cuánta exposición profunda tendrás, no solo diciendo la misma frase a todos los que conoces? 4. ¿Habrá capacitación formal en idiomas? ¿Con qué frecuencia? 5. ¿Habrá una evaluación? 6. ¿Habrá profesores de idiomas? 7. ¿Proveerá la iglesia oportunidades intencionales? (No puedes esperar que todos quieran practicar contigo). 8. ¿Cómo tomarás la iniciativa para practicar y sumergirte? A veces podemos tener la tentación de escondernos, pasar tiempo en Internet o hablar en español en lugar de practicar. Cuanto más te rodees del idioma, más aprenderás.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

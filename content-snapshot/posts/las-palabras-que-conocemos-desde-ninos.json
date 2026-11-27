@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:14.790Z\"},\"slug\":\"las-palabras-que-conocemos-desde-ninos\",\"title\":\"Las palabras que conocemos desde niños\",\"publishDate\":\"2013-09-01T00:07:00.000Z\",\"description\":\"Las palabras que conocemos desde niños podrían ser difíciles de entender para un grupo que no ha tenido un trasfondo bíblico.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7bQFudLmPiH1P6R4K7lRbZ/0fe543eed6f267dabb653a415e72a873/doc-7_1.jpg\",\"width\":671,\"height\":493,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:14.790Z"
+  },
+  "slug": "las-palabras-que-conocemos-desde-ninos",
+  "title": "Las palabras que conocemos desde niños",
+  "publishDate": "2013-09-01T00:07:00.000Z",
+  "description": "Las palabras que conocemos desde niños podrían ser difíciles de entender para un grupo que no ha tenido un trasfondo bíblico.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7bQFudLmPiH1P6R4K7lRbZ/0fe543eed6f267dabb653a415e72a873/doc-7_1.jpg",
+   "width": 671,
+   "height": 493,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las palabras que conocemos desde niños podrían ser difíciles de entender para un grupo que no ha tenido un trasfondo bíblico. El Pastor Terry Schultz dijo que muchas de las tribus con las que él trabaja no entendían lo que era una cruz. Tenían que ver una foto de ella, y luego entender las referencias bíblicas al respecto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un día, Terry estaba hablando del nacimiento de Cristo y los estudiantes preguntaron lo que era un pesebre. Terry trató de explicarlo, pero entonces rápidamente hizo un dibujo de ella, solo entonces llegó a ser comprensible para los estudiantes. Y Terry admite, que, incluso para él mismo, se volvió más claro e impactante.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El Hijo de Dios nació en un establo, en un hogar para animales, en un comedero. Ahí yacía el Salvador del mundo”, dijo él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dibujar las imágenes te hace recordar cuan reales son estas cosas. Todos en la habitación, literalmente, observan el dibujo con asombro en cada rostro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Uno dibuja la separación del mar rojo, el hecho de que estos cuerpos gigantes de agua fueron separados y detenidos, y la gente lo atravesó. Simplemente las asombrosas obras de Dios. Es extraordinario observar a alguien escuchar estas cosas por primera vez. Es una de las más grandes emociones de mi vida”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

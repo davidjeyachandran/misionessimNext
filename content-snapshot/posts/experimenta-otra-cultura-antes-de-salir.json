@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:28.911Z\"},\"slug\":\"experimenta-otra-cultura-antes-de-salir\",\"title\":\"Experimenta otra cultura antes de salir\",\"publishDate\":\"2013-01-01T00:03:00.000Z\",\"description\":\"Muchos misioneros con experiencia, recomiendan que el misionero transcultural necesita tener una experiencia previa (supervisada y dirigida) de inmersión en una\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RQHb628mwSkOGOHgmr13c/d8b2ea589beefca620799e64deed3865/doc-3_5.jpg\",\"width\":861,\"height\":574,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:28.911Z"
+  },
+  "slug": "experimenta-otra-cultura-antes-de-salir",
+  "title": "Experimenta otra cultura antes de salir",
+  "publishDate": "2013-01-01T00:03:00.000Z",
+  "description": "Muchos misioneros con experiencia, recomiendan que el misionero transcultural necesita tener una experiencia previa (supervisada y dirigida) de inmersión en una",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6RQHb628mwSkOGOHgmr13c/d8b2ea589beefca620799e64deed3865/doc-3_5.jpg",
+   "width": 861,
+   "height": 574,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos misioneros con experiencia, recomiendan que el misionero transcultural necesita tener una experiencia previa (supervisada y dirigida) de inmersión en una cultura distinta a la suya. Hay una gran diferencia entre aquellos que tuvieron una experiencia previa (antes de salir al campo) frente aquellos que nunca la tuvieron.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julieta Murillo, misionera de SIM y movilizadora, dice que muchos de los problemas que experimentan los misioneros suceden porque no van con una experiencia previa al campo. Van de su país directo al campo. “Yo sugiero que tengan una experiencia, por más corta que sea, en otro país o con otra cultura”, dijo Julieta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Omar Gava, encargado del área de capacitación en COMIBAM, en su libro Manual de Capacitación Transcultural dice que la experiencia de inmersión es el complemento de la capacitación del candidato y que tiene lugar de manera informal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Consiste en enviar al candidato para experimentar un tiempo vivencial asistido en un contexto transcultural, preferentemente entre un grupo étnico diferente al trasfondo y/o contexto de origen del candidato a misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El período de Inmersión Transcultural es una parte integral y esencial del entrenamiento integral del misionero y no debe ser opcional.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Es en este entorno transcultural, donde muchas de las instrucciones teóricas recibidas se hacen reales y las diferencias interculturales se hacen evidentes”, dijo Omar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tenemos una guía para ayudarte a experimentar una inmersión en tu país o en un país cercano. Esto te dará una idea de cómo te irá en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También puedes realizarla en tu ciudad con algún grupo étnico diferente a tu cultura. Haz clic aquí.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

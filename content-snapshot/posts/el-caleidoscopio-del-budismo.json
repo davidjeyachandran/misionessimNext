@@ -1,0 +1,245 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:17.820Z\"},\"slug\":\"el-caleidoscopio-del-budismo\",\"title\":\"El caleidoscopio del budismo\",\"publishDate\":\"2020-10-27T18:58:37.000Z\",\"description\":\"Existen alrededor de 270 tipos diferentes de budismo debido a que el énfasis cambia de un país a otro a causa de las costumbres y la cultura, lo que no varía es la esencia de la enseñanza: el Dhamma o la verdad. Entre sus principales tipos tenemos: Budismo Theravada, la escuela de budismo que se\",\"categories\":[\"Misiones transculturales\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4KDOTNEAuh5PEoyFu8uYxT/b88c6d14fc0798fb48c3f4464acc6b53/el-caleidoscopio-del-budismo.jpg\",\"width\":1280,\"height\":888,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:15:17.820Z"
+  },
+  "slug": "el-caleidoscopio-del-budismo",
+  "title": "El caleidoscopio del budismo",
+  "publishDate": "2020-10-27T18:58:37.000Z",
+  "description": "Existen alrededor de 270 tipos diferentes de budismo debido a que el énfasis cambia de un país a otro a causa de las costumbres y la cultura, lo que no varía es la esencia de la enseñanza: el Dhamma o la verdad. Entre sus principales tipos tenemos: Budismo Theravada, la escuela de budismo que se",
+  "categories": [
+   "Misiones transculturales",
+   "No alcanzados",
+   "Religiones del mundo"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4KDOTNEAuh5PEoyFu8uYxT/b88c6d14fc0798fb48c3f4464acc6b53/el-caleidoscopio-del-budismo.jpg",
+   "width": 1280,
+   "height": 888,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Existen alrededor de 270 tipos diferentes de budismo debido a que el énfasis cambia de un país a otro a causa de las costumbres y la cultura, lo que no varía es la esencia de la enseñanza: el Dhamma o la verdad. ",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Entre sus principales tipos tenemos:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Budismo Theravada,",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " la escuela de budismo que se encuentra en Myanmar, Tailandia, Sri Lanka, Laos, Cambodia, y en parte de Indonesia, Vietnam y Malasia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Budismo Mahayana",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ", la escuela del budismo encontrada en China, Japón, Corea y Vietnam.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Budismo Vajrayana",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ", la escuela de budismo que se encuentra en el Tíbet, Nepal, Sikkim, Bhután y Mongolia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Budismo Jodo Shin",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " o el Budismo de la Tierra Pura, principalmente de la India y Japón.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Budismo Zen",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": ", mayormente en China, Corea y Vietnam.  ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las diferentes escuelas de budismo enfatizan diferentes prácticas. Pueden meditar, repetir mantras, peregrinar, girar ruedas de oración, colgar banderas de oración, estudiar las escrituras budistas, quemar incienso, ofrecer caridad y buscar la iluminación. Algunos asiáticos orientales que dicen ser budistas no se adhieren a las formas de los libros de texto del budismo. En cambio, mezclan el budismo con el animismo y la superstición para crear un tipo de budismo popular. Por eso, al hablar con un budista, es importante entender de qué rama del budismo están hablando, ya que todas son dramáticamente diferentes.  ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Quien fue Buda?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Siddhartha Gautama es conocido como Buda. La tradición budista se basa e inspira en sus enseñanzas. Fue llamado Buda y vivió en el siglo IV a.C. en India. Nació alrededor del año 580 a.C. en la aldea de Lumbini en Nepal. Fue parte de una familia real y durante muchos años vivió en las murallas de un palacio, lejos de los sufrimientos de la vida; tales como la enfermedad, edad y muerte. Pues no sabía lo que era.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un día, después de crecer, casarse y tener un hijo, Siddhartha salió del palacio real y vio, por primera vez, a un anciano, un hombre enfermo y un cadáver. Estaba preocupado por lo que vio. Aprendió que la enfermedad, la edad y la muerte eran el destino inevitable de los seres humanos, uno que nadie podría evitar. Siddhartha también había visto a un monje, y decidió que esto era una señal de que debería dejar su vida real protegida y vivir como un hombre santo sin hogar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los viajes de Siddhartha le mostraron mucho más del sufrimiento del mundo. Buscó la forma de escapar de la inevitabilidad de la muerte, la vejez y el dolor primero estudiando con hombres religiosos, pero esto no le proporcionó una respuesta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Siddhartha Gautama “encontró el camino hacia la iluminación”. Al hacerlo, fue llevado desde el dolor del sufrimiento y el renacimiento hacia el camino de la iluminación y llegó a ser conocido como Buda o “el iluminado”. Basándose en su nuevo logro, comenzó a enseñar a sus compañeros monjes, entre quienes ya tenía gran influencia. Cinco de sus compañeros se convirtieron en los primeros de sus seguidores.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

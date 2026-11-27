@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:10.754Z\"},\"slug\":\"de-alumnos-a-capacitadores\",\"title\":\"De alumnos a capacitadores\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Para nosotros la capacitación ha sido vital ya que todo lo que hemos aprendido lo hemos aplicado en el campo misionero desarrollando relaciones genuinas y usando las herramientas lingüísticas para aprender mejor el idioma y llegar al corazón de la gente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3TyxuK244XnZlDQD6wuIjI/a8773cce3bec5c6d2310e2ba09876ff2/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":605,\"height\":462,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:59:10.754Z"
+  },
+  "slug": "de-alumnos-a-capacitadores",
+  "title": "De alumnos a capacitadores",
+  "publishDate": "2016-06-01T00:00:00.000Z",
+  "description": "Para nosotros la capacitación ha sido vital ya que todo lo que hemos aprendido lo hemos aplicado en el campo misionero desarrollando relaciones genuinas y usando las herramientas lingüísticas para aprender mejor el idioma y llegar al corazón de la gente.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3TyxuK244XnZlDQD6wuIjI/a8773cce3bec5c6d2310e2ba09876ff2/2016-06-CapactiacionVAMOS-pdf.png",
+   "width": 605,
+   "height": 462,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Creemos particularmente que la capacitación misionera no sólo es vital, sino que hoy en día nadie debería salir al campo misionero sin una capacitación transcultural especifica. En este sentido creemos además que aquellos programas más efectivos son aquellos en los cuales los candidatos van como internos en los cuales no sólo se trabaja en el SABER sino también en el SER y el HACER.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Ya son 19 años que servimos a Dios en las misiones como familia. Hemos servido 4 años en África Occidental y también en nuestro país como pastores/misioneros en una obra pionera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fue hermoso volver al campo luego de 9 años de no estar en el país y ver cómo la gente nos recordaba.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Actualmente, ambos servimos como parte del equipo del CCMT (Centro de Capacitación Misionera Transcultural) en el cual entrenamos misioneros que salen a las naciones. Y siempre que podemos seguimos capacitándonos, porque así como hoy los profesionales se actualizan y siguen estudiando, lo mismo debe ser con nosotros; por lo que estamos preparándonos en misiones con enfoque en el Cuidado Integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Diego Campelo y Gladys Vargas, CCMT, Córdoba, Argentina",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  }
+ }
+}

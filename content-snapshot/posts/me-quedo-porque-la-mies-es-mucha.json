@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:32.441Z\"},\"slug\":\"me-quedo-porque-la-mies-es-mucha\",\"title\":\"Me quedo porque la mies es mucha\",\"publishDate\":\"2013-11-01T00:17:00.000Z\",\"description\":\"Un pastor bautista en Siria, cuya identidad ha sido protegida por seguridad, escribió a su agencia: “Yo me quedo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4YZ0vMWJlZJp8UUY3A7vgT/42c15a8549dd5db39b90111f51964d74/Portadaliderazgo__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:32.441Z"
+  },
+  "slug": "me-quedo-porque-la-mies-es-mucha",
+  "title": "Me quedo porque la mies es mucha",
+  "publishDate": "2013-11-01T00:17:00.000Z",
+  "description": "Un pastor bautista en Siria, cuya identidad ha sido protegida por seguridad, escribió a su agencia: “Yo me quedo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4YZ0vMWJlZJp8UUY3A7vgT/42c15a8549dd5db39b90111f51964d74/Portadaliderazgo__Medium_.jpg",
+   "width": 543,
+   "height": 768,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un pastor bautista en Siria, cuya identidad ha sido protegida por seguridad, escribió a su agencia: “Yo me quedo. Me dicen que me vaya, que emigre, pero - insiste- y les digo, que me quedo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El reconoce a Siria como su campo de misión. “Me quedo para la Iglesia, para llevar el mensaje de Jesús como una luz a los perdidos y asustados... Me quedo porque la mies es mucha. Me quedo para servir a los necesitados” agregó el pastor bautista a su agencia misionera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La hostilidad, la persecución y hasta la muerte es una realidad que día a día sufren nuestros pastores y misioneros en países hostiles al cristianismo; pero también existen en la actualidad casos de pastores que han sufrido persecución y muerte en países abiertos al evangelio, como es el caso de Bolivia, que en agosto del presente año asesinaron al pastor Francisco Ramírez Gonzales, de dos puñadas en el tórax izquierdo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los líderes y sus agencias en los diferentes países y continentes, hemos separado jornadas de oración y ayuno a favor de los niños, adultos, ancianos en Siria y el Medio Oriente, que viven momentos de dolor y trauma, que salen hacia los campos de refugio en busca de esperanza. Asimismo, se separó tiempo de oración por los pastores, misioneros y hermanos en dichas zonas de conflicto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  }
+ }
+}

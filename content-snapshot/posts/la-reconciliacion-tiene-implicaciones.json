@@ -1,0 +1,163 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:36.284Z\"},\"slug\":\"la-reconciliacion-tiene-implicaciones\",\"title\":\"La Reconciliación Tiene Implicaciones\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"La Reconciliación Tiene Implicaciones\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7g6dTGP8Nt521MftWj2Peq/85b6d50c790cf99298517b723944ea40/pexels-mart-production-8078372.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:58:36.284Z"
+  },
+  "slug": "la-reconciliacion-tiene-implicaciones",
+  "title": "La Reconciliación Tiene Implicaciones",
+  "publishDate": "2014-02-01T00:00:00.000Z",
+  "description": "La Reconciliación Tiene Implicaciones",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7g6dTGP8Nt521MftWj2Peq/85b6d50c790cf99298517b723944ea40/pexels-mart-production-8078372.jpg",
+   "width": 4000,
+   "height": 6000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "La pobreza consiste en relaciones rotas que cada uno tiene con Dios, consigo mismo, con otros, y con el resto de la creación. Este quebrantamiento se manifiesta a nivel individual y estructural (comunidad, nacional e internacional).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "El alivio de la pobreza consiste en el trabajo, a nivel individual y estructural, para reconciliar estas relaciones. Este marco de reconciliación tiene implicaciones profundas para el diseño de los esfuerzos de alivio social incluyendo: el uso de enfoques relacionales siempre que sea posible, el uso de enfoques basados en bienes, el empleo de métodos participativos y la clara articulación del Evangelio.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cristo es el reconciliador de todas las cosas, incluyendo estas cuatro relaciones claves. En este sentido, Cristo es el único que puede aliviar la pobreza en el sentido más pleno.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Cristo trabaja por medio de Su cuerpo y novia, la iglesia local, para comunicar Su reconciliación integral a un mundo herido.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Para cumplir su misión, la iglesia local debe declarar las Buenas Nuevas de la reconciliación de Cristo con palabras y obras.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Una de las muchas manifestaciones de la reconciliación de Cristo es la restauración de la persona al propósito para el cual Dios la creó: personas que glorifican a Dios trabajando y sustentándose a sí mismos y a su familia por medio de dicho trabajo.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  }
+ }
+}

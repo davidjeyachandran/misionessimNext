@@ -1,0 +1,179 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:15.190Z\"},\"slug\":\"recoge-el-dinero-de-tu-misma-gente\",\"title\":\"Recoge el dinero de tu misma gente\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"Un pastor sudafricano, Nicholás Bhengu, venía a Estados Unidos cada año para recoger fondos para su pobre iglesia en su país.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62UpkmzjQh4Qrl6Iyjyuan/678f7519ded1bb687d0f4b90f030f324/2016-02-FondosVAMOS-pdf.png\",\"width\":937,\"height\":467,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:58:15.190Z"
+  },
+  "slug": "recoge-el-dinero-de-tu-misma-gente",
+  "title": "Recoge el dinero de tu misma gente",
+  "publishDate": "2016-02-01T00:00:00.000Z",
+  "description": "Un pastor sudafricano, Nicholás Bhengu, venía a Estados Unidos cada año para recoger fondos para su pobre iglesia en su país.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/62UpkmzjQh4Qrl6Iyjyuan/678f7519ded1bb687d0f4b90f030f324/2016-02-FondosVAMOS-pdf.png",
+   "width": 937,
+   "height": 467,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una vez, mientras estaba aquí, Dios le habló y le dijo, “No le pidas a los Estadounidenses dinero, sino regresa a tu país y recoge el dinero de tu misma gente.” Él dijo, “pero Señor, en mi iglesia solo tengo mujeres desempleadas y niños.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Es ahí donde esperas que lo obtenga?” El Señor le respondió, “Sí”. ¿Cuántos de nosotros hemos pensado que una iglesia de mujeres desempleadas y de niños es el lugar ideal para\nrecoger fondos? El Rev. Bhengu le dijo al Señor, “lo haré, pero necesito que me muestres cómo”. El Señor le dijo que hiciera cuatro cosas:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Regresa a casa y enséñale a las mujeres cómo cuidar a sus familias.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Enséñales cómo evangelizar a sus esposos.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Enséñales cómo trabajar con sus dos manos para ganarse la vida.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Y enséñales a diezmar, darle algo de regreso a Dios en acción de gracias.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Cuál fue el resultado? Esa iglesia de las Asambleas de Dios se reúne anualmente para tener una conferencia en un fin de semana en un lugar llamado Thaba Nchu. ¡Hace algunos años recogieron una ofrenda de unos cuatro millones de Rands, que fue como un millón de dólares! ¿Cuántos de nosotros hemos estado presentes en algún lugar donde la ofrenda haya sido de un millón de dólares? Si ese ha sido el caso, ¿había sido esa iglesia una que estaba comprendida por mujeres desempleadas y niños?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Glenn J. Schwartz, misionero en África por más de 45 años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  }
+ }
+}

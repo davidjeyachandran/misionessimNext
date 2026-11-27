@@ -1,0 +1,244 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:46.816Z\"},\"slug\":\"cual-es-el-problema-solo-esta-volviendo-a-casa\",\"title\":\"¿Cuál es el problema?, sólo está volviendo a casa\",\"publishDate\":\"2024-06-18T00:34:36.000Z\",\"description\":\"Tal vez te estés preguntando, ¿por qué un misionero puede sentirse tan afectado por tan sólo volver a su país de origen? Con frecuencia, la iglesia no conoce muy bien el tema de readaptación y debe capacitarse para poder comprender mejor lo que sus misioneros viven.Neil Pirolo, misionero de OM, escribió un libro llamado “Sirviendo\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ILk7WuTfD8tNbMIM4FGbU/fe1a76781fc366df4db7c5a829de9f5d/cual-es-el-problema-solo-esta-volviendo-a-casa.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:14:46.816Z"
+  },
+  "slug": "cual-es-el-problema-solo-esta-volviendo-a-casa",
+  "title": "¿Cuál es el problema?, sólo está volviendo a casa",
+  "publishDate": "2024-06-18T00:34:36.000Z",
+  "description": "Tal vez te estés preguntando, ¿por qué un misionero puede sentirse tan afectado por tan sólo volver a su país de origen? Con frecuencia, la iglesia no conoce muy bien el tema de readaptación y debe capacitarse para poder comprender mejor lo que sus misioneros viven.Neil Pirolo, misionero de OM, escribió un libro llamado “Sirviendo",
+  "categories": [
+   "Cuidado integral",
+   "Iglesia, pastores y líderes"
+  ],
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6ILk7WuTfD8tNbMIM4FGbU/fe1a76781fc366df4db7c5a829de9f5d/cual-es-el-problema-solo-esta-volviendo-a-casa.jpg",
+   "width": 1280,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tal vez te estés preguntando, ¿por qué un misionero puede sentirse tan afectado por tan sólo volver a su país de origen? Con frecuencia, la iglesia no conoce muy bien el tema de readaptación y debe capacitarse para poder comprender mejor lo que sus misioneros viven.Neil Pirolo, misionero de OM, escribió un libro llamado “Sirviendo al enviar Obreros” que nos ayuda a entender un poco más a fondo sobre los desafíos que enfrentan.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Físico:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Los cambios climáticos, los cambios de horario, etc.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Profesional:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " El regresar y volver a un trabajo donde hay una supervisión más cercana puede hacerlos sentir aburridos y que no tiene mucha trascendencia lo que hacen.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Material y económico:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " El misionero puede sentirse abrumado ante los gastos que se hacen en su propio país mientras él sufría con el levantamiento de su sustento en el campo.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Cultural:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Un misionero puede haberse acostumbrado a un estilo de vida más tranquilo, relajado, con énfasis en las relaciones y en las personas, por eso, al regresar a su país puede sentirse irritado ante la rapidez, el poco tiempo para compartir y los valores distintos.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Social:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " El misionero puede sentirse reemplazado ya que el tiempo que pasó fuera hizo que sus amistades continúen con otros amigos. Si la iglesia es muy grande y el misionero no tuvo mucha comunicación con ella, sus relaciones al regresar pueden ser despersonalizadas y hacerle sentir muy herido.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Idioma:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Algunos misioneros han aprendido otro idioma y sienten tensión por haber olvidado palabras, no entender los modismos o jergas de moda o al expresarse con frases fuera de lugar.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Nacional y política:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Su misionero puede haber estado en otros países donde la política ha sido diferente, las atracciones turísticas mucho más hermosas, etc. Al comparar la realidad de su país con la del otro lado del mundo, puede sentirse más a gusto con la realidad del país extranjero y esto puede causar tensión, tanto en él como en las personas que lo escuchan.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Educación:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Algunos hijos de misioneros han estudiado en casa o en escuelas apartadas de los padres, cuando regresan sienten el choque de ir a un sistema educacional totalmente diferente.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Espiritual:",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": " Cuando el misionero estuvo lejos se enfocó en la salvación y el discipulado. Ha renunciado a muchas cosas para ocuparse en ganar vidas para Cristo. Al llegar a su país se siente confundido, enfrentando sentimientos de culpa, enojo y condenación. Se siente mal por las muchas almas que ha dejado lejos, como también luchando con la cultura, con la comodidad en su país, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Yendo a “casa”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-2"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después de haber vivido y servido en otra cultura, tu regreso a casa debe ser alegre, pero como con cualquier transición, lo mejor es estar preparado para ello Incluso en más maneras de las que tú puedas reconocer, habrás cambiado durante este tiempo de servicio. Mientras tanto, tu cultura de origen no parecerá haber cambiado mucho y tu gente esperará que seas la misma persona. Si ha pasado mucho tiempo desde que has estado en casa, todo puede parecer diferente: edificios donde antes había una casa pequeña, tu restaurante favorito cerrado y ahora hay un centro comercial allí, el edificio de tu iglesia ahora tiene dos pisos más, etc.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A la mayoría de las personas esto les resulta mucho más estresante que servir en sus países de trabajo (campo misionero) y desean estar de vuelta en sus países de trabajo (campo misionero), donde se puede sentir más como en casa ahora.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por supuesto, es difícil para la gente en tu país de origen entender cómo es que tu hogar se puede encontrar en algún otro lugar. Como resultado, ellos no pueden ofrecer mucho apoyo. Se pueden sentir rechazados, y podrías sentirte marginado de tus amigos y familiares que simplemente no pueden entender por qué quieres dejarlos de nuevo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  }
+ }
+}

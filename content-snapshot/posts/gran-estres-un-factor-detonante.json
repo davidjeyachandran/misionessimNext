@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:51.822Z\"},\"slug\":\"gran-estres-un-factor-detonante\",\"title\":\"Gran estrés, un factor detonante\",\"publishDate\":\"2012-07-01T00:05:00.000Z\",\"description\":\"El estrés es parte de la vida de toda persona.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/75RdlAMHfIUM8Du7fCc2Hj/324fdaa0d534668b13d10725c4dc24ad/doc-5_3.jpg\",\"width\":404,\"height\":338,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:51.822Z"
+  },
+  "slug": "gran-estres-un-factor-detonante",
+  "title": "Gran estrés, un factor detonante",
+  "publishDate": "2012-07-01T00:05:00.000Z",
+  "description": "El estrés es parte de la vida de toda persona.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/75RdlAMHfIUM8Du7fCc2Hj/324fdaa0d534668b13d10725c4dc24ad/doc-5_3.jpg",
+   "width": 404,
+   "height": 338,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El estrés es parte de la vida de toda persona. La Organización Mundial de la Salud lo define como el conjunto de reacciones fisiológicas que prepara al organismo para la acción. Visto desde ese punto, el estrés no debería ser un problema, sino un estímulo o alerta. Sin embargo, cuando el estrés se mantiene por un gran periodo de tiempo, produce un efecto negativo en todo individuo, tanto físico, como emocionalmente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la vida del misionero, el estrés va estar presente por muchos factores. Los cambios de por sí traen estrés, y si se le suman las demandas y expectativas de la gente a su alrededor y la falta de soporte para ayudarle, esto puede detonar en el agotamiento extremo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una de las razones por las que muchos misioneros regresan de manera anticipada del campo, es a raíz de la gran cantidad de estrés y la falta de capacidad para poder manejarlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Así lo cree David Rising, misionero de Peoples Mission International. “Estoy convencido de que el factor principal del retorno anticipado y el fracaso misionero es el estrés. Lamentablemente este factor es mayormente desconocido—con razón que se le llama el asesino silencioso”, dijo Rising.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En su libro “A2L” (Aprendiendo una Segunda Lengua), Rising utiliza una escala de medición de estrés de los psiquiatras Holmes y Rahe. Él afirma que es necesario medir el estrés para así poder tomar medidas para combatirlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“He trabajado un examen del estrés. El propósito fue de proveer una medida objetiva, para que éste ya no sea ‘silencioso’, para darle una voz”, dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:04.708Z\"},\"slug\":\"para-toda-lengua\",\"title\":\"Para toda lengua\",\"publishDate\":\"2011-11-01T00:03:00.000Z\",\"description\":\"Todos hemos oído que la Biblia dice “y toda lengua confiese que Jesucristo es el Señor”, eso implica el trabajo de la traducción.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wx20RvPGQCCGsxUt29PBx/6b6c4aeb13b7332866e72a0d80268aff/doc-3_3.png\",\"width\":388,\"height\":397,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:04.708Z"
+  },
+  "slug": "para-toda-lengua",
+  "title": "Para toda lengua",
+  "publishDate": "2011-11-01T00:03:00.000Z",
+  "description": "Todos hemos oído que la Biblia dice “y toda lengua confiese que Jesucristo es el Señor”, eso implica el trabajo de la traducción.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/traduccion-de-la-biblia",
+   "title": "Traducción de la Biblia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3wx20RvPGQCCGsxUt29PBx/6b6c4aeb13b7332866e72a0d80268aff/doc-3_3.png",
+   "width": 388,
+   "height": 397,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todos hemos oído que la Biblia dice “y toda lengua confiese que Jesucristo es el Señor”, eso implica el trabajo de la traducción. Luis Cervantes, pastor de la IEP en Abancay, Perú y traductor de la Biblia al quechua del este de Apurímac, dice que Dios está interesado en que se predique el Evangelio en la lengua de cada persona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Jesús dijo que regresaría cuando el Evangelio sea predicado en todo pueblo, y no quiso decir que se predicaría en el griego, inglés o en el español, sino en un idioma que todos entendieran: en el materno”, dijo Cervantes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En un mundo globalizado, donde las nuevas generaciones se están adaptando a los idiomas mayoritarios, tal vez algunos se pregunten ¿por qué traducir la Biblia a la lengua de un pueblo, si este puede comprender el español?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Alicia (seudónimo), misionera de FEDE- MEC, traductora en pueblos indígenas de Brasil, dice ante esta idea que uno debería preguntarse en qué idioma nos habla Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No se trata de que no puedan comprender el idioma, sino que Dios toca nuestras emociones, corazones, nuestras vidas en el idioma materno”, comentó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En Nehemías 8 se nos cuenta la historia de Esdras leyendo las leyes al pueblo y mientras leía, otros traducían para que todo el pueblo pueda entender (Neh.8:8 BLA). En la historia de Esther, los edictos del rey eran traducidos a todos los idiomas para que puedan ser comprendidos. Si cualquier rey era traducido, ¡cuánto más empeño debemos poner, en traducir y difundir la Palabra de Dios!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

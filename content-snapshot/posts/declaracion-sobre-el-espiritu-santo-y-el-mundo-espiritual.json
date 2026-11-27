@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:42.399Z\"},\"slug\":\"declaracion-sobre-el-espiritu-santo-y-el-mundo-espiritual\",\"title\":\"Declaración sobre el Espíritu Santo y el mundo espiritual\",\"publishDate\":\"2026-03-01T00:13:00.000Z\",\"description\":\"El Espíritu Santo hace que la obra de Cristo sea eficaz en los pecadores, dándoles vida espiritual y haciéndolos parte de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WFE2WjmUx0dQC6hGiFP9t/7053b375de96f032560989844399218e/doc-13_3.jpg\",\"width\":939,\"height\":1024,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:42.399Z"
+  },
+  "slug": "declaracion-sobre-el-espiritu-santo-y-el-mundo-espiritual",
+  "title": "Declaración sobre el Espíritu Santo y el mundo espiritual",
+  "publishDate": "2026-03-01T00:13:00.000Z",
+  "description": "El Espíritu Santo hace que la obra de Cristo sea eficaz en los pecadores, dándoles vida espiritual y haciéndolos parte de la iglesia.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6WFE2WjmUx0dQC6hGiFP9t/7053b375de96f032560989844399218e/doc-13_3.jpg",
+   "width": 939,
+   "height": 1024,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Espíritu Santo hace que la obra de Cristo sea eficaz en los pecadores, dándoles vida espiritual y haciéndolos parte de la iglesia. El Espíritu Santo habita en todos los creyentes, los empodera para amar, testificar y obedecer a Dios, les otorga dones y los transforma para que sean cada vez más como Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los ángeles santos son seres espirituales que glorifican a Dios, le sirven y ministran a Su pueblo. Satanás es un ser espiritual que fue creado por Dios, pero cayó por su pecado. Él, junto con otros espíritus malignos, es el enemigo de Dios y de la humanidad, ha sido derrotado por la obra de Cristo, está sujeto a la autoridad de Dios y se enfrenta a la condenación eterna.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Por cada avance en el Reino de las tinieblas, hay un contraataque. Estos no son obstáculos para rendirse, sino confirmaciones de que amenazamos al enemigo. Somos canales de Dios; la comunión nos mantiene abiertos para que Él obre a través de nosotros. A Él sea la gloria.\"",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

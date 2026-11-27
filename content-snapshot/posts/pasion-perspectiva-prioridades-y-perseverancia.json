@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:47.621Z\"},\"slug\":\"pasion-perspectiva-prioridades-y-perseverancia\",\"title\":\"Pasión, perspectiva, prioridades y perseverancia\",\"publishDate\":\"2025-06-01T00:05:00.000Z\",\"description\":\"La principal barrera para un discipulado efectivo no es la falta de capacidad de las personas para madurar espiritualmente, sino que les falta pasión, perspecti\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5wZRIWXTBDCKjrDGT6f4YY/919baef33dc6ad016a764a01f8aae15d/doc-5_3.jpg\",\"width\":845,\"height\":608,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-26T11:38:47.621Z"
+  },
+  "slug": "pasion-perspectiva-prioridades-y-perseverancia",
+  "title": "Pasión, perspectiva, prioridades y perseverancia",
+  "publishDate": "2025-06-01T00:05:00.000Z",
+  "description": "La principal barrera para un discipulado efectivo no es la falta de capacidad de las personas para madurar espiritualmente, sino que les falta pasión, perspecti",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5wZRIWXTBDCKjrDGT6f4YY/919baef33dc6ad016a764a01f8aae15d/doc-5_3.jpg",
+   "width": 845,
+   "height": 608,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La principal barrera para un discipulado efectivo no es la falta de capacidad de las personas para madurar espiritualmente, sino que les falta pasión, perspectiva, prioridades y perseverancia para desarrollar su vida espiritual. La mayoría de los cristianos saben que el crecimiento espiritual es importante, personalmente beneficioso y esperado, pero pocos asisten a iglesias que los impulsen a crecer o les proporcionen los recursos necesarios para facilitar ese crecimiento. Pocos creyentes tienen relaciones que los mantengan responsables de su desarrollo espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al final, todo se reduce a prioridades personales. Para la mayoría de nosotros, independientemente de nuestro reconocimiento intelectual de la importancia del crecimiento cristiano, nuestras pasiones están en otro lugar, y nuestra agenda y energía siguen esas pasiones. En consecuencia, la mayoría de los creyentes están satisfechos con participar en un proceso sin preocuparse por el resultado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El cristiano sin formación espera hasta sentir el impulso del Espíritu antes de actuar. El creyente lleno de la Palabra actúa basándose en los hechos de los mandamientos de Dios, sin importar cómo se sienta al respecto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Bill Hull, pastor y autor del “El libro completo del discipulado”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:00.495Z\"},\"slug\":\"discipulos-la-mas-grande-necesidad\",\"title\":\"Discípulos, la más grande necesidad\",\"publishDate\":\"2013-07-01T00:03:00.000Z\",\"description\":\"En África hay cristianos muy sinceros, pero sin un preciso conocimiento de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7fGxzN4XXp5cGJxse6XA57/bf3e3d1a953be647a7a2574b765843c5/doc-3_4.jpg\",\"width\":426,\"height\":847,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:00.495Z"
+  },
+  "slug": "discipulos-la-mas-grande-necesidad",
+  "title": "Discípulos, la más grande necesidad",
+  "publishDate": "2013-07-01T00:03:00.000Z",
+  "description": "En África hay cristianos muy sinceros, pero sin un preciso conocimiento de Dios.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7fGxzN4XXp5cGJxse6XA57/bf3e3d1a953be647a7a2574b765843c5/doc-3_4.jpg",
+   "width": 426,
+   "height": 847,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En África hay cristianos muy sinceros, pero sin un preciso conocimiento de Dios. La visión es construir iglesias fuertes y saludables con un discipulado en todo nivel. En otras palabras, la falta de enseñanza bíblica o de testimonio evangélico es una barrera. Es una tragedia que no hayan suficientes discípulos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las semillas desaparecen porque los nuevo creyentes no tienen suficiente profundidad y rendimiento, así que la gente se aleja durante las pruebas. Ciertamente, muchos en Sudán han perseverado frente a la muerte y la destrucción, pero muchos simplemente se han apartado y se han vuelto ateos porque nunca realmente supieron en qué creer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En estos casos, el discipulado es necesario para establecer una base firme. La plantación de iglesias es bastante fácil porque es simplemente re-plantar iglesias que cayeron durante la guerra civil, alentar y discipular.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay una falta de profundización en el cristianismo práctico (visto en el sincretismo) pero uno puede atribuirlo a la falta de conocimiento de la Palabra y donde la cultura es puesta antes que el cristianismo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

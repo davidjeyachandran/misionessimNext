@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:18.831Z\"},\"slug\":\"un-kilo-de-amor\",\"title\":\"Un kilo de amor\",\"publishDate\":\"2024-09-01T00:17:00.000Z\",\"description\":\"El kilo de amor es una misión para la iglesia porque invita a los miembros, en capacidad de ayudar, a llevar 1 kilo de algún alimento no perecedero para los más\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UKnxnJ6dGrgEaRBi5Z9Nq/89f6eb486e089b66d6948db685c7c90f/doc-17_3.png\",\"width\":263,\"height\":192,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:18.831Z"
+  },
+  "slug": "un-kilo-de-amor",
+  "title": "Un kilo de amor",
+  "publishDate": "2024-09-01T00:17:00.000Z",
+  "description": "El kilo de amor es una misión para la iglesia porque invita a los miembros, en capacidad de ayudar, a llevar 1 kilo de algún alimento no perecedero para los más",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4UKnxnJ6dGrgEaRBi5Z9Nq/89f6eb486e089b66d6948db685c7c90f/doc-17_3.png",
+   "width": 263,
+   "height": 192,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Levanta una misión para tu iglesia: ¡Levanta un 1k de Amor!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El kilo de amor es una misión para la iglesia porque invita a los miembros, en capacidad de ayudar, a llevar 1 kilo de algún alimento no perecedero para los más necesitados, incluso lo puedes hacer para recolectar ropa. Estos alimentos pueden ser puestos en una caja o canasta, colocado en una parte de la iglesia visible y atractiva para crear impulso de participar. Asegúrate de colocar el nombre de “1 kilo de amor” en el recipiente y de tenerlo presente en las reuniones de la iglesia. Será importante explicar esta misión a la iglesia para su participación e incentivo. Recolectando cierta cantidad suficiente de alimentos, organiza la salida a donar y evangelizar a aquellas personas que en tu propia comunidad los necesiten. Ellos te lo agradecerán y estarás dando tanto alimento material como alimento espiritual.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otra forma de servir a personas en necesidad es prepararles algo para comer. Reúnete con tu grupo de líderes, matrimonios, jóvenes o adolescentes y preparen un rico pancito con algún refresco o tal vez algún plato que sea fácil de preparar para compartir. Salgan a repartir a aquellas personas en la calle: niños, jóvenes y ancianos. Además de ello, asegúrate de brindar el contacto de tu propia iglesia o versículos de ánimo. ¡Invítale a la cena del Señor! ¡Todos estamos invitados!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Antes bien, cuando ofrezcas un banquete, llama a pobres, mancos, cojos, ciegos, y serás bienaventurado, ya que ellos no tienen para recompensarte; pues tú serás recompensado en la resurrección de los justos.” (Lucas 14:13-14).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

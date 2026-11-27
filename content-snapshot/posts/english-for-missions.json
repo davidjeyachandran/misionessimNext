@@ -1,0 +1,223 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:21.288Z\"},\"slug\":\"english-for-missions\",\"title\":\"English for missions\",\"publishDate\":\"2023-06-03T00:00:00.000Z\",\"description\":\"“Si bien el idioma es una de las principales barreras a la hora de trabajar en un equipo multicultural, el tipo de comunicación (directa e indirecta) no es una dificultad menor. Los desafíos son constantes porque podemos estar comunicando un mensaje diferente al que queremos”. Lili, Misionera\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3zh8OLLHeKhciUV1QT64vw/ad7e2db012692d18b8bda1a8e52b1a5d/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":655,\"height\":365,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:21.288Z"
+  },
+  "slug": "english-for-missions",
+  "title": "English for missions",
+  "publishDate": "2023-06-03T00:00:00.000Z",
+  "description": "“Si bien el idioma es una de las principales barreras a la hora de trabajar en un equipo multicultural, el tipo de comunicación (directa e indirecta) no es una dificultad menor. Los desafíos son constantes porque podemos estar comunicando un mensaje diferente al que queremos”. Lili, Misionera",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3zh8OLLHeKhciUV1QT64vw/ad7e2db012692d18b8bda1a8e52b1a5d/equiposmulticulturalesvamosjun23-pdf.png",
+   "width": 655,
+   "height": 365,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "(para nivel intermedio y avanzado)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es un curso, completamente en inglés, para personas que ya cuentan con un buen nivel de inglés, pero falta perfeccionarlo antes de ir al campo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los cursos son en línea, no son clases en vivo ni por ZOOM, sino que están diseñados para que los hagas a tu propio ritmo y tiempo. Todos los módulos están disponibles en todo momento durante tu acceso al curso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuestros temas y asignaciones están relacionados con la misión para ayudar a prepararte para el campo misionero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Al final de este curso, tendrás mejor:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Vocabulario importante parammisioneros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Habilidad gramática específica con las que podrías haber tenido problemas antes.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Pronunciación a través de la práctica.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Entendimiento sobre la capacitación misional.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://cursos.movilicemos.org"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "https://cursos.movilicemos.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

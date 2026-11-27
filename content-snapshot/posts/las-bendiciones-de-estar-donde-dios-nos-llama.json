@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:28.223Z\"},\"slug\":\"las-bendiciones-de-estar-donde-dios-nos-llama\",\"title\":\"Las bendiciones de estar donde Dios nos llama\",\"publishDate\":\"2010-03-01T00:04:00.000Z\",\"description\":\"Para nosotros, es una bendición y un gran privilegio servir a Dios como misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UvsWTCx54fR7fsnKTwVg1/693a6e929a9d69fb4638def2580b63f8/doc-4_3.jpg\",\"width\":273,\"height\":211,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:28.223Z"
+  },
+  "slug": "las-bendiciones-de-estar-donde-dios-nos-llama",
+  "title": "Las bendiciones de estar donde Dios nos llama",
+  "publishDate": "2010-03-01T00:04:00.000Z",
+  "description": "Para nosotros, es una bendición y un gran privilegio servir a Dios como misioneros.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1UvsWTCx54fR7fsnKTwVg1/693a6e929a9d69fb4638def2580b63f8/doc-4_3.jpg",
+   "width": 273,
+   "height": 211,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Para nosotros, es una bendición y un gran privilegio servir a Dios como misioneros. Tenemos casi 15 años trabajando como misioneros y hemos tenido la oportunidad de servir en Costa Rica, Honduras, República Dominicana, y el Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A pesar que es un privilegio, hay varias dificultades que enfrentamos en la vida misionera. Una de ellas es que siempre tenemos que dejar a nuestros parientes para ir y servir en otros países. La familia nos hace falta y nos damos cuenta de que nuestros hijos no conocen bien a todos sus primos y tíos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También, es difícil mudarnos tanto. En estos 15 años, nos hemos mudado 13 veces. Es un trabajo difícil cuando tienes familia (especialmente cuando nuestros hijos eran pequeños). No fue fácil dejar a nuestros amigos, ministerio, e iglesia en cada país. Tampoco lo fue adaptarnos al nuevo ambiente; conocer a nueva gente; aprender un vocabulario y acentos diferentes y mandar a nuestros hijos a nuevos colegios, son cosas que cansan y preocupan. Sin embargo, no podemos imaginar hacer algo diferente. Las bendiciones de estar dónde Dios nos llama son mucho más lindas que cualquier dificultad que enfrentamos. La paz, el contentamiento, y el gozo que experimentamos en cada lugar y en cada ministerio son increíbles para nosotros como familia. Creemos que la vida misionera ha hecho a nuestra familia más unida y más llena de amor, con la gracia de Dios y con el tiempo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:48.355Z\"},\"slug\":\"6-caracteristicas-de-los-lideres-que-terminan-bien\",\"title\":\"6 características de los líderes que terminan bien\",\"publishDate\":\"2023-03-01T00:21:00.000Z\",\"description\":\"1. Cultivar la intimidad con Jesús. Estar completamente dedicado a Cristo y sometido al reino de Dios. 2.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3CfzQeLXxcmfGDiSFR2nQk/3d09c52a59e69e38d35a7f43e7a1b976/doc-21_10.jpg\",\"width\":312,\"height\":301,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:48.355Z"
+  },
+  "slug": "6-caracteristicas-de-los-lideres-que-terminan-bien",
+  "title": "6 características de los líderes que terminan bien",
+  "publishDate": "2023-03-01T00:21:00.000Z",
+  "description": "1. Cultivar la intimidad con Jesús. Estar completamente dedicado a Cristo y sometido al reino de Dios. 2.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3CfzQeLXxcmfGDiSFR2nQk/3d09c52a59e69e38d35a7f43e7a1b976/doc-21_10.jpg",
+   "width": 312,
+   "height": 301,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Cultivar la intimidad con Jesús. Estar completamente dedicado a Cristo y sometido al reino de Dios. 2. Vivir de acuerdo con nuestra misión y valores designados por Dios. Discernir el llamado de Dios sobre cómo podemos servir a otras personas en el nombre de Jesús. 3. Formar una relación cercana con un mentor. Necesitas a alguien a quien puedas acudir para ser escuchado, pastoreado y aconsejado. 4. Seguir aprendiendo. Estudia las Escrituras, libros y seminarios sobre formación espiritual y liderazgo. Reflexiona sobre tu vida y liderazgo. Participa en charlas con amigos y mentores, buscando su empatía y retroalimentación. 5. Manifestar semejanza a Cristo (el fruto del Espíritu). En tus relaciones y servicio, lo que más impacta a las personas es el tipo de persona que eres (1 Corintios 13:1-4). 6. Creer que Dios está haciendo algo especial a través de ti. No estés celoso de otros líderes ni compitas con ellos, aprecia y disfruta tu lugar de servicio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Bill Gaultiere, Missio Nexus missionexus.org/6-ways-to-finish-well-as-a- christian-leader",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:47.601Z\"},\"slug\":\"evaluate-a-ti-mismo\",\"title\":\"Evalúate a ti mismo\",\"publishDate\":\"2010-07-01T00:03:00.000Z\",\"description\":\"1. De una escala del 1 al 10, ¿cuanto conoces de la Biblia?, ¿Qué temas deberías dominar mejor?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4dCp96KjTARHbOZxpYi6Aq/6dc23c3ce1461d92a984df8f32f12ab5/doc-3_3.jpg\",\"width\":447,\"height\":337,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3uUQZWbUgNZcvAbftshc8w\"},\"slug\":\"/preparacion-misionera\",\"title\":\"Preparacion misionera\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:47.601Z"
+  },
+  "slug": "evaluate-a-ti-mismo",
+  "title": "Evalúate a ti mismo",
+  "publishDate": "2010-07-01T00:03:00.000Z",
+  "description": "1. De una escala del 1 al 10, ¿cuanto conoces de la Biblia?, ¿Qué temas deberías dominar mejor?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4dCp96KjTARHbOZxpYi6Aq/6dc23c3ce1461d92a984df8f32f12ab5/doc-3_3.jpg",
+   "width": 447,
+   "height": 337,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. De una escala del 1 al 10, ¿cuanto conoces de la Biblia?, ¿Qué temas deberías dominar mejor?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. ¿Cómo identificas la voz de Dios hablándote?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. ¿Cómo es tu relación con las autoridades de tu iglesia (pastores, líderes)?. ¿Qué dirían en tu iglesia acerca de tu testimonio de fe?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. ¿Cuál es el concepto que tienes de ti mismo (autoestima)?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. ¿Qué dirían otros sobre tu salud sicológica y emocional?, ¿Qué necesitarías mejorar?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. ¿Recuerdas últimamente alguna situación en la que hayas fracasado?, ¿Cómo la enfrentaste?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. ¿Tienes amigos que no son iguales a ti o te cuesta mucho tratar con gente diferente?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "8. Recuerdas alguna vez que hayas tenido un conflicto con otras personas. ¿Cómo resolviste la situación?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "9. ¿Qué cosas estarías dispuesto a hacer para adaptarte a otra cultura?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "10. Da el nombre de algunas personas que hayas discipulado. ¿Qué resultados has visto en sus vidas?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Puedes visitar el siguiente link y revisar otras preguntas sobre el candidato a misiones (http://www.worldchristians.org/espanol/latino.htm)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/preparacion-misionera",
+   "title": "Preparacion misionera"
+  }
+ }
+}

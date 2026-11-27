@@ -1,0 +1,101 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:21.675Z\"},\"slug\":\"aunque-continuo-enfrentando-problemas-se-que-dios-me-ama\",\"title\":\"Aunque continúo enfrentando problemas, sé que Dios me ama\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Encontré el amor de Cristo por mí por medio de mi maestra, quien muy amablemente se ofreció a ser mi tutora.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/21ugcSzGA0B1DWHDUpn4gG/f215cfcd13d60544ff8caf6fa9e79818/sin_titulo_50.png\",\"width\":508,\"height\":496,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:36:21.675Z"
+  },
+  "slug": "aunque-continuo-enfrentando-problemas-se-que-dios-me-ama",
+  "title": "Aunque continúo enfrentando problemas, sé que Dios me ama",
+  "publishDate": "2021-06-01T00:00:00.000Z",
+  "description": "Encontré el amor de Cristo por mí por medio de mi maestra, quien muy amablemente se ofreció a ser mi tutora.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/21ugcSzGA0B1DWHDUpn4gG/f215cfcd13d60544ff8caf6fa9e79818/sin_titulo_50.png",
+   "width": 508,
+   "height": 496,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Un día, me invitó a su casa y me mostró una Biblia para niños. Con el tiempo, me compartió el amor de Jesús, me enseñó cómo hablar con Él y a confiar en que Él escucha y responde nuestras oraciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A medida que comencé a orar, me llenaba de fe, porque una y otra vez Él respondía mis oraciones. A lo largo de este proceso, pasé de creer que Jesús era uno de muchos dioses, a creer que Jesús era la única manera de lograr una restaurada relación con el Dios Todopoderoso.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En casa, continúo teniendo que enfrentar muchos problemas, como el abuso verbal de mi familia, y el no tener cubiertas muchas de mis necesidades básicas, pero sé que mi padre Celestial me ama.\n",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mi hermana mayor ahora también está experimentando el amor de Jesús. Al principio,\nluchó para decidir si seguirlo o no, pero oró y tuvo una visión de ella caminando detrás de Jesús mientras Él disipaba el humo delante de ella, y eso ayudó a que su fe creciera.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Jyoti",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

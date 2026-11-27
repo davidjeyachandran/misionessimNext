@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.619Z\"},\"slug\":\"pautas-para-el-buen-uso-de-las-redes-sociales\",\"title\":\"Pautas para el buen uso de las redes sociales\",\"publishDate\":\"2013-08-01T00:14:00.000Z\",\"description\":\"Cumplir la misión en la actualidad no se puede hacer sólo con los medios tradicionales, es preciso incursionar en otros ámbitos, de otro modo, no se podrá llega\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6AURub9GoJM2LBqp0CkfWq/2ae5a253bedf7b285f14f398e57a9e11/doc-14_8.jpg\",\"width\":234,\"height\":304,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:59:46.619Z"
+  },
+  "slug": "pautas-para-el-buen-uso-de-las-redes-sociales",
+  "title": "Pautas para el buen uso de las redes sociales",
+  "publishDate": "2013-08-01T00:14:00.000Z",
+  "description": "Cumplir la misión en la actualidad no se puede hacer sólo con los medios tradicionales, es preciso incursionar en otros ámbitos, de otro modo, no se podrá llega",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6AURub9GoJM2LBqp0CkfWq/2ae5a253bedf7b285f14f398e57a9e11/doc-14_8.jpg",
+   "width": 234,
+   "height": 304,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cumplir la misión en la actualidad no se puede hacer sólo con los medios tradicionales, es preciso incursionar en otros ámbitos, de otro modo, no se podrá llegar a un gran segmento de la población mundial que sólo usa internet como su única forma de expresión, comunicación e información.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pablo se hizo “judío a los judíos”. Nosotros necesitamos hacernos internautas con los internautas, porque los que van a escuchar el evangelio están allí en las redes sociales en un mundo virtual, pero real a la vez.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se puede empezar con un blogger, no se necesita ser especialista en programación. La flexibilidad de blogger permite incluso tener un dominio personal y programar las publicaciones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay una herramienta gratuita que permite programar las publicaciones en Facebook, Twitter y Linkedin, lo que facilita el tener publicaciones en diversos momentos del día, la semana y el mes y ahorrar tiempo, nos referimos a Grabinbox. Otra herramienta fundamental que permite hacer post automáticos de publicaciones que se ponen en algún blog, es NetworkedBlogs, de esa forma se tiene presencia en Facebook. Twilonger, es otra gran herramienta en el uso de las redes sociales, puesto que ayuda a que se puedan poner twits de más de 140 caracteres en Twitter. El servicio también es gratis.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si eres maestro de la Palabra y quieres compartir discipulado o prédicas en línea, puedes usar Meetcheap, es una herramienta muy sencilla, de bajo costo, para poder enseñar a distancia e interactuar con quienes asisten a un seminario virtual. La ventaja en relación a otros medios como Skype, Vimeo y Ted, es que las personas que asisten no necesitan tener cuentas y es posible chatear, y utilizar PowerPoint o Prezi para poder exponer las ideas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

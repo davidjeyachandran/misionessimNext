@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:30.028Z\"},\"slug\":\"visitando-a-las-aldeas\",\"title\":\"Visitando a las aldeas\",\"publishDate\":\"2024-06-01T00:28:00.000Z\",\"description\":\"Los participantes del Seminario Movilizadores en Ecuador visitan las aldeas, que son estaciones presentando diferentes países o grupos étnicos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/15256Aw8xuadbhkCueeSvn/8bbef92df77f9b5ccd674ce8e88b8ac2/doc-28_7.jpg\",\"width\":480,\"height\":240,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:30.028Z"
+  },
+  "slug": "visitando-a-las-aldeas",
+  "title": "Visitando a las aldeas",
+  "publishDate": "2024-06-01T00:28:00.000Z",
+  "description": "Los participantes del Seminario Movilizadores en Ecuador visitan las aldeas, que son estaciones presentando diferentes países o grupos étnicos.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/15256Aw8xuadbhkCueeSvn/8bbef92df77f9b5ccd674ce8e88b8ac2/doc-28_7.jpg",
+   "width": 480,
+   "height": 240,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los participantes del Seminario Movilizadores en Ecuador visitan las aldeas, que son estaciones presentando diferentes países o grupos étnicos. Se decora el ambiente y eligen personas para representar el grupo étnico o religión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cada estación da información, pero actúan como el personaje que representan. Luego los participantes tendrán tiempo para hacerles preguntas e interactuar con ellos. Van rotando por diferentes lugares y su pasaporte recibe otro sello.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la clausura del Seminario Movilizadores hay un tiempo especial de la Santa Cena. Les hacen una pregunta sobre quiénes cuentan con la invitación a la mesa del Señor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Uno por uno, las diferentes etnias de la dinámica de la vista con las Aldeas entran preguntando si hay espacio para ellos en la mesa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sentimos la presencia del Señor, mientras que abren campo para los nuevos”, dijo Julieta Murillo, cofundadora de Impacto Mundial.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En uno de los Seminarios, el cuñado de Julieta se encontraba sentado atrás porque estaba para ayudarlos con el vehículo y no era cristiano.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Cuando levanté los elementos para orar, lo vi sentado y le dije que él también estaba invitado a la mesa del Señor, él pasó y lloró como un niño. En ese momento recibió a Cristo y desde ese día dedicó su vida al servicio del Señor”, dijo Julieta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El seminario ha sido el mejor medio para movilizar y reclutar obreros. En sus entrevistas para su proceso para salir como misioneros, en su mayoría le han dicho que sintieron el llamado o la confirmación del llamado al campo en el seminario.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Las representaciones de las etnias y del tiempo de la cena transcultural fueron lo que les ayudaron aún más a entender cada tema que habían escuchado y aprendido en las plenarias y talleres”, dijo Julieta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los participantes del Seminario Movilizadores de Impacto Mundial en Ecuador visitan las aldeas, presentando diferentes países o grupos étnicos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

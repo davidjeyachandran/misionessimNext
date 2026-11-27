@@ -1,0 +1,117 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:57.794Z\"},\"slug\":\"trabajando-tu-llamado-a-las-naciones\",\"title\":\"Trabajando tu llamado a las naciones\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Este curso por Jonatán Lewis es para personas que sienten el deseo de servir al Señor como misioneros transculturales a través de sus ocupaciones, oficios y profesiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Ce33nFP7O3JyGvk1eFkJJ/aa23b7b2abdb6fc4f7f02ac0c2997cf8/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":918,\"height\":516,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:54:57.794Z"
+  },
+  "slug": "trabajando-tu-llamado-a-las-naciones",
+  "title": "Trabajando tu llamado a las naciones",
+  "publishDate": "2015-04-01T00:00:00.000Z",
+  "description": "Este curso por Jonatán Lewis es para personas que sienten el deseo de servir al Señor como misioneros transculturales a través de sus ocupaciones, oficios y profesiones.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6Ce33nFP7O3JyGvk1eFkJJ/aa23b7b2abdb6fc4f7f02ac0c2997cf8/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
+   "width": 918,
+   "height": 516,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Este manual es un estudio que ayudará al interesado en misiones desde el punto de vista de un “biocupacional.”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El creyente biocupacional o también conocido como “hacedor de tiendas” es quien tiene un llamado misionero pero lo encara con dos manos—una en el ministerio y la otra en un trabajo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El libro es sumamente práctico, pero no liviano en contenido. Las tareas que requiere el que realmente quiere trabajar su llamado son arduas, pero de mucho beneficio. Se trabaja sobre las cualidades necesarias para el ministerio transcultural, la preparación personal, las habilidades necesarias, dinámica de campo, la comprensión de la cultura anfitriona, los ajustes interculturales, las estructuras responsables, el papel de la iglesia local y otros temas de interés.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Preguntas sobre el estudio y una tarea personal para un plan de acción acompañan cada lección. Las pautas para realizar un estudio en grupo se incluyen en el libro.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Descarga el PDF del libro en: http://bit.ly/Trabajandollamado",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "¡Lleva Un curso GRATIS! http://goglobalnet.org/cursos",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:57.429Z\"},\"slug\":\"el-primer-paso\",\"title\":\"El primer paso\",\"publishDate\":\"2025-12-01T00:12:00.000Z\",\"description\":\"En el lenguaje misionero se usa mucho el término “proyectos misioneros”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OzcpDcJXzQ7mSkHgsuHVy/984f39158469184a22baa5f72eb1760c/doc-12_7.jpg\",\"width\":786,\"height\":621,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:57.429Z"
+  },
+  "slug": "el-primer-paso",
+  "title": "El primer paso",
+  "publishDate": "2025-12-01T00:12:00.000Z",
+  "description": "En el lenguaje misionero se usa mucho el término “proyectos misioneros”.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4OzcpDcJXzQ7mSkHgsuHVy/984f39158469184a22baa5f72eb1760c/doc-12_7.jpg",
+   "width": 786,
+   "height": 621,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el lenguaje misionero se usa mucho el término “proyectos misioneros”. Esto conlleva cierto riesgo, pues por definición un proyecto tiene inicio y fin, con compromisos de tiempo, finanzas y otros recursos. A veces, los “proyectos misioneros” se establecen por períodos demasiado cortos, buscando ver un resultado grande en el campo, y esto puede ser muy frustrante. Luego, renovar o extender el compromiso a un proyecto no es fácil.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Debemos considerar la posibilidad de que sea necesario dedicar décadas de servicio y vida al campo al que Dios nos ha llamado, como obreros y como iglesias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El compromiso de envío a los no alcanzados es un compromiso profundo, tanto del candidato como de la iglesia. Lamentablemente, he observado iglesias que se van desconectando de sus obreros conforme pasan los años, cuando es precisamente con el paso del tiempo que empieza a surgir fruto que perdura y se multiplica en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIMLa",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "SIM.Preguntas@sim.org es el correo de contacto de SIM (Sociedad Internacional Misionera), donde quienes desean servir con nuestra agencia pueden escribir para recibir orientación. Con gusto respondemos sus preguntas y, si nos envían sus datos, les ayudamos a explorar oportunidades. Durante la preparación, ofrecemos mentoría, ánimo y materiales que fortalecen su camino.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Personalmente, me encanta el rol que tengo en este ministerio. Me brinda la oportunidad de ayudar a otros a responder al llamado de Dios. Caminar junto a aspirantes y candidatos es un proceso exigente, pero para mí es un privilegio guiarlos, animarlos y verlos avanzar paso a paso en su preparación\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cynthia Sundman, misionera de SIM, encargada de sim.preguntas",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

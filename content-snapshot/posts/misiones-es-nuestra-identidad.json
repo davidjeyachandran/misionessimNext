@@ -1,0 +1,117 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:00.564Z\"},\"slug\":\"misiones-es-nuestra-identidad\",\"title\":\"Misiones es nuestra identidad\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"“El pastor es clave para movilizar, concientizar y trabajar misiones locales y transculturales, a corto, mediano y largo plazo.” Ayda Roldán, misionera de Comunidad Manantial en Colombia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63lnCv7XXgshENlHmk8MHe/cd92a99ddac5ab95dd92576adbb7f13d/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":356,\"height\":434,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:56:00.564Z"
+  },
+  "slug": "misiones-es-nuestra-identidad",
+  "title": "Misiones es nuestra identidad",
+  "publishDate": "2015-06-01T00:00:00.000Z",
+  "description": "“El pastor es clave para movilizar, concientizar y trabajar misiones locales y transculturales, a corto, mediano y largo plazo.” Ayda Roldán, misionera de Comunidad Manantial en Colombia",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/63lnCv7XXgshENlHmk8MHe/cd92a99ddac5ab95dd92576adbb7f13d/2015-06-PastoresclaveVAMOS-pdf.png",
+   "width": 356,
+   "height": 434,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La tarea de las misiones mundiales está basada en el carácter de Dios y Su Palabra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La Iglesia debe tomar la tarea de la Gran Comisión como un privilegio y no una carga.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las misiones deben forman parte de la tarea central de cada iglesia local. Por lo tanto, cada una necesita la estructura adecuada que le permita cumplir su parte de la tarea en su vida diaria y la vida de iglesia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La responsabilidad de una iglesia de involucrarse en las misiones locales no debe impedir que se involucre también en misiones mundiales. La tarea es inseparable e implica el compromiso local y global.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Carlos Scott, de Misión Glocal",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "http://misionglocal.blogspot.com/",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

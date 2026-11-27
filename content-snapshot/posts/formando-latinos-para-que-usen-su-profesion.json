@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:28.474Z\"},\"slug\":\"formando-latinos-para-que-usen-su-profesion\",\"title\":\"Formando latinos para que usen su profesión\",\"publishDate\":\"2022-06-02T00:35:00.000Z\",\"description\":\"FIT Global (Formación Integral de Trabajadores Globales) es un entrenamiento de 24 semanas diseñado para formar latinos para que usen su profesión como un medio\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4T5jrsHaqqNtyFkdNbZQ4A/5b5b204ced840b282b60255864ae70a0/doc-35_5.jpg\",\"width\":433,\"height\":378,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:28.474Z"
+  },
+  "slug": "formando-latinos-para-que-usen-su-profesion",
+  "title": "Formando latinos para que usen su profesión",
+  "publishDate": "2022-06-02T00:35:00.000Z",
+  "description": "FIT Global (Formación Integral de Trabajadores Globales) es un entrenamiento de 24 semanas diseñado para formar latinos para que usen su profesión como un medio",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4T5jrsHaqqNtyFkdNbZQ4A/5b5b204ced840b282b60255864ae70a0/doc-35_5.jpg",
+   "width": 433,
+   "height": 378,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "FIT Global (Formación Integral de Trabajadores Globales) es un entrenamiento de 24 semanas diseñado para formar latinos para que usen su profesión como un medio de hacer discípulos de Jesús al construir relaciones efectivas, especialmente en los pueblos menos alcanzados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "FIT Global enseña cómo usar la profesión como plataforma de servicio y predicar el Evangelio. La metodología es virtual vía Zoom y a través de una plataforma online con diferentes facilitadores. Las reuniones virtuales son fuera del horario laboral tomando en cuenta los horarios de América Latina. Además de prácticas personales solicitadas durante la preparación, los estudiantes serán formados en Bases Bíblicas de Fe y Trabajo, Discipulado, Inteligencia Emocional, Espiritual & Cultural, Uso de Redes Sociales, Herramientas",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "del Hacedor de Tiendas. Los profesionales se unirán a una comunidad virtual y recibirán coaching para profundizar inquietudes durante el proceso formativo. La capacitación es una colaboración entre OM, SIM, OpenEspañol, Tent, CCMT y OrganizARTE. “FIT Global es una experiencia única y transformacional, verás tu trabajo como adoración a Dios y como campo misionero, sea en Latinoamérica o en cualquier parte del mundo”, dijo Hernán Parma, Coordinador de FIT Global para América Latina. El entrenamiento tiene un costo de us$160 y es posible pagarlo en cuotas. Será importante prepararse con materiales, de manera emocional y espiritual para crear un impacto integral al realizar este entrenamiento que Dios ha preparado. Comienzo de clases en Enero y Julio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

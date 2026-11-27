@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:47.211Z\"},\"slug\":\"sanado-por-oracion\",\"title\":\"Sanado por oración\",\"publishDate\":\"2026-03-01T00:22:00.000Z\",\"description\":\"Había un muchacho que se acercó en muchas ocasiones pidiendo medicina para malaria y otras enfermedades, porque tenía fiebre, no podía dormir, tenía dolores en \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5eooovbQGiOsqjdbyjza3z/9554af6f6d0ca12de1d6cbfe99a0e9ec/doc-22_3.jpg\",\"width\":265,\"height\":350,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-17T09:45:47.211Z"
+  },
+  "slug": "sanado-por-oracion",
+  "title": "Sanado por oración",
+  "publishDate": "2026-03-01T00:22:00.000Z",
+  "description": "Había un muchacho que se acercó en muchas ocasiones pidiendo medicina para malaria y otras enfermedades, porque tenía fiebre, no podía dormir, tenía dolores en ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5eooovbQGiOsqjdbyjza3z/9554af6f6d0ca12de1d6cbfe99a0e9ec/doc-22_3.jpg",
+   "width": 265,
+   "height": 350,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Había un muchacho que se acercó en muchas ocasiones pidiendo medicina para malaria y otras enfermedades, porque tenía fiebre, no podía dormir, tenía dolores en diferentes partes del cuerpo, tenía pesadillas, amanecía sudando y también la cama con sangre.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Todo lo que le pasaba era extraño y después de tantos medicamentos nada funcionaba. Un día se acercó y pidió dinero para ir a una aldea vecina con un médico brujo. Mis compañeros y yo le dijimos que viniera al día siguiente en la tarde, mientras oramos y ayunamos. Al día siguiente vino pensando que le íbamos a dar dinero y como dijo Pedro y Juan: “no tenemos oro ni plata”, pero oramos por él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al terminar de orar se fue, pasaron muchos días de no verlo, luego llegó a mi puerta diciendo: ¿qué hicieron conmigo? Porque desde que oraron por mí no he tenido más fiebres, más dolores, más pesadillas, lo único que hicimos fue orar por ti en el nombre de Jesús. Eso lo hizo desistir de ser parte del liderazgo del islam y empezó a promover nuestra doctrina.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gustavo Gumbs, después de 10 años en África, ahora sirve con Manarah Panamá y trabaja entre los migrantes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  }
+ }
+}

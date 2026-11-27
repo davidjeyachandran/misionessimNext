@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:46.521Z\"},\"slug\":\"ninos-que-oran-por-pueblos-sin-biblia\",\"title\":\"Niños que oran por pueblos sin Biblia\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"Movilización de la niñez misionera\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5LQ24uQhl0MZGfHVsUHAP6/c2005cb48277d125c85d32fac23df2de/noalcanzadosvamossep23-pdf.png\",\"width\":672,\"height\":532,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:40:46.521Z"
+  },
+  "slug": "ninos-que-oran-por-pueblos-sin-biblia",
+  "title": "Niños que oran por pueblos sin Biblia",
+  "publishDate": "2023-09-01T00:00:00.000Z",
+  "description": "Movilización de la niñez misionera",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5LQ24uQhl0MZGfHVsUHAP6/c2005cb48277d125c85d32fac23df2de/noalcanzadosvamossep23-pdf.png",
+   "width": 672,
+   "height": 532,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Desde Alcanzando a toda Etnia en su Lengua (AEL), organización misionera peruana que moviliza a la iglesia incentivándola a comprometerse con el ministerio de la Traducción de la Biblia, para pueblos minoritarios que aún no la poseen en su idioma, nos hicimos la pregunta ¿cómo podemos invitar a participar a los niños como parte del Reino de Dios en cuánto a la misión de la TB?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es así, como en el año 2020, creamos el recurso llamado Diario de Oración por 4 Pueblos sin Biblia del Perú, y dentro de este proyecto vimos la necesidad de abrir un Programa de Oración, para que la niñez de la iglesia peruana pueda participar y los maestros de niños puedan ser equipados con recursos para desarrollar el programa: Adopta en Oración Un Pueblo Sin Biblia del Perú (AOUPSB); el año 2022 por el pueblo Kichwa del Napo y este año 2023 dirigido a adoptar en oración al pueblo Matsés. El resultado es ver niños entendidos de la misión por la TB que saben cómo interceder por un pueblo sin Biblia, niños con hábitos de oración y ofrenda por etnias minoritarias del Perú, niños haciendo su parte en el Reino de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El programa de \"Adopte a un pueblo en oración\", durante un año oran y ofrendan por este pueblo, también según la iglesia, organizan un programa de apertura y un programa al finalizar para recaudar las ofrendas de los niños, se les brinda recursos para orar y ofrendar. También se organiza reuniones con los misioneros o líderes de estos pueblos en forma virtual.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Carmen Alvarado, de Alcanzando a toda Etnia en su Lengua ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "www.aelperu.org"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "www.aelperu.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  }
+ }
+}

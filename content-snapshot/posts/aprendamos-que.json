@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:21.501Z\"},\"slug\":\"aprendamos-que\",\"title\":\"Aprendamos que…\",\"publishDate\":\"2011-02-01T00:04:00.000Z\",\"description\":\"En otros países de habla inglesa, los grupos misioneros de corto plazo son bastante comunes, y esto nos permite aprender de ellos algunas cosas:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QncqnpOaHmvrchwPvbS8e/72d7b2f04bf306ad81941e8f5c20b1fd/doc-4_3.jpg\",\"width\":282,\"height\":217,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:21.501Z"
+  },
+  "slug": "aprendamos-que",
+  "title": "Aprendamos que…",
+  "publishDate": "2011-02-01T00:04:00.000Z",
+  "description": "En otros países de habla inglesa, los grupos misioneros de corto plazo son bastante comunes, y esto nos permite aprender de ellos algunas cosas:",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5QncqnpOaHmvrchwPvbS8e/72d7b2f04bf306ad81941e8f5c20b1fd/doc-4_3.jpg",
+   "width": 282,
+   "height": 217,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En otros países de habla inglesa, los grupos misioneros de corto plazo son bastante comunes, y esto nos permite aprender de ellos algunas cosas:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jo Ann Van Engen, misionera norteamericana que trabaja para AJS (Asociación para una Sociedad más Justa) ya por diez años en Honduras dijo sin rodeos: “Dado que los grupos de corto plazo a menudo quieren resolver los problemas rápidamente, pueden hacer que los cristianos de las zonas menos privilegiadas se sientan incapaces de hacer las cosas por su cuenta. En lugar de trabajar junto con los cristianos del lugar, muchos grupos vienen con una actitud de “nosotros podemos resolverlo” que deja a los nacionales con un sentimiento de frustración y falta de aprecio. Puesto que los grupos sólo estarán por cerca de una semana, los nacionales acaban por tener que recoger lo que habían dejado, pero sin el sentido de continuidad, competencia y pertenencia que podrían haber tenido si los nacionales se hubieran encargado desde el principio”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Podemos aprender de los errores cometidos por los grupos misioneros extranjeros, ya que como latinos, muchas veces viajamos de la capital a pequeñas ciudades del interior y llegamos con el pensamiento que somos los salvadores de la ciudad, que venimos de una condición superior y que solos podremos resolverlo todo, en vez de trabajar uno a uno con las personas del lugar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los equipos misioneros corto plazo de los Estados Unidos se están abriendo paso por todo el mundo para hacer misiones de misericordia cristiana y de evangelización pero, por lo general saben poco de la situación local en las que se encuentra. Ellos ven cosas que el ingenio americano puede arreglar y tienen los medios para hacerlo, así que se procede a resolver el problema en los pocos días que tienen en el país extranjero y regresan a casa satisfechos por el trabajo bien hecho. Pueden no ver, sin embargo, los resultados a largo plazo de su solución rápida. Según el Dr. Robert Reese de World Mision Associates, profesor de Ministerio Transcultural y que fue misionero por más de veinte años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Busquemos como latinos cuidar el fruto de nuestro equipo de corto plazo, ubicando a los nuevos cristianos en iglesias locales en donde los puedan discipular en su crecimiento y apoyar al misionero que trabaja a largo plazo a que continúe con la obra que iniciamos con el equipo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La falta de disposición para adaptarnos ante la limitación de las condiciones de las ciudades pequeñas, porque estamos acostumbrados a las comodidades de nuestra ciudad, podría ser un obstáculo para ser de bendición y demuestra una falta de actitud de servicio. Como latinos estamos aprendiendo como hacerlo cada vez mejor, que nuestros errores no nos impidan mejorar en esta práctica misionera que puede ayudar a involucrar cada vez más a nuestra iglesia en la Gran Comisión.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  }
+ }
+}

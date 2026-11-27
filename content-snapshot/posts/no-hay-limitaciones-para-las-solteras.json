@@ -1,0 +1,135 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:09.587Z\"},\"slug\":\"no-hay-limitaciones-para-las-solteras\",\"title\":\"No hay limitaciones para las solteras\",\"publishDate\":\"2020-01-16T17:40:24.000Z\",\"description\":\"Frecuentemente las mujeres solteras son desanimadas por sus líderes. Se frustran al escuchar a sus pastores decir una y otra vez: “No todavía, necesitas casarte antes de ser enviada”. “Me enojé un poco cuando los pastores asumían que porque yo estaba casada estaría de acuerdo con ellos en que no deberíamos enviar solteros al campo\",\"categories\":[\"Sin categoría\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6p03NoTv3H7vaollWHpEgx/54d1d25180f166e81bbd1050bf4d7463/r1_2_0.png\",\"width\":349,\"height\":347,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/no-hay-limitaciones-para-las-solteras\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:18:09.587Z"
+  },
+  "slug": "no-hay-limitaciones-para-las-solteras",
+  "title": "No hay limitaciones para las solteras",
+  "publishDate": "2020-01-16T17:40:24.000Z",
+  "description": "Frecuentemente las mujeres solteras son desanimadas por sus líderes. Se frustran al escuchar a sus pastores decir una y otra vez: “No todavía, necesitas casarte antes de ser enviada”. “Me enojé un poco cuando los pastores asumían que porque yo estaba casada estaría de acuerdo con ellos en que no deberíamos enviar solteros al campo",
+  "categories": [
+   "Sin categoría"
+  ],
+  "tags": null,
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6p03NoTv3H7vaollWHpEgx/54d1d25180f166e81bbd1050bf4d7463/r1_2_0.png",
+   "width": 349,
+   "height": 347,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/no-hay-limitaciones-para-las-solteras\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Frecuentemente las mujeres solteras son desanimadas por sus líderes. Se frustran al escuchar a sus pastores decir una y otra vez: “No todavía, necesitas casarte antes de ser enviada”.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Me enojé un poco cuando los pastores asumían que porque yo estaba casada estaría de acuerdo con ellos en que no deberíamos enviar solteros al campo y que era aquí donde podría usar mi estado de casada”, dijo Jessie Scarrow, doctora y consultora en cuidado integral.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Típicamente, las mujeres solteras tienen más oportunidades de integrarse en la cultura local, de desarrollar amistades con las mujeres locales y de aprender el idioma del lugar, privilegios muchas veces anhelados por las mujeres casadas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Con frecuencia pueden llegar a ser consideradas ‘miembros’ de una familia local que será un puente para el Evangelio más adelante. Entonces, si Dios está escogiendo y levantando a jóvenes mujeres, ayudémoslas facilitando el camino”, dijo Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Mucha gente piensa que las solteras tienen limitaciones, sobre todo en una cultura cerrada, pero no es así. “No son una amenaza para la cultura. Ellas tienen la oportunidad de hacer lazos con las familias locales. Es más fácil para ellas entrar a una comunidad”, dijo Se Rah Kim, coreana, directora de personal para OM México.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En la otra cultura, las mujeres solteras no son amenazantes, ni sospechosas. Están en una cubierta de nubes en las que vuelan. “Tienen la capacidad de influenciar y hacer que mucho más se logre. No están en una posición de poder, sino en una posición de influencia, y en libertad de movimiento”, agregó Jessie.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Recursos recomendados",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "¿Deberíamos seguir enviando obreras solteras transculturales al mundo islámico? Esta tesis, escrita por la Dra. Jessie Scarrow, explora las ventajas y desventajas de las solteras en el campo, específicamente en el campo musulmán. Búscalo en www.movilicemos.org",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

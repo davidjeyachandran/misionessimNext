@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:36.720Z\"},\"slug\":\"sobreviviendo-en-el-campo\",\"title\":\"Sobreviviendo en el campo\",\"publishDate\":\"2013-02-01T00:02:00.000Z\",\"description\":\"Vemos una película de acción y nos sorprendemos con las aventuras del protagonista.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3W817oUIkIt153QsaljM0X/4788029e50c83490cadcd9f4af71e38a/doc-2_3.jpg\",\"width\":349,\"height\":407,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:36.720Z"
+  },
+  "slug": "sobreviviendo-en-el-campo",
+  "title": "Sobreviviendo en el campo",
+  "publishDate": "2013-02-01T00:02:00.000Z",
+  "description": "Vemos una película de acción y nos sorprendemos con las aventuras del protagonista.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3W817oUIkIt153QsaljM0X/4788029e50c83490cadcd9f4af71e38a/doc-2_3.jpg",
+   "width": 349,
+   "height": 407,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vemos una película de acción y nos sorprendemos con las aventuras del protagonista. Soñamos con tener habilidades de supervivencia para atravesar un desierto, subsistir con poca comida o resistir los ataques de la naturaleza. Y cuando se trata de misiones, ¿consideramos todo lo que se debe conocer en temas de seguridad y emergencias?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchas personas dejan de lado capacitaciones prácticas que pueden salvar sus vidas y las de las personas a su alrededor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tener conocimientos básicos de primeros auxilios, saber enfrentar desastres, tener conocimientos para tratar enfermedades, etc. son una ventaja a la hora de ir al campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dorothea Kirkendall, es misionera de Wycliffe y de profesión enfermera. Tiene más de 15 años de experiencia, y junto a su esposo han trabajado enseñando a misioneros y Dorothea nativos de varios Kirkendall países sobre salud primaria. Ella considera que todo misionero que está preparándose para salir al campo debe considerar temas como estos:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Un examen físico completo, saber cuáles son las debilidades del cuerpo que deben estar fortalecidas antes de ir al campo y los problemas potenciales que pudieran ocurrir. • Conocer bien la historia de salud de la familia y cómo lestas enfermedades podrían heredarse. Estar alertos a los síntomas que pudieran indicar enfermedad. • Tener material escrito para llevar al campo que ayuden a interpretar síntomas de enfermedad y cómo dar tratamiento. • Aprender qué es una emergencia y saber primeros auxilios. • Conocer cuáles son las medicinas básicas para poder llevarlas o comprarlas en el país al que se va. • Saber si el lugar donde irás tiene acceso a doctores y facilidades médicas como hospitales, farmacias, postas médicas, etc. • Conocer la dieta en el país de destino y saber alimentarse bien para que si no existen ciertos alimentos, puedas ir con suplementos nutritivos y compensar lo que faltará en la dieta. • Entender bien cómo purificar el agua, y en qué tipos de aguas no bañarse. • Mantener saneamiento ambiental en su hogar y en su comunidad. • Cómo tratarse a sí mismos y a otros donde no hay doctor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/seguridad-en-el-campo",
+   "title": "Seguridad en el campo"
+  }
+ }
+}

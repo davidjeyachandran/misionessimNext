@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:33.288Z\"},\"slug\":\"sim-en-la-zona-de-desastre-en-chile\",\"title\":\"SIM en la zona de desastre en Chile\",\"publishDate\":\"2010-04-01T00:04:00.000Z\",\"description\":\"Esta semana ha sido muy ocupada, en contacto con muchos que lo han perdido todo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EpJ7FuEkq4aFBEGaxthBo/fbde30af2cb28660b70813cf0de57978/doc-4_13.jpg\",\"width\":230,\"height\":158,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:33.288Z"
+  },
+  "slug": "sim-en-la-zona-de-desastre-en-chile",
+  "title": "SIM en la zona de desastre en Chile",
+  "publishDate": "2010-04-01T00:04:00.000Z",
+  "description": "Esta semana ha sido muy ocupada, en contacto con muchos que lo han perdido todo.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4EpJ7FuEkq4aFBEGaxthBo/fbde30af2cb28660b70813cf0de57978/doc-4_13.jpg",
+   "width": 230,
+   "height": 158,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta semana ha sido muy ocupada, en contacto con muchos que lo han perdido todo. Muchos sentimientos nos envolvieron, por momentos hubo emoción, vimos tanto amor y solidaridad, muchos héroes locales que han arriesgado inclusive sus vidas para salvar y ayudar a otros, los voluntarios y las ONG’s apoyando en la repartición de los alimentos, pañales, ropa, etc. Las banderas fuera de los autos y la frase ¡Fuerza Chile, fuerza!. Pero en otros momentos experimentamos enojo. Este sismo ha sacado lo mejor como lo peor de hombres y mujeres. Con mucha tristeza y vergüenza vimos en los dos primeros días del terremoto los saqueos y robos no sólo en Concepción sino en pueblos muy afectados. Gracias al toque de queda que fue desde las 6pm. hasta las 12am. El gobierno pudo controlar la situación. Unimos fuerzas con la Banda Kirios (ellos trabajan con nosotros en Koyamentu), comprando ropa, alimentos, ropa de cama, etc. para ayudar a un pequeño pueblo de pescadores llamado Tirua. El tsunami arrasó con parte del pueblo, con las embarcaciones, sus motores fuera de borda y redes de aproximadamente 180 pequeños pescadores, 30 a 40 hogares completamente destruidos, muchos perdieron sus posesiones que se las llevó el mar. Conversamos con las autoridades para ver la forma de ayudarlos en el largo plazo, y la prioridad es reedificar las casas y recuperar los barcos para los pescadores. Ahora SIM está trabajando con otras organizaciones para levantar fondos para eso. Por Tim Sandvig, misionero de SIM",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/misiones-en-zonas-de-conflicto",
+   "title": "Misiones en zonas de conflicto"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:42.977Z\"},\"slug\":\"que-hago-si-estoy-desarrollando-sentimientos-por-alguien\",\"title\":\"¿Qué hago si estoy desarrollando sentimientos por alguien?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Qué hago si estoy desarrollando sentimientos por alguien?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2aCUbfrQMYajHdgwq5WWRa/f8d12850da979ff78fed0fb16b5e93ea/quehago.png\",\"width\":702,\"height\":705,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-hago-si-estoy-desarrollando-sentimientos-por-alguien\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:42.977Z"
+  },
+  "slug": "que-hago-si-estoy-desarrollando-sentimientos-por-alguien",
+  "title": "¿Qué hago si estoy desarrollando sentimientos por alguien?",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "¿Qué hago si estoy desarrollando sentimientos por alguien?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2aCUbfrQMYajHdgwq5WWRa/f8d12850da979ff78fed0fb16b5e93ea/quehago.png",
+   "width": 702,
+   "height": 705,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/que-hago-si-estoy-desarrollando-sentimientos-por-alguien\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No es realista esperar que los sentimientos no surjan. Si es que llegase a pasar, discútelo honestamente con tu jefe de campo, ya que sería muy inapropiado buscar una relación romántica de manera secreta. La intención no es forzar a nadie a negar sus sentimientos, sino a garantizar que la expresión de esos sentimientos no sea perjudicial para el equipo o la misión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Tu primer compromiso como miembro de un equipo es cumplir con la tarea del ministerio que el Señor te asignó. Cuando aceptaste unirte al equipo, fue con la convicción de que Dios te había llamado a servir al lugar a donde iban. Cualquier otra cosa que Dios tenga para ti como parte de tu experiencia, confía en que no va a contradecir este primer llamamiento.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "De la misma manera, es responsabilidad de las agencias misioneras crear políticas sobre el enamoramiento en los viajes de corto plazo.",
+        "nodeType": "text"
+       },
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         },
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Ministerio Urbana",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

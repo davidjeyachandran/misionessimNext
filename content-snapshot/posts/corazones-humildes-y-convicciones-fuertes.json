@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:59.913Z\"},\"slug\":\"corazones-humildes-y-convicciones-fuertes\",\"title\":\"Corazones humildes y convicciones fuertes\",\"publishDate\":\"2011-09-01T00:06:00.000Z\",\"description\":\"Los misioneros latinos que quieren servir en Europa necesitan entender la importancia de tener una actitud de humildad y de disposición para aprender de los loc\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/25VxjhRBCkleXmXsxWm6Jn/4c3345cc37cabd3fdd90d61da86b92a3/2011-09.png\",\"width\":440,\"height\":624,\"description\":\"Donde Cristo ya no es conocido: 2011 septiembre\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:59.913Z"
+  },
+  "slug": "corazones-humildes-y-convicciones-fuertes",
+  "title": "Corazones humildes y convicciones fuertes",
+  "publishDate": "2011-09-01T00:06:00.000Z",
+  "description": "Los misioneros latinos que quieren servir en Europa necesitan entender la importancia de tener una actitud de humildad y de disposición para aprender de los loc",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/25VxjhRBCkleXmXsxWm6Jn/4c3345cc37cabd3fdd90d61da86b92a3/2011-09.png",
+   "width": 440,
+   "height": 624,
+   "description": "Donde Cristo ya no es conocido: 2011 septiembre"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los misioneros latinos que quieren servir en Europa necesitan entender la importancia de tener una actitud de humildad y de disposición para aprender de los locales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Antonio González, misionero español, presidente del comité de misiones de las Asambleas de Hermanos de España, dice que Europa es una cultura muy diferente a la latina y los métodos utilizados en Latinoamérica no siempre funcionan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Hay casos de misioneros latinos que han llegado con autosuficiencia, pensando que en Europa no se sabe evangelizar, que ellos han llegado para enseñarles. Pero luego de algunos años ven que ganar almas para Cristo no es tan fácil como en Latinoamérica”. dijo Gonzales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por eso necesitan a otros en el equipo que tengan otros dones que les puedan ayudar y complementar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tomas Milk, misionero de Kontak Mission que trabaja en Alemania, dice que es muy importante tener una firme convicción de parte de Dios de que eres llamado a trabajar en Europa, ya que es un trabajo lento y que no produce resultados inmediatos. Se necesita perseverancia y amor por la gente de Europa, aunque muchas veces ellos no respondan como esperas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Tienes que estar dispuesto a trabajar en equipo, ver las necesidades en Europa y estar dispuesto a someterte en cierta manera al consejo de la gente que conoce la situación europea, para poder evitar ciertas equivocaciones”. dijo Milk.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  }
+ }
+}

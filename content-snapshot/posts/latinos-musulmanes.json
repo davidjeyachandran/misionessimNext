@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:51.074Z\"},\"slug\":\"latinos-musulmanes\",\"title\":\"Latinos musulmanes\",\"publishDate\":\"2015-02-01T00:20:00.000Z\",\"description\":\"• Son todos aquellos latinos convertidos al Islam, ya sean en los Estados Unidos, Europa, América Central o América del Sur.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7hTvHihvfjuMjEOYDL9foY/563873aecb4e0e257b54675139f8ace0/doc-20_2.png\",\"width\":468,\"height\":318,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:51.074Z"
+  },
+  "slug": "latinos-musulmanes",
+  "title": "Latinos musulmanes",
+  "publishDate": "2015-02-01T00:20:00.000Z",
+  "description": "• Son todos aquellos latinos convertidos al Islam, ya sean en los Estados Unidos, Europa, América Central o América del Sur.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7hTvHihvfjuMjEOYDL9foY/563873aecb4e0e257b54675139f8ace0/doc-20_2.png",
+   "width": 468,
+   "height": 318,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Son todos aquellos latinos convertidos al Islam, ya sean en los Estados Unidos, Europa, América Central o América del Sur. • Puede que hablen varios idiomas, incluyendo, al español, portugués, inglés, náhuatl, quechua, etc. • La mayoría de los musulmanes latinos son Sunitas. • No todos los musulmanes latinos se han convertido al Islam, algunos son de segunda o tercera generación de musulmanes o nacieron musulmanes en su país natal. • Se estima que alrededor de 40,000 personas son musulmanes latinos. • La mayoría de latinos convertidos al Islam son mujeres (55%) comparado a la cifra de hombre (45%), y son de entre 20 y 30 años de edad. • La mayoría de los musulmanes latinos buscan en otras religiones antes de llegar al Islam, sin saber nada acerca de esta religión. • Según los estudios, 76% de los latinos convertidos al Islam fue gracias a Da’wah.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Las cosas han cambiado en los últimos meses, hemos pasado de encontrar libaneses y pakistaníes a encontrar más paraguayos y argentinos dentro de las mezquitas y comunidades.” Gabriel desde Paraguay",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

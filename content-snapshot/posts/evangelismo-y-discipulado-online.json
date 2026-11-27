@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:09.628Z\"},\"slug\":\"evangelismo-y-discipulado-online\",\"title\":\"Evangelismo y discipulado online\",\"publishDate\":\"2013-08-01T00:11:00.000Z\",\"description\":\"Actualmente, la innovación tecnológica requiere de muchos menos recursos que nunca y, sin embargo, su alcance es mayor que nunca.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JFbJ6moY14Nl43UO5ox55/8c699a36beaac2769696cbc01cd9f0f1/doc-11_2.png\",\"width\":961,\"height\":587,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:09.628Z"
+  },
+  "slug": "evangelismo-y-discipulado-online",
+  "title": "Evangelismo y discipulado online",
+  "publishDate": "2013-08-01T00:11:00.000Z",
+  "description": "Actualmente, la innovación tecnológica requiere de muchos menos recursos que nunca y, sin embargo, su alcance es mayor que nunca.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2JFbJ6moY14Nl43UO5ox55/8c699a36beaac2769696cbc01cd9f0f1/doc-11_2.png",
+   "width": 961,
+   "height": 587,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Actualmente, la innovación tecnológica requiere de muchos menos recursos que nunca y, sin embargo, su alcance es mayor que nunca. Las herramientas de innovación y las redes sociales han sido liderados por Silicon Valley (California), no tan sólo en el desarrollo, sino en el mercadeo y comercialización a nivel mundial. Esto le permite a las misiones cristianas asumir el desafío global de llevar el evangelio a todo el mundo, incluyendo la ventana 10-40, donde entre cuatro mil millones de personas, casi mil millones nunca han escuchado el nombre de JESÚS. En Perú solamente, Facebook ha penetrado 30% de la población.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Global Media Outreach (GMO), un ministerio líder en evangelismo y discipulado a través del internet, anunció la expansión de su página de discipulado, GodLife.com, para la audiencia hispana (DiosyVida.com) y una página de Facebook en español que se llama DiosyVida. com: Dios te Ama.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "DiosyVida es una página web diseñada para darles a los nuevos creyentes un lugar donde puedan aprender acerca de Jesús, crecer en su fe, estudiar la Biblia y conectarse con misioneros en línea. Tanto los nuevos creyentes como los que han regresado a los pies de Cristo, encontrarán guías de estudio y vídeos en español para ayudarles a crecer en su vida cristiana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La página en Facebook provee oración, palabras de estímulo y conexiones diarias en español. Niki Moreno, Representante Global de GMO para Español dijo: “La razón principal de la página es alcanzar a más hispanohablantes para Cristo y ayudar a los creyentes a crecer en su fe”. Herramientas de redes sociales como Facebook le permiten a misioneros conectarse con la gente de la misma manera en la que ellos se comunican hoy en día y le da la oportunidad de un mayor alcance a las misiones cristianas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La respuesta ha sido fenomenal. En menos de tres meses de haber lanzado la página, y sin ningún tipo de promoción, la tasa de interacción ha sido de más de un 50%. “Estamos orando para que la página crezca de manera orgánica a 100.000 “Me Gusta” para finales de año”, dijo Moreno",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Esperamos integrar la página de Facebook al sistema seguro de correo de GMO”, dijo la Directora de Mercadeo, Michelle Diedrich. “Los Misioneros en línea hispanos podrán responderle a las personas que nos contacten por Facebook de manera inmediata. Esperamos lanzar páginas de GodLife y Facebook en otros idiomas en el futuro”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las personas están recibiendo ayuda y aprendiendo acerca de Jesús a través de esta página. Una mujer en México que tiene problemas con el alcohol escribió pidiendo ayuda: “necesito dejar de tomar lo intento y no he podido.” Ella recibió apoyo y oración casi inmediatamente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  }
+ }
+}

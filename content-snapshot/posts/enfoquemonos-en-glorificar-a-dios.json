@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:38.488Z\"},\"slug\":\"enfoquemonos-en-glorificar-a-dios\",\"title\":\"“Enfoquémonos en glorificar a Dios”\",\"publishDate\":\"2010-05-01T00:04:00.000Z\",\"description\":\"Daniel, junto a su esposa e hija acaban de iniciar su servicio como misioneros de SIM en un país de Asia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4CHD9kY5vkxdDOWoHROmjF/8f2134a10518f3d9ce7f86024adb3880/doc-4_11.jpg\",\"width\":321,\"height\":329,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:38.488Z"
+  },
+  "slug": "enfoquemonos-en-glorificar-a-dios",
+  "title": "“Enfoquémonos en glorificar a Dios”",
+  "publishDate": "2010-05-01T00:04:00.000Z",
+  "description": "Daniel, junto a su esposa e hija acaban de iniciar su servicio como misioneros de SIM en un país de Asia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4CHD9kY5vkxdDOWoHROmjF/8f2134a10518f3d9ce7f86024adb3880/doc-4_11.jpg",
+   "width": 321,
+   "height": 329,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Daniel, junto a su esposa e hija acaban de iniciar su servicio como misioneros de SIM en un país de Asia. Sirvieron en México 4 años entre los indígenas y 2 años con el equipo de JuCUM. ¿Por qué crees que hay tanta gente que es llamada y tarda tanto en hacer misiones? Es un proceso. Puede haber varias razones: • Por temor • Por falta de apoyo • Por falta de preparación • Por designio de Dios Debemos considerar que lo importante no es el llamado. Es cierto que a Dios le interesa tanto tu llamado, pero más le interesas tú. Las decisiones rápidas y sin evaluar son los mayores errores que tenemos en misiones. Por eso muchos regresan desanimados, tristes o aun destrozados del campo. ¿Qué les dirías a las personas que están siendo llamadas a la misión? Sean pacientes y esperen el tiempo de Dios. No te enfoques en un llamado, enfócate en glorificar a Dios con lo que estás haciendo y Él propiciará a su tiempo el cumplimiento de tu llamado. Tampoco hablo de ser negligente. Es fácil distinguir si estás enfocado en un llamado. Si te frustras porque crees que no estás avanzando, si te desaniman ciertas cosas en tu organización o te desesperas, son algunos reflejos de que estás centrado más en tu llamado que en honrar a Dios. Eso traerá problemas en toda tu vida y en tu ministerio.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  }
+ }
+}

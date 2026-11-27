@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:53.240Z\"},\"slug\":\"movilizando-profesionales\",\"title\":\"Movilizando profesionales\",\"publishDate\":\"2011-08-01T00:06:00.000Z\",\"description\":\"En muchas de las regiones consideradas como campos misioneros, es cada vez más difícil enviar a misioneros tradicionales, en algunos casos por las restricciones\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1oU7Z8SFMy8dp9X7rnHP9r/9608c7b9c6f4522f334527110a87213c/2011-08.png\",\"width\":446,\"height\":635,\"description\":\"Movilizacion: 2011 agosto\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:53.240Z"
+  },
+  "slug": "movilizando-profesionales",
+  "title": "Movilizando profesionales",
+  "publishDate": "2011-08-01T00:06:00.000Z",
+  "description": "En muchas de las regiones consideradas como campos misioneros, es cada vez más difícil enviar a misioneros tradicionales, en algunos casos por las restricciones",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1oU7Z8SFMy8dp9X7rnHP9r/9608c7b9c6f4522f334527110a87213c/2011-08.png",
+   "width": 446,
+   "height": 635,
+   "description": "Movilizacion: 2011 agosto"
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En muchas de las regiones consideradas como campos misioneros, es cada vez más difícil enviar a misioneros tradicionales, en algunos casos por las restricciones de los gobiernos (como es el caso de los países musulmanes) y en otros casos por la discriminación y rechazo a la imagen de un misionero (como sucede en Europa).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es fundamental que estemos formando cada vez más misioneros que sean médicos, ingenieros, profesores y que desarrollen el más alto nivel de educación, que tengan maestría o doctorado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Necesitamos formar misioneros que sean 100% profesionales y 100% misioneros, una persona que está ejerciendo su profesión regularmente”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si tenemos misioneros que están ayudando con su profesión a mejorar la vida de la gente en distintas áreas: ya sea en desarrollo comunitario, salud, infraestructura, etc., “ellos serán bien vistos, como alguien de la comunidad y serán aceptados por ella. Y cuando ellos vean su credibilidad, luego será más fácil hablarles del amor de Dios”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comentó Philip Kesler, Director de Movilización para las Américas de IMB.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  }
+ }
+}

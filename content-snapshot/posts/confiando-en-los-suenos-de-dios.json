@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:08.786Z\"},\"slug\":\"confiando-en-los-suenos-de-dios\",\"title\":\"Confiando en los sueños de Dios\",\"publishDate\":\"2012-09-01T00:11:00.000Z\",\"description\":\"Recuerda a los grandes hombres de fe que continuaron luchando para ver sus sueños hechos realidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6kSFRlSVz16xXR9zpNjppK/4aa0a36def14ebbdbc5a832b6fb2bcbb/doc-11_6.png\",\"width\":127,\"height\":82,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:08.786Z"
+  },
+  "slug": "confiando-en-los-suenos-de-dios",
+  "title": "Confiando en los sueños de Dios",
+  "publishDate": "2012-09-01T00:11:00.000Z",
+  "description": "Recuerda a los grandes hombres de fe que continuaron luchando para ver sus sueños hechos realidad.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6kSFRlSVz16xXR9zpNjppK/4aa0a36def14ebbdbc5a832b6fb2bcbb/doc-11_6.png",
+   "width": 127,
+   "height": 82,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recuerda a los grandes hombres de fe que continuaron luchando para ver sus sueños hechos realidad. Pero esos sueños no eran sólo humanos, ellos tenían la certeza de que provenían de Dios, por eso podían persistir sin temor, hacia una meta segura.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si tú, verdaderamente has sido llamado al campo misionero, puedes confiar en que Dios cumplirá ese sueño en tu vida. Tampoco restrinjas a Dios a tus sueños humanos, si Él quiere transformar lo que tenías en mente, mira con expectativa lo que hace y sé parte de ese plan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No te desanimes por los innumerables obstáculos que puedes encontrar en el camino. No dejes que el temor opaque tu fe. Permite que Dios trabaje en medio de esas situaciones y crezca tu confianza en Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recuerda las palabras del Apóstol Pablo, que mantenía la esperanza y corría la carrera con perseverancia. “…sino que prosigo, por ver si logro asir aquello para lo cual fui también asido por Cristo Jesús. Hermanos, yo mismo no pretendo haberlo ya alcanzado; pero una cosa hago: olvidando ciertamente lo que queda atrás, y extendiéndome a lo que está delante, prosigo a la meta, al premio del supremo llamamiento de Dios en Cristo Jesús”. Filipenses 3:12b-14",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  }
+ }
+}

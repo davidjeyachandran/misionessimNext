@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.045Z\"},\"slug\":\"las-etnias-no-alcanzadas-a-la-distancia-de-un-clic\",\"title\":\"Las etnias no alcanzadas, a la distancia de un clic\",\"publishDate\":\"2013-08-01T00:03:00.000Z\",\"description\":\"María forma parte del ministerio Impacto Mundial, una agencia misionera que moviliza a la iglesia ecuatoriana.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2DVJFH9Z95iOAs1fl3GAG/3cadb3826dbdac05ee6195c3d2f1b1af/doc-3_6.png\",\"width\":439,\"height\":617,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:52:26.045Z"
+  },
+  "slug": "las-etnias-no-alcanzadas-a-la-distancia-de-un-clic",
+  "title": "Las etnias no alcanzadas, a la distancia de un clic",
+  "publishDate": "2013-08-01T00:03:00.000Z",
+  "description": "María forma parte del ministerio Impacto Mundial, una agencia misionera que moviliza a la iglesia ecuatoriana.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2DVJFH9Z95iOAs1fl3GAG/3cadb3826dbdac05ee6195c3d2f1b1af/doc-3_6.png",
+   "width": 439,
+   "height": 617,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "María forma parte del ministerio Impacto Mundial, una agencia misionera que moviliza a la iglesia ecuatoriana. Ella es Ingeniera Comercial y Consultora en Imagen Pública, usa sus habilidades y profesión para evangelizar a través de las redes sociales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ella nos dice: “Puede que las fronteras físicas estén cerradas para los cristianos pero el Señor nos ha abierto una puerta que llega a muchos lugares donde probablemente nosotros no podamos llegar físicamente y debemos ser sabios para usarlas efectivamente para la extensión del Reino”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Actualmente, Impacto Mundial a través de Facebook anima a orar por etnias no alcanzadas de manera diaria.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En el mundo empresarial se dice que un buen Community Manager debe poner contenido que sea relevante para su cliente o consumidor”, dijo María.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Impacto Mundial, comparte a través de Facebook: devocionales diarios, una guía de oración diaria por las etnia no alcanzadas, cada semana publican un país donde existe mayor persecución a los cristianos con información sobre lo que está ocurriendo y sus peticiones de oración, anuncios, fotos y noticias relevantes sobre los cristianos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "María dice que el único obstáculo es el hecho de que hay mucho material en inglés y no tanto en español, así que hay cosas que se deben traducir. Una de la dificultades es la constancia de hacerlo diario.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

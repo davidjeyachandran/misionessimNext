@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:16.198Z\"},\"slug\":\"tratando-el-conflicto\",\"title\":\"Tratando el conflicto\",\"publishDate\":\"2012-01-01T00:03:00.000Z\",\"description\":\"Los conflictos no desaparecen por sí solos, necesitan ser tratados en el momento oportuno para evitar que empeoren y dañen a otros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1YLtmK3ET6KbUpCfvElZUY/0285372c6e8ccdae708f49df6112b224/doc-3_2.jpg\",\"width\":631,\"height\":468,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:16.198Z"
+  },
+  "slug": "tratando-el-conflicto",
+  "title": "Tratando el conflicto",
+  "publishDate": "2012-01-01T00:03:00.000Z",
+  "description": "Los conflictos no desaparecen por sí solos, necesitan ser tratados en el momento oportuno para evitar que empeoren y dañen a otros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1YLtmK3ET6KbUpCfvElZUY/0285372c6e8ccdae708f49df6112b224/doc-3_2.jpg",
+   "width": 631,
+   "height": 468,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los conflictos no desaparecen por sí solos, necesitan ser tratados en el momento oportuno para evitar que empeoren y dañen a otros. La Biblia nos ha dejado pautas claras para el manejo del conflicto entre dos hermanos. En Mateo 18:15-17 se nos enseña lo siguiente: • Si un hermano peca contra ti debes tomar la iniciativa de solucionar el problema. • Debes tratar el problema en privado, hablando con la persona involucrada y no incluyendo a otros en el asunto. • Debes tratar el problema buscando redimir a la persona (arreglar el asunto). Si no vas con esa actitud tal vez no es el momento para confrontar la situación. • Sólo si este hermano no te oyera, debes tomar a uno o dos testigos para que puedan estar al tanto de la situación y ayuden a solucionar el problema. • En casos extremos, en que el hermano se resista a oírte, escuchar a los testigos e incluso a la iglesia, él sería considerado como un incrédulo. Algunas veces ignoramos estas pautas y lo que podría ser solucionado rápidamente, termina por convertirse en un conflicto mucho más grave, en un problema de toda una comunidad o nos condenamos entre hermanos sin siquiera haber tratado el problema directamente con la persona. Es importante seguir el modelo y el orden bíblico, así evitaremos lastimar a la otra persona.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

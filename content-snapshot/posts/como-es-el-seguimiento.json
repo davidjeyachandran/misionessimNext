@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:32.524Z\"},\"slug\":\"como-es-el-seguimiento\",\"title\":\"¿Cómo es el seguimiento?\",\"publishDate\":\"2024-06-01T00:32:00.000Z\",\"description\":\"¿Cómo pueden asegurar que no sea solo una experiencia de unos días?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XCV2QAqaL5HPsvHDi5Fqt/9878c40eacad28e6e219cfb95262160f/doc-32_3.jpg\",\"width\":915,\"height\":835,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:32.524Z"
+  },
+  "slug": "como-es-el-seguimiento",
+  "title": "¿Cómo es el seguimiento?",
+  "publishDate": "2024-06-01T00:32:00.000Z",
+  "description": "¿Cómo pueden asegurar que no sea solo una experiencia de unos días?",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2XCV2QAqaL5HPsvHDi5Fqt/9878c40eacad28e6e219cfb95262160f/doc-32_3.jpg",
+   "width": 915,
+   "height": 835,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Cómo pueden asegurar que no sea solo una experiencia de unos días?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Antes de finalizar CIMA, entregamos una tarjeta de compromiso a cada participante. En la tarjeta pueden marcar algunos compromisos que asumen frente a Dios (Compartir de Dios a un amigo, orar por alguna etnia no alcanzada o por un obrero, ofrendar a un proyecto misionero, a un obrero o a una organización, involucrarse activamente en una obra misionera, capacitarse más profundamente en la misión de Dios). La tarjeta se entrega por duplicado, dando la opción de dejar una tarjeta a Movida con el fin que los acompañemos en su decisión. Como organización brindamos algunas instancias para aquellos que quieren seguir en un proceso de involucramiento en la misión: - Cursos online con mentoría personalizada. - Cursos presenciales en el contexto de su iglesia local. - Cursos interculturales en nuestra base en Europa. - Involucramiento en Movida como voluntarios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

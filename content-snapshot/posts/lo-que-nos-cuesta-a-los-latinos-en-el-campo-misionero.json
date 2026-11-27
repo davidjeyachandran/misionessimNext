@@ -1,0 +1,922 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:28.141Z\"},\"revista\":null,\"slug\":\"lo-que-nos-cuesta-a-los-latinos-en-el-campo-misionero\",\"title\":\"Lo que nos cuesta a los latinos en el campo misionero\",\"publishDate\":\"2024-05-15T21:39:25.000Z\",\"description\":\"De la misma manera en que el ser latino nos ayuda en el campo, también existen cosas nos pueden dificultar las cosas en el campo. La buena noticia es que se pueden cambiar o corregir. Cómo nos afectan las diferencias Las diferencias culturales son frecuentemente reveladas en: ¿Qué tipo de asuntos afectarán? ¿Qué puedes hacer?\",\"categories\":[\"Capacitación\",\"Llamado\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bahAmHn1VYKwACFqYAKHS/7b8aaeac72fe8f382a6074ca7c6e234c/lo-que-nos-cuesta-a-los-latinos-en-el-campo-misionero.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-08-15T07:17:28.141Z"
+  },
+  "revista": null,
+  "slug": "lo-que-nos-cuesta-a-los-latinos-en-el-campo-misionero",
+  "title": "Lo que nos cuesta a los latinos en el campo misionero",
+  "publishDate": "2024-05-15T21:39:25.000Z",
+  "description": "De la misma manera en que el ser latino nos ayuda en el campo, también existen cosas nos pueden dificultar las cosas en el campo. La buena noticia es que se pueden cambiar o corregir. Cómo nos afectan las diferencias Las diferencias culturales son frecuentemente reveladas en: ¿Qué tipo de asuntos afectarán? ¿Qué puedes hacer?",
+  "categories": [
+   "Capacitación",
+   "Llamado",
+   "Misiones transculturales"
+  ],
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5bahAmHn1VYKwACFqYAKHS/7b8aaeac72fe8f382a6074ca7c6e234c/lo-que-nos-cuesta-a-los-latinos-en-el-campo-misionero.jpg",
+   "width": 1279,
+   "height": 853,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "De la misma manera en que el ser latino nos ayuda en el campo, también existen cosas nos pueden dificultar las cosas en el campo. La buena noticia es que se pueden cambiar o corregir.",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "ordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Nuestra comunicación",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": ". Podemos hablar 3 horas sin llegar al punto, o no decimos nuestro punto de vista con claridad o fundamento. Decimos “sí” por quedar bien, y decimos “no” cuando queremos decir “sí”. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Aprende a ser concreto. Búscale el por qué a las cosas que piensas o crees. No tengas miedo de ofender a alguien por decir “no”.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Nuestros fuertes lazos",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": ". Extrañamos nuestro país, nuestra gente, nuestra comida y la familia, a veces nos hace llamar más tiempo de lo normal con nuestra familia y amigos y nos desvía del ministerio. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Empieza a preparar a tu familia con tiempo. Cierra ciclos. Lleva cosas contigo que te recuerden a tu país. Aprende a cocinar.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Finanzas.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " En muchos casos, no completamos nuestro presupuesto requerido para el campo. También, padecemos de la inconstancia del apoyo financiero de parte de la iglesia enviadora o socia. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Aprende las razones detrás de cada rubro y prepárate a explicarlo a otros. Evitar eliminar o reducir los gastos recomendados.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Nos resentimos fácilmente.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " No nos gustan que nos digan las cosas directamente, y si sentimos que nos hablan o tratan en la manera que no deberían, nos resentimos con esa persona. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": ": Entiende que no todo el mundo funciona de la misma manera. Si te resientes, siéntete libre de hablar cómo te sientes.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "La falta de disciplina.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Aunque podemos encontrar la motivación para hacerlo, nos falta encontrar la motivación y la constancia para empezar algo (ya sea un curso, aprender un idioma o un proyecto) y terminarlo. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Pídele a Dios disciplina, busca un mentor que te motive a continuar y a quien le puedas rendir cuentas.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Drama y sensibilidad.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Exageramos o minimizamos las cosas. Nos gusta estar donde la “acción” está (ya sea fisgonear o chismear). Somos más emocionales, llorar en frente de otros nos es un problema. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Si te cuentan algo, quédatelo. Mostrar nuestros sentimos no es malo, pero si lo hacemos puede que no nos tomen en serio.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "La informalidad.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Preferimos usar atajos en vez de hacerlo de la forma correcta o forma. Usamos la astucia para obtener cosas, pero no necesariamente la necesitamos o la merecemos. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Nuestro Dios es un Dios justo, haz las cosas de la manera correcta. Usa tu astucia para Su gloria, no para tu beneficio.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "La procrastinación.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Dejamos para mañana lo que podemos hacer hoy, preferimos trabajar “bajo presión” y cumplir con las fechas límites la mayor parte del tiempo es un desafío. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Acostúmbrate a cumplir con tus obligaciones a tiempo. Empieza a utilizar una agenda o recordatorios.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Trabajar en equipos multiculturales.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Nos es fácil trabajar con personas de una cultura parecida a la nuestra, pero los conflictos surgen cuando trabajamos con culturas que consideramos directas o “frías”. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Comprométete con tu equipo, ten compasión y trata de entender cómo disfrutar la diversidad y los retos.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Las visas.",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " A una buena parte, se nos niega conseguir o renovar la visa. Crea estrés en la espera y con esa limitación, perdemos oportunidades de capacitación u opciones de vuelos baratos en ciertos países. ",
+            "marks": []
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Posible solución:",
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ]
+           },
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": " Tener cosas que demuestren tu arraigo a tu país (propiedades, vehículo, etc.). Una carrera te abre puertas al mundo.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "heading-2",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Cómo nos afectan las diferencias",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "Las diferencias culturales son frecuentemente reveladas en:",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "unordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Cómo consideramos el poder y la desigualdad.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Cómo pensamos de los grupos y de los individuos.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Cómo tomamos decisiones.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "¿Qué tipo de asuntos afectarán?",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "unordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Las expectativas del “equipo”.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "El estilo de comunicación.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "La apertura al cambio.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Las ideas de la educación de los niños.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Las expectativas del estilo de vida.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "El humor.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Las actitudes hacia la familia extendida.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "El estilo de liderazgo en las iglesias.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "data": {},
+        "value": "¿Qué puedes hacer?",
+        "marks": []
+       }
+      ]
+     },
+     {
+      "nodeType": "unordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Conocer tu cultura dentro de ti.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "No generalizar, ejemplo: “Todos los alemanes son así”.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Orar antes de hablar.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Ten interés en otros.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Celebrar con cada uno.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Comunicarse con claridad.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Intencionalmente incluir a las personas de otras culturas.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "No siempre decir “en mi país”.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "data": {},
+            "value": "Tener consideración por las otras personas que no son de nuestra cultura.",
+            "marks": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

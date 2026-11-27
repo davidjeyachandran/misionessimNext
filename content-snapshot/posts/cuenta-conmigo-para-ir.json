@@ -1,0 +1,105 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:47.715Z\"},\"slug\":\"cuenta-conmigo-para-ir\",\"title\":\"\\\"Cuenta conmigo para ir\\\"\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Si eres joven estudiante, tú que eres profesional, a ustedes que están orando por un ministerio, o eres uno de aquellos que están preguntándose cuál es su llamado, a los que están fielmente congregándose y siendo miembros activos en sus iglesias, a los líderes que cada día se comprometen más con el Señor, si eres un(a) pastor(a) que busca el rostro del Señor cada día en oración y desea junto a su congregación obedecer a Dios y cumplir Su voluntad, y anhelan que Cristo regrese por nosotros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hjX7n4UazS5Qc680Z49zQ/632051d92202c3051adc46c157823a78/artigo-membro-discipulo.jpg\",\"width\":3307,\"height\":1181,\"description\":\"Hero blog image for <a href=\\\"/content/cuenta-conmigo-para-ir\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:28:47.715Z"
+  },
+  "slug": "cuenta-conmigo-para-ir",
+  "title": "\"Cuenta conmigo para ir\"",
+  "publishDate": "2019-10-11T00:00:00.000Z",
+  "description": "Si eres joven estudiante, tú que eres profesional, a ustedes que están orando por un ministerio, o eres uno de aquellos que están preguntándose cuál es su llamado, a los que están fielmente congregándose y siendo miembros activos en sus iglesias, a los líderes que cada día se comprometen más con el Señor, si eres un(a) pastor(a) que busca el rostro del Señor cada día en oración y desea junto a su congregación obedecer a Dios y cumplir Su voluntad, y anhelan que Cristo regrese por nosotros.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3hjX7n4UazS5Qc680Z49zQ/632051d92202c3051adc46c157823a78/artigo-membro-discipulo.jpg",
+   "width": 3307,
+   "height": 1181,
+   "description": "Hero blog image for <a href=\"/content/cuenta-conmigo-para-ir\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Esta invitación es para ti. ",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Te invito a que te unas al ejército de cristianos que nos sentimos discípulos que se multiplican en otros discípulos, para ver en esta generación salir a las naciones, jóvenes, profesionales, familias, congregaciones, yendo a las naciones no alcanzadas y ser cristianos trasplantados en esas tierras quienes no emigran por mejorar su estado financiero, sino que emigran con el propósito de llevar consigo a Cristo a estos lugares. Te invito a ser un cristiano global quien ha entendido el propósito de Dios en su vida y al igual que Dios ama al mundo. (Juan 3:16)",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A menos al mundo llevando a Cristo a sus naciones, a sus etnias, a sus hogares, a sus vidas. Ponte en las manos de Dios y muévete por fe y obediencia como lo hizo Abraham. (Génesis 12:1-4) Vayamos y llevemos la salvación al mundo. Uno de los himnos que me motivó a servir a Dios en misiones desde muy pequeña cuando llegue a Cristo, fue “yo iré, de la tierra hasta el fin, llevaré tu verdad de la tierra hasta el fin, que tu amor y tu paz des a la humanidad, yo iré de la tierra hasta el fin…” Luego, en mi juventud escuché la alabanza “Heme aquí yo iré Señor, envíame a mí que dispuesto estoy, llevaré Tu gloria, a las naciones…”",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Y ahora que regresé del campo misionero después de más de una década de hacer misiones, y regresar para continuar en la movilización y envío desde Latinoamérica, escucho diferentes cánticos como “Cuenta conmigo para ir…Dios te está buscando, Dios te está llamando…” O escucho a muchos cristianos referirse al pacto de Dios con Abraham, bendecidos para bendecir. Todo esto me emociona y apasiona, al ver a Latinoamérica despertar y rápidamente unirse a la visión cristiana mundial, haciendo misiones hasta lo último de la tierra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         }
+        ],
+        "value": "Julieta Murillo, Directora SIM Oficina de Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

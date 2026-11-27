@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:27.875Z\"},\"slug\":\"acelerar-la-accion-colaborativa\",\"title\":\"Acelerar la acción colaborativa\",\"publishDate\":\"2024-06-01T00:22:00.000Z\",\"description\":\"El Cuarto Congreso de Lausana para la Evangelización Mundial tendrá lugar en Seúl, Corea del Sur, del 22 al 28 de septiembre de 2024.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1yMhi5W2ee3oIIGAHHyg8Z/4ab4ec6b4237f42a925c9cc4350e8a8b/doc-22_5.jpg\",\"width\":850,\"height\":629,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:27.875Z"
+  },
+  "slug": "acelerar-la-accion-colaborativa",
+  "title": "Acelerar la acción colaborativa",
+  "publishDate": "2024-06-01T00:22:00.000Z",
+  "description": "El Cuarto Congreso de Lausana para la Evangelización Mundial tendrá lugar en Seúl, Corea del Sur, del 22 al 28 de septiembre de 2024.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1yMhi5W2ee3oIIGAHHyg8Z/4ab4ec6b4237f42a925c9cc4350e8a8b/doc-22_5.jpg",
+   "width": 850,
+   "height": 629,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Cuarto Congreso de Lausana para la Evangelización Mundial tendrá lugar en Seúl, Corea del Sur, del 22 al 28 de septiembre de 2024. El propósito de este importante encuentro, así como del viaje plurianual y multifacético de Lausana 4, es acelerar la acción colaborativa hacia el cumplimiento de la Gran Comisión de Jesús.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El reto: Hay muchos que aún no han oído las buenas nuevas y carecen de testigos cristianos y quedan esferas de la sociedad que necesitan desesperadamente la influencia del Reino de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Queremos ver una aceleración de las iniciativas colaborativas, así como de los equipos de acción colaborativa que puedan funcionar sobre el terreno para abordar la brecha existente y aprovechar las oportunidades actuales. El objetivo es cumplir la Gran Comisión de Jesús de hacer discípulos de todas las naciones y enseñar a estos discípulos a abrazar y vivir todo lo que Jesús enseñó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nos hemos comprometido a escuchar, a través de reuniones a nivel global y regional, las voces de personas involucradas en la misión de todos los rincones del mundo como podamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Se han organizado grupos enfocados con el propósito de discernir cómo Dios se está moviendo en este tiempo y preparar a la próxima generación de líderes que estarán al frente de los esfuerzos de la misión mundial.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

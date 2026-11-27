@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:07.146Z\"},\"slug\":\"una-singular-fiesta-del-te\",\"title\":\"Una singular fiesta del té\",\"publishDate\":\"2016-02-01T00:25:00.000Z\",\"description\":\"Una forma de ayudar a que otros hermanos se involucren en tu proyecto de misiones y formen parte de tu equipo de apoyo es compartiéndoles acerca del lugar al qu\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/S32xVelECGsLbzyDFJhVC/537071875e2ecf10c0e5ba36f0132290/doc-25_4.png\",\"width\":944,\"height\":962,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:13:07.146Z"
+  },
+  "slug": "una-singular-fiesta-del-te",
+  "title": "Una singular fiesta del té",
+  "publishDate": "2016-02-01T00:25:00.000Z",
+  "description": "Una forma de ayudar a que otros hermanos se involucren en tu proyecto de misiones y formen parte de tu equipo de apoyo es compartiéndoles acerca del lugar al qu",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/S32xVelECGsLbzyDFJhVC/537071875e2ecf10c0e5ba36f0132290/doc-25_4.png",
+   "width": 944,
+   "height": 962,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una forma de ayudar a que otros hermanos se involucren en tu proyecto de misiones y formen parte de tu equipo de apoyo es compartiéndoles acerca del lugar al que irás y del ambiente en el que vivirás.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sayuri Teruya viajó como misionera a Londres en marzo del 2012 y durante el proceso de formación de su equipo de apoyo hizo diferentes actividades para que otros miembros de la iglesia se involucraran. Una de las últimas actividades realizadas fue una fiesta de té al estilo inglés.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Unos misioneros ingleses me ayudaron a organizar una reunión típica de Inglaterra, un Tea time, con el fin de invitar a mi familia, amigos y hermanos de la iglesia para que supieran más de Londres, de la iglesia con la que iba trabajar, las necesidades del barrio donde trabajaría y los proyectos en los que estaría involucrada”, cuenta Sayuri.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En la fiesta de té hubo juegos, se compartió comida típica inglesa y además un tiempo donde Sayuri pudo contestar todas las preguntas que tenían los hermanos. “Esto ayudó a muchos a tener una idea más clara y a darles la oportunidad de involucrarse en misiones ofrendando, orando y manteniendo el contacto, ya que pude explicar mis propias necesidades”, dice Sayuri.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al final de la reunión, muchos hermanos expresaron su deseo de formar parte de su equipo de apoyo durante los dos años que ella estaría en el campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En tu caso, ¿hay alguna reunión típica del lugar a donde irás que puedas hacer en tu comunidad para dar a conocer tu proyecto?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "¿Hay otras formas en que los latinos levantan su equipo de apoyo?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  }
+ }
+}

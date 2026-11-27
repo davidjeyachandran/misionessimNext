@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.101Z\"},\"slug\":\"guatemaltecos-bendiciendo-a-guatemaltecos\",\"title\":\"Guatemaltecos bendiciendo a guatemaltecos\",\"publishDate\":\"2026-09-01T00:09:00.000Z\",\"description\":\"Fe en Acción, una asociación de fe cristiana que trabaja en soluciones integrales para combatir la desnutrición infantil y la pobreza extrema, tiene la visión d\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lCsK5yBYHvjghkWHEaDd4/cde0220a6fb3a2c847f83343deb8e871/doc-9_5.jpg\",\"width\":475,\"height\":482,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-01T00:17:28.101Z"
+  },
+  "slug": "guatemaltecos-bendiciendo-a-guatemaltecos",
+  "title": "Guatemaltecos bendiciendo a guatemaltecos",
+  "publishDate": "2026-09-01T00:09:00.000Z",
+  "description": "Fe en Acción, una asociación de fe cristiana que trabaja en soluciones integrales para combatir la desnutrición infantil y la pobreza extrema, tiene la visión d",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/lCsK5yBYHvjghkWHEaDd4/cde0220a6fb3a2c847f83343deb8e871/doc-9_5.jpg",
+   "width": 475,
+   "height": 482,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fe en Acción, una asociación de fe cristiana que trabaja en soluciones integrales para combatir la desnutrición infantil y la pobreza extrema, tiene la visión de: guatemaltecos bendiciendo a guatemaltecos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Todos somos guatemaltecos, todos voluntarios, y buscamos apoyo de hermanos y hermanas de las iglesias, amigos, empresarios cristianos y personas que se han sumado gracias a Dios”, dijo César Barrios, director.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La organización sirve 3,000 almuerzos al mes en tres comedores infantiles, con el objetivo de bendecir espíritu, alma y cuerpo de niños y familias.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El propósito es romper este ciclo, prevenir la discapacidad intelectual y predicar el amor de Jesucristo con acciones concretas que fortalezcan el espíritu, el alma y el cuerpo de los niños y sus familias, para que vivan con dignidad, esperanza y propósito eterno”, agregó César.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Creen que el mensaje del Señor es integral. Se basan en mandamientos como “Amarás a tu prójimo como a ti mismo” y en textos como Santiago 2:14 “la fe sin obras es muerta” y Mateo 25:31-40, donde Jesús enseña que cuando damos de comer, vestimos o visitamos a los más pequeños, lo hacemos a Él. “Por eso abrazamos a cada niño como una criatura creada por Dios, y cuando proveemos alimento o ropa, lo hacemos para Cristo mismo”, afirmó César. Además de los comedores, cuentan con 32 jóvenes becados en estudios, un club de madres y programas dentro de sus ejes de nutrición, educación y desarrollo. “Nuestro objetivo es mostrar que el pueblo cristiano en Guatemala —con más de 65,000 iglesias según la Alianza Evangélica— puede y debe reflejar su fe en acciones concretas contra la pobreza y la desnutrición. Hemos evangelizado, sí, pero necesitamos demostrar el amor de Cristo atendiendo al pobre y necesitado, como manda la Biblia”, concluyó César.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

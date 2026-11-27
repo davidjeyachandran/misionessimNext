@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:52:43.717Z\"},\"slug\":\"conectandonos-para-construir-el-reino\",\"title\":\"Conectándonos para Construir el Reino\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"“Somos parte de la Iglesia y servimos a la Iglesia, asociándonos con la Iglesia para que cumpla Su responsabilidad que ha recibido: La Gran Comisión.” Dr. Joshua Bogunjoko, Director Internacional de SIM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32RaZUCdvwpcp2F2hZYc88/f511abb200faba637666121ea2d06dc3/2014-07-AlianzasVAMOS-pdf.png\",\"width\":607,\"height\":498,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T00:52:43.717Z"
+  },
+  "slug": "conectandonos-para-construir-el-reino",
+  "title": "Conectándonos para Construir el Reino",
+  "publishDate": "2014-07-01T00:00:00.000Z",
+  "description": "“Somos parte de la Iglesia y servimos a la Iglesia, asociándonos con la Iglesia para que cumpla Su responsabilidad que ha recibido: La Gran Comisión.” Dr. Joshua Bogunjoko, Director Internacional de SIM",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/32RaZUCdvwpcp2F2hZYc88/f511abb200faba637666121ea2d06dc3/2014-07-AlianzasVAMOS-pdf.png",
+   "width": 607,
+   "height": 498,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Latinoamérica como fuerza misionera, cada día es más consciente en comprender lo importante del trabajo unido, a través de las alianzas estratégicas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Estas alianzas nos permiten ser más efectivos en el trabajo que se viene realizando en el cumplimiento de la Gran Comisión.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Conocer, aceptar y valorar que cada entidad y organización; y aún más, que cada uno de sus colaboradores involucrados poseen destrezas diferentes y experiencias únicas, permitirá que aprovechemos mejor las oportunidades de trabajo ministerial en favor de los no alcanzados y permitirá aumentar nuestra efectividad en el campo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En las alianzas estratégicas dejamos de mirarnos como competencia o entes aislados para volvernos socios los unos con los otros. Socios en el Reino. Y es el propósito de esta edición contribuir y fomentar el trabajo unido y en equipo para la gloria de Dios en las naciones.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por ejemplo, un pastor costarricense conecta a su candidato con una agencia misionera local que camina con la iglesia en el proceso de selección, capacitación y envío. Luego esta agencia local se conecta con una agencia misionera internacional con 120 años de experiencia en el campo para que el obrero sirva en unos de sus equipos en una clínica en Sudán. Y, después, en ese campo, los misioneros se asocian con la iglesia local y otras organizaciones de trabajo y visión similar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Efesios 4:11-13 explica la importancia de trabajar juntos y en equipo. La tarea es demasiado grande como para hacerla solos. Necesitamos cooperar como cuerpo de Cristo trabajando juntos, usando las habilidades y talentos que cada parte tiene.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  }
+ }
+}

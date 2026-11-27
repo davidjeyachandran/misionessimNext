@@ -1,0 +1,181 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:52.709Z\"},\"slug\":\"herramientas-para-movilizar\",\"title\":\"Herramientas para movilizar\",\"publishDate\":\"2011-08-01T00:06:00.000Z\",\"description\":\"Es importante la enseñanza de misiones en tu iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7k7CKWKWiBEH3ukwlxWn5u/910616d48aa216d35ea4dffc39cf98a3/doc-6_5.png\",\"width\":507,\"height\":300,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:52.709Z"
+  },
+  "slug": "herramientas-para-movilizar",
+  "title": "Herramientas para movilizar",
+  "publishDate": "2011-08-01T00:06:00.000Z",
+  "description": "Es importante la enseñanza de misiones en tu iglesia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7k7CKWKWiBEH3ukwlxWn5u/910616d48aa216d35ea4dffc39cf98a3/doc-6_5.png",
+   "width": 507,
+   "height": 300,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cursos",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es importante la enseñanza de misiones en tu iglesia. Hay varios cursos para ayudar a que la iglesia entienda mejor la Gran Comisión, puedes dar estos dos cursos cortos para empezar",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Manual Visión Global, puedes bajarlo haciendo clic.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• 13 Lecciones sobre Misiones, lo encuentras en este link.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El curso Kairos, es una buena opción para tener un panorama del verdadero propósito de las misiones, ya se está dando es español y es muy interactivo. Ponte en contacto con ellos en http://www.kairoscourse.org/",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El Seminario de Misiones Mundiales de ENVOY, ayuda a la iglesia de forma práctica a empezar su involucramiento en las misiones mundiales, ellos pueden hacerlo en tu iglesia. Comunícate con Wick Jackson: wjackson@envoyseminars.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Busca en tu país un grupo que esté enseñando Perspectivas, es un curso de misiones enfocando la Gran Comisión desde su aspecto Bíblico, Histórico, Cultural y Estratégico.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Recursos para movilización",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En el sitio web de la IMB, hay varios recursos para movilizar a tu iglesia a las misiones, hacer clic.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Encontrarás recursos que te ayudarán a involucrar a tu iglesia en misiones, en la web de SIM.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conferencia Misionera",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las conferencias misioneras son muy buenas para ir creando conciencia de misiones en tu iglesia. En nuestro próximo número de VAMOS, el tema será Misiones a Europa. En setiembre habrá una conferencia sobre este campo misionero. Haz clic en este link para ver toda la información.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  }
+ }
+}

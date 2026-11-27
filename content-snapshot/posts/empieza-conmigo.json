@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:12.517Z\"},\"slug\":\"empieza-conmigo\",\"title\":\"Empieza conmigo\",\"publishDate\":\"2022-12-01T00:08:00.000Z\",\"description\":\"“Uno de los problemas es que muchas veces nosotros no hemos participado antes financieramente en la obra misionera, si no sabemos dar para la obra, no aprendemo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rUFtUIzi8frWjid3nyEcj/5179a42f16089850718ec74233c8d9ff/doc-8_3.jpg\",\"width\":280,\"height\":210,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-13T11:15:12.517Z"
+  },
+  "slug": "empieza-conmigo",
+  "title": "Empieza conmigo",
+  "publishDate": "2022-12-01T00:08:00.000Z",
+  "description": "“Uno de los problemas es que muchas veces nosotros no hemos participado antes financieramente en la obra misionera, si no sabemos dar para la obra, no aprendemo",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6rUFtUIzi8frWjid3nyEcj/5179a42f16089850718ec74233c8d9ff/doc-8_3.jpg",
+   "width": 280,
+   "height": 210,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Uno de los problemas es que muchas veces nosotros no hemos participado antes financieramente en la obra misionera, si no sabemos dar para la obra, no aprendemos a recibir para la obra y administrar lo que Dios da. Como llamados a servir en misión, los primeros que deben poner dinero en la obra somos nosotros mismos, especialmente si es para proveer nuestras necesidades básicas y de ministerio personal; luego invitamos a otros.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, líder en SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En nuestras iglesias latinas falta la cultura de la generosidad, especialmente en dar para los que están sirviendo. Muchos aún tienen problemas con dar el diezmo y dar a la Misión. No la ven como algo que deben hacer, sino la ven como algo opcional, y esto causa que no haya compromiso”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Julieta Murillo, directora de SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Creo que con toda libertad los obreros y los movilizadores debemos de tener convicción cuando hablamos sobre finanzas. Ya no estamos en el pasado como hace diez o quince años cuando nos limitábamos a expresarnos, como si estuviéramos hablando algo antibíblico”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Roshni, sirviendo en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

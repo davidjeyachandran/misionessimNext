@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:47.997Z\"},\"slug\":\"utilizo-a-otros-para-cuidarme\",\"title\":\"Utilizó a otros para cuidarme\",\"publishDate\":\"2012-06-01T00:09:00.000Z\",\"description\":\"Mi equipo había salido del país por visa, entre ellos mis dos compañeras solteras con quienes compartía el apartamento y mi líder, pero todavía estaba en la ciu\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ztRYxQvfxLXcXnFNLS82K/4a28bd0b4c3f7798a482a507e01c3702/doc-9_2.jpg\",\"width\":528,\"height\":660,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:47.997Z"
+  },
+  "slug": "utilizo-a-otros-para-cuidarme",
+  "title": "Utilizó a otros para cuidarme",
+  "publishDate": "2012-06-01T00:09:00.000Z",
+  "description": "Mi equipo había salido del país por visa, entre ellos mis dos compañeras solteras con quienes compartía el apartamento y mi líder, pero todavía estaba en la ciu",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7ztRYxQvfxLXcXnFNLS82K/4a28bd0b4c3f7798a482a507e01c3702/doc-9_2.jpg",
+   "width": 528,
+   "height": 660,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi equipo había salido del país por visa, entre ellos mis dos compañeras solteras con quienes compartía el apartamento y mi líder, pero todavía estaba en la ciudad un joven que pertenecía al equipo, sin embargo por cultura, mi relación era más con las chicas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un día en la calle me caí y me fracturé un pie, nadie me auxilió así que con mucha dificultad abordé un carro pequeño y me trasladé hacia el hospital. En el hospital no me querían atender porque estaba sola y necesitaban alguien que se responsabilizara de mí, entonces llamé a dos creyentes de trasfondo musulmán, una de ellas es mi discípula.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ellas vivían cerca del hospital y llegaron rápido, después llegó el otro joven del equipo y me trasladaron a mi casa. Estuve con férula durante dos meses, vivía en un tercer piso y no había ascensor, así que ese mismo día otra amiga musulmana se trasladó a mi apartamento para cuidarme y ayudarme.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Fue un buen tiempo para compartir con ella de las Buenas Nuevas y fui muy bendecida con su asistencia. En este accidente, Dios me mostró que mi seguridad no estaba en las personas que me rodeaban, sino en Él, porque sólo Él es quien cuida de nosotros y proveyó personas que me cuidaran y asistieran. Siento que con esta experiencia mi fe en Cristo creció.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ojo: Es muy importante mantener teléfonos de personas a quienes acudir en caso de emergencia, agradezco a Dios porque usó personas a quienes conocía para que me auxiliaran en mi necesidad”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Karuna, misionera en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  }
+ }
+}

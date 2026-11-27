@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:22.793Z\"},\"slug\":\"por-que-los-pastores-siempre-se-ven-perfectos\",\"title\":\"¿Por qué los pastores siempre se ven perfectos?\",\"publishDate\":\"2013-10-01T00:16:00.000Z\",\"description\":\"Siempre se espera que los pastores y sus familias se muestren “perfectos” en todo lugar y con disposición para los demás.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XU0CuZLd5kmkz5caTMIBB/e4df95f1b19c310ae622005fa4561d59/doc-16_8.jpg\",\"width\":369,\"height\":280,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:22.793Z"
+  },
+  "slug": "por-que-los-pastores-siempre-se-ven-perfectos",
+  "title": "¿Por qué los pastores siempre se ven perfectos?",
+  "publishDate": "2013-10-01T00:16:00.000Z",
+  "description": "Siempre se espera que los pastores y sus familias se muestren “perfectos” en todo lugar y con disposición para los demás.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2XU0CuZLd5kmkz5caTMIBB/e4df95f1b19c310ae622005fa4561d59/doc-16_8.jpg",
+   "width": 369,
+   "height": 280,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Siempre se espera que los pastores y sus familias se muestren “perfectos” en todo lugar y con disposición para los demás. Esta expectativa no es nada más una desenfrenada idea aquí en el sur de Asia. La falta de consejería bíblica da como resultado que los líderes siempre estén sonriendo, sin contar con un lugar seguro para experimentar la gracia de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Y así el resto de la iglesia aprende que es poco espiritual que admitir su necesidad de la ayuda de Dios. Pastores y miembros de la iglesia pueden terminar aislados y desanimados en su lucha con el pecado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La Consejería Bíblica de Confianza de India (BCTI) camina junto a líderes de la iglesia, confiando en que Dios traerá el cambio en la cultura de todas las iglesias y comunidades.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Dios me está cambiando... Desearía haber recibido este entrenamiento hace años”, escribió un pastor después de asistir al programa de BCTI.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después de pasar por el tema del matrimonio y la crianza de los hijos, uno de los participantes se dio cuenta y dijo, “Había hecho caso omiso de mis responsabilidades como esposo y padre por completo”. En su pueblo, las mujeres realizan la mayor parte de la crianza de los hijos y sólo se espera que los padres estén con sus hijos para disciplinarlos. “El padre tiene que ser estricto, severo y no debe demostrar afecto, pero por primera vez empecé a comunicarme con mis hijos y mostrarles afecto tanto que los niños no esperaban a que regresé del trabajo para pasar tiempo conmigo. Todo el pueblo está haciendo esto y ahora hay un cambio lento, pero constante en la manera que los hombres tratamos a nuestros hijos”, dijo el pastor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

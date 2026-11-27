@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:42.675Z\"},\"slug\":\"poniendo-el-mentoreo-en-practica\",\"title\":\"Poniendo el mentoreo en práctica\",\"publishDate\":\"2012-05-01T00:10:00.000Z\",\"description\":\"La red de agencias misioneras Corrientes, ofrece un programa innovador de mentoría personalizada, para todos aquellos misioneros profesionales que son llamados \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6JAZcyJG9F5oCdfxsKgS0W\"},\"slug\":\"/mentoria\",\"title\":\"Mentoría\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2pIh83UT7c4JMLtwLaP0XM/d50234cad85aaee37aa0e5a28403f02a/doc-10_8.jpg\",\"width\":499,\"height\":323,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:42.675Z"
+  },
+  "slug": "poniendo-el-mentoreo-en-practica",
+  "title": "Poniendo el mentoreo en práctica",
+  "publishDate": "2012-05-01T00:10:00.000Z",
+  "description": "La red de agencias misioneras Corrientes, ofrece un programa innovador de mentoría personalizada, para todos aquellos misioneros profesionales que son llamados ",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2pIh83UT7c4JMLtwLaP0XM/d50234cad85aaee37aa0e5a28403f02a/doc-10_8.jpg",
+   "width": 499,
+   "height": 323,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La red de agencias misioneras Corrientes, ofrece un programa innovador de mentoría personalizada, para todos aquellos misioneros profesionales que son llamados a servir en campos transculturales con su profesión (misioneros biocupacionales).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Áreas de mentoría bivocacional que realiza Corrientes: • Microemprendimientos • Administración • Enfermería, medicina • Desarrollo comunitario • Ingeniería civil, sistemas • Medios masivos (radio, tv) • Docencia de idiomas • Alfabetización/traducción bíblica • Plantación de iglesias, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Carlos Pinto, sicólogo y misionero de LAM dijo que cuando llegó Jenny (misionera a un país del Asia) a Corrientes ella tenía en mente servir en plantación de iglesias. Luego cuando participó en la mentoría en el área bivocacional se dialogó con ella sobre cuáles eran sus dones, vocación o profesión y ella manifestó que era sicóloga clínica. Al final de la mentoría Jenny dijo: “cuando vine pensé que mi profesión no era útil en misiones pero luego he entendido que como sicóloga puedo trabajar con mujeres violentadas o abusadas en el país donde serviré como misionera”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Cuando vine a Corrientes pensé que todo se reduciría a la mentoría lingüística, pero he recibido mucho más que eso. Mediante la mentoría de interculturalidad he podido entender mejor cómo ser más consciente de mi cultura y cómo la expresaré y a veces chocará con la cultura musulmana”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Daniel, misionero para Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Yo vine con temor a este entrenamiento en misiones transculturales porque no soy buen estudiante. Pero el reunirme semanalmente con un mentor que dialoga conmigo y que en su trato me hace admirarlo y tratar de imitarlo, provoca cambios en mi forma de pensar y actuar”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Dennis, misionero para Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Más info: http://corrientesmisioneras.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/mentoria",
+   "title": "Mentoría"
+  }
+ }
+}

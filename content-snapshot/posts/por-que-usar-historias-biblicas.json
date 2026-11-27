@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:15.791Z\"},\"slug\":\"por-que-usar-historias-biblicas\",\"title\":\"¿Por qué usar historias bíblicas?\",\"publishDate\":\"2013-09-01T00:11:00.000Z\",\"description\":\"• Dios nos creó con un gusto para las historias. • Nos gusta oírlas, nos gusta contarlas. • Nos es fácil memorizar las historias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Fd98hKVNyUR19rcKrGoCk/71d4160cb512f085d9b64fe3da534711/doc-11_2.jpg\",\"width\":409,\"height\":354,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:15.791Z"
+  },
+  "slug": "por-que-usar-historias-biblicas",
+  "title": "¿Por qué usar historias bíblicas?",
+  "publishDate": "2013-09-01T00:11:00.000Z",
+  "description": "• Dios nos creó con un gusto para las historias. • Nos gusta oírlas, nos gusta contarlas. • Nos es fácil memorizar las historias.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3Fd98hKVNyUR19rcKrGoCk/71d4160cb512f085d9b64fe3da534711/doc-11_2.jpg",
+   "width": 409,
+   "height": 354,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Dios nos creó con un gusto para las historias. • Nos gusta oírlas, nos gusta contarlas. • Nos es fácil memorizar las historias. • Aún antes que existieran por escrito, el pueblo de Dios estaba contando de generación en generación las verdades de Dios a través de la Historia contada. • Así se reveló Dios. • Así preservó Dios su revelación. • Así pasaron la Verdad de generación a generación. • Es apropiado para toda cultura • No es confrontacional. • El Espíritu Santo trabaja cuando contamos Su Historia para convencer de la Verdad. • Es Bíblico: Las historias se relatan de una manera fiel a la historia bíblica. Se toman en consideración la mejor presentación de palabras claves. Se considera el trasfondo bíblico, sin añadir algo extra. • Es Entendible: La narrativa bíblica se presenta en un lenguaje completamente accesible a los oidores. • Es Completo: Se preserva la integridad absoluta de la historia presentándola sin romper el hilo narrativo para dar explicación. • Es Reproducible: Un propósito principal es que los oidores puedan reproducir una historia fiel a la narrativa bíblica y contarlo a otros. • Es memorable y portátil.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

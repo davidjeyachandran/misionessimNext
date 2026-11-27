@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:13.359Z\"},\"slug\":\"un-metodo-que-todos-deben-entender\",\"title\":\"Un método que todos deben entender\",\"publishDate\":\"2013-09-01T00:02:00.000Z\",\"description\":\"Cuando el misionero salga y busque la manera de comunicar el Evangelio transculturalmente, primero tendrá que cambiar la forma como se viste y como se comporta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZiGMPdBTqfOMPaEWimczM/3f8cccbf664c6b38b7d347c054f64397/doc-2_5.jpg\",\"width\":865,\"height\":351,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:12:13.359Z"
+  },
+  "slug": "un-metodo-que-todos-deben-entender",
+  "title": "Un método que todos deben entender",
+  "publishDate": "2013-09-01T00:02:00.000Z",
+  "description": "Cuando el misionero salga y busque la manera de comunicar el Evangelio transculturalmente, primero tendrá que cambiar la forma como se viste y como se comporta.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5ZiGMPdBTqfOMPaEWimczM/3f8cccbf664c6b38b7d347c054f64397/doc-2_5.jpg",
+   "width": 865,
+   "height": 351,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando el misionero salga y busque la manera de comunicar el Evangelio transculturalmente, primero tendrá que cambiar la forma como se viste y como se comporta. Incluso tendrá que aprender un nuevo idioma. Una cosa que quizás no ha considerado es que tendrá que cambiar la manera en la que comunica las verdades de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Como misioneros, deberíamos esforzarnos constantemente por crear interacciones donde haya buena comunicación. Para que esto suceda, el mensaje debe ser claro no solo para el que habla, sino también para el que escucha,” dijo Corey Garrett, misionero en África Occidental.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La mayoría de la población del mundo son comunicadores orales. En respuesta a esta realidad, la narración bíblica (prédica oral) satisface una necesidad de comunicación directa con simplicidad y poder por medio de enfatizar que La Escritura sea entendible y reproducible.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La narración bíblica sistemática es mucho más intencional, usando conjuntos narrativos con metas específicas hacia el evangelismo, el discipulado, el liderazgo y el entrenamiento teológico.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como complemento a la narración, deberías tratar de usar otras formas significativas como la música, el drama, la danza, movimientos de manos y cuerpo, parábolas, poemasy proverbios todo para apoyar a la narración.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La narración bíblica es una herramienta que evoluciona rápidamente, la cual puede ser aplicada a través de toda comunidad a su enfoque en el discipulado y su adaptabilidad dentro de cualquier esfuerzo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En esta área hemos visto resultados sin precedentes en este resistente grupo de gente. Entre los 4.5 millones de habitantes Wolof, hay menos de 50 cristianos, y hemos visto un buen número de ellos venir a Cristo por medio de este método. Lo que ciertamente sí tenemos cuando terminamos con un ciclo de narración, es un grupo de personas que completamente entienden el Evangelio incluso si no lo aceptan por sí mismos”, dijo Corey.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

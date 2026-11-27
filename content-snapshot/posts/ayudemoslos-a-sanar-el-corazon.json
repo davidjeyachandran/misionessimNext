@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:07.790Z\"},\"slug\":\"ayudemoslos-a-sanar-el-corazon\",\"title\":\"Ayudémoslos a sanar el corazón\",\"publishDate\":\"2023-12-01T00:19:00.000Z\",\"description\":\"Jessie Scarrow de Ritchey, consultora de Cuidado Integral del Misionero, nos comparte:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Ckh2AYJfIc5rHgJVnA4cA/d7a89e7ef5a70e8faff4c56881726e31/doc-19_4.jpg\",\"width\":655,\"height\":505,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:07.790Z"
+  },
+  "slug": "ayudemoslos-a-sanar-el-corazon",
+  "title": "Ayudémoslos a sanar el corazón",
+  "publishDate": "2023-12-01T00:19:00.000Z",
+  "description": "Jessie Scarrow de Ritchey, consultora de Cuidado Integral del Misionero, nos comparte:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4Ckh2AYJfIc5rHgJVnA4cA/d7a89e7ef5a70e8faff4c56881726e31/doc-19_4.jpg",
+   "width": 655,
+   "height": 505,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Jessie Scarrow de Ritchey, consultora de Cuidado Integral del Misionero, nos comparte:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "apoyo conectarse con ellos y preguntarles si se les puede ayudar con algún trámite que necesiten realizar. Se les puede apoyar consiguiendo información sobre una escuela para sus hijos, citas con médicos, etc. Si el misionero tiene hijos de la misma edad que los suyos, sería agradable incluirlos en sus actividades y ayudarlos a desenvolverse en el grupo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La iglesia necesita encontrar un equilibrio entre permitir al misionero contar con un tiempo para conectarse y compartir sobre su ministerio y por otra parte simplemente dejar que lo ministren. No se sorprendan si el misionero empieza a quebrantarse en medio de la adoración o al escuchar su propio idioma después de tantos años, esto es perfectamente saludable y normal. Déjenlo tener la libertad y seguridad para hacerlo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Una de las cosas que más ayuda a sanar, puede ser tratar de entender el mundo en el que han trabajado y vivido.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muy a menudo el misionero encuentra que incluso su propia familia y amigos no desean tomarse el tiempo para escuchar. Esto crea una barrera y una profunda sensación de separación y soledad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

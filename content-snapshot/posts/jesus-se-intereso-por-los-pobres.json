@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:39.190Z\"},\"slug\":\"jesus-se-intereso-por-los-pobres\",\"title\":\"Jesús se Interesó por los Pobres\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"No podemos separar la presencia de los cristianos y su efecto en la sociedad que los rodea.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1k43M5L6q7vAPmrSg74o5D/2ed205ae7f23a6bf7577a283680470b2/pexels-taufiq-klinkenborg-384553.jpg\",\"width\":2208,\"height\":2208,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:58:39.190Z"
+  },
+  "slug": "jesus-se-intereso-por-los-pobres",
+  "title": "Jesús se Interesó por los Pobres",
+  "publishDate": "2014-02-01T00:00:00.000Z",
+  "description": "No podemos separar la presencia de los cristianos y su efecto en la sociedad que los rodea.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1k43M5L6q7vAPmrSg74o5D/2ed205ae7f23a6bf7577a283680470b2/pexels-taufiq-klinkenborg-384553.jpg",
+   "width": 2208,
+   "height": 2208,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En los días de Jesús, los guías religiosos no mostraban el más mínimo interés en los pobres y necesitados. La Biblia indica que eran “amantes del dinero”, que “devoraban las casas de las viudas” y que estaban más preocupados por guardar sus tradiciones que por cuidar de los ancianos y desamparados (Lucas 16:14; 20:47; Mateo 15:5-6).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las narraciones de los Evangelios sobre la vida de Jesús muestran que comprendía bien las dificultades de los pobres y era muy consciente de sus necesidades. Aunque vivía en el cielo, abandonó Su puesto encumbrado, vivió como ser humano y “se hizo pobre por causa de nosotros” (2 Corintios 8:9).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Jesús no solo se compadeció de los pobres, sino que se interesó personalmente por sus necesidades. Él y Sus apóstoles tenían un fondo común que usaban para dar ayuda a los israelitas necesitados (Mateo 26:6-9; Juan 12:5-8; 13:29). Jesús animaba a quienes querían ser Sus seguidores a reconocer su obligación de socorrer a los más desfavorecidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después que Jesús ascendió al cielo, los apóstoles y otros seguidores de Cristo siguieron interesándose por los más necesitados. El apóstol Pablo se reunió con Santiago, Pedro y Juan para hablar de la comisión que él había recibido del Señor Jesucristo de predicar las Buenas Nuevas. Concordaron en que Pablo y Bernabé debían ir a “las naciones” y concentrarse en los gentiles. Sin embargo, Santiago y sus compañeros los instaron a tener “presentes a los pobres”. Y eso fue lo que Pablo se esforzó “en hacer solícitamente” (Gálatas 2:7-10).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

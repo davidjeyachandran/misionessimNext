@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:14.502Z\"},\"slug\":\"la-alegria-y-tristeza-de-mama\",\"title\":\"La alegría y tristeza de mamá\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Alexandra Mantilla fue misionera en Uruguay por varios años y durante ese tiempo su mamá vivió en carne propia lo que era tener a una hija lejos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4aDCyeiC1E1HXmg8YjCouR/e862463d5f63875197785127f4a76174/la_alegria_y_tristeza_de_mama.jpg\",\"width\":422,\"height\":393,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-alegria-y-tristeza-de-mama\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:21:14.502Z"
+  },
+  "slug": "la-alegria-y-tristeza-de-mama",
+  "title": "La alegría y tristeza de mamá",
+  "publishDate": "2020-01-27T00:00:00.000Z",
+  "description": "Alexandra Mantilla fue misionera en Uruguay por varios años y durante ese tiempo su mamá vivió en carne propia lo que era tener a una hija lejos.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4aDCyeiC1E1HXmg8YjCouR/e862463d5f63875197785127f4a76174/la_alegria_y_tristeza_de_mama.jpg",
+   "width": 422,
+   "height": 393,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/la-alegria-y-tristeza-de-mama\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Experimentar todos estos sentimientos la llevó a servir en el departamento de Cuidado a los familiares de los misioneros de FEDEMEC.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Es un excelente espacio donde el adulto mayor puede servir en la obra misionera. Hay experiencias de vida, sabiduría, empatía desarrollada que se puede verter en el cuidado de los familiares de los obreros, expresó Alexandra. Ahora Norma, su mamá, tiene 72 años y se dedica completamente a este ministerio.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cuando un padre ve partir a su hijo a la obra misionera tiene diferentes emociones y puede ser una etapa difícil de asimilar si no se cuenta con apoyo. Es por eso que el departamento de apoyo a los familiares es verdaderamente importante.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los padres que tienen hijos que en algún momento han salido al campo pueden darse a otros familiares de obreros que actualmente viven la situación que ellos vivieron, mostrando comprensión en un ambiente donde hay tantos sentimientos encontrados: la alegría de ver a un hijo sirviendo a Dios versus la tristeza de tenerlo lejos; la seguridad de que Dios va a cuidar de ellos versus la angustia de no poder estar allí para cuidarlos ellos mismos, entre otros, agregó Alexandra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  }
+ }
+}

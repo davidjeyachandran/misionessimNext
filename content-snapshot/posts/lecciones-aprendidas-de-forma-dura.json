@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:10.533Z\"},\"slug\":\"lecciones-aprendidas-de-forma-dura\",\"title\":\"Lecciones aprendidas de forma dura\",\"publishDate\":\"2011-12-01T00:03:00.000Z\",\"description\":\"Con una voz monótona y un Powerpoint sobrecargado con mapas y datos aburridos, el misionero ha tomado más del tiempo asignado sin notar que su audiencia duerme.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6NXjLS6TT9yoUKFvH3VBuR/475009906d99005cec47f82acbfcc9bb/doc-3_2.jpg\",\"width\":700,\"height\":587,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:10:10.533Z"
+  },
+  "slug": "lecciones-aprendidas-de-forma-dura",
+  "title": "Lecciones aprendidas de forma dura",
+  "publishDate": "2011-12-01T00:03:00.000Z",
+  "description": "Con una voz monótona y un Powerpoint sobrecargado con mapas y datos aburridos, el misionero ha tomado más del tiempo asignado sin notar que su audiencia duerme.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6NXjLS6TT9yoUKFvH3VBuR/475009906d99005cec47f82acbfcc9bb/doc-3_2.jpg",
+   "width": 700,
+   "height": 587,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con una voz monótona y un Powerpoint sobrecargado con mapas y datos aburridos, el misionero ha tomado más del tiempo asignado sin notar que su audiencia duerme.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al ver la carta de oración que entró a su buzón, el colaborador está sin ganas de abrirla, porque sabe que las cinco páginas sin una imagen que el misionero le ha enviado no van a ser muy interesantes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“¿Quieres ver las fotos?” pregunta la misionera, señalando una carpeta con 500 imágenes. El oyente busca una excusa para salir de allí inmediatamente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Lastimosamente abundan los ejemplos de malas formas de comunicarnos, las hemos visto y, si somos honestos con nosotros mismos, las hemos practicado, pero se puede aprender de ello y no cometer los mismos errores.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cristy, misionera en Asia, aprendió una lección cuando olvidó llevar su bosquejo a una iglesia en la que compartió.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Empecé a hablar de todo y demasiado rápido, di tantas vueltas. Una amiga empezó a hacerme señales desde atrás y con pequeños carteles hechos a mano me instruyó para que pudiera terminar mi presentación. Ese momento fue terrible y me sentí muy mal. Ahora siempre me aseguro de llevar todo lo que necesito para las presentaciones aunque eso me tome unos minutos extra,” dijo Cristy.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hablar dando demasiada información puede ser aburrido y hablar sólo de ti mismo tampoco llama la atención.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un misionero llegó a la iglesia de Hans Ziefle, misionero en Chile con SIM, sin nada audiovisual y sin nada por escrito. Nos dijo lo que sucedió:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Sólo contó su testimonio y su experiencia pero no hubo forma de relacionarlo con su iglesia ni con una agencia sino parecía “un proyecto personal” sin respaldo y sin posibles filtros de control al dar o identificarse con él.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Por eso hay que aprovechar cada segundo que una iglesia o una persona nos da para que la gente se sienta conectada con el llamado misionero dado para todo creyente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

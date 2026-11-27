@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:26.173Z\"},\"slug\":\"cuidados-cuando-la-vida-llega-a-su-fin\",\"title\":\"Cuidados cuando la vida llega a su fin\",\"publishDate\":\"2024-09-01T00:29:00.000Z\",\"description\":\"Al ayudar a las personas a prepararse para la muerte, el personal del proyecto Chetna en un país en Asia ayuda a los pacientes a atender inquietudes prácticas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JYDxATG94ugrtmu8kp596/88678291fef64609b5bb49d1db220611/doc-29_4.png\",\"width\":766,\"height\":469,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-06T07:32:26.173Z"
+  },
+  "slug": "cuidados-cuando-la-vida-llega-a-su-fin",
+  "title": "Cuidados cuando la vida llega a su fin",
+  "publishDate": "2024-09-01T00:29:00.000Z",
+  "description": "Al ayudar a las personas a prepararse para la muerte, el personal del proyecto Chetna en un país en Asia ayuda a los pacientes a atender inquietudes prácticas.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2JYDxATG94ugrtmu8kp596/88678291fef64609b5bb49d1db220611/doc-29_4.png",
+   "width": 766,
+   "height": 469,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al ayudar a las personas a prepararse para la muerte, el personal del proyecto Chetna en un país en Asia ayuda a los pacientes a atender inquietudes prácticas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un paciente se dio cuenta de que quería pasar sus últimos días asegurándose de que el proyecto de construcción de la casa de su familia estuviera terminado antes de morir. Entonces sabría que su esposa y sus dos hijos tendrían un lugar seguro donde vivir después de su muerte.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otras veces, las preocupaciones de los moribundos son más complicadas. Un hombre, al comprender que le quedaba muy poco tiempo de vida, expresó su profundo pesar por una discusión que había tenido con su hermano años antes. No habían hablado desde entonces.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El personal de Chetna acudió al hermano del hombre y le explicó que quedaba muy poco tiempo para la reconciliación. Fueron necesarias varias conversaciones, pero el hermano del paciente finalmente entendió y vino a visitarlo, lo que le dio un cierre a su hermano antes de morir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los cuidados paliativos exigen un nivel más profundo de participación en las vidas y muertes de aquellos a quienes sirven.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Uno de los miembros del personal contó cómo, la semana anterior a su muerte, uno de sus pacientes le dijo: \"Te has convertido en parte de mi familia. Eres un tío para mis hijos y tu deber no termina con mi muerte. Por favor, sigue regresando para comprobar cómo están incluso después de que me haya ido\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Otro miembro del personal dijo que es el proyecto más difícil que pudo imaginar, que lloran mucho, pero \"las oportunidades para compartir las Buenas Nuevas con personas que realmente la necesitan están abiertas y son muchas más. Así que este es también el mejor proyecto que hemos emprendido\".",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  }
+ }
+}

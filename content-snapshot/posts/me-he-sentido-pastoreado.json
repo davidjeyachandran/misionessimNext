@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:24.062Z\"},\"slug\":\"me-he-sentido-pastoreado\",\"title\":\"Me he sentido pastoreado\",\"publishDate\":\"2022-06-02T00:27:00.000Z\",\"description\":\"En mi caso, gracias a Dios, yo me he sentido pastoreado y acompañado por mis pastores. Incluso, mi pastor me acompañó en mi primer viaje exploratorio a África.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1w9GByhVF8ME1u46mn6pJ4/fe31129b58a2fdb508f42ced6dc26849/doc-27_3.jpg\",\"width\":210,\"height\":190,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-03T02:32:24.062Z"
+  },
+  "slug": "me-he-sentido-pastoreado",
+  "title": "Me he sentido pastoreado",
+  "publishDate": "2022-06-02T00:27:00.000Z",
+  "description": "En mi caso, gracias a Dios, yo me he sentido pastoreado y acompañado por mis pastores. Incluso, mi pastor me acompañó en mi primer viaje exploratorio a África.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1w9GByhVF8ME1u46mn6pJ4/fe31129b58a2fdb508f42ced6dc26849/doc-27_3.jpg",
+   "width": 210,
+   "height": 190,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En mi caso, gracias a Dios, yo me he sentido pastoreado y acompañado por mis pastores. Incluso, mi pastor me acompañó en mi primer viaje exploratorio a África. Creo que su empatía e interés por lo que hago, refleja su corazón pastoral hacia mí. Así que solo tengo palabras de agradecimiento hacia ellos. En base a esto, puedo decir que el acompañamiento pastoral y del liderazgo es importantísimo fuera y dentro del ámbito eclesiástico, para romper con esa separación que hay de lo secular y lo espiritual, sabiendo que no solo somos espirituales en la iglesia y no en el trabajo, sino que debemos mantener una vida espiritual en todo tiempo. Entonces si somos acompañados adentro y afuera, será natural derribar esta barrera.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Matías Ramello, médico cirujano, argentino pronto a servir en Sierra Leona",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“No hay algo directo que nos guíe en cómo ser más intencionales dentro del trabajo o que se considere un servicio para la iglesia el servir dentro del trabajo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“A veces se sienten como algo \"muy espiritual\" diferente al \"mundo real\". Algunas enseñanzas no son prácticas”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Comentario desde Argentina en la encuesta",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

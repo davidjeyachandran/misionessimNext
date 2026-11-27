@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:45.153Z\"},\"slug\":\"tener-una-profesion-tiene-sus-beneficios\",\"title\":\"Tener una profesión tiene sus beneficios\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Antes, la mayoría de obreros pensaban que no era necesario tener una profesión para ir al campo y que solo bastaba el seminario. Hoy en día, esta mentalidad ha cambiado, y podemos ver que tener una profesión tiene sus beneficios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5G9kZXOzYJYYli87ETQDLN/fa3b4559e01932a611896196cc275021/pexels-rfstudio-3825586.jpg\",\"width\":3214,\"height\":4500,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:45.153Z"
+  },
+  "slug": "tener-una-profesion-tiene-sus-beneficios",
+  "title": "Tener una profesión tiene sus beneficios",
+  "publishDate": "2021-12-01T00:00:00.000Z",
+  "description": "Antes, la mayoría de obreros pensaban que no era necesario tener una profesión para ir al campo y que solo bastaba el seminario. Hoy en día, esta mentalidad ha cambiado, y podemos ver que tener una profesión tiene sus beneficios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5G9kZXOzYJYYli87ETQDLN/fa3b4559e01932a611896196cc275021/pexels-rfstudio-3825586.jpg",
+   "width": 3214,
+   "height": 4500,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En un mundo globalizado y competitivo, donde los valores y lo espiritual han tomado menos importancia, las personas buscan ver a un Jesús “práctico” y es a través de la profesión que esto se logra.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Ser misionero biocupacional no solo sirve de plataforma sino te da respeto, y también es de testimonio para las personas del lugar donde vas a trabajar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además, el ser profesional te da más credibilidad de estadía en otro país”, dijo Julieta Murillo, directora de SIM Latinoamérica.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Siempre es necesario estudiar algo para ir al campo. El tipo de estudios y la intensidad dependerá de las necesidades del campo y cómo el obrero lo usaría. Tener una carrera o capacitación profesional acreditada será de gran utilidad en el campo, sobre todos en aquellos países de acceso creativo donde los misioneros tradicionales no son bien recibidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Si no estás seguro de lo que deseas estudiar y que es lo que sería útil, ve a un viaje de corto plazo, mira cuáles son aquellas necesidades de la comunidad y evalúa lo que deberías estudiar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Prepárate lo más que puedas antes de salir, tanto en lo bíblico, transcultural como profesional para realizar una mejor misión. Tenemos que ser auténticos y de bendición a las naciones donde vayamos. Con nuestras profesiones, ayudamos a desarrollar e influenciar a los lugares donde vamos”, dijo Julieta.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  }
+ }
+}

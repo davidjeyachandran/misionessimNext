@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:37.957Z\"},\"slug\":\"vives-lo-que-lees\",\"title\":\"¿Vives lo que lees?\",\"publishDate\":\"2014-05-01T00:09:00.000Z\",\"description\":\"Hoy en día, en nuestra Iberoamérica, contamos con libre acceso a la Palabra de Dios, ya sea de forma escrita o en audio e incluso en diferentes versiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bgsRUdV2KTE10w2LKPEUi/1ed2d375e171678bed3ff6ae0b0e28f9/doc-9_3.jpg\",\"width\":253,\"height\":350,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-10-29T09:08:37.957Z"
+  },
+  "slug": "vives-lo-que-lees",
+  "title": "¿Vives lo que lees?",
+  "publishDate": "2014-05-01T00:09:00.000Z",
+  "description": "Hoy en día, en nuestra Iberoamérica, contamos con libre acceso a la Palabra de Dios, ya sea de forma escrita o en audio e incluso en diferentes versiones.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/bgsRUdV2KTE10w2LKPEUi/1ed2d375e171678bed3ff6ae0b0e28f9/doc-9_3.jpg",
+   "width": 253,
+   "height": 350,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hoy en día, en nuestra Iberoamérica, contamos con libre acceso a la Palabra de Dios, ya sea de forma escrita o en audio e incluso en diferentes versiones. Pero cuando escuchamos de nuestros hermanos que pasan por persecución en países restringidos al Evangelio clamando por ayuda y por más obreros, viene a nosotros la pregunta: ¿Cuánto valor le estamos dando a la Palabra de Dios? ¿Estamos sólo leyendo la Biblia o como discípulos de Cristo la estamos viviendo?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A mediados del 2013, dos librerías de Sociedades Bíblicas de Egipto fueron atacadas e incendiadas. “Los agresores derribaron las puertas de metal que protegen a las librerías, rompieron los vidrios de los escaparates de las tiendas que estaban detrás de éstas y les prendieron fuego”, dijo Ramez Atallah, director general de Sociedad Bíbica de Egipto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuando oramos hablamos con Dios, pero cuando leemos Su Palabra, es Dios quien habla con nosotros. La Biblia es todo lo que necesitamos para estar equipados (2 Timoteo 3:16-17) ¡Si lees la Biblia sólo para llenarte de conocimiento, no vale de nada!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El conocimiento envanece al hombre (1 Corintios 8:1) pero si vives de acuerdo a la voluntad de Dios, entonces estarás cumpliendo el propósito por el cual Él nos dio Su Palabra. ¿Alguna vez te has encontrado en esta situación? [Ver aquí]",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay muchos cristianos que no tienen acceso a la Biblia porque les está prohibido tener una en casa. Y tú que quizás tienes muchas, ¿Qué estás haciendo por aquellos que no tienen una o incluso no han leído u oído el Evangelio en su propia lengua? (Romanos 10:14-16) Dios es el único que nos puede cargar por aquellos que padecen persecución y por los perdidos, sólo si lo buscamos en Espíritu y verdad (Juan 4:24).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Si amas Su Palabra, escucharás Su voz y la obedecerás. ¡Vayamos y hagamos discípulos por la gracia de Dios y para Su gloria en todas las naciones! (Mateo 28:19-20) En especial en aquellos lugares de difícil acceso o donde Cristo todavía no ha sido anunciado (Romanos 15:20).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Damos gracias a Dios por Su protección, le alabamos porque ninguno de nuestros empleados resultaron heridos, y estamos decididos, tan pronto como las cosas se calmen, a restaurar rápidamente estas dos librerías para continuar proporcionando la Palabra de Dios en esas dos ciudades estratégicas”, dijo Ramez.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  }
+ }
+}

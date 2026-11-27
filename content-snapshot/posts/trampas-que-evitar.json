@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:12.576Z\"},\"slug\":\"trampas-que-evitar\",\"title\":\"Trampas que evitar\",\"publishDate\":\"2023-12-01T00:33:00.000Z\",\"description\":\"Te enfrentarás a muchas situaciones difíciles. Algunas de estas son las más comunes: Frustración. Las cosas pueden ser diferentes y algunas muy frustrantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7EnkUrqH9QpNIZkvE4rcwm/972de4ae24196597537455f258b3d88b/doc-33_3.jpg\",\"width\":904,\"height\":500,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-22T11:10:12.576Z"
+  },
+  "slug": "trampas-que-evitar",
+  "title": "Trampas que evitar",
+  "publishDate": "2023-12-01T00:33:00.000Z",
+  "description": "Te enfrentarás a muchas situaciones difíciles. Algunas de estas son las más comunes: Frustración. Las cosas pueden ser diferentes y algunas muy frustrantes.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7EnkUrqH9QpNIZkvE4rcwm/972de4ae24196597537455f258b3d88b/doc-33_3.jpg",
+   "width": 904,
+   "height": 500,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Te enfrentarás a muchas situaciones difíciles. Algunas de estas son las más comunes: Frustración. Las cosas pueden ser diferentes y algunas muy frustrantes. Desilusión. Tú regresas muy emocionado sobre lo que estuviste haciendo pero todos en casa se ven apáticos. Como una persona dijo: “Ellos están en coma y ni siquiera lo saben”. Actuar como juez. Es muy fácil volverse crítico, condenador con otros frente al hecho de su aparente apatía.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estas “trampas” pueden evadirse o al menos hacerse menos problemáticas en tu vida y en la de los otros. Aquí te damos algunas sugerencias: Llora tus pérdidas. Separa algunos minutos cada día (tal vez en tus devocionales) para completar tu llanto de lo que dejaste atrás. Sé honesto. No dejes que el orgullo (¿falsa espiritualidad?) te limite a compartir lo que enfrentas. Encuentra a alguien (otro misionero, un amigo cercano que siga siendo tu confidente, un consejero que entienda a los misioneros, etc.) que te mentoree en el proceso de regresar a casa. Agradece a tus apoyantes. Aun si no has tenido la oportunidad de hablar a esa gente durante algún servicio de culto en la iglesia, busca alguna manera de darle las gracias a la gente que te ayudó. Tal vez puedas invitarlos para una comida que aprendiste a preparar mientras estabas en otra cultura y compartir lo que Dios hizo a través de tu vida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:33.229Z\"},\"slug\":\"analizar-valores\",\"title\":\"Analizar valores\",\"publishDate\":\"2022-09-01T00:35:00.000Z\",\"description\":\"Existen cuatro maneras de considerar nuestros valores y prácticas para analizar otras culturas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/TQrjxLT9NpU4CogCukrXa/20aa673abc7468c8118bbe55b0c7c27e/doc-35_5.jpg\",\"width\":866,\"height\":879,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-05T21:17:33.229Z"
+  },
+  "slug": "analizar-valores",
+  "title": "Analizar valores",
+  "publishDate": "2022-09-01T00:35:00.000Z",
+  "description": "Existen cuatro maneras de considerar nuestros valores y prácticas para analizar otras culturas.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/TQrjxLT9NpU4CogCukrXa/20aa673abc7468c8118bbe55b0c7c27e/doc-35_5.jpg",
+   "width": 866,
+   "height": 879,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Existen cuatro maneras de considerar nuestros valores y prácticas para analizar otras culturas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay algunos valores y prácticas que son claramente correctos cuando los medimos con las Escrituras, por ejemplo, la hospitalidad (1 Pe.4:9).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay otros que entran directamente en conflicto con las Escrituras; por ejemplo, el sacrificio de niños en algunas culturas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "También hay algunas prácticas y valores que se ubican en el área gris. Por ejemplo, cristianos de diferentes países difieren en cuanto al consumo de bebidas alcohólicas (sin llegar a la embriaguez).",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Muchos de estos valores y prácticas son neutros; por ejemplo, la Biblia no nos dice cuál es el espacio físico adecuado que debe haber entre dos personas que conversan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Haz una lista de valores culturales de tu propio país y analiza estos valores y prácticas haciéndote las siguientes preguntas: 1. ¿Este valor y práctica es claramente aceptado cuando se mide conforme a las Escrituras? 2. ¿Entra en conflicto directo con la enseñanza de las Escrituras? 3. ¿Se considera como un área gris? 4. ¿Acaso es neutro según la moral? Ejemplos: Como saludamos, contacto de miradas, la puntualidad, lealtad a la familia, autoridad del líder, etc.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

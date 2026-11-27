@@ -1,0 +1,77 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:41.824Z\"},\"slug\":\"que-es-plantar-una-iglesia\",\"title\":\"¿Qué es plantar una iglesia?\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"¿Qué es plantar una iglesia?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27wO6POI1jEg9WwLimcXBY/76e63be73a234a9709939ee3ba1a4807/que_es_plantar_una_iglesia.jpg\",\"width\":507,\"height\":402,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-es-plantar-una-iglesia\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:24:41.824Z"
+  },
+  "slug": "que-es-plantar-una-iglesia",
+  "title": "¿Qué es plantar una iglesia?",
+  "publishDate": "2020-01-30T00:00:00.000Z",
+  "description": "¿Qué es plantar una iglesia?",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/27wO6POI1jEg9WwLimcXBY/76e63be73a234a9709939ee3ba1a4807/que_es_plantar_una_iglesia.jpg",
+   "width": 507,
+   "height": 402,
+   "description": "Hero blog image for <a href=\"/blog/2020-01/que-es-plantar-una-iglesia\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Plantar una iglesia es establecer un grupo organizado de creyentes en una nueva localidad. El proceso de plantar una iglesia involucra el evangelismo y discipulado de nuevos creyentes, el entrenamiento de líderes de la iglesia y la organización de la iglesia según el modelo del Nuevo Testamento. Plantar una iglesia es un enfoque específico dentro del trabajo más extenso de las \"misiones\".",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El enfoque de plantar iglesias es bíblico. Cuando el apóstol Pablo viajaba por un área, siempre trataba de pasar suficiente tiempo en cada ciudad para establecer un grupo local de creyentes y entrenar al liderazgo (Hch 14:21-23). Más tarde, trataba de volver a visitar esas iglesias para asegurarlos y alentarlos en la fe (Hch 15:41; 1 Tes 3:2).Las iglesias que establecía, a su vez, enviaban misioneros, y de esta manera continuaba el trabajo de plantar iglesias (1 Tes 1:8).",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Por Pastor Carlos Alberto Paz Fundador Comunidad Reformada Gracia Urbana Trujillo, Perú",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias",
+   "title": "Plantación de Iglesias"
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:00.274Z\"},\"slug\":\"transmision-en-vivo\",\"title\":\"Transmisión en vivo\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Buenas nuevas a través de facebook live\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gjVjgZzdueCPIj2T11YXY/735e498c6480279f4efa247485f62fb3/pexels-pixabay-147413.jpg\",\"width\":3000,\"height\":2000,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:02:00.274Z"
+  },
+  "slug": "transmision-en-vivo",
+  "title": "Transmisión en vivo",
+  "publishDate": "2017-08-01T00:00:00.000Z",
+  "description": "Buenas nuevas a través de facebook live",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2gjVjgZzdueCPIj2T11YXY/735e498c6480279f4efa247485f62fb3/pexels-pixabay-147413.jpg",
+   "width": 3000,
+   "height": 2000,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para cumplir con la Gran Comisión necesitamos también una dosis de creatividad. Existen diferentes herramientas que han sido creadas con propósitos totalmente diferentes, pero que podemos aprovechar para hacer que otros conozcan de Jesús, tal es el caso de las redes sociales. Dentro de ellas, Facebook es la que ofrece mayores posibilidades en cuanto a contenido.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Una de las opciones más recientes es la de transmitir en vivo para tus contactos o seguidores. Si tienes un ministerio y le creaste un Fanpage en Facebook, esta opción es un formato nuevo que podrías explorar. Se trata de un video en vivo grabado con el celular, en el que puedes transmitir diferentes contenidos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "No es necesario ser un experto para manejarla, ya que se trata de una opción muy amigable. Si te interesa este formato, estos son algunos tips para ponerlo en práctica:",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Prepara el contenido con anticipación:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Se trata de una transmisión en vivo, pero eso no significa que debas esperar hasta el último momento para planear qué dirás. Algunos ejemplos son: Sesión de preguntas y respuestas, una breve reflexión, comentario acerca de alguna situación de coyuntura, tocar algunas canciones, entre otros.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Avisa a tu red y seguidores que realizarás esta transmisión:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Si no tienes muchos seguidores, es normal que al inicio no se conecten muchas personas, pero siempre es recomendable pedir a tus amigos o familiares que compartan la transmisión. También puedes avisar a los seguidores de la página con anticipación para que se conecten.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Escoge un plano:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Recuerda que puedes utilizar tu celular en forma horizontal o vertical, pero no debes rotar el celular una vez empezada la transmisión.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Asegúrate de tener una buena conexión:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " Toda la transmisión es en vivo, por lo que una buena conexión a internet es necesaria para que la transmisión no se corte.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Responde los comentarios o las solicitudes recibidas con anticipación:",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " La gente tiene la posibilidad de comentar mientras tú transmites y algo que llama mucho la atención es responder sus interacciones en el mismo video. Por ejemplo: “Juana Pérez dice que a ella también le ha sucedido una experiencia similar”.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Recuerda que la transmisión en vivo, al igual que cualquier otra iniciativa, puede no salir perfecta la primera vez, pero lo importante no es tanto el formato o con qué celular grabas, sino cuál es el mensaje que transmitirás, ya que es lo que se quedará en el corazón de las personas. Tenemos las herramientas para llegar a más, aprendamos a usarlas.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por Johanna Bernuy Periodista y analista digital",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

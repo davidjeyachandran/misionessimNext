@@ -1,0 +1,77 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:58.102Z\"},\"slug\":\"no-siempre-es-un-camino-sencillo\",\"title\":\"No siempre es un camino sencillo\",\"publishDate\":\"2024-03-05T00:00:00.000Z\",\"description\":\"Influenciar para Cristo no siempre es un camino sencillo; requiere amor, servicio e inversión de tiempo. Katheryn Guitz nos comparte una experiencia en la que el Señor le permitió ser de influencia para un joven que era su alumno.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/xHZIOZAK2wUrb9wUEzqj7/e6b4039f7b8672722ba1dd42cbd19de5/influencersvamosmar24-pdf.png\",\"width\":904,\"height\":552,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-03-15T05:13:58.102Z"
+  },
+  "slug": "no-siempre-es-un-camino-sencillo",
+  "title": "No siempre es un camino sencillo",
+  "publishDate": "2024-03-05T00:00:00.000Z",
+  "description": "Influenciar para Cristo no siempre es un camino sencillo; requiere amor, servicio e inversión de tiempo. Katheryn Guitz nos comparte una experiencia en la que el Señor le permitió ser de influencia para un joven que era su alumno.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/xHZIOZAK2wUrb9wUEzqj7/e6b4039f7b8672722ba1dd42cbd19de5/influencersvamosmar24-pdf.png",
+   "width": 904,
+   "height": 552,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "\"Es un caso que recuerdo con mucho gozo y gratitud, era un alumno con una adicción fuerte a la pornografía. Por ser menor de edad, busqué el consentimiento de los papás para orientarlo; gracias a Dios, unos papás muy consagrados y personas de mucha oración, quienes compartieron que estaban orando por provisión de alguien que pudiera ayudar a su hijo. Recuerdo que, en una de las primeras sesiones, tocamos el tema sobre el hecho de que aún lo malo o nuestros errores Dios los puede transformar para bien, cuando hay un arrepentimiento genuino y humildad en nuestros corazones; recuerdo que en esta sesión este joven lloró mucho, pues expresaba el deseo de dedicar su vida al servicio de Dios.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Fueron dos años de discipulado, todos los viernes, a las 5:00 de la tarde, en la misma cafetería, hasta nos hicimos clientes. Recordar el crecimiento que este joven tuvo en este tiempo, es recordar la gracia, amor y misericordia de Dios en la vida de sus hijos. Después de estos dos años, tuve poca comunicación con él, pero, una noche me escribió invitándome a comer pues quería compartir una noticia conmigo. Acordamos fecha y hora, fue la misma cafetería de siempre, y ahí compartió su experiencia al brindar una enseñanza, en el grupo de jóvenes de su iglesia por primera vez, y de su rol como directivo con los jóvenes. Tengo muy presente las palabras que usó ese día: “Gracias miss por todo lo que hizo por mí, siéntase tranquila de que ahora está dando fruto todo lo que usted sembró hace tiempo atrás”. Narro esto, con mucha nostalgia y un gozo profundo en mi corazón, al recordar la gracia de Dios en este proceso y doy toda gloria solo a Él.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Evelyn Subuyuj, colaboradora del equipo VAMOS",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

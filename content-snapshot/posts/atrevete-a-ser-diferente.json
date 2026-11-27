@@ -1,0 +1,49 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:51.722Z\"},\"slug\":\"atrevete-a-ser-diferente\",\"title\":\"Atrévete a ser diferente\",\"publishDate\":\"2010-08-01T00:02:00.000Z\",\"description\":\"Un profesional que recibe el llamado a ser un biocupacional tiene la bendición de ser tratado por el Señor de una forma muy especial, el carácter de uno será mo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1j1lmnYXvWdPbEkVkhEn2N/ff8b0571168aef0491dabfed8e07c3e0/doc-2_4.jpg\",\"width\":462,\"height\":697,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:08:51.722Z"
+  },
+  "slug": "atrevete-a-ser-diferente",
+  "title": "Atrévete a ser diferente",
+  "publishDate": "2010-08-01T00:02:00.000Z",
+  "description": "Un profesional que recibe el llamado a ser un biocupacional tiene la bendición de ser tratado por el Señor de una forma muy especial, el carácter de uno será mo",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1j1lmnYXvWdPbEkVkhEn2N/ff8b0571168aef0491dabfed8e07c3e0/doc-2_4.jpg",
+   "width": 462,
+   "height": 697,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Un profesional que recibe el llamado a ser un biocupacional tiene la bendición de ser tratado por el Señor de una forma muy especial, el carácter de uno será moldeado por Él para dar fruto día a día (en temas como la paciencia, flexibilidad, madurez, integridad y pureza en sus relaciones, etc.) y en cada situación que enfrentes. Tu vida será como dijo el apóstol Pablo, una carta abierta que todos leerán, según Philip Greenwood, Misionero de Latin Link en Brasil: de tu desempeño como trabajador y tus relaciones con los colegas, dependerá tu eficacia para proclamar a Cristo. Debes estar preparado para ser diferente a otros profesionales de tu área, porque el desafío de un Tentmaker es ir a un nuevo lugar con una misión: hacer discípulos y ayudar a construir el reino. Es preciso que estés abierto para lo siguiente: • Prepárate para tomar un nuevo trabajo o para conseguir una transferencia a un lugar no alcanzado. • Estar dispuesto a tomar un trabajo de bajo perfil. • Escoge un trabajo que pueda darte algún tiempo libre. • Prepárate para que tal vez tus ingresos como profesional disminuyan y necesites levantar ofrendas para cubrir parte de tu sustento. • Evita responsabilidades de tiempo extra que restarán de tu tiempo y fuerza, que podrían ser invertidos en el reino de Dios. • Ve a un lugar para el ministerio y trabaja para subsistir. No vayas a un lugar para conseguir trabajo y hacer el ministerio siempre que el tiempo lo permita. Fuente: site gemsbihar.org",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  }
+ }
+}

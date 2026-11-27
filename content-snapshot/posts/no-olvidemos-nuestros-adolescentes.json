@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:12.765Z\"},\"slug\":\"no-olvidemos-nuestros-adolescentes\",\"title\":\"No olvidemos nuestros adolescentes\",\"publishDate\":\"2024-03-01T00:38:00.000Z\",\"description\":\"Hay que discipular a los adolescentes a desarrollar sus dones y descubrir su rol en el Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ug91Sk98N9tinG2mr0Zuk/5a99d176478feee72bd3d6535d5078f9/doc-38_5.jpg\",\"width\":796,\"height\":555,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-09-09T11:15:12.765Z"
+  },
+  "slug": "no-olvidemos-nuestros-adolescentes",
+  "title": "No olvidemos nuestros adolescentes",
+  "publishDate": "2024-03-01T00:38:00.000Z",
+  "description": "Hay que discipular a los adolescentes a desarrollar sus dones y descubrir su rol en el Reino de Dios.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3ug91Sk98N9tinG2mr0Zuk/5a99d176478feee72bd3d6535d5078f9/doc-38_5.jpg",
+   "width": 796,
+   "height": 555,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hay que discipular a los adolescentes a desarrollar sus dones y descubrir su rol en el Reino de Dios. Es más, invertir en ellos, es invertir en las próximas generaciones moldeando al mundo a la imagen de Cristo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Movilizar a los adolescentes es tener el privilegio de influenciar sus vidas por toda la eternidad”, dijo Cynthia Sundman, movilizadora de SIM en Perú.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Servir a los adolescentes es caminar al lado de ellos guiándolos a formar una cosmovisión enfocada en Dios y sus principios. Es ayudarles a entrar en el mundo de los adultos y guiarlos a ser las personas para lo cual Dios los creó.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Me gusta el hecho de que puedo provocar un cambio en su vida espiritual, animándolos a creer a través de la Palabra de Dios”, dijo Maria Lola Moreno, de Impacto Mundial en Ecuador.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vale la pena invertir en ellos, dándoles el privilegio de ser parte del Gran Plan de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“He comprobado que los adolescentes y los jóvenes deben asumir el rol de acompañar a los menores. Somos parte de una cadena de discipulado; todos debemos enseñarles a otros como ser parte de las misiones”, dijo Valeria Lozano, de Argentina.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los niños tienen la pasión de contar a otros, y Dios les ha dado una esfera de influencia en sus aulas, familia y barrio. Hay que mostrarles cómo usar su influencia y ser parte de la misión. ¡Hay que movilizarlos!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  }
+ }
+}

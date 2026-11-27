@@ -1,0 +1,61 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:03.447Z\"},\"slug\":\"dar-engrandece-a-las-iglesias-mas-pequenas\",\"title\":\"Dar engrandece a las iglesias más pequeñas\",\"publishDate\":\"2010-10-01T00:04:00.000Z\",\"description\":\"“La Comunidad Misionera Familia de Dios (COMIFAD) www.comifad.info.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6d5kendGd5mbPfp4heTI1W/0855c0469c6612e58b97787db4c88a88/doc-4_7.png\",\"width\":161,\"height\":217,\"description\":null},\"revista\":{\"sys\":{\"id\":\"43ds3NT4HhM6DS3Q6lj1bU\"},\"slug\":\"/fondos-y-misiones-orig\",\"title\":\"Fondos y misiones\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:09:03.447Z"
+  },
+  "slug": "dar-engrandece-a-las-iglesias-mas-pequenas",
+  "title": "Dar engrandece a las iglesias más pequeñas",
+  "publishDate": "2010-10-01T00:04:00.000Z",
+  "description": "“La Comunidad Misionera Familia de Dios (COMIFAD) www.comifad.info.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6d5kendGd5mbPfp4heTI1W/0855c0469c6612e58b97787db4c88a88/doc-4_7.png",
+   "width": 161,
+   "height": 217,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“La Comunidad Misionera Familia de Dios (COMIFAD) www.comifad.info. Es una iglesia de 84 miembros, y tiene cuatro misioneros entre los menos evangelizados del país; ahora están preparándose para enviar a su primer misionero a la Ventana 10/40 quien saldrá en enero 2011; en un par de meses enviarán dos familias más a los menos evangelizados del país. También están apoyando financieramente a un misionero en el Norte de África y a otro en Asia Central. La mejor ofrenda que ellos dan es para misiones. Todos los cultos que hacen son misioneros. Además el pastor Rivera remarca: “lo hacemos a través de las promesas de fe, que son destinadas para los distintos proyectos; así como también las ofrendas voluntarias que son recogidas en las distintas reuniones de la iglesia. También utilizamos maneras creativas: tenemos una microempresa de venta de tamales todos los viernes por la tarde; nosotros como pastores dedicamos la mayor parte de nuestros ingresos a la obra misionera también.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Y aconseja a otras iglesias: “Piensen no en lo que Dios nos va a dar; sino en lo que Él ya nos dio. Siempre habrán necesidades en las iglesias, y al momento de priorizar no se toma en cuenta la obra misionera. Por ejemplo: ¡estamos creciendo, tenemos más miembros: es necesario construir más facilidades de infraestructura! Entonces misiones ni siquiera aparece. También se debe tomar en cuenta que las misiones se hacen sin esperar nada a cambio. Y también es necesario que los pastores y el cuerpo de liderazgo marquen el ritmo en que la iglesia ha de involucrarse en las misiones: si nosotros como pastores no lo hacemos, los miembros de la iglesia tampoco lo harán”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/fondos-y-misiones-orig",
+   "title": "Fondos y misiones"
+  }
+ }
+}

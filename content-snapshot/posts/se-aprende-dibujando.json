@@ -1,0 +1,193 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.488Z\"},\"slug\":\"se-aprende-dibujando\",\"title\":\"Se aprende dibujando\",\"publishDate\":\"2013-09-01T00:06:00.000Z\",\"description\":\"Usando fotos con su narración, el Pastor Terry Schultz ha trabajado con grupos tribales e indígenas en la selva peruana y en Haití durante más de 15 años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2avYIe2EhOowtUGz1rIpIK/041b30ed1b62f10f34191832ed9069ab/doc-6_3.jpg\",\"width\":458,\"height\":333,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-21T07:59:46.488Z"
+  },
+  "slug": "se-aprende-dibujando",
+  "title": "Se aprende dibujando",
+  "publishDate": "2013-09-01T00:06:00.000Z",
+  "description": "Usando fotos con su narración, el Pastor Terry Schultz ha trabajado con grupos tribales e indígenas en la selva peruana y en Haití durante más de 15 años.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/2avYIe2EhOowtUGz1rIpIK/041b30ed1b62f10f34191832ed9069ab/doc-6_3.jpg",
+   "width": 458,
+   "height": 333,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Usando fotos con su narración, el Pastor Terry Schultz ha trabajado con grupos tribales e indígenas en la selva peruana y en Haití durante más de 15 años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Empecé usando gráficos y diagramas en mis cursos de seminario y resultó que el diagrama de una doctrina ayudó a los estudiantes a entenderla completamente”, dijo Terry.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Terry empezó a usar sus propios dibujos cuando no habían fotos suficientemente buenas que mostrar y porque las fotos que estaban disponibles eran de gente blanca de pelo largo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque frecuente mente los narradores utilizarán posters o dibujos mientras enseñan, Terry enseñará mientras dibuja, luego hará que los estudiantes también dibujen. La comprensión mejora con algo visual, y un paso más es hacer que los estudiantes dibujen las mismas imágenes mientras ven la pizarra.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estos estudiantes de seminario y pastores en la selva peruana nunca habían visto a nadie hacer dibujos de su propia vida comunitaria: nativos, un padre cariñoso con sus hijos pescando o llevando plátanos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los estudiantes disfrutaron ver el proceso del dibujo, el cual Terry no había anticipado. “Era entretenido para ellos ver un dibujo desarrollándose frente a sus ojos”, dijo él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No solo los dibujos mostraban imágenes reales, ha sido una forma de confirmar las ideas y creencias que los nativos saben que son ciertas, por ejemplo que los espíritus malos existen en el mundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Terry dijo, “Hacíamos un dibujo en el que representábamos a los espíritus malos, como serpientes, tomado de la historia bíblica del diablo, usando eso simbólicamente, mostrando a las serpientes atacando a los nativos. Esto ayudó a transmitir a los nativos que creemos que los espíritus existen y que sí te atacan, pero veamos lo que la palabra de Dios enseña”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces los estudiantes están más cómodos dibujando y explicando un concepto que respondiendo una pregunta, como cuando Terry les pidió a los pastores y a los estudiantes de seminario que dibujen los diferentes tipos de espíritus que existen en la selva.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Era una forma no amenazadora de llegar a lo que está en sus mentes, entonces pude ver dónde están y enseñar desde ahí,” dijo Terry.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Algunos de estos pastores usarán una serie de dibujos como sus únicas notas de sermón, de modo que es una forma de almacenar información. Y ya que las mayoría de sus iglesias son bastante pequeñas, pueden usar estas imágenes mientras cuentan la historia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al enseñar a usar métodos orales en el seminario, Terry les da a estos nuevos pastores habilidades para usar métodos orales y la credibilidad para usar estos métodos en otros. A veces usarán sus propios dibujos en sus sermones o pedirán los dibujos de Terry y los colorearán.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Podríamos ser el único seminario en el mundo donde los estudiantes pasan la tarde coloreando,” dijo Terry.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

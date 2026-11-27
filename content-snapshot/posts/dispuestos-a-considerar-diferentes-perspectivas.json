@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:09.575Z\"},\"slug\":\"dispuestos-a-considerar-diferentes-perspectivas\",\"title\":\"Dispuestos a considerar diferentes perspectivas\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"Los latinos tienen varias habilidades naturales, que pueden ser beneficiosas en equipos multiculturales, incluyendo la flexibilidad y adaptabilidad, las habilidades interpersonales, el respeto por la diversidad, la creatividad e innovación, y la pasión y energía, dijo Johannes Bleeker sudafricano, quien sirve en Paraguay desde 2005.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3b0BFmuf7bStpZ8F8XtHk3/bb66bca4a9699a4317be18e68c6df1ca/pexels-iiii-iiii-69213.jpg\",\"width\":3826,\"height\":5545,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:42:09.575Z"
+  },
+  "slug": "dispuestos-a-considerar-diferentes-perspectivas",
+  "title": "Dispuestos a considerar diferentes perspectivas",
+  "publishDate": "2023-06-01T00:00:00.000Z",
+  "description": "Los latinos tienen varias habilidades naturales, que pueden ser beneficiosas en equipos multiculturales, incluyendo la flexibilidad y adaptabilidad, las habilidades interpersonales, el respeto por la diversidad, la creatividad e innovación, y la pasión y energía, dijo Johannes Bleeker sudafricano, quien sirve en Paraguay desde 2005.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3b0BFmuf7bStpZ8F8XtHk3/bb66bca4a9699a4317be18e68c6df1ca/pexels-iiii-iiii-69213.jpg",
+   "width": 3826,
+   "height": 5545,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Al aprovechar estas habilidades, los latinos pueden hacer una valiosa contribución a los equipos multiculturales y ayudar a fomentar un ambiente de trabajo positivo y productivo”, dijo Johannes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aunque no existe una cultura que tenga todas las habilidades naturales, de carácter o sociales, hay algunas características que pueden dificultar el trabajo de un latino en un equipo multicultural.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Por ejemplo, puede haber un fuerte enfoque en la jerarquía y el respeto por la autoridad. Esto puede llevar a una falta de comunicación abierta y colaborativa en equipos multiculturales”, dijo Johannes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La tendencia a evitar el conflicto y buscar la armonía, puede ser una habilidad valiosa en ciertos contextos. “También puede dificultar el trabajo en equipos multiculturales donde el conflicto puede ser necesario para encontrar soluciones creativas a los problemas”, dijo Johannes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Para el éxito del equipo, recomienda que los latinos aprendan sobre las costumbres, valores y creencias de los otros miembros del equipo. Además, deben ser capaces de comunicarse de manera clara y concisa, y estar abiertos en aprender y adaptarse a los diferentes estilos de comunicación y lenguaje de los demás miembros del equipo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“La flexibilidad y la capacidad de adaptación son esenciales en equipos multiculturales. Deben ser conscientes de que las diferencias culturales pueden llevar a malentendidos y conflictos, por lo que la capacidad de ser flexibles y resolver problemas es fundamental”, dijo Johannes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cada miembro del equipo debe contribuir de manera significativa para lograr los objetivos del servicio misionero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "“Siempre ser respetuosos y empáticos con los demás y estar dispuestos a considerar diferentes perspectivas y formas de pensar”, dijo Johannes.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  }
+ }
+}

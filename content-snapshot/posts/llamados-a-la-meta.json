@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:03.913Z\"},\"slug\":\"llamados-a-la-meta\",\"title\":\"Llamados a la meta\",\"publishDate\":\"2012-09-01T00:02:00.000Z\",\"description\":\"Las risas de los pequeños llenan el corazón de Lola.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4PnpbKBPz6lzCjY3yxw24I/39ffe34ed2ebf49e2631fd43206f7f30/doc-2_2.jpg\",\"width\":482,\"height\":316,\"description\":null}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-09T10:11:03.913Z"
+  },
+  "slug": "llamados-a-la-meta",
+  "title": "Llamados a la meta",
+  "publishDate": "2012-09-01T00:02:00.000Z",
+  "description": "Las risas de los pequeños llenan el corazón de Lola.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4PnpbKBPz6lzCjY3yxw24I/39ffe34ed2ebf49e2631fd43206f7f30/doc-2_2.jpg",
+   "width": 482,
+   "height": 316,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las risas de los pequeños llenan el corazón de Lola. Aunque su mandarín no es perfecto, cuenta la maravillosa historia de Jesús y los rostros de los niños se iluminan.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nadie pensaría que hace nueve años, esta latina de un país tan lejano, tuvo que pasar diversas dificultades y esperar un largo tiempo antes de salir al campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Viajar a un país de Asia implicaba un gran costo económico; ella tenía más de 50 años y eso la asustaba mucho. La salud de su padre no era buena, y como toda latina, temía la incomprensión de su familia ante el distanciamiento. Aún, con todos esos temores, decidió poner ese llamado de Dios en oración y continuó preparándose para el trabajo misionero. Pasados los años, Dios abrió las puertas, milagrosamente empezó a proveer las finanzas, un equipo de apoyo, orientación y muchas otras cosas que le ayudaron a llegar al campo misionero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La perseverancia dio su fruto, porque vino acompañada de obediencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Él me escogió y me sigue preparando para cumplir con lo que tiene dispuesto para mí. Estoy muy contenta de obedecerle pues Él merece lo mejor y mi único anhelo es agradarle”, dijo Lola, misionera de la Iglesia Vida Nueva en Asia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Como Lola, hay muchos latinos con un corazón por las misiones, pero que en el proceso de ir al campo se presentan obstáculos y luchas personales con las que tienen que lidiar. Varios de ellos han llegado a la meta, otros están en el proceso y siguen luchando y tal vez tú, eres alguien que acaba de ser llamado al campo misionero y ve cómo se empiezan a levantar obstáculos que desaniman.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta revista y sus historias son para ti. Mostrándote que Dios está contigo, animándote a seguir hasta la meta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

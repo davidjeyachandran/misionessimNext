@@ -1,0 +1,232 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:20.155Z\"},\"slug\":\"una-iglesia-de-verdaderos-discipulos\",\"title\":\"Una Iglesia de verdaderos discípulos\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Una Iglesia de verdaderos discípulos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ebmmbZmnG5CPJDRycHcGJ/688c14508e2a46c68c784e29ee35adce/14_0.jpeg\",\"width\":192,\"height\":139,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-08T23:23:20.155Z"
+  },
+  "slug": "una-iglesia-de-verdaderos-discipulos",
+  "title": "Una Iglesia de verdaderos discípulos",
+  "publishDate": "2020-02-03T00:00:00.000Z",
+  "description": "Una Iglesia de verdaderos discípulos",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7ebmmbZmnG5CPJDRycHcGJ/688c14508e2a46c68c784e29ee35adce/14_0.jpeg",
+   "width": 192,
+   "height": 139,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "La velocidad y la multitarea requeridas en un nuevo plantador de iglesias son asombrosas. Los plantadores comprensiblemente luchan para establecer prioridades y permanecer concentrados. Para que tu misión tenga éxito, necesitas un plan determinado, un sendero claro y pasos intencionales.La pregunta más importante que hay que responder sobre un proceso de discipulado es esta: ¿Qué tipo de discípulos deberíamos estar haciendo?",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Comprometen",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " a la gente con el evangelio (hacedor de discípulos).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Obedecen",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " los mandatos de Cristo (obediencia).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "Demuestran",
+            "nodeType": "text"
+           },
+           {
+            "data": {},
+            "marks": [],
+            "value": " un carácter semejante al de Cristo (carácter).",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "ordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Dos principios para iglesias sanas",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-3"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Énfasis en obedecer a Cristo",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Énfasis en el desarrollo del liderazgo",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "italic"
+         },
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Aprende más en estas ediciones de VAMOS sobre de liderazgo y discipulado en ",
+        "nodeType": "text"
+       },
+       {
+        "data": {
+         "uri": "https://www.misionessim.org/"
+        },
+        "content": [
+         {
+          "data": {},
+          "marks": [],
+          "value": "www.misionessim.org",
+          "nodeType": "text"
+         }
+        ],
+        "nodeType": "hyperlink"
+       },
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

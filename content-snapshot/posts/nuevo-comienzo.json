@@ -1,0 +1,113 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:37.802Z\"},\"slug\":\"nuevo-comienzo\",\"title\":\"Nuevo comienzo\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Más de 1 millón de personas han llegado a Alemania buscando refugio, en su mayoría procedentes de Siria, Iraq, Irán, Afganistán, pero también llegan de Eritrea, otros países subsaharianos y del norte de África. Principalmente ,son de trasfondo musulmán, pero también hay cristianos perseguidos en sus países que buscan ir a lugares más seguro.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bkwWq3Eaz8SayRdWXdnPd/d642ca39fcadf73e100a1578487fc010/pexels-ahmed-akacha-6907100.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-08-09T01:01:37.802Z"
+  },
+  "slug": "nuevo-comienzo",
+  "title": "Nuevo comienzo",
+  "publishDate": "2017-02-01T00:00:00.000Z",
+  "description": "Más de 1 millón de personas han llegado a Alemania buscando refugio, en su mayoría procedentes de Siria, Iraq, Irán, Afganistán, pero también llegan de Eritrea, otros países subsaharianos y del norte de África. Principalmente ,son de trasfondo musulmán, pero también hay cristianos perseguidos en sus países que buscan ir a lugares más seguro.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1bkwWq3Eaz8SayRdWXdnPd/d642ca39fcadf73e100a1578487fc010/pexels-ahmed-akacha-6907100.jpg",
+   "width": 5472,
+   "height": 3648,
+   "description": ""
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "A menudo, a menos del 1% se le da asilo. La mayoría de los refugiados tiene que esperar más de un año para tener la decisión sobre su solicitud. Ellos no pueden conseguir trabajo o aprender un oficio sin sus papeles en orden.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después de conseguir los papeles necesitarán un nivel suficiente de la lengua alemana. Algunos refugiados trabajan mucho para conseguir esto; otros, pierden la esperanza.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Por otra parte, están otros migrantes que datan de los años sesenta y setenta, principalmente de Turquía. Hay terceras generaciones que se sienten como en casa en Alemania; sin embargo, no todos están integrados en la sociedad. Algunos de ellos nunca han sido invitados a una casa alemana.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Nuevas formas de ministrar y el uso de las redes están dando sus frutos. No se trata sólo de los refugiados o migrantes que se benefician, las iglesias en Alemania también reciben ánimos. Puede que no hablen el idioma del pueblo al que ministran, pero comparten su amor con ellos.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las iglesias están siendo entrenadas para entender más sobre la gente con trasfondo musulmán, cómo entablar amistad, y cómo compartir acerca de Cristo de una manera significativa.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Fuentes: SIM y DMG",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}
