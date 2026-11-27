@@ -3,7 +3,13 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { DIMS, decodeVectors, rowCount } from "../../search-worker/shared/index-format";
-import { publishIndex, type SourceDoc } from "../../scripts/search/publish-index";
+import {
+  MAX_EMBED_CHARS,
+  estimateTokens,
+  packBatches,
+  publishIndex,
+  type SourceDoc,
+} from "../../scripts/search/publish-index";
 import { memoryStore } from "../../scripts/search/r2";
 
 function source(key: string, body: string, title = `Título ${key}`): SourceDoc {
@@ -142,5 +148,32 @@ describe("publishIndex", () => {
     await expect(
       publishIndex([source("a", "x."), source("a", "y.")], opts(memoryStore(), fakeEmbed())),
     ).rejects.toThrow(/duplicate source key a/);
+  });
+});
+
+describe("packBatches", () => {
+  const size = (s: string) => s.length;
+
+  it("splits on count and on the token budget", () => {
+    expect(packBatches(["a", "b", "c"], size, 2, 100)).toEqual([["a", "b"], ["c"]]);
+    expect(packBatches(["aaaa", "bbbb", "cc"], size, 10, 6)).toEqual([["aaaa"], ["bbbb", "cc"]]);
+  });
+
+  it("sends an oversize item on its own instead of dropping it", () => {
+    expect(packBatches(["a", "x".repeat(50), "b"], size, 10, 10)).toEqual([["a"], ["x".repeat(50)], ["b"]]);
+  });
+});
+
+describe("publishIndex embedding limits", () => {
+  it("keeps every request under the token budget and caps very long texts", async () => {
+    const store = memoryStore();
+    const embed = fakeEmbed();
+    const long = "x".repeat(20_000); // one "word": the shape that broke the Workers AI limit
+    const sources = Array.from({ length: 6 }, (_, i) => source(`p${i}`, `${long}${i}`));
+    await publishIndex(sources, opts(store, embed, { maxBatchTokens: 6000 }));
+    for (const call of embed.calls) {
+      expect(call.reduce((n, t) => n + estimateTokens(t), 0) <= 6000 || call.length === 1).toBe(true);
+      for (const t of call) expect(t.length).toBeLessThanOrEqual(MAX_EMBED_CHARS);
+    }
   });
 });

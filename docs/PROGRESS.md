@@ -1699,3 +1699,29 @@ Spec/plan: added a visitor-facing site filter (Todos / Misiones SIM / Historias;
 **Workflow now:** publish in Contentful → `yarn sync:contentful` → `yarn build:search-index` → commit snapshot and manifest → deploy.
 
 Next: P3 (Historias index builder).
+
+### 2026-11-27 — Site search P3: Historias index published to R2
+
+In sim-blog (`abd57342`): `yarn build:search-index:cf` indexes exactly the stories in `public/sitemap.xml` (1,448; no hub pages).
+- Story markdown becomes heading-aware sections; prayer points become a "Motivos de oración" section.
+- Thumbnails are the existing `.w400.webp` hero variants, falling back to `og-default.png`.
+- It publishes to `misionessim-search/historias/`. `prebuild` warns when it's stale.
+- The `yarn embed` e5 index (related stories, graph) is unchanged.
+
+**First publish:** version `7f2ac7683a35`: 1,448 stories, 5,876 chunks, ~1.6M tokens, 171 s, vectors 23.0 MB. A re-run embeds nothing.
+
+**Both indexes:** 10,596 chunks and 41.4 MB of vectors, the input to P4's memory gate.
+
+**Shared code:** `scripts/search/copy-to-historias.sh` copies `search-worker/shared/*` to sim-blog `lib/search-shared/` and `scripts/search/{workers-ai,r2,publish-index}.ts` to `scripts/search-cf/`. Each copy gets a "do not edit here" header and its imports rewritten. Edit here, re-run, commit both repos.
+
+**Found on the first full run:** Workers AI rejects a bge-m3 request over **60,000 tokens in total** (error 8007). A batch of 50 reached 185k because a few German DMG festival pages produced chunks of up to 15,494 characters but only ~200 "words". Causes and fixes:
+- Links whose text spans blank lines (`[\n\n](https://…)`), setext `====` underlines, and bare URLs. Fixed in sim-blog's markdown cleanup; the longest chunk is now 2,596 characters.
+- Batching was count-only. Fixed in `publish-index.ts` here: batches are now packed by estimated tokens (chars ÷ 3, budget 40k) as well as count, and the embedded text is capped at 8,000 characters (the stored passage is not).
+- The cap is part of the version recipe, so misionessim re-published as `cc74dfebeaa9`. It reused all 4,720 vectors, and `previous: ["2019e862c248"]` shows rollback working.
+- The failed run uploaded nothing, as designed.
+
+**Disk space:** the first `yarn add` in sim-blog failed with ENOSPC (data volume 99% full). The Yarn cache was cleared with David's OK (6.4 GB). sharp's install check then failed under yarn, so the packages went in with `--ignore-scripts`. sharp uses prebuilt `@img/sharp-darwin-arm64` and still loads. Both sim-blog lockfiles (yarn.lock and package-lock.json) are updated.
+
+Tests: 216 passing here, 118 in sim-blog.
+
+Next: P4 (Worker core and memory gate).

@@ -59,7 +59,14 @@ export interface PublishOptions {
   force?: boolean;
   /** Versions kept in R2, current included. */
   keep?: number;
+  /** Most texts per embedding request. */
   batchSize?: number;
+  /**
+   * Estimated-token budget per request. Workers AI rejects a bge-m3 request
+   * over 60,000 tokens in total (error 8007), so batches are packed by size,
+   * not just count.
+   */
+  maxBatchTokens?: number;
   log?: (message: string) => void;
   now?: () => Date;
 }
@@ -83,9 +90,42 @@ export async function contentHashOf(sources: SourceDoc[]): Promise<string> {
   return sha256Hex(JSON.stringify(sorted));
 }
 
-/** Same content + model + chunking rules → same version. */
+/**
+ * Longest text sent to the model. Chunks are word-bounded (≤ ~410 words, ~2.7k
+ * characters in practice), but a page with no spaces in it (a pasted URL, a
+ * row of "====") can still produce a huge one; bge-m3 accepts 8,192 tokens per
+ * input. Only the embedded text is capped; the stored passage is not.
+ */
+export const MAX_EMBED_CHARS = 8000;
+
+/** Rough token count, deliberately pessimistic (Spanish runs ~4 chars/token). */
+export const estimateTokens = (text: string) => Math.ceil(text.length / 3);
+
+export const DEFAULT_MAX_BATCH_TOKENS = 40_000;
+
+/** Same content + model + chunking and embedding rules → same version. */
 async function versionOf(contentHash: string): Promise<string> {
-  return (await sha256Hex(`${MODEL}\n${JSON.stringify(DEFAULT_CHUNK_OPTIONS)}\n${contentHash}`)).slice(0, 12);
+  const recipe = `${MODEL}\n${JSON.stringify(DEFAULT_CHUNK_OPTIONS)}\nmaxEmbedChars=${MAX_EMBED_CHARS}`;
+  return (await sha256Hex(`${recipe}\n${contentHash}`)).slice(0, 12);
+}
+
+/** Group texts into requests within both limits (a single oversize text goes alone). */
+export function packBatches<T>(items: T[], tokensOf: (item: T) => number, maxCount: number, maxTokens: number): T[][] {
+  const batches: T[][] = [];
+  let current: T[] = [];
+  let tokens = 0;
+  for (const item of items) {
+    const t = tokensOf(item);
+    if (current.length && (current.length >= maxCount || tokens + t > maxTokens)) {
+      batches.push(current);
+      current = [];
+      tokens = 0;
+    }
+    current.push(item);
+    tokens += t;
+  }
+  if (current.length) batches.push(current);
+  return batches;
 }
 
 const decoder = new TextDecoder();
@@ -95,6 +135,7 @@ export async function publishIndex(sources: SourceDoc[], opts: PublishOptions): 
   const log = opts.log ?? (() => {});
   const keep = opts.keep ?? 3;
   const batchSize = opts.batchSize ?? 50;
+  const maxBatchTokens = opts.maxBatchTokens ?? DEFAULT_MAX_BATCH_TOKENS;
   const generatedAt = (opts.now?.() ?? new Date()).toISOString();
 
   const keys = new Set<string>();
@@ -114,7 +155,7 @@ export async function publishIndex(sources: SourceDoc[], opts: PublishOptions): 
     const id = docs.length;
     docs.push({ id, ...source.doc });
     for (const chunk of chunkDoc(source.doc.title, source.doc.description, source.sections)) {
-      const text = embedText(source.doc.title, chunk);
+      const text = embedText(source.doc.title, chunk).slice(0, MAX_EMBED_CHARS);
       chunks.push({
         id: `${opts.site}:${source.key}:${chunk.n}`,
         doc: id,
@@ -154,14 +195,15 @@ export async function publishIndex(sources: SourceDoc[], opts: PublishOptions): 
   });
   const todo = [...pending];
   let embeddedWords = 0;
-  for (let i = 0; i < todo.length; i += batchSize) {
-    const batch = todo.slice(i, i + batchSize);
+  let done = 0;
+  for (const batch of packBatches(todo, ([, t]) => estimateTokens(t), batchSize, maxBatchTokens)) {
     const vectors = await opts.embed(batch.map(([, t]) => t));
     batch.forEach(([hash, t], j) => {
       cache.set(hash, vectors[j]);
       embeddedWords += t.split(/\s+/).length;
     });
-    log(`  embedded ${Math.min(i + batchSize, todo.length)}/${todo.length}`);
+    done += batch.length;
+    log(`  embedded ${done}/${todo.length}`);
   }
 
   // 5. Files.
