@@ -1615,3 +1615,15 @@ A build cost ~1,000 GraphQL calls (one per post page plus the catalogue), agains
 - **Noindex is paired with a self-canonical, not a canonical to the keeper:** Google treats noindex plus a cross-page canonical as contradictory.
 - **Not yet verified on a built site** (no snapshot, builds cost quota): after the next `yarn sync:contentful` + build, check one noindexed post for `<meta name="robots" content="noindex, follow">` and that none of the 41 appear in `out/sitemap.xml`. Then deploy manually.
 - **Check in Search Console 2–4 weeks after deploy:** noindexed URLs drop out of the index; keepers hold or gain traffic.
+
+### 2026-11-27 — Site search P0: Cloudflare setup done
+
+Phase P0 of `docs/search-plan.md`, verified:
+
+- Workers Paid and R2 are enabled on the Cloudflare account; wrangler is logged in to it. `misionessim.org` is on Cloudflare DNS.
+- R2 bucket `misionessim-search` created (empty).
+- Both repos' `.env.local` hold `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_AI_TOKEN` (Workers AI **Read** only) and an R2 token scoped to `misionessim-search` (Object Read & Write). A test embedding returned 1024 dims with bge-m3, and both R2 keys can list the bucket.
+- Zero Trust team created per David (not machine-checked; first used in P7).
+- The first token tried was an "Edit Cloudflare Workers" token with no Workers AI permission; it fails with `10000 Authentication error`. If that error reappears, check the token's permissions first.
+
+Next: P1 (shared module). Still a prerequisite for P2: the first real `yarn sync:contentful`.
