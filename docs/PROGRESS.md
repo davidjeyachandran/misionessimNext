@@ -1657,3 +1657,45 @@ Verified: `CONTENTFUL_SOURCE=snapshot` with `CONTENTFUL_SPACE_ID`/`CONTENTFUL_AC
 **`content-snapshot/` is not committed yet.** Until it is, Vercel builds still use the live API (and need its credentials).
 
 Spec/plan: added a visitor-facing site filter (Todos / Misiones SIM / Historias; `scope` in the API, `?sitio=` in the URL, logged in D1).
+
+### 2026-11-27 — Site search P2: misionessim index published to R2
+
+`yarn build:search-index` builds the misionessim.org index from the committed snapshot and publishes it to R2 (`misionessim-search/sim/`).
+
+- **What's indexed** (`scripts/search/collect-sim-docs.ts`): exactly the blog posts and revista editions in the sitemap, read through the same `lib/contentful.ts` readers the site renders from. Duplicate, redirected and noindexed posts are left out.
+  - Editions are indexed by their own intro text only, with no article list.
+  - Thumbnails are absolute `https://misionessim.org/cdn/img/…?w=400&h=225&fit=fill&fm=webp`, so cards on Historias hit Vercel's edge cache, not Contentful.
+  - A post with no description uses the first ~160 characters of its body.
+- **Rich Text → sections** (`richtext-to-sections.ts`): headings start sections; paragraphs, list items, quotes and table rows (cells joined with ` · `) become text; embedded assets are dropped.
+- **Publish** (`publish-index.ts`, site-agnostic, copied to Historias in P3):
+  1. Chunk, then reuse every vector whose chunk hash is unchanged in the live version, then embed only the rest (batches of 50, retries on 429/5xx).
+  2. Upload under `sim/<version>/`, then overwrite `sim/current.json` (it keeps `previous` versions for rollback); prune beyond 3.
+  3. Write the committed `search-index-manifest.json`.
+  - `--dry-run` writes `.search-index/sim/` (gitignored) and refuses any R2 write. `--force` re-embeds everything. `--limit=N` works with `--dry-run` only.
+- **Prebuild warning** (`scripts/check-search-index.ts`): recomputes the content hash from the snapshot (~2 s, no network) and warns if it differs from the manifest. It never fails the build.
+- New devDependency: `aws4fetch` (R2 request signing).
+
+**First publish:** version `2019e862c248`.
+
+| Measure | Value |
+|---|---|
+| Pages | 1,949 (0 rejected as non-Spanish) |
+| Chunks | 4,720 |
+| Tokens embedded | ~1.05M |
+| Run time | 226 s |
+| Files | docs 1.1 MB, chunks 5.1 MB, vectors 18.4 MB |
+
+- A second run embedded 0 chunks and uploaded nothing.
+- The index and `out/sitemap.xml` match exactly (1,949 posts and editions each way).
+- The stale-content warning fires on a hash mismatch.
+- Unit tests: 213 passing.
+
+**Memory outlook:** together with Historias (~5.7k chunks, ~23 MB), the vectors come to ~42 MB, comfortably under the Worker's 128 MB.
+
+**Ranking preview** (embedding only, no tiers yet):
+- "ministerio deportivo" ranks the page *titled* "8 pasos para iniciar un ministerio deportivo…" second. The exact-match tier exists to fix exactly this.
+- "fulani" scores its three fulani stories at 0.50–0.53, near the 0.45 starting `MIN_SCORE`. P8 tunes it.
+
+**Workflow now:** publish in Contentful → `yarn sync:contentful` → `yarn build:search-index` → commit snapshot and manifest → deploy.
+
+Next: P3 (Historias index builder).

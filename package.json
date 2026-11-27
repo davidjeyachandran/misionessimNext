@@ -5,7 +5,7 @@
   "packageManager": "yarn@1.22.22",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "tsx scripts/check-revista-rewrites.ts",
+    "prebuild": "tsx scripts/check-revista-rewrites.ts && tsx scripts/check-search-index.ts",
     "build": "next build && pagefind --site out",
     "start": "next start",
     "lint": "eslint",
@@ -32,6 +32,8 @@
     "check:revista-rewrites": "tsx scripts/check-revista-rewrites.ts",
     "check:image-proxy": "tsx scripts/check-image-proxy.ts",
     "sync:contentful": "node --env-file=.env.local node_modules/.bin/tsx scripts/sync-contentful.ts",
+    "build:search-index": "node --env-file=.env.local node_modules/.bin/tsx scripts/build-search-index.ts",
+    "check:search-index": "tsx scripts/check-search-index.ts",
     "setup:deploy-webhook": "tsx scripts/setup-contentful-deploy-webhook.ts"
   },
   "dependencies": {
@@ -52,6 +54,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/turndown": "^5.0.6",
+    "aws4fetch": "^1.0.20",
     "contentful-migration": "^5.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.2.10",

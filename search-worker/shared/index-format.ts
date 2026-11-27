@@ -53,6 +53,8 @@ export interface CurrentPointer {
   version: string;
   generatedAt: string;
   contentHash: string;
+  /** Earlier versions still stored, newest first: rollback targets. */
+  previous?: string[];
 }
 
 export const indexKeys = (site: Site, version: string) => ({

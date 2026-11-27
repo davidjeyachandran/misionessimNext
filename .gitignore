@@ -203,3 +203,6 @@ export/import-plan.*.json
 # record for the posts and their hero images now, so none of it is history.
 # The judgement lives in scripts/vamos/issues/, which IS committed.
 export/vamos-*/
+
+# Local copy of the search index (published to R2 by yarn build:search-index)
+.search-index/
