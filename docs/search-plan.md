@@ -232,6 +232,7 @@ Add `[env.dev]` with `http://localhost:3000` in `ALLOWED_ORIGINS`.
 | `indexes.ts` | Per-site state `{version, docs, chunks, vectors: Float32Array, keyword}`. `ensureLoaded()`: on first use and at most every 5 minutes, read `current.json`; if the version changed, `INDEX.get()` the three files, wrap the `ArrayBuffer` as `Float32Array`, and build the keyword index. A failure keeps the previous version (or skips that site) and logs a warning. Concurrent requests share one in-flight load promise. |
 | `keyword.ts` | Build: for each chunk, tokens → postings (`Map<token, Uint32Array of chunk ids>`), plus chunk lengths and per-doc title token sets. BM25 with k1=1.2, b=0.75. Phrase check: a normalised substring test on the normalised chunk/title text, computed once at load and stored. |
 | `semantic.ts` | `env.AI.run('@cf/baai/bge-m3', {text:[q]})`, normalise, dot product over every row. Returns the top 200 chunk scores via a partial sort. |
+| `scope.ts` | `scope` param (`all`/`sim`/`historias`, default `all`; anything else → 400). Selects which sites' indexes are scored. |
 | `rank.ts` | Per doc: best tier (1–5, or excluded), best BM25 and best semantic score, and the best chunk for the passage. Quoted queries allow tiers 1 and 3 only. Order by tier, then `wBm25·bm25norm + wSem·sem`, then newer `date` within 0.01. |
 | `dedupe.ts` | Walk the ranked list. A doc is a duplicate of an earlier kept doc if the canonical URL, the normalised title, or a chunk-0 cosine ≥ `DUP_COS` (0.97) match. Keep the one whose `url === canonical`, otherwise the newer. Stop at `MAX_RESULTS`. |
 | `passage.ts` | Pick the window: about 200 characters around the first hit, expanded to sentence boundaries, with `…` at cut ends. Map highlight offsets back from normalised to original text with a per-character index map built during normalisation. For tier 5, use the first 200 characters of the best semantic chunk, with no highlights. |
@@ -248,6 +249,7 @@ Add `[env.dev]` with `http://localhost:3000` in `ALLOWED_ORIGINS`.
 - Quotes exclude semantic-only results.
 - Accent-insensitive matching.
 - Tie → newer first.
+- `scope: "historias"` returns only Historias docs, and a cross-site duplicate shows its in-scope copy; an invalid scope → 400.
 - Dedupe keeps the canonical copy, and otherwise the newer.
 - Passage highlights land on the original accented characters.
 - One site's index missing → the other site's results still come back.
@@ -284,6 +286,7 @@ Then point the custom domain at the Worker.
   - Date formatted with `lib/dates.ts`.
   - Site badge: tiny, uppercase, muted ("SIM" / "Historias").
 - **`app/buscar/search-api.ts`:** `search(q)` and `logClick(searchId, url, rank)`, using `sendBeacon` with a `text/plain` Blob.
+- **Site filter:** `app/buscar/SiteFilter.tsx`, a radio group «Todos · Misiones SIM · Historias» bound to `?sitio=`; changing it re-runs the query (spec §4).
 - **States:** the spec's Spanish copy, with the count announced in an `aria-live="polite"` region. Results go in a `<ol>`.
 - **Page copy** in `page.tsx`: «Artículos del blog, ediciones de la revista VAMOS e historias de misioneros.»
 - **Remove Pagefind:**
@@ -292,7 +295,7 @@ Then point the custom domain at the Worker.
   - both `data-pagefind-body` attributes
   - mentions in `app/rebuild-vs-wordpress/` if it describes search
 - **Env:** add `NEXT_PUBLIC_SEARCH_API` to `.env.example` (if present) and to Vercel production (David).
-- **Tests:** a Playwright e2e test (`tests/e2e/buscar.spec.ts`) that intercepts `**/api/search` with fixture JSON. It checks the form submit, the URL update, the result cards, the highlights, the empty state, the 503 error state, and that a beacon fires on click (via `page.route` on `/api/click`).
+- **Tests:** a Playwright e2e test (`tests/e2e/buscar.spec.ts`) that intercepts `**/api/search` with fixture JSON. It checks the form submit, the URL update, the site filter (sends `scope`, updates `?sitio=`, re-runs the query), the result cards, the highlights, the empty state, the 503 error state, and that a beacon fires on click (via `page.route` on `/api/click`).
 
 **Done when:** e2e is green, `yarn build` succeeds without Pagefind, Lighthouse accessibility on `/buscar/` is ≥ the current score, and the page works against the deployed Worker from `localhost:3000` using `env.dev`.
 **Commit:** `feat(buscar): search via the shared Worker; retire Pagefind`.
@@ -302,14 +305,14 @@ Then point the custom domain at the Worker.
 ## P6: Historias frontend (historias repo)
 
 - **`app/buscar/SearchClient.tsx`:** rewrite.
-  - Same behaviour as P5: submit only, `?q=`, states and beacon.
+  - Same behaviour as P5: submit only, `?q=`, the `?sitio=` site filter, states and beacon.
   - Keep the existing **suggestion chips** and the `RememberListing` / `SEARCH_QUERY_KEY` session behaviour if it still applies.
   - Drop the model-loading phases and progress UI.
 - **Result card:** add a `ResultCard` with the same fields as SIM, styled with Historias' tokens. `StoryCard` needs fields the Worker doesn't return (country, prayer points) and doesn't fit.
 - **`lib/search.ts`:** delete the client search: the model loader, `search`, `substringSearch` and `warmup`. Check nothing else imports it.
 - **Keep** `public/search/*`, `yarn embed` and `scripts/lib/embed.mjs`, because related stories and the graph still read them. After `next build`, check that `@huggingface/transformers` is in no client chunk: grep `.next/static` / `out/_next` for `onnxruntime`.
 - **PostHog:**
-  - `search_performed`: `{ query, result_count, search_mode: "worker", top_tier, sites: ["sim","historias"] }`.
+  - `search_performed`: `{ query, result_count, search_mode: "worker", top_tier, scope }`.
   - `search_result_clicked`: `{ title, site, query, rank, url }`.
   - `search_suggestion_clicked` is unchanged.
   - Add `search_failed`: `{ status }`.

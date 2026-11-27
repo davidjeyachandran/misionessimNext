@@ -21,7 +21,7 @@ One search covering **misionessim.org** and **historias.misionessim.org**, serve
 ## What it replaces
 
 - **misionessim:** Pagefind. Remove the `pagefind` dependency, the `&& pagefind --site out` step in `build`, and the `data-pagefind-body` attributes. Rewrite `app/buscar/SearchBox.tsx`.
-- **Historias:** the in-browser e5-small search. Remove `@huggingface/transformers`, `public/search/{vectors.bin,meta.json}` and their build script, and rewrite `app/buscar/SearchClient.tsx` and `lib/search.ts`. **Keep** the PostHog `search_performed` and `search_result_clicked` events, re-pointed at the new results. D1 and the `/admin` dashboard are the source of truth for search data; PostHog is a secondary view of Historias only, and its counts won't match D1 exactly (ad blockers, consent).
+- **Historias:** the in-browser e5-small search. Rewrite `app/buscar/SearchClient.tsx` and remove the client search in `lib/search.ts`. `public/search/*`, `yarn embed` and `@huggingface/transformers` **stay**, because `build-related.mjs` and `build-graph.mjs` read that index (see docs/search-plan.md); the model just stops loading in the visitor's browser. **Keep** the PostHog `search_performed` and `search_result_clicked` events, re-pointed at the new results. D1 and the `/admin` dashboard are the source of truth for search data; PostHog is a secondary view of Historias only, and its counts won't match D1 exactly (ad blockers, consent).
 - **No fallback.** If the Worker is down or over its daily cap, `/buscar/` shows the error message (§6). There is no second search engine to maintain.
 
 ## Architecture
@@ -148,7 +148,10 @@ There is no `ADMIN_TOKEN`: the admin routes sit behind Cloudflare Access (§5).
 
 ### `POST /api/search`
 
-Request: `{ q: string, site: "sim" | "historias" }`. `site` is the site the search came from. It is logged but doesn't affect ranking.
+Request: `{ q: string, site: "sim" | "historias", scope?: "all" | "sim" | "historias" }`.
+
+- `site` is the site the search came from. It is logged but doesn't affect ranking.
+- `scope` is the visitor's site filter; the default is `"all"`. A scoped search only scores that site's chunks, so it's also cheaper. Ranking within the scope follows the same rules.
 
 1. **Validate:** trim and collapse whitespace; length must be 2–200 characters, otherwise return 400.
 2. **Guardrails:**
@@ -172,7 +175,7 @@ Request: `{ q: string, site: "sim" | "historias" }`. `site` is the site the sear
    - If the query has quotes, only tiers 1 and 3 qualify. No meaning-only results are added.
    - For a one-word query, "phrase" and "all terms" are the same thing.
 6. **Order within a tier:** by a combined score, `0.5 × normalised BM25 + 0.5 × semantic` (tune the weights with the eval). Scores within `0.01` of each other count as a tie, and ties go to the **newer** doc.
-7. **Dedupe:**
+7. **Dedupe** (within the scope: when the filter is on one site, a duplicate on the other site was never a candidate, so the in-scope copy is shown):
    - Two results are duplicates if they share a canonical URL, have the same normalised title, or their chunk-0 vectors have a cosine ≥ `0.97` (tune this).
    - Keep the doc whose `url` equals the canonical. Otherwise keep the **newer** one.
    - The five misionessim posts known to duplicate Historias stories (see `project-historias-crosslinks` in memory) are the test cases.
@@ -204,6 +207,7 @@ CREATE TABLE searches (
   id TEXT PRIMARY KEY,          -- uuid
   ts INTEGER NOT NULL,          -- unix ms
   site TEXT NOT NULL,           -- site searched from: 'sim' | 'historias'
+  scope TEXT NOT NULL DEFAULT 'all', -- site filter: 'all' | 'sim' | 'historias'
   query TEXT NOT NULL,
   result_count INTEGER NOT NULL,
   top_tier INTEGER,             -- best tier returned (1–5); NULL when there are no results
@@ -228,7 +232,12 @@ No IP, user agent or user identifier is stored.
 ## 4. Frontend (both sites)
 
 - Same component in both repos: `/buscar/` page plus the existing header entry point.
-- Reads `?q=` and updates the URL on submit. `noindex`, and not in the sitemap.
+- Reads `?q=` and `?sitio=` and updates the URL on submit. `noindex`, and not in the sitemap.
+- **Site filter:** a small three-way control under the input: «Todos · Misiones SIM · Historias».
+  - Default «Todos» on both sites.
+  - Kept in the URL as `?sitio=sim` or `?sitio=historias`; omitted for Todos, so shared links keep the filter.
+  - Changing it re-runs the current query, which is logged as a new search with its scope.
+  - A radio group (`role="radiogroup"`), keyboard-operable.
 - **Search on submit only**, not as you type. Each query costs a model call.
 - **Result card:**
   - Lazy-loaded 16:9 thumbnail with `width`/`height` set.
@@ -248,7 +257,7 @@ No IP, user agent or user identifier is stored.
 ## 5. Dashboard and monthly log
 
 - **`/admin` on the Worker:** a small server-rendered HTML page, no framework. It shows for a chosen month:
-  - total searches, broken down by site
+  - total searches, broken down by site searched from and by filter (scope)
   - top 50 queries
   - zero-result queries
   - click-through rate
@@ -324,6 +333,7 @@ Confirm before deleting anything.
 ## Decisions log
 
 - **2026-11-26:** scope is Misiones SIM + Historias, Spanish only, blog posts/stories and revista editions (editions by their own text only). Ranking is pure relevance, newer first on ties, fixed 10 results; duplicates keep the canonical URL, then the newer doc. Pagefind and the e5 search are retired, with no fallback. Workers Paid.
+- **2026-11-27:** visitors can filter results by site (Todos / Misiones SIM / Historias), defaulting to Todos.
 - **2026-11-26:** the Worker lives in `search-worker/` in this repo. Indexes are stored on R2, not in git. D1 and `/admin` are the source of truth for search data; Historias also keeps its PostHog search events.
 
 ## Open questions

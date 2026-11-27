@@ -1642,3 +1642,18 @@ Next: P1 (shared module). Still a prerequisite for P2: the first real `yarn sync
 - **Checked on real Historias data** (`data/stories-index.json`, 1,448 stories): 0 rejected as non-Spanish; 5,677 chunks (median 3 per story, max 13); body chunks p10 113, median 283, p90 344, max 406 words. That's ~23 MB of float32 vectors for Historias, below the spec's estimate.
 
 Next: P2 (misionessim index builder). Needs the first real `yarn sync:contentful` first.
+
+### 2026-11-27 — First real Contentful sync; builds are now credential-free
+
+The snapshot work of 2026-11-01 had never run against the API. Two fixes were needed:
+
+- **`scripts/sync-contentful.ts` couldn't start.** tsx compiles scripts as CommonJS, where top-level `await` is a syntax error. The script is now wrapped in `main()`. It failed before making any API calls.
+- **The `prebuild` check still called Contentful.** `check-revista-rewrites.ts` (through `build-revista-pdf-rewrites.ts`) queried the GraphQL API directly, so a "snapshot build" still needed credentials and spent calls. It now reads `content-snapshot/revistas.json` whenever the site does. The source-selection logic moved to `shouldUseSnapshot()` in `lib/contentful/snapshot.ts`, shared by `lib/contentful.ts` and the script, so they can't disagree.
+
+First sync: **1,871 posts and 121 editions, 16 MB, ~1,890 API calls**. That's double the ~900 estimated on 11-01, because the VAMOS backfill has added posts since. Later syncs fetch only changed posts.
+
+Verified: `CONTENTFUL_SOURCE=snapshot` with `CONTENTFUL_SPACE_ID`/`CONTENTFUL_ACCESS_TOKEN` blanked → `yarn build` succeeds. 2,360 sitemap URLs, 121 editions with PDF rewrites in sync, and Pagefind indexed 1,990 pages. Unit tests: 185 passing.
+
+**`content-snapshot/` is not committed yet.** Until it is, Vercel builds still use the live API (and need its credentials).
+
+Spec/plan: added a visitor-facing site filter (Todos / Misiones SIM / Historias; `scope` in the API, `?sitio=` in the URL, logged in D1).
