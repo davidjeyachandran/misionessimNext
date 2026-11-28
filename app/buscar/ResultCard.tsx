@@ -6,6 +6,17 @@ const SITE_LABEL: Record<SearchResult["site"], string> = {
   historias: "Historias",
 };
 
+const fold = (s: string) =>
+  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+/** Many stories open with a heading that repeats their title: don't show it twice. */
+function distinctHeading(heading: string | null, title: string): string | null {
+  if (!heading) return null;
+  const h = fold(heading);
+  const t = fold(title);
+  return h && !t.includes(h) && !h.includes(t) ? heading : null;
+}
+
 /** Passage text with the Worker's highlight ranges as <mark>. No HTML is injected. */
 function Highlighted({ text, highlights }: SearchResult["passage"]) {
   const parts: React.ReactNode[] = [];
@@ -25,6 +36,7 @@ function Highlighted({ text, highlights }: SearchResult["passage"]) {
 }
 
 export function ResultCard({ result, onOpen }: { result: SearchResult; onOpen: () => void }) {
+  const heading = distinctHeading(result.passage.heading, result.title);
   // Historias opens in a new tab, like the header's Historias link.
   const external = result.site === "historias";
   return (
@@ -35,7 +47,7 @@ export function ResultCard({ result, onOpen }: { result: SearchResult; onOpen: (
         tabIndex={-1}
         aria-hidden="true"
         {...(external ? { target: "_blank", rel: "noopener" } : {})}
-        className="block w-28 shrink-0 overflow-hidden rounded-md bg-hairline/40 sm:w-40"
+        className="block w-28 shrink-0 self-start overflow-hidden rounded-md bg-hairline/40 sm:w-40"
       >
         {/* Plain <img>: the Worker returns an already-sized 400×225 thumbnail
             (Contentful via /cdn/img, or a Historias .w400 variant), so the
@@ -69,9 +81,7 @@ export function ResultCard({ result, onOpen }: { result: SearchResult; onOpen: (
             {external && <span className="sr-only"> (se abre en una pestaña nueva)</span>}
           </a>
         </h2>
-        {result.passage.heading && (
-          <p className="mt-1 text-xs font-semibold text-muted">{result.passage.heading}</p>
-        )}
+        {heading && <p className="mt-1 text-xs font-semibold text-muted">{heading}</p>}
         <p className="mt-1 line-clamp-3 text-sm text-muted">
           <Highlighted {...result.passage} />
         </p>

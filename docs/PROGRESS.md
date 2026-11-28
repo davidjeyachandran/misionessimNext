@@ -1796,3 +1796,32 @@ Next: P5 (misionessim `/buscar/`), P6 (Historias `/buscar/`) and P7 (clicks, ret
 - Filter → Historias updates the URL and shows only Historias results. No console errors.
 
 Next: P6 (Historias `/buscar/`) and P7 (clicks, retention, admin). Until P7 ships `/api/click`, click beacons get a harmless 404.
+
+### 2026-11-28 — Site search P6: Historias /buscar/ on the shared Worker
+
+The Historias repo has **moved to `~/websites/historias.misionessim.org`** (it was `~/websites/learn/sim-blog`). `scripts/search/copy-to-historias.sh` now defaults to the new path.
+
+In historias (`chore: sync regenerated graph` and `feat(buscar): …`):
+- `/buscar/` queries the Worker with `site: "historias"` and the same URL-driven, submit-only behaviour and filter as misionessim. The filter order there is «Todos · Historias · Misiones SIM».
+- The four suggestion chips stay and now run a search.
+- `RememberListing` records `/buscar/?q=…`, so the story page's "← Búsqueda" link returns to the same results. This replaces the old sessionStorage query restore.
+- misionessim.org results open in a new tab. Dates are formatted in UTC: the site's `formatDate` isn't, and would show the day before in the Americas.
+- PostHog events kept: `search_performed` (`search_mode: "worker"`, `top_tier`, `scope`), `search_result_clicked` (`site`, `url`), `search_suggestion_clicked`. Added: `search_failed`.
+- `lib/search.ts` is deleted, so the in-browser e5 model and the substring fallback are gone. A production build ships no `onnxruntime` or `@huggingface` code to the client, and bakes in `search.misionessim.org` with no trace of the dev Worker. The e5 index and `yarn embed` stay for related stories and the graph.
+- `/buscar/` is `noindex` (it was never in the sitemap) and wrapped in `Suspense` for the static export.
+- Local dev uses the dev Worker through `.env.development.local`, as on misionessim.
+- Tests: `tests/smoke/buscar.spec.ts`, 5 tests against an intercepted Worker. 118 unit tests pass. Historias' Playwright needed its own headless Chromium (v1255).
+- **Note:** sim-blog's Playwright `webServer` runs `yarn start`, which fails under `output: export`. The smoke tests only run against an already-running dev server on 3000. Pre-existing.
+- **Note:** `out/` in historias was a stale 4 Nov build that still had the e5 model. The next normal `yarn build` replaces it.
+
+**Both sites (cards):**
+- The thumbnail link is now `self-start`. A grey band showed under thumbnails because the flex child stretched to the text's height.
+- The section heading is hidden when it repeats the title, which is common in Historias stories.
+
+**Browser checks:**
+- Historias "fulani" → 10 mixed results; all thumbnails load; no console errors; `sitio=historias` scopes correctly; no horizontal overflow at 375 px.
+- misionessim e2e re-run: 8 passing.
+
+`.claude/launch.json` gains a `historias-dev` config (`yarn dev` in the historias repo, port 3000).
+
+Next: P7 (`/api/click`, retention cron, `/admin` behind Cloudflare Access, monthly R2 export). Until then, click beacons get a harmless 404.

@@ -8,7 +8,7 @@
 # the Historias layout (lib/search-shared/, scripts/search-cf/).
 set -euo pipefail
 SRC="$(cd "$(dirname "$0")/../.." && pwd)"
-DEST="${1:-$HOME/websites/learn/sim-blog}"
+DEST="${1:-$HOME/websites/historias.misionessim.org}"
 [ -f "$DEST/package.json" ] || { echo "not a repo: $DEST" >&2; exit 1; }
 
 copy() { # <source path relative to SRC> <dest path relative to DEST>
