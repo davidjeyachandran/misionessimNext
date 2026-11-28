@@ -1825,3 +1825,33 @@ In historias (`chore: sync regenerated graph` and `feat(buscar): …`):
 `.claude/launch.json` gains a `historias-dev` config (`yarn dev` in the historias repo, port 3000).
 
 Next: P7 (`/api/click`, retention cron, `/admin` behind Cloudflare Access, monthly R2 export). Until then, click beacons get a harmless 404.
+
+### 2026-11-29 — Site search P7: clicks, retention, monthly export, /admin
+
+Worker (deployed; production and dev):
+- **`POST /api/click`** (`src/click.ts`) takes the sites' `text/plain` beacons. It checks the search-id shape, the URL (https on one of the three hosts only), and rank 1–50, and that the search exists. It always answers 204 so a beacon never retries, and drops bad clicks silently. Rate limited, and skipped on the dev Worker.
+- **Crons** (`src/cron.ts`, production only): `17 3 * * *` deletes rows older than 180 days (clicks first); `0 6 1 * *` writes last month's CSV to R2 `exports/YYYY-MM.csv`.
+- **`/admin`** (`src/admin.ts`, `src/admin-queries.ts`): a server-rendered Spanish report per month showing:
+  - totals, and the share of searches with a click
+  - searches per site of origin and per day
+  - top 50 queries and zero-result queries
+  - most-clicked pages
+  - best-tier and filter distributions
+  - the stored monthly exports, a "this month" CSV, and `/admin/export.csv?from=&to=`
+  - Every logged value is HTML-escaped.
+- **CSV** (`src/csv.ts`): each search with its first click. Visitor text starting with `= + - @` is prefixed with `'` (no spreadsheet formula injection), and the file starts with a UTF-8 BOM for Excel.
+- **Cloudflare Access** (`src/access.ts`): the Worker verifies the `Cf-Access-Jwt-Assertion` RS256 signature against the team's certs (cached 1 h), plus audience, issuer and expiry. It **fails closed**: with `ACCESS_TEAM_DOMAIN`/`ACCESS_AUD` empty (as now), `/admin` answers 403 «El panel aún no está configurado».
+- **workers.dev is off for production** (it returns 404 now), so `/admin` is reachable only via `search.misionessim.org`. The dev Worker keeps its workers.dev URL, but its `/admin` is closed and it runs no crons.
+- `search-worker/README.md`: deploy, dev, index rebuilds and rollback, the Access setup steps, D1 console queries, tests.
+
+Tests: `tests/unit/search-worker-admin.test.ts`, 22 tests, including real RSA-signed Access tokens (valid, forged, wrong audience, wrong issuer, expired). The D1/R2 fakes moved to `tests/unit/helpers/worker-bindings.ts`. Unit tests: 271 passing.
+- Found while testing: `node:sqlite` binds numbered parameters (`?1`) differently from D1, so the queries use plain `?`.
+
+**Live check:** a real search plus click on `search.misionessim.org` was recorded with URL and rank, then deleted.
+
+**Real searches are already in the log:** the new `/buscar/` reached production on 2026-11-28. There are 11 searches (e.g. "Jeyachandran", "Powell", "disability", "Cats"), probably David's own testing. They're left in place.
+- Tuning signal: "Cats" returned 6 meaning-only results, more evidence that `MIN_SCORE` 0.45 is too low.
+
+**Waiting on David:** create the Access application (README steps 1–2) and send the team domain and AUD tag. Then set them in `wrangler.toml` and deploy.
+
+Next: P8 (eval and tuning). Needs David's 15–20 eval queries.

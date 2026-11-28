@@ -1,9 +1,7 @@
 // The search Worker end to end, with in-memory stand-ins for its bindings:
 // R2 (Map), Workers AI (fixed vectors per query), rate limiting (switch) and
 // D1 (node:sqlite running the real migration).
-import { readFileSync } from "node:fs";
-import path from "node:path";
-import { DatabaseSync } from "node:sqlite";
+import type { DatabaseSync } from "node:sqlite";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import {
   DIMS,
@@ -14,7 +12,8 @@ import {
   type IndexDoc,
   type Site,
 } from "../../search-worker/shared/index-format";
-import type { D1Like, D1Statement, Env } from "../../search-worker/src/env";
+import type { Env } from "../../search-worker/src/env";
+import { fakeD1, fakeR2 } from "./helpers/worker-bindings";
 import worker from "../../search-worker/src/index";
 import { ensureIndexes, resetIndexes } from "../../search-worker/src/indexes";
 import { buildKeywordIndex, decodeKeywordIndex, encodeKeywordIndex } from "../../search-worker/shared/keyword-index";
@@ -145,19 +144,6 @@ const SIM_DUP: FixtureDoc = {
   url: "https://misionessim.org/blog/agua/",
 };
 
-/** node:sqlite behind the D1 statement API, with the real migration applied. */
-function fakeD1(): D1Like & { db: DatabaseSync } {
-  const db = new DatabaseSync(":memory:");
-  db.exec(readFileSync(path.join(process.cwd(), "search-worker/migrations/0001_init.sql"), "utf8"));
-  const statement = (sql: string, values: unknown[] = []): D1Statement => ({
-    bind: (...v) => statement(sql, v),
-    first: async <T>() => (db.prepare(sql).get(...(values as never[])) as T) ?? null,
-    all: async <T>() => ({ results: db.prepare(sql).all(...(values as never[])) as T[] }),
-    run: async () => db.prepare(sql).run(...(values as never[])),
-  });
-  return { db, prepare: (sql) => statement(sql) };
-}
-
 interface Harness {
   env: Env;
   store: Map<string, Uint8Array | string>;
@@ -188,17 +174,7 @@ function harness(vars: Partial<Env> = {}): Harness {
       },
     },
     DB: d1,
-    INDEX: {
-      get: async (key) => {
-        const v = store.get(key);
-        if (v === undefined) return null;
-        const bytes = typeof v === "string" ? new TextEncoder().encode(v) : v;
-        return {
-          arrayBuffer: async () => bytes.slice().buffer as ArrayBuffer,
-          text: async () => new TextDecoder().decode(bytes),
-        };
-      },
-    },
+    INDEX: fakeR2(store),
     RL: { limit: async () => ({ success: !limited }) },
     SITES: "sim,historias",
     ALLOWED_ORIGINS: "https://misionessim.org,https://historias.misionessim.org",

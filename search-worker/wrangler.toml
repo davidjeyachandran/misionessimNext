@@ -3,11 +3,16 @@ name = "misionessim-search"
 main = "src/index.ts"
 compatibility_date = "2026-11-01"
 
-# Custom domain: Cloudflare creates and manages the DNS record. workers.dev
-# stays on for now (handy for testing); P7 turns it off so /admin is only
-# reachable through search.misionessim.org behind Cloudflare Access.
-workers_dev = true
+# Custom domain only: Cloudflare creates and manages the DNS record. The
+# workers.dev URL is off, so /admin is reachable only through
+# search.misionessim.org behind Cloudflare Access (and the Worker also checks
+# the Access JWT itself, src/access.ts).
+workers_dev = false
 routes = [{ pattern = "search.misionessim.org", custom_domain = true }]
+
+# src/cron.ts: daily 180-day retention; monthly CSV of last month to R2.
+[triggers]
+crons = ["17 3 * * *", "0 6 1 * *"]
 
 [ai]
 binding = "AI"
@@ -41,6 +46,11 @@ DAILY_CAP = "1000"
 W_BM25 = "0.5"
 W_SEM = "0.5"
 DUP_COS = "0.97"
+# Cloudflare Access for /admin (see search-worker/README.md). Not secrets: the
+# team domain is public and the AUD tag is in every Access JWT. Until both are
+# set, /admin answers 403.
+ACCESS_TEAM_DOMAIN = ""
+ACCESS_AUD = ""
 
 # Dev copy for local work on the sites: `npx wrangler deploy --env dev`, then
 # point NEXT_PUBLIC_SEARCH_API in .env.local at its workers.dev URL. Same
@@ -51,6 +61,8 @@ DUP_COS = "0.97"
 name = "misionessim-search-dev"
 workers_dev = true
 routes = []
+# No crons on the dev copy: it shares production's D1 and R2.
+triggers = { crons = [] }
 
 [env.dev.ai]
 binding = "AI"

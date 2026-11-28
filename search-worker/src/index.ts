@@ -2,13 +2,17 @@
 // historias.misionessim.org. See docs/search-spec.md §2.
 //
 //   POST /api/search   { q, site, scope? } → ranked results (logged to D1)
+//   POST /api/click    { searchId, url, rank } as text/plain (sendBeacon)
 //   GET  /health       index versions and sizes (no personal data)
-//
-// /api/click, /admin and the crons arrive in P7.
+//   GET  /admin…       report and CSV exports, behind Cloudflare Access (admin.ts)
+//   scheduled          180-day retention and the monthly R2 export (cron.ts)
 
 import { MODEL, l2normalize, type Site } from "../shared/index-format";
 import { parseQuery } from "../shared/query";
-import type { Env, ExecutionContextLike } from "./env";
+import { handleAdmin } from "./admin";
+import { recordClick } from "./click";
+import { runScheduled } from "./cron";
+import type { Env, ExecutionContextLike, ScheduledControllerLike } from "./env";
 import { ensureIndexes, indexStatus } from "./indexes";
 import { rank, type RankParams } from "./rank";
 
@@ -179,6 +183,24 @@ const worker = {
       }
     }
 
+    if (url.pathname === "/api/click" && request.method === "POST") {
+      // Always 204: a beacon must never retry, and a bad click is just dropped.
+      try {
+        const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+        if ((await env.RL.limit({ key: `click:${ip}` })).success) {
+          const raw = await request.text();
+          ctx.waitUntil(recordClick(env, raw).catch((err: unknown) => console.warn(`click log failed: ${String(err)}`)));
+        }
+      } catch (err) {
+        console.warn(`click failed: ${String(err)}`);
+      }
+      return new Response(null, { status: 204, headers: cors });
+    }
+
+    if ((url.pathname === "/admin" || url.pathname.startsWith("/admin/")) && request.method === "GET") {
+      return handleAdmin(request, env);
+    }
+
     if (url.pathname === "/health" && request.method === "GET") {
       const started = Date.now();
       await ensureIndexes(env.INDEX, list(env.SITES) as Site[]);
@@ -186,6 +208,10 @@ const worker = {
     }
 
     return json({ error: "not_found" }, 404, cors);
+  },
+
+  async scheduled(controller: ScheduledControllerLike, env: Env, ctx: ExecutionContextLike): Promise<void> {
+    ctx.waitUntil(runScheduled(controller, env));
   },
 };
 

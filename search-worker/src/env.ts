@@ -21,6 +21,8 @@ export interface R2ObjectLike {
 
 export interface R2Like {
   get(key: string): Promise<R2ObjectLike | null>;
+  put(key: string, value: string, options?: { httpMetadata?: { contentType?: string } }): Promise<unknown>;
+  list(options: { prefix: string }): Promise<{ objects: Array<{ key: string; size: number; uploaded: Date }> }>;
 }
 
 export interface AiLike {
@@ -47,6 +49,15 @@ export interface Env {
   DUP_COS: string;
   /** "false" turns off the D1 search log (the dev Worker, so local testing stays out of the stats). */
   LOG_SEARCHES?: string;
+  /** Cloudflare Access team domain, e.g. "misionessim.cloudflareaccess.com". Unset: /admin is closed. */
+  ACCESS_TEAM_DOMAIN?: string;
+  /** Access application audience (AUD) tag. Unset: /admin is closed. */
+  ACCESS_AUD?: string;
+}
+
+export interface ScheduledControllerLike {
+  cron: string;
+  scheduledTime: number;
 }
 
 export interface ExecutionContextLike {
