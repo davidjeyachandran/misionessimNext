@@ -42,9 +42,15 @@ W_BM25 = "0.5"
 W_SEM = "0.5"
 DUP_COS = "0.97"
 
-# `wrangler dev --env dev`: same bindings, plus localhost in CORS.
+# Dev copy for local work on the sites: `npx wrangler deploy --env dev`, then
+# point NEXT_PUBLIC_SEARCH_API in .env.local at its workers.dev URL. Same
+# indexes (read-only); allows localhost in CORS; writes nothing to the search
+# log. `routes = []` because routes are inherited and the custom domain
+# belongs to production.
 [env.dev]
 name = "misionessim-search-dev"
+workers_dev = true
+routes = []
 
 [env.dev.ai]
 binding = "AI"
@@ -66,7 +72,8 @@ simple = { limit = 20, period = 60 }
 
 [env.dev.vars]
 SITES = "sim,historias"
-ALLOWED_ORIGINS = "https://misionessim.org,https://www.misionessim.org,https://historias.misionessim.org,http://localhost:3000"
+ALLOWED_ORIGINS = "https://misionessim.org,https://www.misionessim.org,https://historias.misionessim.org,http://localhost:3000,http://localhost:3001,http://localhost:3002,http://127.0.0.1:3000"
+LOG_SEARCHES = "false"
 MIN_SCORE = "0.45"
 MAX_RESULTS = "10"
 DAILY_CAP = "1000"

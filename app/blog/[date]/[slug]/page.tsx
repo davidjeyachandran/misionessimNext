@@ -256,7 +256,7 @@ export default async function BlogPostPage({ params }: Props) {
   ]);
 
   return (
-    <main className="page-offset mx-auto max-w-3xl px-4 py-12" data-pagefind-body>
+    <main className="page-offset mx-auto max-w-3xl px-4 py-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={structuredData} />
       <nav className="mb-6 text-sm text-muted">
         <Link href="/" className="hover:text-ink transition-colors" prefetch={PREFETCH}>Inicio</Link>

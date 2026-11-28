@@ -45,6 +45,8 @@ export interface Env {
   W_BM25: string;
   W_SEM: string;
   DUP_COS: string;
+  /** "false" turns off the D1 search log (the dev Worker, so local testing stays out of the stats). */
+  LOG_SEARCHES?: string;
 }
 
 export interface ExecutionContextLike {

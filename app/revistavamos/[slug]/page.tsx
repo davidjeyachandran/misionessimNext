@@ -53,7 +53,7 @@ export default async function RevistaPage({ params }: Props) {
   const neighbours = await getRevistaNeighbours(slug);
 
   return (
-    <main className="page-offset mx-auto max-w-6xl px-4 py-12" data-pagefind-body>
+    <main className="page-offset mx-auto max-w-6xl px-4 py-12">
       <nav className="mb-6 text-sm text-muted">
         <Link href="/" prefetch={PREFETCH} className="transition-colors hover:text-ink">Inicio</Link>
         {" / "}

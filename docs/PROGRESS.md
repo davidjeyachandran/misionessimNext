@@ -1768,3 +1768,31 @@ The 140 test rows were deleted from D1 afterwards.
 Algolia compared on 2026-11-28 (algolia.com/pricing): its free tier covers this volume but is keyword-only. Semantic search ("NeuralSearch") is on Elevate only, which is custom-priced on an annual contract. Staying with the Worker.
 
 Next: P5 (misionessim `/buscar/`), P6 (Historias `/buscar/`) and P7 (clicks, retention, admin) can run in parallel.
+
+### 2026-11-28 — Site search P5: misionessim /buscar/ on the shared Worker; Pagefind retired
+
+`/buscar/` now searches both sites through the Worker.
+- `app/buscar/SearchBox.tsx` searches on submit only. The URL (`?q=`, `?sitio=`) drives the search, so result pages can be shared.
+- `SiteFilter.tsx` offers «Todos · Misiones SIM · Historias» as native radio buttons.
+- `ResultCard.tsx` shows a 400×225 thumbnail, a small SIM/Historias badge, the date, the matched section's heading, and the passage with `<mark>` highlights (no HTML injection). Historias results open in a new tab.
+- `search-api.ts` sends `site: "sim"` and logs clicks with a `text/plain` beacon.
+- States follow the spec's Spanish copy; the result count is announced through `aria-live`, and the results list is labelled.
+- Pagefind is gone: the dependency, the `&& pagefind --site out` build step, and both `data-pagefind-body` attributes.
+
+**Local development needs the dev Worker** (David hit this: local `/buscar/` showed «La búsqueda no está disponible…»). The production Worker's CORS allows only the live origins, so a page on `localhost` is refused.
+- `search-worker/wrangler.toml` `[env.dev]` is deployed as `misionessim-search-dev.davidjeyachandran.workers.dev`, with `npx wrangler deploy --env dev`.
+- It allows `localhost:3000–3002` and `127.0.0.1:3000`. It sets `routes = []`, because routes are inherited and the custom domain belongs to production. It sets `LOG_SEARCHES = "false"`, a new Worker switch that skips the D1 log so local testing stays out of the stats.
+- The local site points at it through **`.env.development.local`** (read by `next dev` only), not `.env.local`, so the dev URL can never get into a production build. Verified: `yarn build` bakes in `search.misionessim.org` and no trace of the dev Worker.
+- Production needs no Vercel variable: with `NEXT_PUBLIC_SEARCH_API` unset, it defaults to `https://search.misionessim.org`.
+
+**Tests:**
+- `tests/e2e/buscar.spec.ts`: 8 tests against an intercepted Worker. They cover submit and URL, no search-as-you-type, filter scope and `?sitio=`, shared URLs, empty and unavailable states, the click beacon (`text/plain` body, rank), and queries under 2 characters.
+- `playwright.config.ts` and the new spec honour `E2E_BASE_URL`, because port 3000 is often the Historias dev server. Run: `E2E_BASE_URL=http://localhost:3001 npx playwright test tests/e2e/buscar.spec.ts --project=e2e`.
+- Playwright's headless Chromium (v1228) had to be installed.
+- Unit tests: 249 passing.
+
+**Checked in the browser** on David's dev server (port 3001):
+- "ministerio deportivo" → 10 results, "8 pasos…" first, highlights correct, all thumbnails load.
+- Filter → Historias updates the URL and shows only Historias results. No console errors.
+
+Next: P6 (Historias `/buscar/`) and P7 (clicks, retention, admin). Until P7 ships `/api/click`, click beacons get a harmless 404.

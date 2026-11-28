@@ -315,6 +315,15 @@ describe("HTTP", () => {
   });
 });
 
+describe("search log switch", () => {
+  it("skips the D1 log when LOG_SEARCHES is false", async () => {
+    h = harness({ LOG_SEARCHES: "false" });
+    const { res } = await call(h, { q: "fulani", site: "sim" });
+    expect(res.status).toBe(200);
+    expect(h.db.prepare("SELECT COUNT(*) AS n FROM searches").get()).toEqual({ n: 0 });
+  });
+});
+
 // ---------------------------------------------------------------- ranking
 
 describe("ranking", () => {

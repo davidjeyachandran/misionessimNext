@@ -128,7 +128,7 @@ export async function handleSearch(
   const results = rank(indexes, parseQuery(req.q), vector, rankParams(env));
   const searchId = crypto.randomUUID();
   const top = results[0];
-  ctx.waitUntil(
+  if (env.LOG_SEARCHES !== "false") ctx.waitUntil(
     env.DB.prepare(
       "INSERT INTO searches (id, ts, site, scope, query, result_count, top_tier, top_url) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
     )

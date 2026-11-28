@@ -55,7 +55,9 @@ export default defineConfig({
 
   webServer: {
     command: "yarn dev",
-    url: "http://localhost:3000",
+    // E2E_BASE_URL points the run (and this readiness check) at a dev server
+    // already running on another port, e.g. when 3000 is taken.
+    url: process.env.E2E_BASE_URL ?? "http://localhost:3000",
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   },
