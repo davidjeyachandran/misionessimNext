@@ -120,6 +120,12 @@ export default {
    * No photograph of their own: p6 and p7's lower piece carry only clip
    * art, p8's photo heads the right-hand piece, p31's only large image is a
    * church-plant flyer, p32's photo belongs to «Iglesia misional verdadera».
+   *
+   * After the import, these five drafts got photos from the editor's Drive
+   * folder (`AA imagenes`, unused in the issue) in place of the cover:
+   * Fotolia_suitcasegirl_S, culturegrow, ExpectativasR (6).jpg,
+   * ExpectativasR (10), estudiaorando, in this order. import.mjs skips
+   * existing slugs, so a re-run leaves those heroes alone.
    */
   coverHero: new Set([
     'Misiones vs. realidad',
