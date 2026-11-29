@@ -1868,4 +1868,4 @@ David created the Access application "search" in Zero Trust (team `orange-mode-b
 - `/admin`, `/admin/`, `/admin/export.csv?…` and `/admin/exports/…` → 302 to the Access login. A forged `Cf-Access-Jwt-Assertion` is redirected too.
 - `/health` 200; `/api/search` CORS preflight 204 and validation 400; `/api/click` 204. The public API is not behind Access.
 - The team's certs endpoint serves 2 signing keys.
-- Not yet confirmed by David: logging in shows the report. That's the Worker's own JWT check against the AUD.
+- David confirmed (2026-11-29) that signing in through Access loads the report, so the Worker's own JWT check against the AUD passes. **P7 is complete.**
