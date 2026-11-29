@@ -1869,3 +1869,20 @@ David created the Access application "search" in Zero Trust (team `orange-mode-b
 - `/health` 200; `/api/search` CORS preflight 204 and validation 400; `/api/click` 204. The public API is not behind Access.
 - The team's certs endpoint serves 2 signing keys.
 - David confirmed (2026-11-29) that signing in through Access loads the report, so the Worker's own JWT check against the AUD passes. **P7 is complete.**
+
+### 2026-11-29 — Site search P8 (start): draft eval set and baseline
+
+- `search-worker/eval/search-eval.json`: **draft** of 25 queries for David to confirm. Each has expected pages, picked from the indexed titles and descriptions of both sites.
+  - Kinds: names (fulani, Jon Banke, quechuas, wolof, Rowland Bingham), places (Senegal, ébola en Liberia), a quoted phrase ("iglesia local"), three natural questions, eleven topics, the English "disability", two duplicate cases (Mariama; «quiénes son los fulani») and the junk "cats".
+- `search-worker/eval/run.ts`: scores hit@1/3/10 and MRR, plus empty-result and duplicate checks. It runs against the **dev Worker by default** (no logging), paced under the rate limit, and writes raw results to `eval/results/` (gitignored).
+- `search-worker/eval/REVIEW.md`: the review sheet. For each query it shows the expected pages next to today's top 3, plus five open questions for David.
+
+**Baseline** (current settings: `MIN_SCORE` 0.45, BM25/semantic 0.5/0.5): hit@1 0.667, hit@3 0.792, hit@10 0.875, MRR 0.736. Empty check 0/1; duplicate check 0/2.
+- **Strong:** names, places, exact topics, the quoted phrase, and English → Spanish ("disability" → discapacidad pages, through meaning).
+- **Weak:**
+  - Long questions: «cómo saber si Dios me llama…» rank 5; «qué necesito para ser misionero» and «cómo recaudar fondos…» miss the top 10. The tier-4 "all words somewhere on the page" rule lets loose matches outrank them.
+  - «traducción de la Biblia» rank 8: a different title ("¡Una nueva traducción…!") wins tier 1.
+  - «evangelizar a musulmanes» misses: plural vs singular.
+  - "cats" returns 10 results.
+  - Both duplicate pairs show twice.
+- Tuning waits on David's review: some misses may be expectations that are too narrow, not ranking faults.

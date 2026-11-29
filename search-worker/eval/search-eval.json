@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "status": "DRAFT by Claude, 2026-11-29: David to confirm or correct each `expect` list (see search-worker/eval/REVIEW.md)",
+  "scoring": "hit@k = at least one `expect` URL in the top k; MRR uses the best-ranked `expect` URL. `expectEmpty` queries should return nothing. `duplicates` pairs must not both appear.",
+  "queries": [
+    {
+      "id": "name-fulani",
+      "kind": "name",
+      "q": "fulani",
+      "expect": [
+        "https://historias.misionessim.org/sim/fulani-culture-nomadic-life-gospel-ministry/",
+        "https://misionessim.org/blog/2025-10/la-buena-noticia-se-extiende-de-un-fulani-a-toda-una-aldea-fulani/",
+        "https://historias.misionessim.org/sim/history-gospel-spread-into-fulani/"
+      ],
+      "note": "People group with ~29 pages on both sites; any strong fulani page near the top counts."
+    },
+    {
+      "id": "name-jon-banke",
+      "kind": "name",
+      "q": "Jon Banke",
+      "expect": [
+        "https://historias.misionessim.org/sim/fulani-culture-nomadic-life-gospel-ministry/",
+        "https://historias.misionessim.org/sim/reaching-the-fulani-people/"
+      ],
+      "note": "A person's name: keyword matching has to carry it (meaning alone won't)."
+    },
+    {
+      "id": "name-quechuas",
+      "kind": "name",
+      "q": "quechuas",
+      "expect": ["https://misionessim.org/blog/2011-11/los-quechuas-del-huallaga/"],
+      "note": "Plural people-group name in the title."
+    },
+    {
+      "id": "name-wolof",
+      "kind": "name",
+      "q": "wolof",
+      "expect": ["https://historias.misionessim.org/sim/wolof-church-planting-senegal/"],
+      "note": "Rare word; one clear page."
+    },
+    {
+      "id": "name-founders",
+      "kind": "name",
+      "q": "Rowland Bingham",
+      "expect": [
+        "https://misionessim.org/blog/2020-01/3-jovenes-que-hicieron-historia/",
+        "https://misionessim.org/blog/2020-01/obediencia-que-marco-la-historia/",
+        "https://misionessim.org/blog/2025-12/una-historia-de-obediencia/"
+      ],
+      "note": "SIM's founder; the name is in the body, not the titles."
+    },
+    {
+      "id": "place-senegal",
+      "kind": "place",
+      "q": "Senegal",
+      "expect": [
+        "https://historias.misionessim.org/sim/wolof-church-planting-senegal/",
+        "https://historias.misionessim.org/sim/carpentry-gospel-hope-senegal-street-boys/",
+        "https://historias.misionessim.org/sportsfriends/small-but-resilient-senegal/"
+      ],
+      "note": "Country name."
+    },
+    {
+      "id": "place-ebola-liberia",
+      "kind": "place",
+      "q": "ébola en Liberia",
+      "expect": [
+        "https://historias.misionessim.org/simusa/treating-ebola-survivors-in-liberia/",
+        "https://misionessim.org/blog/2014-09/mas-importante-aun-oren-para-que-podamos-ser-fieles/"
+      ],
+      "note": "Event + place; checks accent-insensitive matching (ébola/Ébola)."
+    },
+    {
+      "id": "phrase-iglesia-local",
+      "kind": "phrase",
+      "q": "\"iglesia local\"",
+      "expect": [
+        "https://misionessim.org/blog/2023-12/la-iglesia-local-es-un-puerto/",
+        "https://misionessim.org/blog/2014-12/desde-la-iglesia-local-hasta-lo-ultimo-de-la-tierra/"
+      ],
+      "note": "Quoted: exact phrase only, title matches first."
+    },
+    {
+      "id": "question-llamado",
+      "kind": "question",
+      "q": "cómo saber si Dios me llama a las misiones",
+      "expect": [
+        "https://misionessim.org/blog/2019-10/preguntas-acerca-de-tu-llamado/",
+        "https://misionessim.org/blog/2014-09/discerniendo-la-voluntad-de-dios/"
+      ],
+      "note": "Long natural question: the case where 'all words somewhere on the page' (tier 4) currently lets weak pages in."
+    },
+    {
+      "id": "question-requisitos",
+      "kind": "question",
+      "q": "qué necesito para ser misionero",
+      "expect": [
+        "https://misionessim.org/blog/2019-10/requisitos-y-pasos-para-ser-misionero/",
+        "https://historias.misionessim.org/simusa/what-kind-of-life-skills-are-needed/",
+        "https://historias.misionessim.org/simusa/what-kind-of-work-skills-are-needed-to-become-a-missionary/"
+      ],
+      "note": "Different words from the best page's title ('requisitos y pasos'): meaning has to find it."
+    },
+    {
+      "id": "question-fondos",
+      "kind": "question",
+      "q": "cómo recaudar fondos para ir a la misión",
+      "expect": [
+        "https://misionessim.org/blog/2022-12/reunamos-fondos-con-estrategia/",
+        "https://misionessim.org/blog/2025-12/empieza-conmigo-una-vision-biblica-del-sostenimiento-misionero/",
+        "https://misionessim.org/blog/2022-12/mitos-sobre-finanzas-en-mision/"
+      ],
+      "note": "Practical question; the VAMOS finance edition (2022-12) answers it."
+    },
+    {
+      "id": "topic-deportivo",
+      "kind": "topic",
+      "q": "ministerio deportivo",
+      "expect": ["https://misionessim.org/blog/2026-09/8-pasos-para-iniciar-un-ministerio-deportivo-en-una-iglesia/"],
+      "note": "Exact phrase in a title: should be #1 (it was #2 on meaning alone)."
+    },
+    {
+      "id": "topic-traduccion",
+      "kind": "topic",
+      "q": "traducción de la Biblia",
+      "expect": [
+        "https://misionessim.org/blog/2024-07/los-verdaderos-casos-de-exito-en-la-traduccion-biblica/",
+        "https://misionessim.org/blog/2022-05/el-rol-de-la-mujer-en-la-traduccion-biblica/",
+        "https://misionessim.org/blog/2014-06/algunos-motivos-de-oracion-por-la-traduccion-de-la-biblia/"
+      ],
+      "note": "One of Historias' suggestion chips."
+    },
+    {
+      "id": "topic-budismo",
+      "kind": "topic",
+      "q": "budismo y cristianismo",
+      "expect": ["https://misionessim.org/blog/2020-10/diferencias-entre-el-budismo-y-el-cristianismo/"],
+      "note": "All words in one title."
+    },
+    {
+      "id": "topic-refugiados",
+      "kind": "topic",
+      "q": "refugiados",
+      "expect": [
+        "https://historias.misionessim.org/sim/biu-shares-the-gospel-in-a-south-sudan-refugee-camp/",
+        "https://historias.misionessim.org/simusa/welcoming-the-stranger-ministering-to-ukrainian-refugees/",
+        "https://historias.misionessim.org/simau/showing-jesus-love-to-refugees-in-australia/"
+      ],
+      "note": "Broad topic, ~28 pages."
+    },
+    {
+      "id": "topic-discapacidad",
+      "kind": "topic",
+      "q": "discapacidad",
+      "expect": [
+        "https://misionessim.org/blog/2014-11/sirviendo-a-las-personas-con-discapacidad/",
+        "https://historias.misionessim.org/simau/equipping-for-disability/",
+        "https://historias.misionessim.org/sim/raising-son-disabilities-serving-mozambique/"
+      ],
+      "note": "Spanish version of the English query below."
+    },
+    {
+      "id": "topic-choque-cultural",
+      "kind": "topic",
+      "q": "choque cultural",
+      "expect": ["https://misionessim.org/blog/2015-12/la-soledad-y-el-choque-cultural/"],
+      "note": "Phrase in one title."
+    },
+    {
+      "id": "topic-hijos",
+      "kind": "topic",
+      "q": "hijos de misioneros",
+      "expect": [
+        "https://misionessim.org/revistavamos/hijos-de-misioneros/",
+        "https://historias.misionessim.org/simusa/how-can-missionary-kids-navigate-moving-countries/",
+        "https://misionessim.org/blog/2020-09/involucrar-mis-hijos-en-la-mision/"
+      ],
+      "note": "Exact title of a revista edition, plus articles."
+    },
+    {
+      "id": "topic-salud-mental",
+      "kind": "topic",
+      "q": "salud mental",
+      "expect": [
+        "https://misionessim.org/revistavamos/salud-mental/",
+        "https://misionessim.org/blog/2021-02/la-biblia-y-la-salud-mental/",
+        "https://misionessim.org/blog/2026-03/salud-mental-y-batalla-espiritual/"
+      ],
+      "note": "Edition + articles."
+    },
+    {
+      "id": "topic-corto-plazo",
+      "kind": "topic",
+      "q": "misiones a corto plazo",
+      "expect": [
+        "https://misionessim.org/blog/2020-09/misiones-largo-o-corto-plazo/",
+        "https://misionessim.org/blog/2024-12/una-experiencia-de-corto-plazo-antes-de-salir-a-largo-plazo/"
+      ],
+      "note": "Words not contiguous in the best title."
+    },
+    {
+      "id": "topic-musulmanes",
+      "kind": "topic",
+      "q": "evangelizar a musulmanes",
+      "expect": [
+        "https://misionessim.org/blog/2024-07/alcanzando-a-los-maninka/",
+        "https://misionessim.org/blog/2026-09/una-propuesta-dificil-para-el-lider-musulman/"
+      ],
+      "note": "Verb + plural; tests whether light plural stemming helps (musulmanes/musulmán)."
+    },
+    {
+      "id": "english-disability",
+      "kind": "english",
+      "q": "disability",
+      "expect": [
+        "https://misionessim.org/blog/2014-11/sirviendo-a-las-personas-con-discapacidad/",
+        "https://historias.misionessim.org/simau/equipping-for-disability/",
+        "https://historias.misionessim.org/sim/raising-son-disabilities-serving-mozambique/"
+      ],
+      "note": "Real query from the log (you, 28 Nov). English word, Spanish pages: only meaning can find these."
+    },
+    {
+      "id": "duplicate-quienes-fulani",
+      "kind": "duplicate",
+      "q": "quiénes son los fulani",
+      "expect": [
+        "https://historias.misionessim.org/sim/fulani-culture-nomadic-life-gospel-ministry/",
+        "https://historias.misionessim.org/simuk/who-are-the-fulani/"
+      ],
+      "duplicates": [
+        "https://historias.misionessim.org/sim/fulani-culture-nomadic-life-gospel-ministry/",
+        "https://historias.misionessim.org/simuk/who-are-the-fulani/"
+      ],
+      "note": "Two Historias pages that look like the same piece (sim/ and simuk/), but with different titles, so today's dedupe doesn't merge them. Same story or not? See REVIEW.md."
+    },
+    {
+      "id": "duplicate-mariama",
+      "kind": "duplicate",
+      "q": "Mariama",
+      "expect": [
+        "https://misionessim.org/blog/2020-09/tratamiento-de-mariama/",
+        "https://historias.misionessim.org/simau/mariama-receives-life-giving-treatment/"
+      ],
+      "duplicates": [
+        "https://misionessim.org/blog/2020-09/tratamiento-de-mariama/",
+        "https://historias.misionessim.org/simau/mariama-receives-life-giving-treatment/"
+      ],
+      "note": "Same story on both sites (from the Sept cross-link audit), different titles. Should both show, or only one? See REVIEW.md."
+    },
+    {
+      "id": "negative-cats",
+      "kind": "negative",
+      "q": "cats",
+      "expect": [],
+      "expectEmpty": true,
+      "note": "Real query from the log; nothing relevant exists, so ideally no results (it returned 6)."
+    }
+  ]
+}
