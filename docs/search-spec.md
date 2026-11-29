@@ -66,6 +66,8 @@ Query time
 - A failed embedding run never breaks a deploy.
 - Search updates when the index is uploaded, not when the site deploys.
 
+**What gets indexed:** exactly what each site's sitemap lists. misionessim already collapses its duplicate post rows and marks noindexed or redirected posts (`lib/content/blog-catalogue.ts`, `lib/content/duplicate-posts.ts`), so the index gets canonical pages only, with no extra rules.
+
 **Embedding cache:** the script downloads the current `chunks.json` and `vectors.bin` from R2 and reuses the vector of any chunk whose hash hasn't changed. Only new or changed chunks are embedded.
 
 **Atomic publish:**
@@ -91,7 +93,7 @@ The Worker always reads through `current.json`, so it never sees a half-uploaded
 - `title`, `date` (ISO).
 - `description`: SEO description, falling back to the first ~160 characters of the body.
 - `image`, a 400 px thumbnail:
-  - misionessim: hero image with `?w=400&h=225&fit=fill&fm=webp`.
+  - misionessim: hero image with `?w=400&h=225&fit=fill&fm=webp`, as an absolute `https://misionessim.org/cdn/img/…` URL. Historias pages showing SIM results then hit misionessim's edge cache instead of adding Contentful bandwidth.
   - Historias: the hero image's `-400` variant.
   - Fallback: the site's default OG image.
 - `site`: `"sim"` | `"historias"`.
@@ -128,7 +130,7 @@ Estimated size: ~10–11k chunks, so `vectors.bin` is ~45 MB and `chunks.json` ~
 ## 2. Worker
 
 **Bindings:** `AI`, `DB` (D1), a Rate Limiting binding, `INDEX` (R2 bucket `misionessim-search`: indexes and monthly exports), and Cron Triggers.
-**Vars/secrets:** `SITES=sim,historias`, `ALLOWED_ORIGINS`, `MIN_SCORE`, `MAX_RESULTS=10`, `DAILY_CAP=1000`.
+**Vars:** `SITES=sim,historias`, `ALLOWED_ORIGINS`, `MIN_SCORE=0.5`, `TIER4_MAX_TERMS=3`, `W_BM25=0.5`, `W_SEM=0.5`, `DUP_COS=0.97`, `MAX_RESULTS=10`, `DAILY_CAP=1000`, `LOG_SEARCHES` (`"false"` on the dev Worker), `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`. The Worker has no secrets.
 There is no `ADMIN_TOKEN`: the admin routes sit behind Cloudflare Access (§5).
 
 ### Loading the indexes
@@ -170,8 +172,11 @@ Request: `{ q: string, site: "sim" | "historias", scope?: "all" | "sim" | "histo
    | 1 | Exact phrase in the title |
    | 2 | All query terms in the title |
    | 3 | Exact phrase in the body |
-   | 4 | All query terms in the body |
-   | 5 | Meaning only: semantic score ≥ `MIN_SCORE` (start at `0.45` and tune with the eval) |
+   | 4 | All query terms in the body, for queries of up to `TIER4_MAX_TERMS` (3) content words |
+   | 5 | Meaning only: semantic score ≥ `MIN_SCORE` (0.5) |
+
+   - Longer questions skip tier 4. A page that merely contains all six words of «cómo recaudar fondos para ir a la misión» shouldn't outrank a better answer, so those pages compete in tier 5 on their combined score, with their keyword score still counting.
+   - `MIN_SCORE` was tuned on the eval: 0.55 gave junk like "cats" no results, but it also dropped real matches for English words such as "disability", whose Spanish posts score 0.51–0.56. So it went back to 0.5. Misspellings score about the same as junk and aren't corrected.
 
    - If the query has quotes, only tiers 1 and 3 qualify. No meaning-only results are added.
    - For a one-word query, "phrase" and "all terms" are the same thing.
@@ -281,8 +286,9 @@ Add this to `/privacidad/` on both sites, adjusting to each policy's tone. On Hi
   - Include at least one **quoted phrase**.
   - Include one known **duplicate** pair, to check dedupe.
   - Start the file with 3 placeholders.
-- **`scripts/eval-search.ts`:** runs the queries against the dev or live Worker and reports hit@1, hit@3, MRR and duplicates in the top 10, plus a per-query table.
-- Use it to tune `MIN_SCORE`, the BM25/semantic weights, the duplicate threshold and chunk size. Commit the chosen values.
+- **`search-worker/eval/run.ts`:** runs the queries against the dev Worker (not logged) or production and reports hit@1, hit@3, hit@10 and MRR, plus a per-query table.
+- **`search-worker/eval/offline.ts`:** runs the Worker's own ranking over local copies of the indexes across a grid of settings, with no requests to the Worker.
+- **Result (2026-11-29, 25 queries):** the right page is in the top 3 for every scored query, it's first for 83%, and MRR is 0.90. Light plural stemming was tried and dropped: it lowered MRR and made "cats" match "cat".
 
 ## 8. Order of work
 
@@ -309,7 +315,7 @@ Add this to `/privacidad/` on both sites, adjusting to each policy's tone. On Hi
 | `.env.local` (both repos, not Vercel) | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_AI_TOKEN` | Embedding at index build |
 | `.env.local` (both repos, not Vercel) | `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Upload the index. The R2 API token is scoped to the `misionessim-search` bucket, read/write. |
 | Vercel (both) | `NEXT_PUBLIC_SEARCH_API` | `https://search.misionessim.org` |
-| Worker vars | `SITES`, `ALLOWED_ORIGINS`, `MIN_SCORE`, `MAX_RESULTS`, `DAILY_CAP` | Config |
+| Worker vars | `SITES`, `ALLOWED_ORIGINS`, `MIN_SCORE`, `TIER4_MAX_TERMS`, `W_BM25`/`W_SEM`, `DUP_COS`, `MAX_RESULTS`, `DAILY_CAP`, `LOG_SEARCHES`, `ACCESS_*` | Config (see `search-worker/README.md`) |
 | Cloudflare Access | Policy: David's email | Protects `/admin*` |
 
 ## Cost
@@ -337,6 +343,8 @@ Confirm before deleting anything.
 - **2026-11-27:** visitors can filter results by site (Todos / Misiones SIM / Historias), defaulting to Todos.
 - **2026-11-26:** the Worker lives in `search-worker/` in this repo. Indexes are stored on R2, not in git. D1 and `/admin` are the source of truth for search data; Historias also keeps its PostHog search events.
 
+- **2026-11-29:** ranking tuned with the eval (§2, §7). Results show how they matched: «Muy relevante» (tiers 1–3), «Relevante» (tier 4) or «Relacionado» (tier 5, lighter). Loosely related results may show, and so may near-duplicates such as the two «¿Quiénes son los fulani?» pages. English queries are out of scope, though single English words often find related posts by meaning.
+
 ## Open questions
 
-None blocking. Still to come from David: the eval queries (§7).
+None blocking. David to confirm the five eval expectations marked `addedAfterReview` in `search-worker/eval/search-eval.json`.

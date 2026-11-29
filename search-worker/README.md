@@ -13,6 +13,39 @@ One search across **misionessim.org** and **historias.misionessim.org**, as a Cl
 
 Bindings: Workers AI (`@cf/baai/bge-m3`), D1 `misionessim-search`, R2 `misionessim-search` (indexes and exports), and a rate limit of 20/min per IP. Config is in `wrangler.toml`.
 
+## How it works
+
+1. **Index build (on David's machine).** Each site's script collects its pages (misionessim from the Contentful sync, Historias from its sitemap), splits them into chunks, and embeds new or changed chunks with Workers AI. It uploads `docs.json`, `chunks.json`, `vectors.bin` and `keyword.bin` to R2 under `<site>/<version>/`, then moves `<site>/current.json` to point at it.
+2. **Worker load.** On a cold start the Worker reads each site's current index from R2 into memory and checks `current.json` again every 5 minutes.
+3. **Query.** The Worker embeds the query (bge-m3) and scores every chunk by meaning and by keyword (BM25). It ranks pages by tier (`src/rank.ts`):
+   1. the exact phrase in the title
+   2. every word in the title
+   3. the exact phrase in the body
+   4. every word on the page (queries of up to 3 words)
+   5. meaning only, semantic score ≥ `MIN_SCORE`
+
+   Within a tier it sorts by 0.5 × keyword + 0.5 × meaning, newer first on near ties. It removes duplicates and returns 10 results.
+4. **Log.** It logs each search and click to D1 with no IP. `/admin` reads the log, and the crons prune it and export it.
+
+The sites only call `POST /api/search` and `/api/click`. They hold no secrets.
+
+## Secrets and config
+
+| Where | Name | Purpose |
+|---|---|---|
+| `.env.local` in both repos (never Vercel) | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_AI_TOKEN` | Embedding during the index build (Workers AI token) |
+| `.env.local` in both repos (never Vercel) | `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Uploading the index. The R2 token is scoped to the `misionessim-search` bucket, read/write. |
+| Vercel, both projects | `NEXT_PUBLIC_SEARCH_API` | Optional: `https://search.misionessim.org` is the default. Local dev uses the dev Worker via `.env.development.local`. |
+| `wrangler.toml` `[vars]` | `SITES`, `ALLOWED_ORIGINS`, `MIN_SCORE` (0.5), `TIER4_MAX_TERMS` (3), `W_BM25`/`W_SEM` (0.5/0.5), `DUP_COS` (0.97), `MAX_RESULTS` (10), `DAILY_CAP` (1000), `LOG_SEARCHES` | Ranking and limits. None are secret. Change a value, then deploy. |
+| `wrangler.toml` `[vars]` | `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD` | Verifying Cloudflare Access tokens on `/admin` (not secret) |
+| Cloudflare Access | Policy: David's email | Protects `/admin` and `/admin/*` |
+
+The Worker has no secrets of its own: AI, D1 and R2 are bindings.
+
+## First-time setup (P0, already done)
+
+The Workers Paid plan, the D1 database `misionessim-search`, the R2 bucket `misionessim-search`, the custom domain `search.misionessim.org`, and the two tokens above in each repo's `.env.local`. For a fresh account, see `docs/search-plan.md` § P0.
+
 ## Deploying
 
 ```bash
@@ -55,6 +88,40 @@ The Worker reads each site's index from R2 through `<site>/current.json` and pic
 3. **Put both in `wrangler.toml`** under `[vars]` as `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD`, then run `npx wrangler deploy`. Neither value is secret.
 
 Then open `https://search.misionessim.org/admin`, enter the emailed code, and the report loads.
+
+## Migrations
+
+The schema is in `migrations/` (`0001_init.sql`: `searches`, `clicks`). To add a change, write a new numbered file, then run:
+
+```bash
+npx wrangler d1 migrations apply misionessim-search --remote
+```
+
+Tests run every migration on a local SQLite copy, so a broken one fails `yarn test:unit`.
+
+## Reading the dashboard
+
+Open `https://search.misionessim.org/admin` (Access login). It shows one month at a time, with ← → to change month.
+
+- **Totals:** searches, the share with a click, and searches per site. A low click share means people don't find what they want.
+- **Búsquedas por día:** the daily volume.
+- **Búsquedas más frecuentes:** what people look for. Check that the top result is right for the top 10.
+- **Búsquedas sin resultados:** the most useful table. Each row is either a typo, an English word, or a topic the site doesn't cover yet. Add real ones to `eval/search-eval.json`.
+- **Resultados más visitados:** the pages people open from search.
+- **Mejor nivel de coincidencia:** the best tier of each search. Lots of «solo por significado» means queries rarely match words on the pages.
+- **Filtro usado:** Todos, Misiones SIM or Historias.
+- **Exportaciones mensuales:** the CSVs the monthly cron wrote to R2, plus a CSV for any month.
+
+## Evaluation
+
+`eval/search-eval.json` holds queries with the pages they should find. Run it after changing ranking settings:
+
+```bash
+npx tsx search-worker/eval/run.ts                                                     # live, dev Worker (not logged)
+node --env-file=.env.local node_modules/.bin/tsx search-worker/eval/offline.ts      # offline, tries a grid of settings
+```
+
+Both run from the repo root. The offline run reads the local `.search-index/` copies, so rebuild the indexes first if they're old. Results from 2026-11-29: right page in the top 3 for every scored query, MRR 0.90.
 
 ## The search log (D1)
 

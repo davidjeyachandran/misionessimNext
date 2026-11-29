@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 const CONTACT_EMAIL = "sim.preguntas@sim.org";
 
 /**
- * Covers the two places the site collects data: the Sirve con SIM enquiry form
- * and Google Analytics. Every analytics passage is gated on ANALYTICS_ENABLED
+ * Covers the places the site collects data: the enquiry forms, site search
+ * (search.misionessim.org) and Google Analytics. Every analytics passage is gated on ANALYTICS_ENABLED
  * from lib/analytics.ts — the same flag the root layout uses to decide whether
  * to load gtag.js — so the policy and the tracking can never drift apart.
  *
@@ -65,6 +65,15 @@ const SECTIONS = [
         },
       ]
     : []),
+  {
+    // Mirrors what search-worker logs (search-worker/src/index.ts, click.ts) and
+    // its 180-day retention cron. Same text on historias.misionessim.org.
+    title: "Búsquedas en el sitio",
+    paragraphs: [
+      "Cuando usas el buscador guardamos el texto de la búsqueda, la fecha y hora, el sitio desde el que buscaste, el número de resultados y el resultado en el que hiciste clic. No guardamos tu dirección IP ni otros datos de tu dispositivo. Te pedimos no escribir datos personales en el buscador.",
+      "Usamos esta información solo para mejorar el contenido y el buscador, y la eliminamos automáticamente después de 6 meses. El buscador funciona en los servidores de Cloudflare, que tratan estos datos únicamente por nuestra instrucción.",
+    ],
+  },
   {
     title: "Para qué los usamos y con quién los compartimos",
     paragraphs: [
@@ -134,21 +143,21 @@ export default function PrivacidadPage() {
         para qué los usamos y cómo puedes pedirnos que los eliminemos.{" "}
         {ANALYTICS_ENABLED ? (
           <>
-            Recogemos datos en dos situaciones: cuando nos escribes desde el
-            formulario de{" "}
-            <Link href="/sirve-con-sim/" className="text-brand underline">
-              Sirve con SIM
-            </Link>{" "}
-            y, de forma automática, mientras navegas por el sitio.
-          </>
-        ) : (
-          <>
-            La única parte del sitio que recoge datos personales es el
+            Recogemos datos en tres situaciones: cuando nos escribes desde el
             formulario de{" "}
             <Link href="/sirve-con-sim/" className="text-brand underline">
               Sirve con SIM
             </Link>
-            .
+            , cuando usas el buscador y, de forma automática, mientras navegas
+            por el sitio.
+          </>
+        ) : (
+          <>
+            Recogemos datos cuando nos escribes desde el formulario de{" "}
+            <Link href="/sirve-con-sim/" className="text-brand underline">
+              Sirve con SIM
+            </Link>{" "}
+            y, sin datos personales, cuando usas el buscador.
           </>
         )}
       </p>

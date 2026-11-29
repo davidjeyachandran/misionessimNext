@@ -1931,3 +1931,12 @@ David searched "disability" (Misiones SIM filter) and got one result; «Cambiand
 - `MIN_SCORE` is now 0.5 (prod and dev, deployed). Eval unchanged (hit@3 1.00, MRR 0.903 with the new query). "cats" now shows 1 «Relacionado» result, which David said is acceptable.
 - New eval query `english-disability` (scope sim) guards this.
 - If English queries matter more later, the robust fix is translating the query to Spanish before keyword matching.
+
+### 2026-11-30 — Site search P9: privacy text and docs
+
+- **Privacy pages:** both `/privacidad/` pages have a «Búsquedas en el sitio» section with the spec §6 text. It covers what's logged, no IP, the request not to type personal data, and deletion after 6 months, and it names Cloudflare as processor. Historias adds that searches and clicks also go to PostHog and bumps its "última actualización" date. The misionessim intro now mentions search too.
+- **`search-worker/README.md`:** new sections on how it works, secrets and config, first-time setup, migrations, reading the dashboard, and evaluation.
+- **Spec and plan:** the planning facts (index = sitemap, `/cdn/img/` thumbnails), the tuned values (`MIN_SCORE` 0.5, tier 4 only up to 3 words, plurals dropped), the eval results, and the 2026-11-29 decisions.
+- Not checked in a browser on Historias: its dev server still returns a 500 on every page (the Turbopack font error). It type-checks and lints cleanly.
+
+Next: P10 (launch).

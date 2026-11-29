@@ -20,7 +20,7 @@ Conventions: one commit per phase (or per numbered task where marked), on `main`
 5. **Images:** misionessim serves Contentful images through its own `/cdn/img/` proxy, which Vercel's edge caches. Thumbnails use absolute `https://misionessim.org/cdn/img/…` URLs, so Historias pages showing SIM results also hit that cache and don't add Contentful bandwidth. Historias thumbnails use the existing `.w400.webp` variants.
 6. **Snapshot prerequisite.** The misionessim index reads `content-snapshot/`. That snapshot doesn't exist in the working tree today, so the first real `yarn sync:contentful` must have run before Phase 2.
 
-Phase 9 adds these to the spec.
+Phase 9 added these to the spec (2026-11-30).
 
 ---
 
@@ -362,6 +362,8 @@ Then point the custom domain at the Worker.
 - **Tuning knobs** read from request headers, honoured **only** with an `X-Eval-Key` secret (so production values can't be changed by visitors): `MIN_SCORE`, `W_BM25`/`W_SEM`, `DUP_COS`, plus the light plural stemming toggle below. Chunk size needs a re-index, so try at most two sizes (250 and 350 words).
 - **Light plural stemming:** strip trailing `-es`/`-s` from tokens of 5 or more characters (so "misiones" matches "mision"). It's behind the toggle; keep it only if the eval improves.
 - Commit the chosen values to `wrangler.toml` `[vars]` and record them in PROGRESS.
+
+**As built (2026-11-29):** no header knobs. Tuning ran offline instead (`eval/offline.ts`, the Worker's own ranking over local index copies), so production never accepts settings from requests. Plural stemming made things worse and was dropped. Chosen: `MIN_SCORE` 0.5, `TIER4_MAX_TERMS` 3, weights 0.5/0.5, `DUP_COS` 0.97. See `docs/search-spec.md` §2 and §7.
 
 **Done when:** the numbers are recorded and the chosen config is committed.
 **Commit:** `feat(search-worker): eval harness` (plus `chore(search-worker): tuned ranking params`).
