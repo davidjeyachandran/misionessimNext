@@ -1940,3 +1940,14 @@ David searched "disability" (Misiones SIM filter) and got one result; «Cambiand
 - Not checked in a browser on Historias: its dev server still returns a 500 on every page (the Turbopack font error). It type-checks and lints cleanly.
 
 Next: P10 (launch).
+
+### 2026-11-30 — VAMOS diciembre 2026 «Expectativas y realidades»: 36 drafts
+
+David published the edition in Contentful (`expectativas-vs-realidad`, `5GrBFYuCZFXL3Agb7XGJ6X`) and supplied the PDF. `scripts/vamos/issues/expectativas.mjs` → **36 `blogPost` drafts**, linked to the edition (`blogPosts` 0 → 36). Nothing is published yet: `yarn drafts:publish --revista=expectativas-vs-realidad --live`, then a manual deploy.
+
+- **18 of the 36 come from page-image transcriptions** (`scripts/vamos/recovered/expectativas/`), all at 100% against the text layer. Eleven are tables, Q&A grids and bold lead-in lists the layer can't order. The other seven were clean except for one splice each: a pull quote, its reference or a chart caption where a sentence crosses columns (the run-on exemption in `images.mjs` keeps those frames, so `furniture` can't drop them), paragraph breaks lost where text wraps a photo, or headings fused into paragraphs.
+- **Not imported:** «Nadie me dijo cuánto dolería» is a reprint of the 2022-12 post with the same slug (skipped by design). Seven pieces fall under the 150-word floor: «Caravanas de oración…» (148 words), «Señales de que una iglesia enviadora…» (131), «El fruto se mide por misioneros enviados…», «La realidad que superó todo entrenamiento», «Necesitan perseverar», «El compromiso con el misionero…», «Expectativas mínimas, realidades máximas», «Mitos sobre la vida misionera». Page 35 is a back-cover house ad.
+- **Five posts use the issue cover as hero** because their page has no photo of their own: Misiones vs. realidad, Expectativas superadas en la Misión, Mejor de lo que pensé, La permanencia depende…, Preparar bien al obrero…. The editor's Drive folder for the issue (`AA imagenes`) has the original photos, so these could get their own.
+- **Hand fixes in `export/`** (gitignored, so redo them on a re-run): the p9 photo is stored rotated. pdftohtml gives it a negative height, which `score.mjs` can't parse, so the file was rotated and its `doc.xml` entry corrected. The issue file records both.
+- **Titles:** the p16 headline reads «…en retrospective», imported as «retrospectiva».
+- **The Word documents in the Drive folder weren't needed.** The PDF's text layer plus the page images gave every article, as with Nº 118.

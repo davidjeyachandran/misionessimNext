@@ -8,6 +8,7 @@ August 2026 to run any issue. Run against `master` so far:
 
 | Issue | `--issue=` | Created |
 |---|---|---|
+| Expectativas y realidades · dic 2026 | `expectativas` | 36, draft (18 recovered) |
 | Nº 118 · El clamor macedonio · jun 2026 | `118` | 26, published |
 | Lucha espiritual · mar 2026 | `lucha-espiritual` | 29, draft |
 | Envío responsable · dic 2025 | `envio-responsable` | 23, draft |
