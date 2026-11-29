@@ -1956,4 +1956,4 @@ David published the edition in Contentful (`expectativas-vs-realidad`, `5GrBFYuC
   - **p28:** the eight items had run together in one paragraph.
   - **p30:** «los menos alcanzados el mundo» is a print typo; the Word file has «del mundo».
   Left as printed: «pre evangelismo» (p30), and the editorial changes listed above. The Word drafts also have material the magazine cut: an extra row in «Misiones vs. realidad», three more items in p11, «Expectativas que evitar» in p28, and three more points in p20. None of it was imported.
-- `import.mjs --refresh` checks slugs against every `blogPost`, not only this edition's. It tried the published 2022 «Nadie me dijo cuánto dolería» and skipped it only because that post is published.
+- `import.mjs --refresh` used to check slugs against every `blogPost`, not only this edition's. It tried the published 2022 «Nadie me dijo cuánto dolería» and skipped it only because that post is published. Fixed the same day: refresh now touches only entries already linked to the issue's own edition.

@@ -120,7 +120,9 @@ if (collisions.length) console.log(`⚠️  ${collisions.length} slugs belong to
 const todo = plan.filter(p => !existing.has(p.slug));
 
 if (REFRESH) {
-  for (const p of plan.filter(q => q.recovered && existing.has(q.slug))) {
+  // Only this edition's own entries: a slug that belongs to another edition
+  // is a reprint, and refreshing it would overwrite that post's text.
+  for (const p of plan.filter(q => q.recovered && ours.has(q.slug))) {
     const e = await cma(`/entries/${existing.get(p.slug)}`);
     const same = JSON.stringify(e.fields.body?.['en-US']) === JSON.stringify(p.body)
       && e.fields.description?.['en-US'] === p.description;
