@@ -277,6 +277,18 @@
       "note": "Same story on both sites (from the Sept cross-link audit), different titles. David: fine to show both."
     },
     {
+      "id": "english-disability",
+      "kind": "english",
+      "q": "disability",
+      "scope": "sim",
+      "expect": [
+        "https://misionessim.org/blog/2014-11/cambiando-de-actitudes/",
+        "https://misionessim.org/blog/2014-11/sirviendo-a-las-personas-con-discapacidad/",
+        "https://misionessim.org/blog/2014-11/soy-diferente/"
+      ],
+      "note": "English single word, meaning-only matches (~0.51-0.56). Guards the cutoff: at 0.55 «Cambiando de actitudes» dropped out (David, 2026-11-29)."
+    },
+    {
       "id": "watch-cats",
       "kind": "watch",
       "q": "cats",

@@ -39,7 +39,7 @@ const num = (value: string | undefined, fallback: number) => {
 
 export function rankParams(env: Env): RankParams {
   return {
-    minScore: num(env.MIN_SCORE, 0.55),
+    minScore: num(env.MIN_SCORE, 0.5),
     maxResults: Math.max(1, Math.floor(num(env.MAX_RESULTS, 10))),
     wBm25: num(env.W_BM25, 0.5),
     wSem: num(env.W_SEM, 0.5),

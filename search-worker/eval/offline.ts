@@ -115,7 +115,7 @@ async function main() {
   const vecs = await queryVectors(queries);
 
   // "current" = the deployed settings (wrangler.toml [vars]).
-  const base: RankParams = { minScore: 0.55, maxResults: 10, wBm25: 0.5, wSem: 0.5, dupCos: 0.97, tier4MaxTerms: 3 };
+  const base: RankParams = { minScore: 0.5, maxResults: 10, wBm25: 0.5, wSem: 0.5, dupCos: 0.97, tier4MaxTerms: 3 };
   const small = arg("grid") === "small";
   const grid: Array<[string, RankParams]> = [["current", base]];
   for (const minScore of small ? [0.45, 0.5] : [0.4, 0.45, 0.5, 0.55])

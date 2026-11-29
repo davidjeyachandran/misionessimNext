@@ -1923,3 +1923,11 @@ The eval now has 24 queries: 23 scored, plus "cats" as a watch item. Expectation
 **Historias:** the matching card change type-checks and lints clean, but its smoke tests couldn't run. On 2026-11-29 the Historias dev server returned 500 on every page (`/`, `/temas/`, `/buscar/`): Turbopack couldn't resolve `@vercel/turbopack-next/internal/font/google/font`. That's a dev-server/font problem, not this change.
 
 Next: P9 (privacy text on both sites, spec sync), then P10 launch checks.
+
+### 2026-11-29 — Site search: meaning-only cutoff back to 0.50
+
+David searched "disability" (Misiones SIM filter) and got one result; «Cambiando de actitudes» had gone. An English word matches the Spanish posts only by meaning, at 0.51–0.56, and junk like "cats" scores 0.53, so no cutoff separates them cleanly. At 0.55 the real posts dropped out.
+
+- `MIN_SCORE` is now 0.5 (prod and dev, deployed). Eval unchanged (hit@3 1.00, MRR 0.903 with the new query). "cats" now shows 1 «Relacionado» result, which David said is acceptable.
+- New eval query `english-disability` (scope sim) guards this.
+- If English queries matter more later, the robust fix is translating the query to Spanish before keyword matching.
