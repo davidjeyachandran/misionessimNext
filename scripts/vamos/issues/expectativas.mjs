@@ -115,6 +115,13 @@ export default {
     'Consejos desde la experiencia misionera',
     'Expectativas equivocadas: la raíz del estrés misionero',
     'Prepárate: la tentación se acerca',
+    /**
+     * After the Word cross-check (2026-11-30): p28's eight items were one
+     * paragraph; p30 prints «los menos alcanzados el mundo», a typo the
+     * editor's Word file gives as «del mundo».
+     */
+    'Expectativas saludables para la reentrada',
+    'La Iglesia como respaldo real',
   ]),
   /**
    * No photograph of their own: p6 and p7's lower piece carry only clip

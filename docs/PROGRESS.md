@@ -1951,3 +1951,9 @@ David published the edition in Contentful (`expectativas-vs-realidad`, `5GrBFYuC
 - **Hand fixes in `export/`** (gitignored, so redo them on a re-run): the p9 photo is stored rotated. pdftohtml gives it a negative height, which `score.mjs` can't parse, so the file was rotated and its `doc.xml` entry corrected. The issue file records both.
 - **Titles:** the p16 headline reads «…en retrospective», imported as «retrospectiva».
 - **The Word documents in the Drive folder weren't needed.** The PDF's text layer plus the page images gave every article, as with Nº 118.
+- **Cross-checked against the editor's Word files (same day).** «Expectativas y realidades en misiones.docx» in the Drive folder's `done/` is the whole issue's draft text (14.5k words). All 36 posts were found in it. 30 match 96–100% in order once list numbers and layout-only pull quotes are set aside. The lower scores are passages the editor rewrote, added or cut for print, and the posts follow the print. The check found three things to fix, all now refreshed in the drafts (`import.mjs --refresh --live`):
+  - **p33:** my edit had dropped «Sus recomendaciones incluyen:». That's my error: the text-layer check can't see a missing word, only an extra one.
+  - **p28:** the eight items had run together in one paragraph.
+  - **p30:** «los menos alcanzados el mundo» is a print typo; the Word file has «del mundo».
+  Left as printed: «pre evangelismo» (p30), and the editorial changes listed above. The Word drafts also have material the magazine cut: an extra row in «Misiones vs. realidad», three more items in p11, «Expectativas que evitar» in p28, and three more points in p20. None of it was imported.
+- `import.mjs --refresh` checks slugs against every `blogPost`, not only this edition's. It tried the published 2022 «Nadie me dijo cuánto dolería» and skipped it only because that post is published.
