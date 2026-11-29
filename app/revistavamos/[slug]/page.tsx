@@ -119,7 +119,7 @@ export default async function RevistaPage({ params }: Props) {
                 rel="noopener noreferrer"
                 className="inline-block rounded-btn bg-brand px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
               >
-                Leer la revista (PDF)
+                Descarga revista (PDF)
               </a>
             </p>
           )}

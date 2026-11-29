@@ -99,9 +99,9 @@ export async function RevistaIndexView({ page }: { page: number }) {
               Nueva edición
             </p>
             <div className="flex flex-col gap-8 sm:flex-row sm:items-start">
-              {/* The cover goes to the issue's own page, not straight to the
-                  PDF, so readers land on the related blog posts first. The
-                  PDF stays one click away on the button below. */}
+              {/* The cover and the button both go to the issue's own page,
+                  not straight to the PDF, so readers land on the related blog
+                  posts first. The PDF link lives on that page. */}
               <Link
                 href={`/revistavamos/${newest.slug}/`}
                 prefetch={PREFETCH}
@@ -137,16 +137,13 @@ export async function RevistaIndexView({ page }: { page: number }) {
                     {documentToReactComponents(newest.body)}
                   </div>
                 )}
-                {newest.pdfUrl && (
-                  <a
-                    href={newest.pdfUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block self-start rounded-btn bg-brand px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
-                  >
-                    Leer la revista (PDF)
-                  </a>
-                )}
+                <Link
+                  href={`/revistavamos/${newest.slug}/`}
+                  prefetch={PREFETCH}
+                  className="inline-block self-start rounded-btn bg-brand px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
+                >
+                  Leer la Revista
+                </Link>
               </div>
             </div>
           </div>
