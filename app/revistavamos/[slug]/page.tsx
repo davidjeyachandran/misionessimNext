@@ -8,6 +8,30 @@ import { socialImage } from "../../../lib/social-image";
 import { fechaToEdicion } from "../../../lib/dates";
 import { PostCard } from "../../blog/_components/PostCard";
 import { EditionNav } from "../_components/EditionNav";
+import { RevistaTracking } from "../_components/RevistaTracking";
+
+function DownloadIcon() {
+  return (
+    <svg
+      width="16"
+      height="16"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className="shrink-0"
+    >
+      <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
+    </svg>
+  );
+}
+
+const BTN = "inline-flex items-center justify-center gap-2 rounded-btn px-8 py-3 text-sm font-semibold transition-colors";
+const BTN_SOLID = `${BTN} bg-brand text-white hover:bg-brand-dark`;
+const BTN_OUTLINE = `${BTN} border-2 border-brand text-brand hover:bg-brand hover:text-white`;
 
 export async function generateStaticParams() {
   const revistas = await getAllRevistas();
@@ -51,6 +75,10 @@ export default async function RevistaPage({ params }: Props) {
   const revista = await getRevistaBySlug(slug);
   if (!revista) notFound();
   const neighbours = await getRevistaNeighbours(slug);
+  // Readers are steered to the online articles first; the PDF stays visible
+  // but secondary. With no articles linked, the PDF is the way to read it.
+  const postCount = revista.posts.length;
+  const hasPosts = postCount > 0;
 
   return (
     <main className="page-offset mx-auto max-w-6xl px-4 py-12">
@@ -62,17 +90,31 @@ export default async function RevistaPage({ params }: Props) {
         </Link>
       </nav>
 
+      <RevistaTracking edition={slug} />
+
       <header className="mb-12 flex flex-col gap-8 sm:flex-row">
         {revista.coverImage?.url && (
           // The cover keeps its own proportions: editions vary slightly around
           // 543x768, so a fixed ratio with object-cover would crop the artwork.
           // The link carries its own name: the alt text describes the artwork,
-          // not what following the link does.
+          // not what following the link does. It leads down to the articles;
+          // only when there are none does it open the PDF.
           <a
-            href={revista.pdfUrl ?? undefined}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Descargar PDF: ${revista.title}`}
+            {...(hasPosts
+              ? {
+                  href: "#articulos",
+                  "aria-label": `Ir a los artículos: ${revista.title}`,
+                  "data-track": "revista_articles_jump",
+                  "data-track-location": "cover",
+                }
+              : {
+                  href: revista.pdfUrl ?? undefined,
+                  target: "_blank",
+                  rel: "noopener noreferrer",
+                  "aria-label": `Descargar PDF: ${revista.title}`,
+                  "data-track": "revista_pdf_click",
+                  "data-track-location": "cover",
+                })}
             className="block w-full shrink-0 sm:w-[460px]"
           >
             <Image
@@ -111,31 +153,67 @@ export default async function RevistaPage({ params }: Props) {
               {fechaToEdicion(revista.fecha)}
             </time>
           </div>
-          {revista.pdfUrl && (
-            <p className="mt-2">
+          <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            {hasPosts && (
+              <a
+                href="#articulos"
+                data-track="revista_articles_jump"
+                data-track-location="header"
+                className={BTN_SOLID}
+              >
+                {postCount === 1 ? "Leer el artículo" : `Leer los ${postCount} artículos`}
+                <span aria-hidden="true">↓</span>
+              </a>
+            )}
+            {revista.pdfUrl && (
               <a
                 href={revista.pdfUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block rounded-btn bg-brand px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
+                data-track="revista_pdf_click"
+                data-track-location="header"
+                className={hasPosts ? BTN_OUTLINE : BTN_SOLID}
               >
+                <DownloadIcon />
                 Descarga revista (PDF)
               </a>
-            </p>
-          )}
+            )}
+          </div>
         </div>
       </header>
 
-      {revista.posts.length > 0 && (
-        <section>
+      {hasPosts && (
+        // scroll-mt clears the fixed site header when jumping to #articulos.
+        <section id="articulos" className="scroll-mt-[calc(var(--header-h)+1.5rem)]">
           <h2 className="font-heading mb-6 text-2xl font-bold text-ink">
             Artículos de esta edición
+            <span className="ml-2 text-base font-normal text-muted">({postCount})</span>
           </h2>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {revista.posts.map((post) => (
               <PostCard key={post.slug} post={post} />
             ))}
           </div>
+          {revista.pdfUrl && (
+            // For readers who still want the whole magazine: offered again
+            // once they have seen what is online.
+            <div className="mt-12 flex flex-col items-start gap-4 rounded-md bg-cream p-6 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-ink">
+                ¿Prefieres leer la revista completa, tal como se imprimió?
+              </p>
+              <a
+                href={revista.pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-track="revista_pdf_click"
+                data-track-location="footer"
+                className={`${BTN_OUTLINE} shrink-0`}
+              >
+                <DownloadIcon />
+                Descarga revista (PDF)
+              </a>
+            </div>
+          )}
         </section>
       )}
 

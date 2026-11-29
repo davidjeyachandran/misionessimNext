@@ -44,7 +44,7 @@ const SECTIONS = [
       "También los que nos dejas en el formulario de la campaña «Cuán hermosos son los pies»: tu nombre y tu correo electrónico y, solo si decides contárnoslo, en qué quieres participar (saber más, orar o dar), tu país, tu número de WhatsApp y tu rol en la iglesia.",
       ...(ANALYTICS_ENABLED
         ? [
-            "Por otro, cuando navegas por el sitio se recogen de forma automática algunos datos de uso: las páginas que visitas y cuándo, el país y la ciudad aproximada desde los que llegas, el tipo de dispositivo y navegador que usas, y el enlace o buscador que te trajo hasta aquí.",
+            "Por otro, cuando navegas por el sitio se recogen de forma automática algunos datos de uso: las páginas que visitas y cuándo, algunos clics (por ejemplo, si descargas una revista en PDF o abres uno de sus artículos), el país y la ciudad aproximada desde los que llegas, el tipo de dispositivo y navegador que usas, y el enlace o buscador que te trajo hasta aquí.",
             "No utilizamos cookies de publicidad, no vendemos estos datos a nadie y no los cruzamos con lo que nos escribes en el formulario.",
           ]
         : [
