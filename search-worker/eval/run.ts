@@ -5,8 +5,8 @@
  *   npx tsx search-worker/eval/run.ts --base=https://search.misionessim.org
  *   npx tsx search-worker/eval/run.ts --only=topic-deportivo,name-fulani
  *
- * Reports hit@1, hit@3, hit@10 and MRR over queries with expectations, plus
- * empty-result and duplicate checks, and writes the raw results to
+ * Reports hit@1, hit@3, hit@10 and MRR over queries with expectations
+ * ("watch" queries are only reported), and writes the raw results to
  * search-worker/eval/results/<timestamp>.json. Paced under the Worker's
  * 20 requests/minute rate limit. Prefer the dev Worker: it doesn't log, so
  * evaluation stays out of the search statistics.
@@ -26,8 +26,6 @@ interface EvalQuery {
   q: string;
   scope?: "all" | "sim" | "historias";
   expect: string[];
-  expectEmpty?: boolean;
-  duplicates?: [string, string];
   note?: string;
 }
 interface Result {
@@ -69,13 +67,9 @@ async function main() {
     const urls = results.map((r) => r.url);
     const ranks = q.expect.map((u) => urls.indexOf(u)).filter((r) => r >= 0);
     const rank = ranks.length ? Math.min(...ranks) + 1 : null;
-    let ok = q.expectEmpty ? results.length === 0 : rank !== null && rank <= 3;
-    let problem: string | undefined;
-    if (q.expectEmpty && results.length) problem = `${results.length} results (expected none)`;
-    if (q.duplicates && q.duplicates.every((u) => urls.includes(u))) {
-      ok = false;
-      problem = "both duplicates shown";
-    }
+    const watch = q.expect.length === 0;
+    const ok = watch || (rank !== null && rank <= 3);
+    const problem = watch ? `watch: ${results.length} results` : undefined;
     rows.push({ q, results, rank, ok, problem });
     const top = results[0] ? `t${results[0].tier} ${results[0].title.slice(0, 48)}` : "(no results)";
     console.log(
@@ -86,8 +80,6 @@ async function main() {
   const scored = rows.filter((r) => r.q.expect.length);
   const hit = (k: number) => scored.filter((r) => r.rank !== null && r.rank <= k).length / scored.length;
   const mrr = scored.reduce((s, r) => s + (r.rank ? 1 / r.rank : 0), 0) / scored.length;
-  const empties = rows.filter((r) => r.q.expectEmpty);
-  const dups = rows.filter((r) => r.q.duplicates);
   const summary = {
     base: BASE,
     at: new Date().toISOString(),
@@ -96,8 +88,7 @@ async function main() {
     hit3: +hit(3).toFixed(3),
     hit10: +hit(10).toFixed(3),
     mrr: +mrr.toFixed(3),
-    emptyOk: `${empties.filter((r) => r.results.length === 0).length}/${empties.length}`,
-    duplicatesOk: `${dups.filter((r) => r.problem !== "both duplicates shown").length}/${dups.length}`,
+    watch: Object.fromEntries(rows.filter((r) => !r.q.expect.length).map((r) => [r.q.id, r.results.length])),
     tierMix: rows.reduce<Record<string, number>>((m, r) => {
       const t = String(r.results[0]?.tier ?? "none");
       m[t] = (m[t] ?? 0) + 1;

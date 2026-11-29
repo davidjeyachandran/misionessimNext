@@ -47,6 +47,8 @@ export interface Env {
   W_BM25: string;
   W_SEM: string;
   DUP_COS: string;
+  /** Strict tier 4 only for queries of at most this many content words (rank.ts). */
+  TIER4_MAX_TERMS?: string;
   /** "false" turns off the D1 search log (the dev Worker, so local testing stays out of the stats). */
   LOG_SEARCHES?: string;
   /** Cloudflare Access team domain, e.g. "misionessim.cloudflareaccess.com". Unset: /admin is closed. */

@@ -375,6 +375,23 @@ describe("ranking", () => {
     expect(json.results!.every((r) => r.tier <= 4)).toBe(true);
   });
 
+  it("long queries: a page with all the words no longer outranks a strong meaning match", async () => {
+    // "agua aldea pozo nuevo" (4 content words) appears in full only on the
+    // "Agua para la aldea" pages; the query's meaning points at another doc.
+    h.queryDims.set("agua aldea pozo nuevo", 1);
+    const vars = { W_BM25: "0.3", W_SEM: "0.7" };
+    h = harness({ ...vars, TIER4_MAX_TERMS: "3" });
+    h.queryDims.set("agua aldea pozo nuevo", 1);
+    const capped = await call(h, { q: "agua aldea pozo nuevo", site: "sim" });
+    expect(capped.json.results![0]).toMatchObject({ title: "Formando discípulos a través del deporte", tier: 5 });
+
+    resetIndexes();
+    h = harness(vars); // no cap: the all-words page wins on tier
+    h.queryDims.set("agua aldea pozo nuevo", 1);
+    const uncapped = await call(h, { q: "agua aldea pozo nuevo", site: "sim" });
+    expect(uncapped.json.results![0]).toMatchObject({ title: "Agua para la aldea", tier: 4 });
+  });
+
   it("returns no results when nothing matches", async () => {
     const { json } = await call(h, { q: "zzzz qqqq", site: "sim" });
     expect(json.results).toEqual([]);

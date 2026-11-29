@@ -17,6 +17,16 @@ function distinctHeading(heading: string | null, title: string): string | null {
   return h && !t.includes(h) && !h.includes(t) ? heading : null;
 }
 
+/**
+ * How the result matched, in words a reader understands (tiers: Worker
+ * rank.ts). Loose matches stay visible, but labelled as such.
+ */
+function relevance(tier: number): { label: string; title: string; strong: boolean } {
+  if (tier <= 3) return { label: "Muy relevante", title: "Coincide con las palabras buscadas en el título o como frase exacta", strong: true };
+  if (tier === 4) return { label: "Relevante", title: "Contiene todas las palabras buscadas", strong: true };
+  return { label: "Relacionado", title: "Trata un tema parecido, aunque no use las mismas palabras", strong: false };
+}
+
 /** Passage text with the Worker's highlight ranges as <mark>. No HTML is injected. */
 function Highlighted({ text, highlights }: SearchResult["passage"]) {
   const parts: React.ReactNode[] = [];
@@ -37,6 +47,7 @@ function Highlighted({ text, highlights }: SearchResult["passage"]) {
 
 export function ResultCard({ result, onOpen }: { result: SearchResult; onOpen: () => void }) {
   const heading = distinctHeading(result.passage.heading, result.title);
+  const rel = relevance(result.tier);
   // Historias opens in a new tab, like the header's Historias link.
   const external = result.site === "historias";
   return (
@@ -69,6 +80,12 @@ export function ResultCard({ result, onOpen }: { result: SearchResult; onOpen: (
             {SITE_LABEL[result.site]}
           </span>
           <time dateTime={result.date}>{formatPostDate(result.date)}</time>
+          <span
+            title={rel.title}
+            className={rel.strong ? "font-semibold text-brand" : "italic text-muted"}
+          >
+            · {rel.label}
+          </span>
         </div>
         <h2 className="mt-1 font-heading text-lg font-bold leading-snug text-ink sm:text-xl">
           <a

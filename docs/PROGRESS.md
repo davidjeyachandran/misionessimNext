@@ -1886,3 +1886,40 @@ David created the Access application "search" in Zero Trust (team `orange-mode-b
   - "cats" returns 10 results.
   - Both duplicate pairs show twice.
 - Tuning waits on David's review: some misses may be expectations that are too narrow, not ranking faults.
+
+### 2026-11-29 — Site search P8: tuned and deployed
+
+David's answers on the draft eval (`search-worker/eval/REVIEW.md`):
+- Duplicate pairs (Mariama; the two «¿Quiénes son los fulani?» pages) may both show.
+- A few loosely related results for junk queries are OK, but show the level of relevance.
+- English queries are out of scope.
+- No extra real queries yet.
+
+The eval now has 24 queries: 23 scored, plus "cats" as a watch item. Expectations were accepted as drafted. Claude then **widened 5 queries' expectations** after finding clearly on-topic pages the draft had missed (`addedAfterReview` in `search-eval.json`). For example, «cómo recaudar fondos…» → *¿Necesito recaudar mis propios fondos…?*. These need David's confirmation.
+
+**Offline tuning** (`search-worker/eval/offline.ts`): the Worker's own loader and `rank()` over the real published indexes, with query vectors embedded once and cached. 97 settings combinations in seconds, with no live traffic. Results matched the live dev Worker exactly.
+
+| | Before | After |
+|---|---|---|
+| MRR | 0.854 | **0.899** |
+| hit@1 | 0.78 | 0.83 |
+| hit@3 | 0.91 | **1.00** |
+| "cats" results | 10 | **0** |
+
+**What changed:**
+- `MIN_SCORE` 0.45 → **0.55**.
+- New `TIER4_MAX_TERMS = 3`: the strict "every word somewhere on the page" tier applies only to queries of at most 3 content words. Longer questions rank all candidates by combined score, and a page must also clear the meaning cutoff. Natural questions almost always find all their words on loosely related pages.
+- Keyword/meaning weights stay 0.5/0.5. A 0.7 keyword weight scored MRR 0.913 but dropped one query out of the top 3.
+- **Plural/singular matching was tried and removed:** MRR fell to 0.77–0.81 and "cats" matched "cat" in unrelated text.
+
+**Relevance label** on result cards (both sites), from the tier:
+- «Muy relevante»: exact phrase, or all words in the title (tiers 1–3)
+- «Relevante»: all words on the page (tier 4)
+- «Relacionado»: meaning only (tier 5), muted italic
+- Each label has a tooltip explaining it.
+
+**Deployed** to production and dev. The live eval on the dev Worker: hit@1 0.826, hit@3 1.00, MRR 0.899, cats 0. Unit tests: 272 passing, including a new long-query rule test. misionessim e2e: 8 passing.
+
+**Historias:** the matching card change type-checks and lints clean, but its smoke tests couldn't run. On 2026-11-29 the Historias dev server returned 500 on every page (`/`, `/temas/`, `/buscar/`): Turbopack couldn't resolve `@vercel/turbopack-next/internal/font/google/font`. That's a dev-server/font problem, not this change.
+
+Next: P9 (privacy text on both sites, spec sync), then P10 launch checks.

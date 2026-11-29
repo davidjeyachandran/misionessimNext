@@ -40,12 +40,14 @@ enabled = true
 [vars]
 SITES = "sim,historias"
 ALLOWED_ORIGINS = "https://misionessim.org,https://www.misionessim.org,https://historias.misionessim.org"
-MIN_SCORE = "0.45"
+MIN_SCORE = "0.55"
 MAX_RESULTS = "10"
 DAILY_CAP = "1000"
 W_BM25 = "0.5"
 W_SEM = "0.5"
 DUP_COS = "0.97"
+# Tuned 2026-11-29 with search-worker/eval (MRR 0.854 → 0.899).
+TIER4_MAX_TERMS = "3"
 # Cloudflare Access for /admin (see search-worker/README.md). Not secrets: the
 # team domain is public and the AUD tag is in every Access JWT. Until both are
 # set, /admin answers 403.
@@ -86,9 +88,11 @@ simple = { limit = 20, period = 60 }
 SITES = "sim,historias"
 ALLOWED_ORIGINS = "https://misionessim.org,https://www.misionessim.org,https://historias.misionessim.org,http://localhost:3000,http://localhost:3001,http://localhost:3002,http://127.0.0.1:3000"
 LOG_SEARCHES = "false"
-MIN_SCORE = "0.45"
+MIN_SCORE = "0.55"
 MAX_RESULTS = "10"
 DAILY_CAP = "1000"
 W_BM25 = "0.5"
 W_SEM = "0.5"
 DUP_COS = "0.97"
+# Tuned 2026-11-29 with search-worker/eval (MRR 0.854 → 0.899).
+TIER4_MAX_TERMS = "3"

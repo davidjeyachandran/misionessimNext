@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "DRAFT by Claude, 2026-11-29: David to confirm or correct each `expect` list (see search-worker/eval/REVIEW.md)",
-  "scoring": "hit@k = at least one `expect` URL in the top k; MRR uses the best-ranked `expect` URL. `expectEmpty` queries should return nothing. `duplicates` pairs must not both appear.",
+  "status": "Reviewed by David 2026-11-29: expectations accepted as drafted; duplicates may both show; junk queries may return loose results (shown with a relevance label); English queries out of scope. 2026-11-29: Claude widened 5 queries' expectations with clearly on-topic pages the first draft missed (listed per query as addedAfterReview) — David to confirm.",
+  "scoring": "hit@k = at least one `expect` URL in the top k; MRR uses the best-ranked `expect` URL. `watch` queries have no expectation and are reported only (e.g. how many results junk gets).",
   "queries": [
     {
       "id": "name-fulani",
@@ -28,14 +28,18 @@
       "id": "name-quechuas",
       "kind": "name",
       "q": "quechuas",
-      "expect": ["https://misionessim.org/blog/2011-11/los-quechuas-del-huallaga/"],
+      "expect": [
+        "https://misionessim.org/blog/2011-11/los-quechuas-del-huallaga/"
+      ],
       "note": "Plural people-group name in the title."
     },
     {
       "id": "name-wolof",
       "kind": "name",
       "q": "wolof",
-      "expect": ["https://historias.misionessim.org/sim/wolof-church-planting-senegal/"],
+      "expect": [
+        "https://historias.misionessim.org/sim/wolof-church-planting-senegal/"
+      ],
       "note": "Rare word; one clear page."
     },
     {
@@ -86,9 +90,15 @@
       "q": "cómo saber si Dios me llama a las misiones",
       "expect": [
         "https://misionessim.org/blog/2019-10/preguntas-acerca-de-tu-llamado/",
-        "https://misionessim.org/blog/2014-09/discerniendo-la-voluntad-de-dios/"
+        "https://misionessim.org/blog/2014-09/discerniendo-la-voluntad-de-dios/",
+        "https://historias.misionessim.org/simusa/how-do-i-know-if-im-called-to-missions/",
+        "https://historias.misionessim.org/simusa/what-do-i-do-while-i-am-discerning-gods-calling-or-will-on-my-life/"
       ],
-      "note": "Long natural question: the case where 'all words somewhere on the page' (tier 4) currently lets weak pages in."
+      "note": "Long natural question: the case where 'all words somewhere on the page' (tier 4) currently lets weak pages in.",
+      "addedAfterReview": [
+        "https://historias.misionessim.org/simusa/how-do-i-know-if-im-called-to-missions/",
+        "https://historias.misionessim.org/simusa/what-do-i-do-while-i-am-discerning-gods-calling-or-will-on-my-life/"
+      ]
     },
     {
       "id": "question-requisitos",
@@ -97,9 +107,17 @@
       "expect": [
         "https://misionessim.org/blog/2019-10/requisitos-y-pasos-para-ser-misionero/",
         "https://historias.misionessim.org/simusa/what-kind-of-life-skills-are-needed/",
-        "https://historias.misionessim.org/simusa/what-kind-of-work-skills-are-needed-to-become-a-missionary/"
+        "https://historias.misionessim.org/simusa/what-kind-of-work-skills-are-needed-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/what-kind-of-character-traits-do-i-need-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/what-kind-of-training-is-needed-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/do-i-need-seminary-training-to-be-a-missionary/"
       ],
-      "note": "Different words from the best page's title ('requisitos y pasos'): meaning has to find it."
+      "note": "Different words from the best page's title ('requisitos y pasos'): meaning has to find it.",
+      "addedAfterReview": [
+        "https://historias.misionessim.org/simusa/what-kind-of-character-traits-do-i-need-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/what-kind-of-training-is-needed-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/do-i-need-seminary-training-to-be-a-missionary/"
+      ]
     },
     {
       "id": "question-fondos",
@@ -108,15 +126,23 @@
       "expect": [
         "https://misionessim.org/blog/2022-12/reunamos-fondos-con-estrategia/",
         "https://misionessim.org/blog/2025-12/empieza-conmigo-una-vision-biblica-del-sostenimiento-misionero/",
-        "https://misionessim.org/blog/2022-12/mitos-sobre-finanzas-en-mision/"
+        "https://misionessim.org/blog/2022-12/mitos-sobre-finanzas-en-mision/",
+        "https://historias.misionessim.org/simusa/do-i-need-to-raise-my-own-support-funds-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/do-i-have-to-raise-support-to-be-a-missionary/"
       ],
-      "note": "Practical question; the VAMOS finance edition (2022-12) answers it."
+      "note": "Practical question; the VAMOS finance edition (2022-12) answers it.",
+      "addedAfterReview": [
+        "https://historias.misionessim.org/simusa/do-i-need-to-raise-my-own-support-funds-to-become-a-missionary/",
+        "https://historias.misionessim.org/simusa/do-i-have-to-raise-support-to-be-a-missionary/"
+      ]
     },
     {
       "id": "topic-deportivo",
       "kind": "topic",
       "q": "ministerio deportivo",
-      "expect": ["https://misionessim.org/blog/2026-09/8-pasos-para-iniciar-un-ministerio-deportivo-en-una-iglesia/"],
+      "expect": [
+        "https://misionessim.org/blog/2026-09/8-pasos-para-iniciar-un-ministerio-deportivo-en-una-iglesia/"
+      ],
       "note": "Exact phrase in a title: should be #1 (it was #2 on meaning alone)."
     },
     {
@@ -126,15 +152,25 @@
       "expect": [
         "https://misionessim.org/blog/2024-07/los-verdaderos-casos-de-exito-en-la-traduccion-biblica/",
         "https://misionessim.org/blog/2022-05/el-rol-de-la-mujer-en-la-traduccion-biblica/",
-        "https://misionessim.org/blog/2014-06/algunos-motivos-de-oracion-por-la-traduccion-de-la-biblia/"
+        "https://misionessim.org/blog/2014-06/algunos-motivos-de-oracion-por-la-traduccion-de-la-biblia/",
+        "https://historias.misionessim.org/simuk/a-new-bible-translation/",
+        "https://misionessim.org/blog/2024-07/te-enviare-a-cazar-personas-los-peligros-de-la-traduccion-biblica/",
+        "https://misionessim.org/blog/2024-07/por-esos-1100-versiculos/"
       ],
-      "note": "One of Historias' suggestion chips."
+      "note": "One of Historias' suggestion chips.",
+      "addedAfterReview": [
+        "https://historias.misionessim.org/simuk/a-new-bible-translation/",
+        "https://misionessim.org/blog/2024-07/te-enviare-a-cazar-personas-los-peligros-de-la-traduccion-biblica/",
+        "https://misionessim.org/blog/2024-07/por-esos-1100-versiculos/"
+      ]
     },
     {
       "id": "topic-budismo",
       "kind": "topic",
       "q": "budismo y cristianismo",
-      "expect": ["https://misionessim.org/blog/2020-10/diferencias-entre-el-budismo-y-el-cristianismo/"],
+      "expect": [
+        "https://misionessim.org/blog/2020-10/diferencias-entre-el-budismo-y-el-cristianismo/"
+      ],
       "note": "All words in one title."
     },
     {
@@ -163,7 +199,9 @@
       "id": "topic-choque-cultural",
       "kind": "topic",
       "q": "choque cultural",
-      "expect": ["https://misionessim.org/blog/2015-12/la-soledad-y-el-choque-cultural/"],
+      "expect": [
+        "https://misionessim.org/blog/2015-12/la-soledad-y-el-choque-cultural/"
+      ],
       "note": "Phrase in one title."
     },
     {
@@ -204,20 +242,19 @@
       "q": "evangelizar a musulmanes",
       "expect": [
         "https://misionessim.org/blog/2024-07/alcanzando-a-los-maninka/",
-        "https://misionessim.org/blog/2026-09/una-propuesta-dificil-para-el-lider-musulman/"
+        "https://misionessim.org/blog/2026-09/una-propuesta-dificil-para-el-lider-musulman/",
+        "https://misionessim.org/blog/2022-04/10-maneras-de-conversar-con-tu-amigo-musulman/",
+        "https://historias.misionessim.org/simfr/nouveaux-outils-connecter-musulmans-injil/",
+        "https://misionessim.org/blog/2023-09/dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes/",
+        "https://historias.misionessim.org/simusa/how-can-i-minister-to-muslim-immigrants/"
       ],
-      "note": "Verb + plural; tests whether light plural stemming helps (musulmanes/musulmán)."
-    },
-    {
-      "id": "english-disability",
-      "kind": "english",
-      "q": "disability",
-      "expect": [
-        "https://misionessim.org/blog/2014-11/sirviendo-a-las-personas-con-discapacidad/",
-        "https://historias.misionessim.org/simau/equipping-for-disability/",
-        "https://historias.misionessim.org/sim/raising-son-disabilities-serving-mozambique/"
-      ],
-      "note": "Real query from the log (you, 28 Nov). English word, Spanish pages: only meaning can find these."
+      "note": "Verb + plural; tests whether light plural stemming helps (musulmanes/musulmán).",
+      "addedAfterReview": [
+        "https://misionessim.org/blog/2022-04/10-maneras-de-conversar-con-tu-amigo-musulman/",
+        "https://historias.misionessim.org/simfr/nouveaux-outils-connecter-musulmans-injil/",
+        "https://misionessim.org/blog/2023-09/dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes/",
+        "https://historias.misionessim.org/simusa/how-can-i-minister-to-muslim-immigrants/"
+      ]
     },
     {
       "id": "duplicate-quienes-fulani",
@@ -227,11 +264,7 @@
         "https://historias.misionessim.org/sim/fulani-culture-nomadic-life-gospel-ministry/",
         "https://historias.misionessim.org/simuk/who-are-the-fulani/"
       ],
-      "duplicates": [
-        "https://historias.misionessim.org/sim/fulani-culture-nomadic-life-gospel-ministry/",
-        "https://historias.misionessim.org/simuk/who-are-the-fulani/"
-      ],
-      "note": "Two Historias pages that look like the same piece (sim/ and simuk/), but with different titles, so today's dedupe doesn't merge them. Same story or not? See REVIEW.md."
+      "note": "Two Historias pages that look like the same piece (sim/ and simuk/), but with different titles, so today's dedupe doesn't merge them. David: fine to show both."
     },
     {
       "id": "duplicate-mariama",
@@ -241,19 +274,14 @@
         "https://misionessim.org/blog/2020-09/tratamiento-de-mariama/",
         "https://historias.misionessim.org/simau/mariama-receives-life-giving-treatment/"
       ],
-      "duplicates": [
-        "https://misionessim.org/blog/2020-09/tratamiento-de-mariama/",
-        "https://historias.misionessim.org/simau/mariama-receives-life-giving-treatment/"
-      ],
-      "note": "Same story on both sites (from the Sept cross-link audit), different titles. Should both show, or only one? See REVIEW.md."
+      "note": "Same story on both sites (from the Sept cross-link audit), different titles. David: fine to show both."
     },
     {
-      "id": "negative-cats",
-      "kind": "negative",
+      "id": "watch-cats",
+      "kind": "watch",
       "q": "cats",
       "expect": [],
-      "expectEmpty": true,
-      "note": "Real query from the log; nothing relevant exists, so ideally no results (it returned 6)."
+      "note": "Junk query from the log. A few loosely related results are acceptable (David); reported, not scored."
     }
   ]
 }

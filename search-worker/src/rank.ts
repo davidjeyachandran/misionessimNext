@@ -24,6 +24,13 @@ export interface RankParams {
   wBm25: number;
   wSem: number;
   dupCos: number;
+  /**
+   * Tier 4 ("every word somewhere on the page") applies only to queries with
+   * at most this many content words. Longer, natural-language queries almost
+   * always find all their words on loosely related pages, so for them those
+   * pages compete with meaning-only matches (tier 5) on score instead.
+   */
+  tier4MaxTerms?: number;
 }
 
 export interface RankedResult {
@@ -88,7 +95,11 @@ function candidatesFor(
 ): Candidate[] {
   const quoted = q.quoted.length > 0;
   const phrases = quoted ? q.quoted : q.phrase ? [q.phrase] : [];
-  const scoringTerms = q.contentTerms;
+  // Plural/singular matching (misiones ↔ mision) was evaluated on
+  // 2026-11-29 and made results worse (search-worker/eval), so a word only
+  // matches itself.
+  const groups = [...new Set(q.contentTerms)].map((t) => [t]);
+  const scoringTerms = [...new Set(groups.flat())];
 
   // Keyword: BM25 per chunk, best per doc.
   const chunkBm25 = bm25(index.keyword, scoringTerms);
@@ -120,11 +131,14 @@ function candidatesFor(
   }
 
   // Every content term somewhere in the page (union of the page's chunks).
-  const termDocs = new Map<number, number>(); // doc → how many content terms it has
-  for (const term of new Set(scoringTerms)) {
-    for (const d of docsWithTerm(index.keyword, term, index.chunkDoc)) termDocs.set(d, (termDocs.get(d) ?? 0) + 1);
+  const termDocs = new Map<number, number>(); // doc → how many content words it has
+  for (const variants of groups) {
+    const docs = new Set<number>();
+    for (const v of variants) for (const d of docsWithTerm(index.keyword, v, index.chunkDoc)) docs.add(d);
+    for (const d of docs) termDocs.set(d, (termDocs.get(d) ?? 0) + 1);
   }
-  const termCount = new Set(scoringTerms).size;
+  const termCount = groups.length;
+  const strictTier4 = termCount <= (params.tier4MaxTerms ?? Infinity);
 
   // Semantic: best chunk per doc.
   const docSem = new Map<number, { score: number; row: number }>();
@@ -144,9 +158,11 @@ function candidatesFor(
     const titleTokens = new Set(title.split(" "));
     let tier = 0;
     if (phrases.length && phrases.every((p) => containsPhrase(title, p))) tier = 1;
-    else if (!quoted && termCount > 0 && [...new Set(scoringTerms)].every((t) => titleTokens.has(t))) tier = 2;
+    else if (!quoted && termCount > 0 && groups.every((vs) => vs.some((t) => titleTokens.has(t)))) tier = 2;
     else if (phraseRows.has(d)) tier = 3;
-    else if (!quoted && termCount > 0 && termDocs.get(d) === termCount) tier = 4;
+    else if (!quoted && strictTier4 && termCount > 0 && termDocs.get(d) === termCount) tier = 4;
+    // Long queries: having all the words is not enough on its own; the page
+    // must also clear the meaning cutoff (its keyword score still counts).
     else if (!quoted && (docSem.get(d)?.score ?? -1) >= params.minScore) tier = 5;
     if (!tier) continue;
 
