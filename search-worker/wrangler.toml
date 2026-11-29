@@ -49,8 +49,8 @@ DUP_COS = "0.97"
 # Cloudflare Access for /admin (see search-worker/README.md). Not secrets: the
 # team domain is public and the AUD tag is in every Access JWT. Until both are
 # set, /admin answers 403.
-ACCESS_TEAM_DOMAIN = ""
-ACCESS_AUD = ""
+ACCESS_TEAM_DOMAIN = "orange-mode-b2ca.cloudflareaccess.com"
+ACCESS_AUD = "a12a0ab05f587c4df7a0cf4abf9ed7683c727b55fa6f1c84c1c36322e30299b0"
 
 # Dev copy for local work on the sites: `npx wrangler deploy --env dev`, then
 # point NEXT_PUBLIC_SEARCH_API in .env.local at its workers.dev URL. Same

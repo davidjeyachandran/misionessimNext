@@ -1855,3 +1855,17 @@ Tests: `tests/unit/search-worker-admin.test.ts`, 22 tests, including real RSA-si
 **Waiting on David:** create the Access application (README steps 1–2) and send the team domain and AUD tag. Then set them in `wrangler.toml` and deploy.
 
 Next: P8 (eval and tuning). Needs David's 15–20 eval queries.
+
+### 2026-11-29 — /admin behind Cloudflare Access: configured
+
+David created the Access application "search" in Zero Trust (team `orange-mode-b2ca.cloudflareaccess.com`).
+- Destinations: `search.misionessim.org/admin` and `/admin/*`. Path-scoped on purpose: an empty path would put `/api/search` behind Access and break search on both sites.
+- Policy `email-policy`: Allow, Include Emails = David's address only.
+- Login: the account's "Cloudflare" identity provider (Cloudflare account sign-in). One-time PIN isn't set up and isn't needed.
+- `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD` are set in `search-worker/wrangler.toml` (not secrets) and deployed.
+
+**Verified:**
+- `/admin`, `/admin/`, `/admin/export.csv?…` and `/admin/exports/…` → 302 to the Access login. A forged `Cf-Access-Jwt-Assertion` is redirected too.
+- `/health` 200; `/api/search` CORS preflight 204 and validation 400; `/api/click` 204. The public API is not behind Access.
+- The team's certs endpoint serves 2 signing keys.
+- Not yet confirmed by David: logging in shows the report. That's the Worker's own JWT check against the AUD.
