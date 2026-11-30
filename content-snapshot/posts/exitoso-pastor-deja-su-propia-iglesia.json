@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:28.630Z\"},\"slug\":\"exitoso-pastor-deja-su-propia-iglesia\",\"title\":\"Exitoso pastor deja su propia iglesia\",\"publishDate\":\"2020-02-03T16:43:52.000Z\",\"description\":\"El año pasado, el autor y pastor Francis Chan dejó la iglesia que inició en su sala, que 7 años después tenía más de 5000 miembros. Con el tiempo me sentí frustrado con el conformismo de los miembros y la desconexión entre la congregación. Juan 33:15 me mostró que el ser discípulos de Cristo significa\",\"categories\":[\"Iglesia\",\"Pastor\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/217qyxi3iFvoCiW3Fm5EF0/8683a31793b2424679326fe0becca36c/exitoso-pastor-deja-su-propia-iglesia.jpg\",\"width\":1280,\"height\":850,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:28.630Z\"},\"slug\":\"exitoso-pastor-deja-su-propia-iglesia\",\"title\":\"Exitoso pastor deja su propia iglesia\",\"publishDate\":\"2020-02-03T16:43:52.000Z\",\"description\":\"El año pasado, el autor y pastor Francis Chan dejó la iglesia que inició en su sala, que 7 años después tenía más de 5000 miembros. Con el tiempo me sentí frustrado con el conformismo de los miembros y la desconexión entre la congregación. Juan 33:15 me mostró que el ser discípulos de Cristo significa\",\"categories\":[\"Iglesia\",\"Pastor\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/217qyxi3iFvoCiW3Fm5EF0/8683a31793b2424679326fe0becca36c/exitoso-pastor-deja-su-propia-iglesia.jpg\",\"width\":1280,\"height\":850,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:28.630Z"
@@ -14,6 +14,10 @@
    "Plantación de iglesias"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/217qyxi3iFvoCiW3Fm5EF0/8683a31793b2424679326fe0becca36c/exitoso-pastor-deja-su-propia-iglesia.jpg",
    "width": 1280,
@@ -186,10 +190,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
   }
  }
 }

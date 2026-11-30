@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:51.567Z\"},\"slug\":\"involucrar-mis-hijos-en-la-mision\",\"title\":\"¿Involucrar a mis hijos en la misión?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"En una encuesta a padres misioneros de HTC,las respuestas coincidieron en que lo mejor esno dejar a los hijos fuera, sino involucrarlos a lamedida de lo posible.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63lKudfhNRVPuPz7iy6HEz/ca9239177d52397a1c458b9f02e3e8b8/vanesa_y_su_familia.png\",\"width\":590,\"height\":322,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/involucrar-mis-hijos-en-la-mision\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:51.567Z\"},\"slug\":\"involucrar-mis-hijos-en-la-mision\",\"title\":\"¿Involucrar a mis hijos en la misión?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"En una encuesta a padres misioneros de HTC,las respuestas coincidieron en que lo mejor esno dejar a los hijos fuera, sino involucrarlos a lamedida de lo posible.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63lKudfhNRVPuPz7iy6HEz/ca9239177d52397a1c458b9f02e3e8b8/vanesa_y_su_familia.png\",\"width\":590,\"height\":322,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/involucrar-mis-hijos-en-la-mision\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:18:51.567Z"
@@ -10,6 +10,10 @@
   "description": "En una encuesta a padres misioneros de HTC,las respuestas coincidieron en que lo mejor esno dejar a los hijos fuera, sino involucrarlos a lamedida de lo posible.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/63lKudfhNRVPuPz7iy6HEz/ca9239177d52397a1c458b9f02e3e8b8/vanesa_y_su_familia.png",
    "width": 590,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

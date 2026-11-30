@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:33.086Z\"},\"slug\":\"consejeria-en-tiempo-de-crisis\",\"title\":\"Consejería en tiempo de crisis\",\"publishDate\":\"2021-02-19T00:35:05.000Z\",\"description\":\"La consejería es usada para dar información, instrucción, corregir, animar y consolar a personas que están enfrentando un momento difícil o crisis en su vida, ayudándoles a pensar bien o con sabiduría y establecer un estilo de vida saludable. Las crisis son inherentes en la vida del ser humano y cuando alguien enfrenta una crisis\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\",\"Oración\",\"Pastor\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ESARyjuqDLFfS5LuZOL3H/0fa6e1a33e251367b82ff6339e98d3dc/consejeria-en-tiempo-de-crisis.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:33.086Z\"},\"slug\":\"consejeria-en-tiempo-de-crisis\",\"title\":\"Consejería en tiempo de crisis\",\"publishDate\":\"2021-02-19T00:35:05.000Z\",\"description\":\"La consejería es usada para dar información, instrucción, corregir, animar y consolar a personas que están enfrentando un momento difícil o crisis en su vida, ayudándoles a pensar bien o con sabiduría y establecer un estilo de vida saludable. Las crisis son inherentes en la vida del ser humano y cuando alguien enfrenta una crisis\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\",\"Oración\",\"Pastor\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ESARyjuqDLFfS5LuZOL3H/0fa6e1a33e251367b82ff6339e98d3dc/consejeria-en-tiempo-de-crisis.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:33.086Z"
@@ -16,10 +16,6 @@
    "Vida espiritual"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/ESARyjuqDLFfS5LuZOL3H/0fa6e1a33e251367b82ff6339e98d3dc/consejeria-en-tiempo-de-crisis.jpg",
    "width": 1279,
@@ -272,6 +268,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
   }
  }
 }

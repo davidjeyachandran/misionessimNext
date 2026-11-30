@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:17.715Z\"},\"slug\":\"sirviendo-a-las-personas-con-discapacidad\",\"title\":\"Sirviendo a las Personas Con Discapacidad\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"“Nuestra actitud debe ser de amor, aceptación y respeto mutuo.” Paul Turner, Director de Latin Link Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pA7LiZ2UiRGfkMyV5WWRi/8d7294f55f3740c2e38e305b8fc17e77/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":597,\"height\":473,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:17.715Z\"},\"slug\":\"sirviendo-a-las-personas-con-discapacidad\",\"title\":\"Sirviendo a las Personas Con Discapacidad\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"“Nuestra actitud debe ser de amor, aceptación y respeto mutuo.” Paul Turner, Director de Latin Link Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pA7LiZ2UiRGfkMyV5WWRi/8d7294f55f3740c2e38e305b8fc17e77/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":597,\"height\":473,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:17.715Z"
@@ -10,6 +10,10 @@
   "description": "“Nuestra actitud debe ser de amor, aceptación y respeto mutuo.” Paul Turner, Director de Latin Link Perú.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5pA7LiZ2UiRGfkMyV5WWRi/8d7294f55f3740c2e38e305b8fc17e77/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
    "width": 597,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/limitaciones-que-no-limitan",
-   "title": "Limitaciones que No Limitan"
   }
  }
 }

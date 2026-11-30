@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:18.043Z\"},\"slug\":\"sim-ofrece-ayuda-del-covid-19-hospitales-alrededor-del-mundo\",\"title\":\"SIM ofrece ayuda del COVID-19 a hospitales alrededor del mundo\",\"publishDate\":\"2020-04-22T00:00:00.000Z\",\"description\":\"En medio de la crisis por el COVID-19, la red del ministerio médico de SIM está equipando a los hospitales y trabajadores de la salud alrededor del mundo para afrontar lo que se aproxima.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5R6dLQOEEkFth7niLMLgoH/c4ad6b06a92e7b06bef10e9c9346f87c/49775041797_ff704ebfc5_o_0.jpg\",\"width\":700,\"height\":443,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-04/sim-ofrece-ayuda-del-covid-19-hospitales-alrededor-del-mundo\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:18.043Z\"},\"slug\":\"sim-ofrece-ayuda-del-covid-19-hospitales-alrededor-del-mundo\",\"title\":\"SIM ofrece ayuda del COVID-19 a hospitales alrededor del mundo\",\"publishDate\":\"2020-04-22T00:00:00.000Z\",\"description\":\"En medio de la crisis por el COVID-19, la red del ministerio médico de SIM está equipando a los hospitales y trabajadores de la salud alrededor del mundo para afrontar lo que se aproxima.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5R6dLQOEEkFth7niLMLgoH/c4ad6b06a92e7b06bef10e9c9346f87c/49775041797_ff704ebfc5_o_0.jpg\",\"width\":700,\"height\":443,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-04/sim-ofrece-ayuda-del-covid-19-hospitales-alrededor-del-mundo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:38:18.043Z"
@@ -10,10 +10,6 @@
   "description": "En medio de la crisis por el COVID-19, la red del ministerio médico de SIM está equipando a los hospitales y trabajadores de la salud alrededor del mundo para afrontar lo que se aproxima.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/misiones-medicas",
-   "title": "Misiones médicas"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5R6dLQOEEkFth7niLMLgoH/c4ad6b06a92e7b06bef10e9c9346f87c/49775041797_ff704ebfc5_o_0.jpg",
    "width": 700,
@@ -882,6 +878,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:26.870Z\"},\"slug\":\"descubre-experimenta-cima\",\"title\":\"Descubre + experimenta = CIMA\",\"publishDate\":\"2024-06-01T00:20:00.000Z\",\"description\":\"CIMA se realiza en forma anual y consta de dos partes: Descubre y Experimenta\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RbGJiIYKK3Ka40itUihH2/945dcb4bae924a3bfcbc4addfc237c3a/doc-20_4.jpg\",\"width\":824,\"height\":574,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:26.870Z\"},\"slug\":\"descubre-experimenta-cima\",\"title\":\"Descubre + experimenta = CIMA\",\"publishDate\":\"2024-06-01T00:20:00.000Z\",\"description\":\"CIMA se realiza en forma anual y consta de dos partes: Descubre y Experimenta\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RbGJiIYKK3Ka40itUihH2/945dcb4bae924a3bfcbc4addfc237c3a/doc-20_4.jpg\",\"width\":824,\"height\":574,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:26.870Z"
@@ -10,10 +10,6 @@
   "description": "CIMA se realiza en forma anual y consta de dos partes: Descubre y Experimenta",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/RbGJiIYKK3Ka40itUihH2/945dcb4bae924a3bfcbc4addfc237c3a/doc-20_4.jpg",
    "width": 824,
@@ -308,6 +304,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

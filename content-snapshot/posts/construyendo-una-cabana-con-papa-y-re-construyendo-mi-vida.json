@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:39.023Z\"},\"slug\":\"construyendo-una-cabana-con-papa-y-re-construyendo-mi-vida\",\"title\":\"Construyendo una cabaña con papá y re-construyendo mi vida\",\"publishDate\":\"2020-06-24T03:35:46.000Z\",\"description\":\"Jonatan probó marihuana por primera vez a sus 16 años. Y luego, siguieron otras drogas, que lo mantuvieron durante 15 años bajo adicción. “Creo que la rebelión y desobediencia hacia mis padres me llevó a este gran error”, dijo él.  A pesar de tener una buena infancia, donde sus padres fueron ejemplo y le mostraron\",\"categories\":[\"Familia\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2q6zTpbAgo4cTyO1KZRAw4/f388696b788dc9db797bc9881b7e80ec/construyendo-una-cabana-con-papa-y-re-construyendo-mi-vida.jpg\",\"width\":1280,\"height\":720,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:39.023Z\"},\"slug\":\"construyendo-una-cabana-con-papa-y-re-construyendo-mi-vida\",\"title\":\"Construyendo una cabaña con papá y re-construyendo mi vida\",\"publishDate\":\"2020-06-24T03:35:46.000Z\",\"description\":\"Jonatan probó marihuana por primera vez a sus 16 años. Y luego, siguieron otras drogas, que lo mantuvieron durante 15 años bajo adicción. “Creo que la rebelión y desobediencia hacia mis padres me llevó a este gran error”, dijo él.  A pesar de tener una buena infancia, donde sus padres fueron ejemplo y le mostraron\",\"categories\":[\"Familia\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2q6zTpbAgo4cTyO1KZRAw4/f388696b788dc9db797bc9881b7e80ec/construyendo-una-cabana-con-papa-y-re-construyendo-mi-vida.jpg\",\"width\":1280,\"height\":720,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:39.023Z"
@@ -13,6 +13,10 @@
    "Vida espiritual"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2q6zTpbAgo4cTyO1KZRAw4/f388696b788dc9db797bc9881b7e80ec/construyendo-una-cabana-con-papa-y-re-construyendo-mi-vida.jpg",
    "width": 1280,
@@ -223,10 +227,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

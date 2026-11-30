@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:31.324Z\"},\"slug\":\"pasos-para-que-su-iglesia-haga-misiones\",\"title\":\"Pasos para que su iglesia haga misiones\",\"publishDate\":\"2012-03-01T00:09:00.000Z\",\"description\":\"Cuando el Pastor Edison Queiroz predica, exhorta a los pastores a que lleven a sus iglesias a realizar la tarea de las misiones mundiales.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6jpCZFhMPDEbzkoatbqNuz/13e8ecf5670f8084df682e20de5e185f/doc-9_2.jpg\",\"width\":371,\"height\":369,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:31.324Z\"},\"slug\":\"pasos-para-que-su-iglesia-haga-misiones\",\"title\":\"Pasos para que su iglesia haga misiones\",\"publishDate\":\"2012-03-01T00:09:00.000Z\",\"description\":\"Cuando el Pastor Edison Queiroz predica, exhorta a los pastores a que lleven a sus iglesias a realizar la tarea de las misiones mundiales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6jpCZFhMPDEbzkoatbqNuz/13e8ecf5670f8084df682e20de5e185f/doc-9_2.jpg\",\"width\":371,\"height\":369,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:31.324Z"
@@ -10,10 +10,6 @@
   "description": "Cuando el Pastor Edison Queiroz predica, exhorta a los pastores a que lleven a sus iglesias a realizar la tarea de las misiones mundiales.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/de-pastor-pastor",
-   "title": "De Pastor a Pastor"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6jpCZFhMPDEbzkoatbqNuz/13e8ecf5670f8084df682e20de5e185f/doc-9_2.jpg",
    "width": 371,
@@ -284,6 +280,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
   }
  }
 }

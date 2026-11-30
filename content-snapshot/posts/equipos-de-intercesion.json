@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:00:04.917Z\"},\"slug\":\"equipos-de-intercesion\",\"title\":\"Equipos de Intercesión\",\"publishDate\":\"2014-06-01T00:00:00.000Z\",\"description\":\"“Nuestra cultura individual nos roba la visión para la oración colectiva. La Escritura nos enseña, en el libro de Hechos que en la Iglesia todos oraban juntos.” Ps. Daniel Henderson, sirviendo en California\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5OeIMECdcX6gxEFgwSlh9B/aa269ecef1b1a986f63430f5cb8c8d45/2014-06-OracionVAMOS-pdf.png\",\"width\":819,\"height\":342,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5aeASA47TVmn5aGlxCuY1m\"},\"slug\":\"/la-oracion\",\"title\":\"La Oración\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:00:04.917Z\"},\"slug\":\"equipos-de-intercesion\",\"title\":\"Equipos de Intercesión\",\"publishDate\":\"2014-06-01T00:00:00.000Z\",\"description\":\"“Nuestra cultura individual nos roba la visión para la oración colectiva. La Escritura nos enseña, en el libro de Hechos que en la Iglesia todos oraban juntos.” Ps. Daniel Henderson, sirviendo en California\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5aeASA47TVmn5aGlxCuY1m\"},\"slug\":\"/la-oracion\",\"title\":\"La Oración\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5OeIMECdcX6gxEFgwSlh9B/aa269ecef1b1a986f63430f5cb8c8d45/2014-06-OracionVAMOS-pdf.png\",\"width\":819,\"height\":342,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:00:04.917Z"
@@ -10,6 +10,10 @@
   "description": "“Nuestra cultura individual nos roba la visión para la oración colectiva. La Escritura nos enseña, en el libro de Hechos que en la Iglesia todos oraban juntos.” Ps. Daniel Henderson, sirviendo en California",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oración"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5OeIMECdcX6gxEFgwSlh9B/aa269ecef1b1a986f63430f5cb8c8d45/2014-06-OracionVAMOS-pdf.png",
    "width": 819,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-oracion",
-   "title": "La Oración"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:30.078Z\"},\"slug\":\"jesus-y-la-capacitacion-misionera\",\"title\":\"Jesús y la capacitación misionera\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Basta con considerar el valor que el Señor Jesús le dio al tema en cuestión para saber la importancia de capacitarte transculturalmente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Vl9pPtwQnY7hM6SlQsRcB/d35254f27802b9a12e74f52d0755531e/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":476,\"height\":428,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:30.078Z\"},\"slug\":\"jesus-y-la-capacitacion-misionera\",\"title\":\"Jesús y la capacitación misionera\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Basta con considerar el valor que el Señor Jesús le dio al tema en cuestión para saber la importancia de capacitarte transculturalmente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Vl9pPtwQnY7hM6SlQsRcB/d35254f27802b9a12e74f52d0755531e/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":476,\"height\":428,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:30.078Z"
@@ -10,10 +10,6 @@
   "description": "Basta con considerar el valor que el Señor Jesús le dio al tema en cuestión para saber la importancia de capacitarte transculturalmente.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-capacitacion-misionera",
-   "title": "La capacitación misionera"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3Vl9pPtwQnY7hM6SlQsRcB/d35254f27802b9a12e74f52d0755531e/2016-06-CapactiacionVAMOS-pdf.png",
    "width": 476,
@@ -258,6 +254,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
   }
  }
 }

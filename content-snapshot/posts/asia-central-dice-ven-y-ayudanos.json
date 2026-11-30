@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:17.675Z\"},\"slug\":\"asia-central-dice-ven-y-ayudanos\",\"title\":\"Asia Central dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:14:00.000Z\",\"description\":\"Tenemos muchos grupos de personas en Asia Central que enfrentan diversos obstáculos para poner su fe en Cristo, la mayoría relacionados con la cultura e identid\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4bJ6LsVMnVwZ3Ss1ObOX5k/ef066805d6bf57e27cfcf19bf46cdb3d/doc-14_3.jpg\",\"width\":555,\"height\":834,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:17.675Z\"},\"slug\":\"asia-central-dice-ven-y-ayudanos\",\"title\":\"Asia Central dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:14:00.000Z\",\"description\":\"Tenemos muchos grupos de personas en Asia Central que enfrentan diversos obstáculos para poner su fe en Cristo, la mayoría relacionados con la cultura e identid\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4bJ6LsVMnVwZ3Ss1ObOX5k/ef066805d6bf57e27cfcf19bf46cdb3d/doc-14_3.jpg\",\"width\":555,\"height\":834,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:17.675Z"
@@ -10,6 +10,10 @@
   "description": "Tenemos muchos grupos de personas en Asia Central que enfrentan diversos obstáculos para poner su fe en Cristo, la mayoría relacionados con la cultura e identid",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4bJ6LsVMnVwZ3Ss1ObOX5k/ef066805d6bf57e27cfcf19bf46cdb3d/doc-14_3.jpg",
    "width": 555,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

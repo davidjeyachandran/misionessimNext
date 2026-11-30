@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:52:46.110Z\"},\"slug\":\"evangelismo-es-una-inversion\",\"title\":\"Evangelismo es una Inversión\",\"publishDate\":\"2014-08-01T00:00:00.000Z\",\"description\":\"No hagas evangelismo con alguien con quien no estás listo para discipular.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3SWlx1jZ7ggrdJOoXbhGW8/b8c915da2610ecbd86ee077e02ef6e51/2014-08-CreatividadVAMOS-pdf.png\",\"width\":800,\"height\":496,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"3qPPHok45zLqqTyww61KE4\"},\"slug\":\"/evangelismo-creativo\",\"title\":\"Evangelismo Creativo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:52:46.110Z\"},\"slug\":\"evangelismo-es-una-inversion\",\"title\":\"Evangelismo es una Inversión\",\"publishDate\":\"2014-08-01T00:00:00.000Z\",\"description\":\"No hagas evangelismo con alguien con quien no estás listo para discipular.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3qPPHok45zLqqTyww61KE4\"},\"slug\":\"/evangelismo-creativo\",\"title\":\"Evangelismo Creativo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3SWlx1jZ7ggrdJOoXbhGW8/b8c915da2610ecbd86ee077e02ef6e51/2014-08-CreatividadVAMOS-pdf.png\",\"width\":800,\"height\":496,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:52:46.110Z"
@@ -10,6 +10,10 @@
   "description": "No hagas evangelismo con alguien con quien no estás listo para discipular.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/evangelismo-creativo",
+   "title": "Evangelismo Creativo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3SWlx1jZ7ggrdJOoXbhGW8/b8c915da2610ecbd86ee077e02ef6e51/2014-08-CreatividadVAMOS-pdf.png",
    "width": 800,
@@ -202,10 +206,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/evangelismo-creativo",
-   "title": "Evangelismo Creativo"
   }
  }
 }

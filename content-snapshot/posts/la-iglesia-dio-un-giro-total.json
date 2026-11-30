@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:04.789Z\"},\"slug\":\"la-iglesia-dio-un-giro-total\",\"title\":\"La iglesia dio un giro total\",\"publishDate\":\"2024-06-25T15:31:56.000Z\",\"description\":\"La iglesia Alianza Cristiana y Misionera de San Miguel se unió con otras tres iglesias para formar NED Global en 2006. El Pastor Gustavo Chiang dice que su iglesia era la más pequeña de ellas.“Sin embargo, lejos de amilanarnos, nos desafió a ser esa “cuarta pata de la mesa” que sostuviera no solo el Congreso\",\"categories\":[\"Capacitación\",\"conferencia misionera\",\"Iglesia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4tIx0oaYDXRx43c76T8CDh/b80817ffe7ff9986cc7dd29c8f7f68d1/la-iglesia-dio-un-giro-total.jpg\",\"width\":1280,\"height\":788,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:04.789Z\"},\"slug\":\"la-iglesia-dio-un-giro-total\",\"title\":\"La iglesia dio un giro total\",\"publishDate\":\"2024-06-25T15:31:56.000Z\",\"description\":\"La iglesia Alianza Cristiana y Misionera de San Miguel se unió con otras tres iglesias para formar NED Global en 2006. El Pastor Gustavo Chiang dice que su iglesia era la más pequeña de ellas.“Sin embargo, lejos de amilanarnos, nos desafió a ser esa “cuarta pata de la mesa” que sostuviera no solo el Congreso\",\"categories\":[\"Capacitación\",\"conferencia misionera\",\"Iglesia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4tIx0oaYDXRx43c76T8CDh/b80817ffe7ff9986cc7dd29c8f7f68d1/la-iglesia-dio-un-giro-total.jpg\",\"width\":1280,\"height\":788,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:04.789Z"
@@ -15,10 +15,6 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4tIx0oaYDXRx43c76T8CDh/b80817ffe7ff9986cc7dd29c8f7f68d1/la-iglesia-dio-un-giro-total.jpg",
    "width": 1280,
@@ -125,6 +121,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

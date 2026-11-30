@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:09.643Z\"},\"slug\":\"no-se-trata-de-un-salario-sino-de-salvacion\",\"title\":\"No se trata de un salario, sino de salvación\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"“Durante los últimos años, hemos recibido un sueldo parcial por parte de nuestra compañía, pero tomó tiempo y no es común en el mundo BAM que los individuos reciban un pago de sus negocios en el día uno.” – Mateo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QJ8A8O3r9nRzZZAmgxyIt/22375eb3be7df70ea2e5f0a034c66294/2015-10-BAMVAMOS-pdf.png\",\"width\":1019,\"height\":525,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:09.643Z\"},\"slug\":\"no-se-trata-de-un-salario-sino-de-salvacion\",\"title\":\"No se trata de un salario, sino de salvación\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"“Durante los últimos años, hemos recibido un sueldo parcial por parte de nuestra compañía, pero tomó tiempo y no es común en el mundo BAM que los individuos reciban un pago de sus negocios en el día uno.” – Mateo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QJ8A8O3r9nRzZZAmgxyIt/22375eb3be7df70ea2e5f0a034c66294/2015-10-BAMVAMOS-pdf.png\",\"width\":1019,\"height\":525,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:57:09.643Z"
@@ -10,10 +10,6 @@
   "description": "“Durante los últimos años, hemos recibido un sueldo parcial por parte de nuestra compañía, pero tomó tiempo y no es común en el mundo BAM que los individuos reciban un pago de sus negocios en el día uno.” – Mateo",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5QJ8A8O3r9nRzZZAmgxyIt/22375eb3be7df70ea2e5f0a034c66294/2015-10-BAMVAMOS-pdf.png",
    "width": 1019,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
   }
  }
 }

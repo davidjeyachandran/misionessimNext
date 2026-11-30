@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:27.250Z\"},\"slug\":\"la-importancia-del-pastor-en-las-misiones\",\"title\":\"La importancia del pastor en las misiones\",\"publishDate\":\"2012-03-01T00:02:00.000Z\",\"description\":\"Cuando terminé el seminario tenía dos ideas en mi mente: ser pastor de una iglesia grande y llegar a ser líder de mi denominación.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iQNgYMZJxIxse0NmSSP0e/17cbb3dfa33bfde8647f6170a34dcc61/doc-2_5.jpg\",\"width\":197,\"height\":243,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:27.250Z\"},\"slug\":\"la-importancia-del-pastor-en-las-misiones\",\"title\":\"La importancia del pastor en las misiones\",\"publishDate\":\"2012-03-01T00:02:00.000Z\",\"description\":\"Cuando terminé el seminario tenía dos ideas en mi mente: ser pastor de una iglesia grande y llegar a ser líder de mi denominación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iQNgYMZJxIxse0NmSSP0e/17cbb3dfa33bfde8647f6170a34dcc61/doc-2_5.jpg\",\"width\":197,\"height\":243,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:27.250Z"
@@ -10,6 +10,10 @@
   "description": "Cuando terminé el seminario tenía dos ideas en mi mente: ser pastor de una iglesia grande y llegar a ser líder de mi denominación.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5iQNgYMZJxIxse0NmSSP0e/17cbb3dfa33bfde8647f6170a34dcc61/doc-2_5.jpg",
    "width": 197,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/de-pastor-pastor",
-   "title": "De Pastor a Pastor"
   }
  }
 }

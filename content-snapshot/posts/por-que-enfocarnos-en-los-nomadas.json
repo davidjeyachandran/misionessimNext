@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:48.890Z\"},\"slug\":\"por-que-enfocarnos-en-los-nomadas\",\"title\":\"¿Por qué enfocarnos en los nómadas?\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"Mientras el resto del mundo mira con receloa los nómadas como personas problemáticas,pobres y desafortunadas, ellos se ven a símismos como personas orgullosas, libres y capaces de vivir en desiertos y tundras o enlas alturas más aterradoras. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/XyI3N89O61wUG6pkZbqXv/4c6958e0144c1461b5522758b8522966/nomadas.jpg\",\"width\":500,\"height\":382,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/por-que-enfocarnos-en-los-nomadas\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:48.890Z\"},\"slug\":\"por-que-enfocarnos-en-los-nomadas\",\"title\":\"¿Por qué enfocarnos en los nómadas?\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"Mientras el resto del mundo mira con receloa los nómadas como personas problemáticas,pobres y desafortunadas, ellos se ven a símismos como personas orgullosas, libres y capaces de vivir en desiertos y tundras o enlas alturas más aterradoras. \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/XyI3N89O61wUG6pkZbqXv/4c6958e0144c1461b5522758b8522966/nomadas.jpg\",\"width\":500,\"height\":382,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/por-que-enfocarnos-en-los-nomadas\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:17:48.890Z"
@@ -10,10 +10,6 @@
   "description": "Mientras el resto del mundo mira con receloa los nómadas como personas problemáticas,pobres y desafortunadas, ellos se ven a símismos como personas orgullosas, libres y capaces de vivir en desiertos y tundras o enlas alturas más aterradoras. ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/XyI3N89O61wUG6pkZbqXv/4c6958e0144c1461b5522758b8522966/nomadas.jpg",
    "width": 500,
@@ -120,6 +116,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
   }
  }
 }

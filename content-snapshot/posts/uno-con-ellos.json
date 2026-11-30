@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:41.370Z\"},\"slug\":\"uno-con-ellos\",\"title\":\"Uno con ellos\",\"publishDate\":\"2014-05-01T00:12:00.000Z\",\"description\":\"Como discípulos de Cristo, podemos ayudar a nuestros hermanos y hermanas alrededor del mundo que están siendo perseguidos por causa de la fe en Jesucristo, desd\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pbkqpSGnFBlBdAHKlVuFv/31afee4ddd41584da2ca88f183be30bf/doc-12_2.jpg\",\"width\":630,\"height\":353,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:41.370Z\"},\"slug\":\"uno-con-ellos\",\"title\":\"Uno con ellos\",\"publishDate\":\"2014-05-01T00:12:00.000Z\",\"description\":\"Como discípulos de Cristo, podemos ayudar a nuestros hermanos y hermanas alrededor del mundo que están siendo perseguidos por causa de la fe en Jesucristo, desd\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pbkqpSGnFBlBdAHKlVuFv/31afee4ddd41584da2ca88f183be30bf/doc-12_2.jpg\",\"width\":630,\"height\":353,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-29T09:08:41.370Z"
@@ -10,6 +10,10 @@
   "description": "Como discípulos de Cristo, podemos ayudar a nuestros hermanos y hermanas alrededor del mundo que están siendo perseguidos por causa de la fe en Jesucristo, desd",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5pbkqpSGnFBlBdAHKlVuFv/31afee4ddd41584da2ca88f183be30bf/doc-12_2.jpg",
    "width": 630,
@@ -244,10 +248,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
   }
  }
 }

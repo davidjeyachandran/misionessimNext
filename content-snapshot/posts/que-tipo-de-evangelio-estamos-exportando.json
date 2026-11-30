@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:37.137Z\"},\"slug\":\"que-tipo-de-evangelio-estamos-exportando\",\"title\":\"¿Qué Tipo de Evangelio Estamos Exportando?\",\"publishDate\":\"2014-12-01T00:00:00.000Z\",\"description\":\"No nos podemos aislar de la sociedad, somos llamados a transformar comunidades para gloria de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6GcpIHImDbEqzcHuAqV86N/72b70a003fe28f87c0d5ff212f0d356f/2014-12-GlocalVAMOS-pdf.png\",\"width\":932,\"height\":539,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2txb0lJU8SMSJSIRZmCzEn\"},\"slug\":\"/mision-local-y-global\",\"title\":\"Misión Local y Global\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:37.137Z\"},\"slug\":\"que-tipo-de-evangelio-estamos-exportando\",\"title\":\"¿Qué Tipo de Evangelio Estamos Exportando?\",\"publishDate\":\"2014-12-01T00:00:00.000Z\",\"description\":\"No nos podemos aislar de la sociedad, somos llamados a transformar comunidades para gloria de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2txb0lJU8SMSJSIRZmCzEn\"},\"slug\":\"/mision-local-y-global\",\"title\":\"Misión Local y Global\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6GcpIHImDbEqzcHuAqV86N/72b70a003fe28f87c0d5ff212f0d356f/2014-12-GlocalVAMOS-pdf.png\",\"width\":932,\"height\":539,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:37.137Z"
@@ -10,10 +10,6 @@
   "description": "No nos podemos aislar de la sociedad, somos llamados a transformar comunidades para gloria de Dios.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mision-local-y-global",
-   "title": "Misión Local y Global"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6GcpIHImDbEqzcHuAqV86N/72b70a003fe28f87c0d5ff212f0d356f/2014-12-GlocalVAMOS-pdf.png",
    "width": 932,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mision-local-y-global",
+   "title": "Misión Local y Global"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:47.934Z\"},\"slug\":\"no-se-acaba-en-el-aeropuerto\",\"title\":\"No se acaba en el aeropuerto\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"La principal tarea es no olvidarlos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/70Cbf7EojMFa2CELvfxUnv/ac9a158f9fc290e6307a4ec0522d1756/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":776,\"height\":565,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:47.934Z\"},\"slug\":\"no-se-acaba-en-el-aeropuerto\",\"title\":\"No se acaba en el aeropuerto\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"La principal tarea es no olvidarlos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/70Cbf7EojMFa2CELvfxUnv/ac9a158f9fc290e6307a4ec0522d1756/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":776,\"height\":565,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:57:47.934Z"
@@ -10,6 +10,10 @@
   "description": "La principal tarea es no olvidarlos",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/70Cbf7EojMFa2CELvfxUnv/ac9a158f9fc290e6307a4ec0522d1756/2015-12-CuidadoIntegralVAMOS-pdf.png",
    "width": 776,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidado-integral-del-misionero",
-   "title": "Cuidado integral del misionero"
   }
  }
 }

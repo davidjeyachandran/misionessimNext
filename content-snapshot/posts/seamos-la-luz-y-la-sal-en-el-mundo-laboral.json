@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:32.929Z\"},\"slug\":\"seamos-la-luz-y-la-sal-en-el-mundo-laboral\",\"title\":\"Seamos la luz y la sal en el mundo laboral\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"“Que la luz de ustedes alumbre delante de todos, para que todos vean sus buenas obras y glorifiquen a su Padre, que está en los cielos.” Mateo 5:16\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/f2kq0iRT4yRGIPhkGPDIV/3a35e3d61bba9685e67145771de74ef5/pexels-lorena-mart__nez-2320244.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:32.929Z\"},\"slug\":\"seamos-la-luz-y-la-sal-en-el-mundo-laboral\",\"title\":\"Seamos la luz y la sal en el mundo laboral\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"“Que la luz de ustedes alumbre delante de todos, para que todos vean sus buenas obras y glorifiquen a su Padre, que está en los cielos.” Mateo 5:16\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/f2kq0iRT4yRGIPhkGPDIV/3a35e3d61bba9685e67145771de74ef5/pexels-lorena-mart__nez-2320244.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:55:32.929Z"
@@ -10,10 +10,6 @@
   "description": "“Que la luz de ustedes alumbre delante de todos, para que todos vean sus buenas obras y glorifiquen a su Padre, que está en los cielos.” Mateo 5:16",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/f2kq0iRT4yRGIPhkGPDIV/3a35e3d61bba9685e67145771de74ef5/pexels-lorena-mart__nez-2320244.jpg",
    "width": 6000,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

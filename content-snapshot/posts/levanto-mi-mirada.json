@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:20.417Z\"},\"slug\":\"levanto-mi-mirada\",\"title\":\"Levantó mi mirada\",\"publishDate\":\"2024-06-01T00:08:00.000Z\",\"description\":\"No supe por qué me inscribía en este concilio, solo me atrajo el nombre \\\"Concilio Mundial Misionero\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MIPBKvWcN9MVCGiD63A1k/670addf0a7af0701a8f29807ab1091d9/doc-8_4.jpg\",\"width\":462,\"height\":427,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:20.417Z\"},\"slug\":\"levanto-mi-mirada\",\"title\":\"Levantó mi mirada\",\"publishDate\":\"2024-06-01T00:08:00.000Z\",\"description\":\"No supe por qué me inscribía en este concilio, solo me atrajo el nombre \\\"Concilio Mundial Misionero\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MIPBKvWcN9MVCGiD63A1k/670addf0a7af0701a8f29807ab1091d9/doc-8_4.jpg\",\"width\":462,\"height\":427,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:20.417Z"
@@ -10,10 +10,6 @@
   "description": "No supe por qué me inscribía en este concilio, solo me atrajo el nombre \"Concilio Mundial Misionero\".",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/MIPBKvWcN9MVCGiD63A1k/670addf0a7af0701a8f29807ab1091d9/doc-8_4.jpg",
    "width": 462,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

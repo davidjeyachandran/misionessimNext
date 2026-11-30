@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:29.715Z\"},\"slug\":\"usando-la-henna-para-evangelizar\",\"title\":\"Usando la henna para evangelizar\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Estefanía llegó a la India y conoció a Asha, una joven de la casta alta brahmán. Ellas estudiaron hindi todos los días por dos horas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sDhKcMsROP9AlNP7wpOiY/0692725100dea431480adcd5d9075908/sin_titulo_47.png\",\"width\":610,\"height\":484,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:29.715Z\"},\"slug\":\"usando-la-henna-para-evangelizar\",\"title\":\"Usando la henna para evangelizar\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Estefanía llegó a la India y conoció a Asha, una joven de la casta alta brahmán. Ellas estudiaron hindi todos los días por dos horas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sDhKcMsROP9AlNP7wpOiY/0692725100dea431480adcd5d9075908/sin_titulo_47.png\",\"width\":610,\"height\":484,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:36:29.715Z"
@@ -10,6 +10,10 @@
   "description": "Estefanía llegó a la India y conoció a Asha, una joven de la casta alta brahmán. Ellas estudiaron hindi todos los días por dos horas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5sDhKcMsROP9AlNP7wpOiY/0692725100dea431480adcd5d9075908/sin_titulo_47.png",
    "width": 610,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

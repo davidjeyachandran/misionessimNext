@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:57.693Z\"},\"slug\":\"perfil-de-misionero-bam\",\"title\":\"Perfil de misionero BAM\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Los 10 características que destacan una persona de BAM\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1nCu1MqHpLewT08gIqoTX9/a980624fc40aef5ea0e1e4dbb18eac72/2015-10-BAMVAMOS-pdf.png\",\"width\":743,\"height\":492,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:57.693Z\"},\"slug\":\"perfil-de-misionero-bam\",\"title\":\"Perfil de misionero BAM\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Los 10 características que destacan una persona de BAM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1nCu1MqHpLewT08gIqoTX9/a980624fc40aef5ea0e1e4dbb18eac72/2015-10-BAMVAMOS-pdf.png\",\"width\":743,\"height\":492,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:57.693Z"
@@ -10,10 +10,6 @@
   "description": "Los 10 características que destacan una persona de BAM",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1nCu1MqHpLewT08gIqoTX9/a980624fc40aef5ea0e1e4dbb18eac72/2015-10-BAMVAMOS-pdf.png",
    "width": 743,
@@ -354,6 +350,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:54.420Z\"},\"slug\":\"contexto-de-perdidas-y-emociones\",\"title\":\"Contexto de pérdidas y emociones\",\"publishDate\":\"2021-01-05T00:00:00.000Z\",\"description\":\"A continuación, veremos algunas situaciones y emociones que el misionero puede sentir durante una cuarentena como la que estamos atravesando. Ser consciente de estos cambios y pérdidas puede en parte explicar por qué se sienten así:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5fK4hfxAlh60E4WKQ1Vbut/9313b6bb4d972440ca9356767cca650f/sin_titulo_3.png\",\"width\":1126,\"height\":1067,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-01/contexto-de-perdidas-y-emociones\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:54.420Z\"},\"slug\":\"contexto-de-perdidas-y-emociones\",\"title\":\"Contexto de pérdidas y emociones\",\"publishDate\":\"2021-01-05T00:00:00.000Z\",\"description\":\"A continuación, veremos algunas situaciones y emociones que el misionero puede sentir durante una cuarentena como la que estamos atravesando. Ser consciente de estos cambios y pérdidas puede en parte explicar por qué se sienten así:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5fK4hfxAlh60E4WKQ1Vbut/9313b6bb4d972440ca9356767cca650f/sin_titulo_3.png\",\"width\":1126,\"height\":1067,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-01/contexto-de-perdidas-y-emociones\\\">vista</a>\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:56:54.420Z"
@@ -10,10 +10,6 @@
   "description": "A continuación, veremos algunas situaciones y emociones que el misionero puede sentir durante una cuarentena como la que estamos atravesando. Ser consciente de estos cambios y pérdidas puede en parte explicar por qué se sienten así:",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/misiones-en-tiempos-de-crisis",
-   "title": "Misiones en tiempos de crisis"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5fK4hfxAlh60E4WKQ1Vbut/9313b6bb4d972440ca9356767cca650f/sin_titulo_3.png",
    "width": 1126,
@@ -302,6 +298,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/misiones-en-tiempos-de-crisis",
+   "title": "Misiones en tiempos de crisis"
   }
  }
 }

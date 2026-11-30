@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:53.775Z\"},\"slug\":\"aprende-a-decidir-no\",\"title\":\"Aprende a decidir ¡no!\",\"publishDate\":\"2012-07-01T00:10:00.000Z\",\"description\":\"“El agotamiento es una realidad de la vida. Todos lo vivimos en algún momento y aprendemos a decir ‘no’.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4cUJdb9vtCCw7F2VQdNdlJ/cce3d86fe246d3dec245f034b20a9c17/doc-10_4.jpg\",\"width\":364,\"height\":333,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:53.775Z\"},\"slug\":\"aprende-a-decidir-no\",\"title\":\"Aprende a decidir ¡no!\",\"publishDate\":\"2012-07-01T00:10:00.000Z\",\"description\":\"“El agotamiento es una realidad de la vida. Todos lo vivimos en algún momento y aprendemos a decir ‘no’.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4cUJdb9vtCCw7F2VQdNdlJ/cce3d86fe246d3dec245f034b20a9c17/doc-10_4.jpg\",\"width\":364,\"height\":333,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:53.775Z"
@@ -10,10 +10,6 @@
   "description": "“El agotamiento es una realidad de la vida. Todos lo vivimos en algún momento y aprendemos a decir ‘no’.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/agotamiento",
-   "title": "Agotamiento"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4cUJdb9vtCCw7F2VQdNdlJ/cce3d86fe246d3dec245f034b20a9c17/doc-10_4.jpg",
    "width": 364,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
   }
  }
 }

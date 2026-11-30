@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:51.142Z\"},\"slug\":\"una-experiencia-increible-en-india\",\"title\":\"¡Una experiencia increíble en India!\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"Oscar Mejía, interesado en desarrollo comunitario y la Gran Comisión\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1y5UIA9JyxFn7AFBNOz7ac/731cde9148db7b6d971472a660679a6b/pexels-darshak-pandya-574313.jpg\",\"width\":8192,\"height\":5640,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:51.142Z\"},\"slug\":\"una-experiencia-increible-en-india\",\"title\":\"¡Una experiencia increíble en India!\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"Oscar Mejía, interesado en desarrollo comunitario y la Gran Comisión\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1y5UIA9JyxFn7AFBNOz7ac/731cde9148db7b6d971472a660679a6b/pexels-darshak-pandya-574313.jpg\",\"width\":8192,\"height\":5640,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:58:51.142Z"
@@ -10,6 +10,10 @@
   "description": "Oscar Mejía, interesado en desarrollo comunitario y la Gran Comisión",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1y5UIA9JyxFn7AFBNOz7ac/731cde9148db7b6d971472a660679a6b/pexels-darshak-pandya-574313.jpg",
    "width": 8192,
@@ -236,10 +240,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:55.155Z\"},\"slug\":\"adultos-mayores-en-las-misiones\",\"title\":\"Adultos mayores en las misiones\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"La experiencia vivencial de los adultos mayores aplicada contextualmente al momento actual, puede ser una enorme contribución al quehacer misionero de la iglesia contemporánea.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Anr5kgDjqRvGiwkrp0YC/8d17054c833d679a28c3bee009e6767e/adulto_mayor.jpg\",\"width\":662,\"height\":483,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/adultos-mayores-en-las-misiones\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:55.155Z\"},\"slug\":\"adultos-mayores-en-las-misiones\",\"title\":\"Adultos mayores en las misiones\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"La experiencia vivencial de los adultos mayores aplicada contextualmente al momento actual, puede ser una enorme contribución al quehacer misionero de la iglesia contemporánea.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Anr5kgDjqRvGiwkrp0YC/8d17054c833d679a28c3bee009e6767e/adulto_mayor.jpg\",\"width\":662,\"height\":483,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/adultos-mayores-en-las-misiones\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:54:55.155Z"
@@ -10,6 +10,10 @@
   "description": "La experiencia vivencial de los adultos mayores aplicada contextualmente al momento actual, puede ser una enorme contribución al quehacer misionero de la iglesia contemporánea.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3Anr5kgDjqRvGiwkrp0YC/8d17054c833d679a28c3bee009e6767e/adulto_mayor.jpg",
    "width": 662,
@@ -92,10 +96,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
   }
  }
 }

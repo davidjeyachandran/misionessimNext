@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:23.093Z\"},\"slug\":\"ninos-y-mujeres-vendidos-en-tailandia\",\"title\":\"Niños y mujeres vendidos en Tailandia\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Tailandia es el origen, destino y país de tránsito más común para el tráfico de personas según el informe de la Oficina del Ministerio de Trabajo de Asuntos de Trabajo Internacionales de los EE.UU. del 2014.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36wJoV35v67VTOfXt01O2j/d9b6dd6ee413dd5bfd08c4ea46d5770d/pexels-sheep-1845969.jpg\",\"width\":3078,\"height\":2048,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:23.093Z\"},\"slug\":\"ninos-y-mujeres-vendidos-en-tailandia\",\"title\":\"Niños y mujeres vendidos en Tailandia\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Tailandia es el origen, destino y país de tránsito más común para el tráfico de personas según el informe de la Oficina del Ministerio de Trabajo de Asuntos de Trabajo Internacionales de los EE.UU. del 2014.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36wJoV35v67VTOfXt01O2j/d9b6dd6ee413dd5bfd08c4ea46d5770d/pexels-sheep-1845969.jpg\",\"width\":3078,\"height\":2048,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:23.093Z"
@@ -10,10 +10,6 @@
   "description": "Tailandia es el origen, destino y país de tránsito más común para el tráfico de personas según el informe de la Oficina del Ministerio de Trabajo de Asuntos de Trabajo Internacionales de los EE.UU. del 2014.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/36wJoV35v67VTOfXt01O2j/d9b6dd6ee413dd5bfd08c4ea46d5770d/pexels-sheep-1845969.jpg",
    "width": 3078,
@@ -56,6 +52,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
   }
  }
 }

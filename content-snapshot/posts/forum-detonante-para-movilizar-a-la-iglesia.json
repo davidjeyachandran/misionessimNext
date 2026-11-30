@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:33.511Z\"},\"slug\":\"forum-detonante-para-movilizar-a-la-iglesia\",\"title\":\"Fórum detonante para movilizar a la iglesia\",\"publishDate\":\"2024-06-01T00:34:00.000Z\",\"description\":\"Cristian Castro, director ejecutivo de COMIBAM, está emocionado con la convocatoria de 160 pastores de 20 países para el Fórum misionero de pastores en Lima Per\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tfwzvVXweJEwFhto57kUE/76e3755ccd8d2ef7d71827942c194da8/doc-34_4.jpg\",\"width\":999,\"height\":728,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:33.511Z\"},\"slug\":\"forum-detonante-para-movilizar-a-la-iglesia\",\"title\":\"Fórum detonante para movilizar a la iglesia\",\"publishDate\":\"2024-06-01T00:34:00.000Z\",\"description\":\"Cristian Castro, director ejecutivo de COMIBAM, está emocionado con la convocatoria de 160 pastores de 20 países para el Fórum misionero de pastores en Lima Per\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tfwzvVXweJEwFhto57kUE/76e3755ccd8d2ef7d71827942c194da8/doc-34_4.jpg\",\"width\":999,\"height\":728,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:33.511Z"
@@ -10,6 +10,10 @@
   "description": "Cristian Castro, director ejecutivo de COMIBAM, está emocionado con la convocatoria de 160 pastores de 20 países para el Fórum misionero de pastores en Lima Per",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5tfwzvVXweJEwFhto57kUE/76e3755ccd8d2ef7d71827942c194da8/doc-34_4.jpg",
    "width": 999,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

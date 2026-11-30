@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:35.709Z\"},\"slug\":\"el-trafico-esta-a-la-vuelta-de-la-esquina\",\"title\":\"El tráfico está a la vuelta de la esquina\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La esclavitud no es un horror proveniente del pasado; sigue existiendo en todo el mundo, incluso en países desarrollados como Francia y Estados Unidos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1prbfNq73yiRMgJEBdegqN/0aa6329a0f52cbb6491134dab7ce44c8/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":867,\"height\":516,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:35.709Z\"},\"slug\":\"el-trafico-esta-a-la-vuelta-de-la-esquina\",\"title\":\"El tráfico está a la vuelta de la esquina\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La esclavitud no es un horror proveniente del pasado; sigue existiendo en todo el mundo, incluso en países desarrollados como Francia y Estados Unidos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1prbfNq73yiRMgJEBdegqN/0aa6329a0f52cbb6491134dab7ce44c8/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":867,\"height\":516,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:35.709Z"
@@ -10,6 +10,10 @@
   "description": "La esclavitud no es un horror proveniente del pasado; sigue existiendo en todo el mundo, incluso en países desarrollados como Francia y Estados Unidos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1prbfNq73yiRMgJEBdegqN/0aa6329a0f52cbb6491134dab7ce44c8/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 867,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
   }
  }
 }

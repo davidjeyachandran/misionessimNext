@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:40.135Z\"},\"slug\":\"asi-no-lo-hizo-jesus\",\"title\":\"Así NO lo hizo Jesús\",\"publishDate\":\"2012-05-01T00:03:00.000Z\",\"description\":\"Hay una gran diferencia en la manera en que actualmente aprendemos algo y cómo Jesús transfirió (y desea seguir haciéndolo) el Reino a sus seguidores.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/326dBHxnTwL91zkpJ8jPhg/29fd4117d9788323711f7277d3f75e7d/doc-3_3.jpg\",\"width\":333,\"height\":442,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6JAZcyJG9F5oCdfxsKgS0W\"},\"slug\":\"/mentoria\",\"title\":\"Mentoría\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:40.135Z\"},\"slug\":\"asi-no-lo-hizo-jesus\",\"title\":\"Así NO lo hizo Jesús\",\"publishDate\":\"2012-05-01T00:03:00.000Z\",\"description\":\"Hay una gran diferencia en la manera en que actualmente aprendemos algo y cómo Jesús transfirió (y desea seguir haciéndolo) el Reino a sus seguidores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6JAZcyJG9F5oCdfxsKgS0W\"},\"slug\":\"/mentoria\",\"title\":\"Mentoría\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/326dBHxnTwL91zkpJ8jPhg/29fd4117d9788323711f7277d3f75e7d/doc-3_3.jpg\",\"width\":333,\"height\":442,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:40.135Z"
@@ -10,6 +10,10 @@
   "description": "Hay una gran diferencia en la manera en que actualmente aprendemos algo y cómo Jesús transfirió (y desea seguir haciéndolo) el Reino a sus seguidores.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mentoria",
+   "title": "Mentoría"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/326dBHxnTwL91zkpJ8jPhg/29fd4117d9788323711f7277d3f75e7d/doc-3_3.jpg",
    "width": 333,
@@ -376,10 +380,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mentoria",
-   "title": "Mentoría"
   }
  }
 }

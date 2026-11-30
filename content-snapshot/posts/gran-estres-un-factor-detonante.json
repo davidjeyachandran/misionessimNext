@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:51.822Z\"},\"slug\":\"gran-estres-un-factor-detonante\",\"title\":\"Gran estrés, un factor detonante\",\"publishDate\":\"2012-07-01T00:05:00.000Z\",\"description\":\"El estrés es parte de la vida de toda persona.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/75RdlAMHfIUM8Du7fCc2Hj/324fdaa0d534668b13d10725c4dc24ad/doc-5_3.jpg\",\"width\":404,\"height\":338,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:51.822Z\"},\"slug\":\"gran-estres-un-factor-detonante\",\"title\":\"Gran estrés, un factor detonante\",\"publishDate\":\"2012-07-01T00:05:00.000Z\",\"description\":\"El estrés es parte de la vida de toda persona.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/75RdlAMHfIUM8Du7fCc2Hj/324fdaa0d534668b13d10725c4dc24ad/doc-5_3.jpg\",\"width\":404,\"height\":338,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:51.822Z"
@@ -10,10 +10,6 @@
   "description": "El estrés es parte de la vida de toda persona.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/agotamiento",
-   "title": "Agotamiento"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/75RdlAMHfIUM8Du7fCc2Hj/324fdaa0d534668b13d10725c4dc24ad/doc-5_3.jpg",
    "width": 404,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:50.878Z\"},\"slug\":\"curando-fisica-y-espiritualmente\",\"title\":\"Curando física y espiritualmente\",\"publishDate\":\"2020-05-28T07:27:22.000Z\",\"description\":\"Todas las personas tienen necesidades, eso no hay quien lo discuta, y hoy en día, una de las áreas en donde más carencia hay es la salud. Alrededor del mundo, millones de personas carecen de acceso a servicios básicos de salud, tratamiento e incluso, medicamentos. A diario, miles mueren por falta de cuidado y de\",\"categories\":[\"Misiones transculturales\",\"Trabajo\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3TVj5DLUTVXGnHL7KOodnw/f80b25bb59446c7f8f31e12cbe0bd8bd/curando-fisica-y-espiritualmente.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:50.878Z\"},\"slug\":\"curando-fisica-y-espiritualmente\",\"title\":\"Curando física y espiritualmente\",\"publishDate\":\"2020-05-28T07:27:22.000Z\",\"description\":\"Todas las personas tienen necesidades, eso no hay quien lo discuta, y hoy en día, una de las áreas en donde más carencia hay es la salud. Alrededor del mundo, millones de personas carecen de acceso a servicios básicos de salud, tratamiento e incluso, medicamentos. A diario, miles mueren por falta de cuidado y de\",\"categories\":[\"Misiones transculturales\",\"Trabajo\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3TVj5DLUTVXGnHL7KOodnw/f80b25bb59446c7f8f31e12cbe0bd8bd/curando-fisica-y-espiritualmente.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:50.878Z"
@@ -14,10 +14,6 @@
    "Vida espiritual"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/misiones-medicas",
-   "title": "Misiones médicas"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3TVj5DLUTVXGnHL7KOodnw/f80b25bb59446c7f8f31e12cbe0bd8bd/curando-fisica-y-espiritualmente.jpg",
    "width": 1280,
@@ -274,6 +270,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
   }
  }
 }

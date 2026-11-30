@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:40.313Z\"},\"slug\":\"pinturas-caballetes-y-amistades\",\"title\":\"Pinturas, caballetes y amistades\",\"publishDate\":\"2020-02-03T16:49:06.000Z\",\"description\":\"Aprender a usar el arte como un puente para el evangelio ha sido un viaje emocionante, y a veces largo para Laura quien sirve en Kazajistán con IMB. Dios puso Kazajistán en mi corazón cuando estaba en la universidad, desde ahí me tomó 7 años de espera, que el Señor uso para equiparme. Fue ahí\",\"categories\":[\"Misiones transculturales\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RDOnWxhOmABeFHv5TitJN/5fb25ed4f7d3d9e0acebdbabbcca8d15/pinturas-caballetes-y-amistades.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:40.313Z\"},\"slug\":\"pinturas-caballetes-y-amistades\",\"title\":\"Pinturas, caballetes y amistades\",\"publishDate\":\"2020-02-03T16:49:06.000Z\",\"description\":\"Aprender a usar el arte como un puente para el evangelio ha sido un viaje emocionante, y a veces largo para Laura quien sirve en Kazajistán con IMB. Dios puso Kazajistán en mi corazón cuando estaba en la universidad, desde ahí me tomó 7 años de espera, que el Señor uso para equiparme. Fue ahí\",\"categories\":[\"Misiones transculturales\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RDOnWxhOmABeFHv5TitJN/5fb25ed4f7d3d9e0acebdbabbcca8d15/pinturas-caballetes-y-amistades.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:18:40.313Z"
@@ -14,6 +14,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/luz-para-el-medio-oriente",
+   "title": "Luz para el Medio Oriente"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6RDOnWxhOmABeFHv5TitJN/5fb25ed4f7d3d9e0acebdbabbcca8d15/pinturas-caballetes-y-amistades.jpg",
    "width": 1280,
@@ -272,10 +276,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/luz-para-el-medio-oriente",
-   "title": "Luz para el Medio Oriente"
   }
  }
 }

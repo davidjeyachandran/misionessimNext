@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:30.505Z\"},\"slug\":\"dios-empezo-por-mi\",\"title\":\"«Dios empezó por mí»\",\"publishDate\":\"2024-06-01T00:29:00.000Z\",\"description\":\"“Siempre pensé que no era llamado a las misiones, pero sí para enviar y apoyarlas, entonces Dios empezó por mí”, dijo Pastor Helmer Ochante, líder nacional de e\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7rQNTSeubHqx3iBuIMdW16/5e631ecb44872ef49d3904fb874f7c36/doc-29_5.jpg\",\"width\":1552,\"height\":677,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:30.505Z\"},\"slug\":\"dios-empezo-por-mi\",\"title\":\"«Dios empezó por mí»\",\"publishDate\":\"2024-06-01T00:29:00.000Z\",\"description\":\"“Siempre pensé que no era llamado a las misiones, pero sí para enviar y apoyarlas, entonces Dios empezó por mí”, dijo Pastor Helmer Ochante, líder nacional de e\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7rQNTSeubHqx3iBuIMdW16/5e631ecb44872ef49d3904fb874f7c36/doc-29_5.jpg\",\"width\":1552,\"height\":677,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:30.505Z"
@@ -10,10 +10,6 @@
   "description": "“Siempre pensé que no era llamado a las misiones, pero sí para enviar y apoyarlas, entonces Dios empezó por mí”, dijo Pastor Helmer Ochante, líder nacional de e",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7rQNTSeubHqx3iBuIMdW16/5e631ecb44872ef49d3904fb874f7c36/doc-29_5.jpg",
    "width": 1552,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

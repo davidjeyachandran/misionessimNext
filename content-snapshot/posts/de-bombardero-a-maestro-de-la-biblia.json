@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:42.309Z\"},\"slug\":\"de-bombardero-a-maestro-de-la-biblia\",\"title\":\"De bombardero a maestro de la Biblia\",\"publishDate\":\"2014-05-01T00:17:00.000Z\",\"description\":\"“En cierto punto, era más fácil matar a una persona que a una gallina” dijo Alejandro.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Gsy77MEJm84Ef5OwIjV41/ccd7d64d14e6343823228b7dcc5d3f4c/doc-17_3.jpg\",\"width\":527,\"height\":373,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:42.309Z\"},\"slug\":\"de-bombardero-a-maestro-de-la-biblia\",\"title\":\"De bombardero a maestro de la Biblia\",\"publishDate\":\"2014-05-01T00:17:00.000Z\",\"description\":\"“En cierto punto, era más fácil matar a una persona que a una gallina” dijo Alejandro.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Gsy77MEJm84Ef5OwIjV41/ccd7d64d14e6343823228b7dcc5d3f4c/doc-17_3.jpg\",\"width\":527,\"height\":373,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:42.309Z"
@@ -10,10 +10,6 @@
   "description": "“En cierto punto, era más fácil matar a una persona que a una gallina” dijo Alejandro.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/Gsy77MEJm84Ef5OwIjV41/ccd7d64d14e6343823228b7dcc5d3f4c/doc-17_3.jpg",
    "width": 527,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
   }
  }
 }

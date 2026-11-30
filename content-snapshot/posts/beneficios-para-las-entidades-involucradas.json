@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:21.788Z\"},\"slug\":\"beneficios-para-las-entidades-involucradas\",\"title\":\"Beneficios para las Entidades Involucradas\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"Tres Lados del Testimonio\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76Zf4i78E3vNnu2UUwuBYV/3109098d03cf392a14b443209a6e8e12/2014-07-AlianzasVAMOS-pdf.png\",\"width\":638,\"height\":423,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:21.788Z\"},\"slug\":\"beneficios-para-las-entidades-involucradas\",\"title\":\"Beneficios para las Entidades Involucradas\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"Tres Lados del Testimonio\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76Zf4i78E3vNnu2UUwuBYV/3109098d03cf392a14b443209a6e8e12/2014-07-AlianzasVAMOS-pdf.png\",\"width\":638,\"height\":423,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:01:21.788Z"
@@ -10,6 +10,10 @@
   "description": "Tres Lados del Testimonio",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/76Zf4i78E3vNnu2UUwuBYV/3109098d03cf392a14b443209a6e8e12/2014-07-AlianzasVAMOS-pdf.png",
    "width": 638,
@@ -156,10 +160,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alianzas-estrategicas",
-   "title": "Alianzas Estratégicas"
   }
  }
 }

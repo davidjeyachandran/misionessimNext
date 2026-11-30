@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:10.093Z\"},\"slug\":\"por-que-debemos-evangelizar\",\"title\":\"¿Por qué debemos evangelizar?\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"En la vida no hay una experiencia más emocionante y más valiosa espiritualmente que la aventura de compartir a otros de Cristo. Tú puedes ayudar a cambiar tu mundo, llevando a tu familia, a tus amigos y a tus compañeros a Jesucristo. Dondequiera que vayas, vas a encontrar muchas oportunidades de compartir porque la gente quiere y necesita conocer a Dios personalmente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ZwS4MICBVw9p5MwggmIDu/6370f044bcec31130c8e755674a2d3b3/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":864,\"height\":497,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:10.093Z\"},\"slug\":\"por-que-debemos-evangelizar\",\"title\":\"¿Por qué debemos evangelizar?\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"En la vida no hay una experiencia más emocionante y más valiosa espiritualmente que la aventura de compartir a otros de Cristo. Tú puedes ayudar a cambiar tu mundo, llevando a tu familia, a tus amigos y a tus compañeros a Jesucristo. Dondequiera que vayas, vas a encontrar muchas oportunidades de compartir porque la gente quiere y necesita conocer a Dios personalmente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ZwS4MICBVw9p5MwggmIDu/6370f044bcec31130c8e755674a2d3b3/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":864,\"height\":497,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:00:10.093Z"
@@ -10,6 +10,10 @@
   "description": "En la vida no hay una experiencia más emocionante y más valiosa espiritualmente que la aventura de compartir a otros de Cristo. Tú puedes ayudar a cambiar tu mundo, llevando a tu familia, a tus amigos y a tus compañeros a Jesucristo. Dondequiera que vayas, vas a encontrar muchas oportunidades de compartir porque la gente quiere y necesita conocer a Dios personalmente.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ZwS4MICBVw9p5MwggmIDu/6370f044bcec31130c8e755674a2d3b3/2016-08-EvangelismoVAMOS-pdf.png",
    "width": 864,
@@ -312,10 +316,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/evangelismo-eficaz",
-   "title": "Evangelismo eficaz"
   }
  }
 }

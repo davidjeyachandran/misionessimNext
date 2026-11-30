@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:42.897Z\"},\"slug\":\"ser-el-siervo-que-dios-utilice\",\"title\":\"Ser el siervo que Dios utilice\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"“Básicamente, la Iglesia tiene muchas responsabilidades, pero una sola misión: la evangelización y el discipulado de todas las naciones.” Daniel Bacon\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ND8as7vtOfAJh9tyZ4jAR/c5ff8200d30bfbb706e4bc2d01b2e631/pexels-energepiccom-175039.jpg\",\"width\":4608,\"height\":3456,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:42.897Z\"},\"slug\":\"ser-el-siervo-que-dios-utilice\",\"title\":\"Ser el siervo que Dios utilice\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"“Básicamente, la Iglesia tiene muchas responsabilidades, pero una sola misión: la evangelización y el discipulado de todas las naciones.” Daniel Bacon\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ND8as7vtOfAJh9tyZ4jAR/c5ff8200d30bfbb706e4bc2d01b2e631/pexels-energepiccom-175039.jpg\",\"width\":4608,\"height\":3456,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:55:42.897Z"
@@ -10,6 +10,10 @@
   "description": "“Básicamente, la Iglesia tiene muchas responsabilidades, pero una sola misión: la evangelización y el discipulado de todas las naciones.” Daniel Bacon",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ND8as7vtOfAJh9tyZ4jAR/c5ff8200d30bfbb706e4bc2d01b2e631/pexels-energepiccom-175039.jpg",
    "width": 4608,
@@ -156,10 +160,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-pastor-es-clave",
-   "title": "El Pastor es Clave"
   }
  }
 }

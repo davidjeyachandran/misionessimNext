@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:30.695Z\"},\"slug\":\"como-un-equipo-en-campo-de-juego\",\"title\":\"Como un equipo en campo de juego\",\"publishDate\":\"2024-05-29T16:50:52.000Z\",\"description\":\"Antes de venir al campo transcultural, ayuda mucho haber sido parte o haber liderado un equipo en casa (no necesariamente transcultural). La importancia de saber trabajar en un equipo es clave para sumar efectivamente en un equipo en el campo.Es una gran bendición tener un equipo en el campo, muchos no lo tienen, pasan años\",\"categories\":[\"Cuidado integral\",\"Oración\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Dhyl7OnMc4sBr3EGnEHRj/1964f888e4bd4d88f9ade42dccad1284/como-un-equipo-en-campo-de-juego.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:30.695Z\"},\"slug\":\"como-un-equipo-en-campo-de-juego\",\"title\":\"Como un equipo en campo de juego\",\"publishDate\":\"2024-05-29T16:50:52.000Z\",\"description\":\"Antes de venir al campo transcultural, ayuda mucho haber sido parte o haber liderado un equipo en casa (no necesariamente transcultural). La importancia de saber trabajar en un equipo es clave para sumar efectivamente en un equipo en el campo.Es una gran bendición tener un equipo en el campo, muchos no lo tienen, pasan años\",\"categories\":[\"Cuidado integral\",\"Oración\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Dhyl7OnMc4sBr3EGnEHRj/1964f888e4bd4d88f9ade42dccad1284/como-un-equipo-en-campo-de-juego.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:30.695Z"
@@ -14,10 +14,6 @@
    "Trabajo en equipo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4Dhyl7OnMc4sBr3EGnEHRj/1964f888e4bd4d88f9ade42dccad1284/como-un-equipo-en-campo-de-juego.jpg",
    "width": 1279,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
   }
  }
 }

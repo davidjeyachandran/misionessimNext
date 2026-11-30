@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:50.117Z\"},\"slug\":\"un-pueblo-lleno-de-temor\",\"title\":\"Un pueblo lleno de temor\",\"publishDate\":\"2015-02-01T00:17:00.000Z\",\"description\":\"Muchos de quienes escriben sobre el tema del Islam han tratado de encontrar la palabra que mejor describa a esta, que es la religión de crecimiento más acelerad\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pOiTQv7AjI9b7EmWfXhmh/ed399698481fcc4fee1b6f96cf4bf0fe/doc-17_3.png\",\"width\":732,\"height\":416,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:50.117Z\"},\"slug\":\"un-pueblo-lleno-de-temor\",\"title\":\"Un pueblo lleno de temor\",\"publishDate\":\"2015-02-01T00:17:00.000Z\",\"description\":\"Muchos de quienes escriben sobre el tema del Islam han tratado de encontrar la palabra que mejor describa a esta, que es la religión de crecimiento más acelerad\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pOiTQv7AjI9b7EmWfXhmh/ed399698481fcc4fee1b6f96cf4bf0fe/doc-17_3.png\",\"width\":732,\"height\":416,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:50.117Z"
@@ -10,10 +10,6 @@
   "description": "Muchos de quienes escriben sobre el tema del Islam han tratado de encontrar la palabra que mejor describa a esta, que es la religión de crecimiento más acelerad",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5pOiTQv7AjI9b7EmWfXhmh/ed399698481fcc4fee1b6f96cf4bf0fe/doc-17_3.png",
    "width": 732,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

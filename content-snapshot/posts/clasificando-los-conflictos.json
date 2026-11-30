@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:17.689Z\"},\"slug\":\"clasificando-los-conflictos\",\"title\":\"Clasificando los conflictos\",\"publishDate\":\"2012-01-01T00:05:00.000Z\",\"description\":\"La siguiente lista es del libro Building Teams, Building People. De acuerdo al orden decreciente de dificultad por resolver.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1sInTO6JXouzaSQGf6JeUt/96a8f85a02b303e61ed23980946076e1/doc-5_3.jpg\",\"width\":516,\"height\":369,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:17.689Z\"},\"slug\":\"clasificando-los-conflictos\",\"title\":\"Clasificando los conflictos\",\"publishDate\":\"2012-01-01T00:05:00.000Z\",\"description\":\"La siguiente lista es del libro Building Teams, Building People. De acuerdo al orden decreciente de dificultad por resolver.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1sInTO6JXouzaSQGf6JeUt/96a8f85a02b303e61ed23980946076e1/doc-5_3.jpg\",\"width\":516,\"height\":369,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:17.689Z"
@@ -10,10 +10,6 @@
   "description": "La siguiente lista es del libro Building Teams, Building People. De acuerdo al orden decreciente de dificultad por resolver.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/resolucion-de-conflictos",
-   "title": "Resolución de Conflictos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1sInTO6JXouzaSQGf6JeUt/96a8f85a02b303e61ed23980946076e1/doc-5_3.jpg",
    "width": 516,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
   }
  }
 }

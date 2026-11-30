@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:06.978Z\"},\"slug\":\"tratamiento-de-mariama\",\"title\":\"Tratamiento de Mariama\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El cuidado oncológico de Mariama vienecon la esperanza del evangelio en Nigeria.En Galmi, el enfoque es curar a la personacompleta, no solo el cuerpo.Mariama tiene veinte años. Está casadapero no tiene hijos. Hace seis meses fuediagnosticada con coriocarcinoma, un tipo decáncer en su útero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1mW0GV8SQraBaj2NEJX98q/a5c7a9509ff87a6defcf5a9fdb70032b/mariama.jpg\",\"width\":1065,\"height\":364,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/tratamiento-de-mariama\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:06.978Z\"},\"slug\":\"tratamiento-de-mariama\",\"title\":\"Tratamiento de Mariama\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El cuidado oncológico de Mariama vienecon la esperanza del evangelio en Nigeria.En Galmi, el enfoque es curar a la personacompleta, no solo el cuerpo.Mariama tiene veinte años. Está casadapero no tiene hijos. Hace seis meses fuediagnosticada con coriocarcinoma, un tipo decáncer en su útero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1mW0GV8SQraBaj2NEJX98q/a5c7a9509ff87a6defcf5a9fdb70032b/mariama.jpg\",\"width\":1065,\"height\":364,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/tratamiento-de-mariama\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:18:06.978Z"
@@ -10,6 +10,10 @@
   "description": "El cuidado oncológico de Mariama vienecon la esperanza del evangelio en Nigeria.En Galmi, el enfoque es curar a la personacompleta, no solo el cuerpo.Mariama tiene veinte años. Está casadapero no tiene hijos. Hace seis meses fuediagnosticada con coriocarcinoma, un tipo decáncer en su útero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1mW0GV8SQraBaj2NEJX98q/a5c7a9509ff87a6defcf5a9fdb70032b/mariama.jpg",
    "width": 1065,
@@ -92,10 +96,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-medicas",
-   "title": "Misiones médicas"
   }
  }
 }

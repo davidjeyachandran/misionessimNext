@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:12.574Z\"},\"slug\":\"la-fidelidad-de-dios-en-mis-giros-inesperados\",\"title\":\"La fidelidad de Dios en mis giros inesperados\",\"publishDate\":\"2026-12-01T00:07:00.000Z\",\"description\":\"No estoy caminando los caminos que alguna vez pensé que recorrería… y, sin embargo, estoy profundamente agradecida por su fidelidad al recordarme su verdad: que\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WRUERDPraOtgrPqw4TA5K/e84e0e45971a45a57847aca59e4c5580/doc-7_3.jpg\",\"width\":553,\"height\":552,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:12.574Z\"},\"slug\":\"la-fidelidad-de-dios-en-mis-giros-inesperados\",\"title\":\"La fidelidad de Dios en mis giros inesperados\",\"publishDate\":\"2026-12-01T00:07:00.000Z\",\"description\":\"No estoy caminando los caminos que alguna vez pensé que recorrería… y, sin embargo, estoy profundamente agradecida por su fidelidad al recordarme su verdad: que\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WRUERDPraOtgrPqw4TA5K/e84e0e45971a45a57847aca59e4c5580/doc-7_3.jpg\",\"width\":553,\"height\":552,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-30T00:13:12.574Z"
@@ -11,8 +11,8 @@
   "categories": null,
   "tags": null,
   "revista": {
-   "slug": "expectativas-vs-realidad",
-   "title": "Expectativas vs Realidad"
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
   },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6WRUERDPraOtgrPqw4TA5K/e84e0e45971a45a57847aca59e4c5580/doc-7_3.jpg",

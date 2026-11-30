@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:22.455Z\"},\"slug\":\"resultados-que-perduran\",\"title\":\"Resultados que perduran\",\"publishDate\":\"2020-10-30T00:00:00.000Z\",\"description\":\"Resultados que perduran\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4f2lIAnV4PFujJJTDPCG6Q/5ac9e365f3613ae941b919e728b0a90b/manzana.jpg\",\"width\":1281,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/resultados-que-perduran\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"3AH08KIHkX9cEIKXDCtsMs\"},\"slug\":\"/traduccion-bibilica\",\"title\":\"Traducción Biblica\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:22.455Z\"},\"slug\":\"resultados-que-perduran\",\"title\":\"Resultados que perduran\",\"publishDate\":\"2020-10-30T00:00:00.000Z\",\"description\":\"Resultados que perduran\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3AH08KIHkX9cEIKXDCtsMs\"},\"slug\":\"/traduccion-bibilica\",\"title\":\"Traducción Biblica\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4f2lIAnV4PFujJJTDPCG6Q/5ac9e365f3613ae941b919e728b0a90b/manzana.jpg\",\"width\":1281,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/resultados-que-perduran\\\">vista</a>\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:56:22.455Z"
@@ -10,10 +10,6 @@
   "description": "Resultados que perduran",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/traduccion-bibilica",
-   "title": "Traducción Biblica"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4f2lIAnV4PFujJJTDPCG6Q/5ac9e365f3613ae941b919e728b0a90b/manzana.jpg",
    "width": 1281,
@@ -284,6 +280,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/traduccion-bibilica",
+   "title": "Traducción Biblica"
   }
  }
 }

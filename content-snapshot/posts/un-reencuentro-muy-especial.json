@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:17.755Z\"},\"slug\":\"un-reencuentro-muy-especial\",\"title\":\"Un reencuentro muy especial\",\"publishDate\":\"2020-10-12T00:00:00.000Z\",\"description\":\"Este año nos tocaba nuestro tiempo de licencia en el Reino Unido para visitar a nuestras familias, iglesias enviadoras, sustentadores y amigos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4lW2o3SvVynOxiRsTLjw3f/17de90d6e9ee3511a68208a9e2246976/pablo-ruth-turner.jpg\",\"width\":912,\"height\":628,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/un-reencuentro-muy-especial\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:17.755Z\"},\"slug\":\"un-reencuentro-muy-especial\",\"title\":\"Un reencuentro muy especial\",\"publishDate\":\"2020-10-12T00:00:00.000Z\",\"description\":\"Este año nos tocaba nuestro tiempo de licencia en el Reino Unido para visitar a nuestras familias, iglesias enviadoras, sustentadores y amigos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4lW2o3SvVynOxiRsTLjw3f/17de90d6e9ee3511a68208a9e2246976/pablo-ruth-turner.jpg\",\"width\":912,\"height\":628,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/un-reencuentro-muy-especial\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:55:17.755Z"
@@ -10,6 +10,10 @@
   "description": "Este año nos tocaba nuestro tiempo de licencia en el Reino Unido para visitar a nuestras familias, iglesias enviadoras, sustentadores y amigos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4lW2o3SvVynOxiRsTLjw3f/17de90d6e9ee3511a68208a9e2246976/pablo-ruth-turner.jpg",
    "width": 912,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/matrimonio-misionero",
-   "title": "Matrimonio misionero"
   }
  }
 }

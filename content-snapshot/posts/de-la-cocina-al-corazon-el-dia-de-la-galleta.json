@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.379Z\"},\"slug\":\"de-la-cocina-al-corazon-el-dia-de-la-galleta\",\"title\":\"De la cocina al corazón: El Día de la Galleta\",\"publishDate\":\"2026-09-01T00:24:00.000Z\",\"description\":\"Dos misioneras de SIM en Lima, Perú, preparan galletas navideñas e invitan a sus vecinos y amigos a decorarlas desde hace diez años.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2KCvAISKkwgLzitdHLjUrY/a65f0ed21621d516caa98e6b5c8114e3/doc-24_3.jpg\",\"width\":588,\"height\":664,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.379Z\"},\"slug\":\"de-la-cocina-al-corazon-el-dia-de-la-galleta\",\"title\":\"De la cocina al corazón: El Día de la Galleta\",\"publishDate\":\"2026-09-01T00:24:00.000Z\",\"description\":\"Dos misioneras de SIM en Lima, Perú, preparan galletas navideñas e invitan a sus vecinos y amigos a decorarlas desde hace diez años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2KCvAISKkwgLzitdHLjUrY/a65f0ed21621d516caa98e6b5c8114e3/doc-24_3.jpg\",\"width\":588,\"height\":664,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:17:27.379Z"
@@ -10,6 +10,10 @@
   "description": "Dos misioneras de SIM en Lima, Perú, preparan galletas navideñas e invitan a sus vecinos y amigos a decorarlas desde hace diez años.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2KCvAISKkwgLzitdHLjUrY/a65f0ed21621d516caa98e6b5c8114e3/doc-24_3.jpg",
    "width": 588,
@@ -148,10 +152,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

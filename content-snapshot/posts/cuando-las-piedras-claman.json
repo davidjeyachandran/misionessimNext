@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:56.620Z\"},\"slug\":\"cuando-las-piedras-claman\",\"title\":\"Cuando las piedras claman\",\"publishDate\":\"2015-02-01T00:31:00.000Z\",\"description\":\"Soy líder de jóvenes en mi iglesia local, me encontraba de viaje exploratorio al sur del continente viven muchos musulmanes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/61nBd78hBrOScJfkIBl21n/943d3962ae588a80034d3482de60ed66/doc-31_3.png\",\"width\":202,\"height\":362,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:56.620Z\"},\"slug\":\"cuando-las-piedras-claman\",\"title\":\"Cuando las piedras claman\",\"publishDate\":\"2015-02-01T00:31:00.000Z\",\"description\":\"Soy líder de jóvenes en mi iglesia local, me encontraba de viaje exploratorio al sur del continente viven muchos musulmanes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/61nBd78hBrOScJfkIBl21n/943d3962ae588a80034d3482de60ed66/doc-31_3.png\",\"width\":202,\"height\":362,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:56.620Z"
@@ -10,6 +10,10 @@
   "description": "Soy líder de jóvenes en mi iglesia local, me encontraba de viaje exploratorio al sur del continente viven muchos musulmanes.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/61nBd78hBrOScJfkIBl21n/943d3962ae588a80034d3482de60ed66/doc-31_3.png",
    "width": 202,
@@ -64,10 +68,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

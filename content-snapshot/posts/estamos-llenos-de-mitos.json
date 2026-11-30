@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:31.864Z\"},\"slug\":\"estamos-llenos-de-mitos\",\"title\":\"Estamos llenos de mitos\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"Sobre la soltería, como muchas otras cosas, también se han creado ciertos mitos que se transmiten de generación en generación, teniendo un impacto negativo en la vida de quienes viven esta etapa.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ErrEapPNrIYnpbTLwNOij/b893357eca357df7b8099a873fc99846/2016-04-SolteriaVAMOS-pdf.png\",\"width\":739,\"height\":494,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:31.864Z\"},\"slug\":\"estamos-llenos-de-mitos\",\"title\":\"Estamos llenos de mitos\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"Sobre la soltería, como muchas otras cosas, también se han creado ciertos mitos que se transmiten de generación en generación, teniendo un impacto negativo en la vida de quienes viven esta etapa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ErrEapPNrIYnpbTLwNOij/b893357eca357df7b8099a873fc99846/2016-04-SolteriaVAMOS-pdf.png\",\"width\":739,\"height\":494,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:58:31.864Z"
@@ -10,6 +10,10 @@
   "description": "Sobre la soltería, como muchas otras cosas, también se han creado ciertos mitos que se transmiten de generación en generación, teniendo un impacto negativo en la vida de quienes viven esta etapa.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria-un-regalo",
+   "title": "La soltería, un regalo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5ErrEapPNrIYnpbTLwNOij/b893357eca357df7b8099a873fc99846/2016-04-SolteriaVAMOS-pdf.png",
    "width": 739,
@@ -96,10 +100,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria-un-regalo",
-   "title": "La soltería, un regalo"
   }
  }
 }

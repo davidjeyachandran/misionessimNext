@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:17.268Z\"},\"slug\":\"su-amor-nos-impulsa\",\"title\":\"Su amor nos impulsa\",\"publishDate\":\"2024-06-01T00:02:00.000Z\",\"description\":\"Los niños desfilan vestidos con trajes típicos de todo el mundo. Los jóvenes llevan banderas que representan a muchas zonas donde aún no se conoce a Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Kh0vXHP7Yyt4hG9Yo3kgl/cb02fd132ec5adbf53c362a4ab5b0e29/doc-2_7.jpg\",\"width\":331,\"height\":468,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:17.268Z\"},\"slug\":\"su-amor-nos-impulsa\",\"title\":\"Su amor nos impulsa\",\"publishDate\":\"2024-06-01T00:02:00.000Z\",\"description\":\"Los niños desfilan vestidos con trajes típicos de todo el mundo. Los jóvenes llevan banderas que representan a muchas zonas donde aún no se conoce a Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Kh0vXHP7Yyt4hG9Yo3kgl/cb02fd132ec5adbf53c362a4ab5b0e29/doc-2_7.jpg\",\"width\":331,\"height\":468,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:17.268Z"
@@ -10,10 +10,6 @@
   "description": "Los niños desfilan vestidos con trajes típicos de todo el mundo. Los jóvenes llevan banderas que representan a muchas zonas donde aún no se conoce a Cristo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/Kh0vXHP7Yyt4hG9Yo3kgl/cb02fd132ec5adbf53c362a4ab5b0e29/doc-2_7.jpg",
    "width": 331,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

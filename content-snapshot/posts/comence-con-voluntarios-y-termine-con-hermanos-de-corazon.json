@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:19.474Z\"},\"slug\":\"comence-con-voluntarios-y-termine-con-hermanos-de-corazon\",\"title\":\"Comencé con voluntarios y terminé con hermanos de corazón\",\"publishDate\":\"2020-09-29T00:29:34.000Z\",\"description\":\"Isabel de Reyes habla sobre su experiencia liderando voluntarios con el Congreso COMIBAM. La experiencia que tuve con este maravilloso grupo fue una gran bendición de nuestro Señor Padre. Trabajar con tantas culturas, idiosincrasias, costumbres y lenguajes diferentes pero unidos en El Amor de Dios y nuestros deseos de Servir a otros. El encargarme del\",\"categories\":[\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62Ci68r9GFrhSikvQySdg1/758eb92311e2b634cf490308a783c370/comence-con-voluntarios-y-termine-con-hermanos-de-corazon.jpg\",\"width\":1279,\"height\":956,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:19.474Z\"},\"slug\":\"comence-con-voluntarios-y-termine-con-hermanos-de-corazon\",\"title\":\"Comencé con voluntarios y terminé con hermanos de corazón\",\"publishDate\":\"2020-09-29T00:29:34.000Z\",\"description\":\"Isabel de Reyes habla sobre su experiencia liderando voluntarios con el Congreso COMIBAM. La experiencia que tuve con este maravilloso grupo fue una gran bendición de nuestro Señor Padre. Trabajar con tantas culturas, idiosincrasias, costumbres y lenguajes diferentes pero unidos en El Amor de Dios y nuestros deseos de Servir a otros. El encargarme del\",\"categories\":[\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62Ci68r9GFrhSikvQySdg1/758eb92311e2b634cf490308a783c370/comence-con-voluntarios-y-termine-con-hermanos-de-corazon.jpg\",\"width\":1279,\"height\":956,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:19.474Z"
@@ -13,10 +13,6 @@
    "Voluntariado"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/voluntariado",
-   "title": "Voluntariado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/62Ci68r9GFrhSikvQySdg1/758eb92311e2b634cf490308a783c370/comence-con-voluntarios-y-termine-con-hermanos-de-corazon.jpg",
    "width": 1279,
@@ -289,6 +285,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
   }
  }
 }

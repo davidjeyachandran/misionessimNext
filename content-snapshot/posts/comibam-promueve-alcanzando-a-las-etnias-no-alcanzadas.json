@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:20.723Z\"},\"slug\":\"comibam-promueve-alcanzando-a-las-etnias-no-alcanzadas\",\"title\":\"COMIBAM promueve alcanzando a las etnias no alcanzadas\",\"publishDate\":\"2024-06-10T16:22:13.000Z\",\"description\":\"Cada país con un grupo nacional de COMIBAM recibió el reto de enfocarse en una cantidad de los no alcanzados.COMHINA (COMIBAM en EE. UU) plantea el reto de movilizar a la iglesia y alcanzar a 114 de esas 7 mil etnias, dijo Julio Moromisato, director ejecutivo de COMHINA.Lo que quieren hacer es tarjetas de oración\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Llamado\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1k3pz2NHnRAiaqn35KaSsn/068b4ec61a07a38e9e6ce8f50c816e52/comibam-promueve-alcanzando-a-las-etnias-no-alcanzadas.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:20.723Z\"},\"slug\":\"comibam-promueve-alcanzando-a-las-etnias-no-alcanzadas\",\"title\":\"COMIBAM promueve alcanzando a las etnias no alcanzadas\",\"publishDate\":\"2024-06-10T16:22:13.000Z\",\"description\":\"Cada país con un grupo nacional de COMIBAM recibió el reto de enfocarse en una cantidad de los no alcanzados.COMHINA (COMIBAM en EE. UU) plantea el reto de movilizar a la iglesia y alcanzar a 114 de esas 7 mil etnias, dijo Julio Moromisato, director ejecutivo de COMHINA.Lo que quieren hacer es tarjetas de oración\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Llamado\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1k3pz2NHnRAiaqn35KaSsn/068b4ec61a07a38e9e6ce8f50c816e52/comibam-promueve-alcanzando-a-las-etnias-no-alcanzadas.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:20.723Z"
@@ -14,10 +14,6 @@
    "No alcanzados"
   ],
   "tags": null,
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1k3pz2NHnRAiaqn35KaSsn/068b4ec61a07a38e9e6ce8f50c816e52/comibam-promueve-alcanzando-a-las-etnias-no-alcanzadas.jpg",
    "width": 1280,
@@ -154,6 +150,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
   }
  }
 }

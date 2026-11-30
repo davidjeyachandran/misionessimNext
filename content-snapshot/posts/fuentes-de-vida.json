@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:21.040Z\"},\"slug\":\"fuentes-de-vida\",\"title\":\"Fuentes de Vida\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"El Alivio y el Desarrollo Abren Puertas en las Áreas Musulmanas\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/OCkPY9DhqMWaRGyOlc5Eh/92f6996dccfba66b5fee3be4714799b2/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":550,\"height\":503,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:21.040Z\"},\"slug\":\"fuentes-de-vida\",\"title\":\"Fuentes de Vida\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"El Alivio y el Desarrollo Abren Puertas en las Áreas Musulmanas\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/OCkPY9DhqMWaRGyOlc5Eh/92f6996dccfba66b5fee3be4714799b2/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":550,\"height\":503,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:43:21.040Z"
@@ -10,6 +10,10 @@
   "description": "El Alivio y el Desarrollo Abren Puertas en las Áreas Musulmanas",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/OCkPY9DhqMWaRGyOlc5Eh/92f6996dccfba66b5fee3be4714799b2/2014-02-DesarollocomunitarioVAMOS-pdf.png",
    "width": 550,
@@ -214,10 +218,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/desarrollo-comunitario",
-   "title": "Desarrollo Comunitario"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:53.777Z\"},\"slug\":\"no-es-un-juego\",\"title\":\"No es un juego\",\"publishDate\":\"2015-02-01T00:26:00.000Z\",\"description\":\"“Me encontraba liderando un grupo de latinos en un viaje en una zona musulmana, cuando un día el pastor que sirve ahí, quién era latino también, me dijo: “Sígue\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg\",\"width\":543,\"height\":768,\"description\":\"Conociendo el Mundo Musulmán: 2015 febrero\"},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:53.777Z\"},\"slug\":\"no-es-un-juego\",\"title\":\"No es un juego\",\"publishDate\":\"2015-02-01T00:26:00.000Z\",\"description\":\"“Me encontraba liderando un grupo de latinos en un viaje en una zona musulmana, cuando un día el pastor que sirve ahí, quién era latino también, me dijo: “Sígue\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg\",\"width\":543,\"height\":768,\"description\":\"Conociendo el Mundo Musulmán: 2015 febrero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:53.777Z"
@@ -10,10 +10,6 @@
   "description": "“Me encontraba liderando un grupo de latinos en un viaje en una zona musulmana, cuando un día el pastor que sirve ahí, quién era latino también, me dijo: “Sígue",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg",
    "width": 543,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

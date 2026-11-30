@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:18.243Z\"},\"slug\":\"ventajas-de-una-conferencia-misionera\",\"title\":\"Ventajas de una conferencia misionera\",\"publishDate\":\"2024-06-01T00:05:00.000Z\",\"description\":\"Una conferencia misionera anual puede llegar a ser una experiencia extraordinaria y un tremendo impacto en la vida de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4van4XdH80mt9hqMBLzjif/08dfdeba08937663ea07239c71ac3e1f/doc-5_3.jpg\",\"width\":635,\"height\":666,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:18.243Z\"},\"slug\":\"ventajas-de-una-conferencia-misionera\",\"title\":\"Ventajas de una conferencia misionera\",\"publishDate\":\"2024-06-01T00:05:00.000Z\",\"description\":\"Una conferencia misionera anual puede llegar a ser una experiencia extraordinaria y un tremendo impacto en la vida de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4van4XdH80mt9hqMBLzjif/08dfdeba08937663ea07239c71ac3e1f/doc-5_3.jpg\",\"width\":635,\"height\":666,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:18.243Z"
@@ -10,10 +10,6 @@
   "description": "Una conferencia misionera anual puede llegar a ser una experiencia extraordinaria y un tremendo impacto en la vida de la iglesia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4van4XdH80mt9hqMBLzjif/08dfdeba08937663ea07239c71ac3e1f/doc-5_3.jpg",
    "width": 635,
@@ -68,6 +64,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

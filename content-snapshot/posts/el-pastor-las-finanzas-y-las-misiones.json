@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:28.722Z\"},\"slug\":\"el-pastor-las-finanzas-y-las-misiones\",\"title\":\"El pastor, las finanzas y las misiones\",\"publishDate\":\"2012-03-01T00:05:00.000Z\",\"description\":\"El pastor Wilhan Gomes, dice que cuando habla con sus colegas pastores sobre el involucramiento financiero de sus iglesias en misiones la respuesta es casi la m\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1BPNl82nyaHuXOA3uELmQk/b27aafa318c7493863a7946012dc4f4c/doc-5_3.png\",\"width\":288,\"height\":325,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:28.722Z\"},\"slug\":\"el-pastor-las-finanzas-y-las-misiones\",\"title\":\"El pastor, las finanzas y las misiones\",\"publishDate\":\"2012-03-01T00:05:00.000Z\",\"description\":\"El pastor Wilhan Gomes, dice que cuando habla con sus colegas pastores sobre el involucramiento financiero de sus iglesias en misiones la respuesta es casi la m\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1BPNl82nyaHuXOA3uELmQk/b27aafa318c7493863a7946012dc4f4c/doc-5_3.png\",\"width\":288,\"height\":325,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:28.722Z"
@@ -10,6 +10,10 @@
   "description": "El pastor Wilhan Gomes, dice que cuando habla con sus colegas pastores sobre el involucramiento financiero de sus iglesias en misiones la respuesta es casi la m",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1BPNl82nyaHuXOA3uELmQk/b27aafa318c7493863a7946012dc4f4c/doc-5_3.png",
    "width": 288,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/de-pastor-pastor",
-   "title": "De Pastor a Pastor"
   }
  }
 }

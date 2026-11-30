@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:00.044Z\"},\"slug\":\"haz-un-viaje-exitoso\",\"title\":\"Haz Un Viaje Exitoso\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"“Hay un peligro en la comunicación transcultural del Evangelio, sobre todo si no se conoce bien el idioma y la cultura de la gente. Sin querer pueden haber malentendidos graves que obstaculizan después el ministerio de misioneros que están trabajando a largo plazo entre la gente. Por eso pienso, que una preparación básica intercultural y un acompañamiento cercano por personas, que conocen bien la otra cultura, son importantes para el éxito de tales viajes.” Jürgen Schmidt, misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vCduuKb84hngbZnmNVXu/6d0f7288dbb29714cff4688eb9103d93/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":213,\"height\":298,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:00.044Z\"},\"slug\":\"haz-un-viaje-exitoso\",\"title\":\"Haz Un Viaje Exitoso\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"“Hay un peligro en la comunicación transcultural del Evangelio, sobre todo si no se conoce bien el idioma y la cultura de la gente. Sin querer pueden haber malentendidos graves que obstaculizan después el ministerio de misioneros que están trabajando a largo plazo entre la gente. Por eso pienso, que una preparación básica intercultural y un acompañamiento cercano por personas, que conocen bien la otra cultura, son importantes para el éxito de tales viajes.” Jürgen Schmidt, misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vCduuKb84hngbZnmNVXu/6d0f7288dbb29714cff4688eb9103d93/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":213,\"height\":298,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:59:00.044Z"
@@ -10,6 +10,10 @@
   "description": "“Hay un peligro en la comunicación transcultural del Evangelio, sobre todo si no se conoce bien el idioma y la cultura de la gente. Sin querer pueden haber malentendidos graves que obstaculizan después el ministerio de misioneros que están trabajando a largo plazo entre la gente. Por eso pienso, que una preparación básica intercultural y un acompañamiento cercano por personas, que conocen bien la otra cultura, son importantes para el éxito de tales viajes.” Jürgen Schmidt, misionero",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6vCduuKb84hngbZnmNVXu/6d0f7288dbb29714cff4688eb9103d93/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
    "width": 213,
@@ -166,10 +170,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
   }
  }
 }

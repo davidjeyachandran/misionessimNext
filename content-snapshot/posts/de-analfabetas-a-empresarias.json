@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:31.272Z\"},\"slug\":\"de-analfabetas-a-empresarias\",\"title\":\"De Analfabetas a Empresarias\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"Imagina por un momento como se vería tu día si no pudieras leer o escribir.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5BwmumPfwYu58j23IfUxqF/cb0058e76420c984aaa1cc3a40bf0a70/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":611,\"height\":499,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:31.272Z\"},\"slug\":\"de-analfabetas-a-empresarias\",\"title\":\"De Analfabetas a Empresarias\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"Imagina por un momento como se vería tu día si no pudieras leer o escribir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5BwmumPfwYu58j23IfUxqF/cb0058e76420c984aaa1cc3a40bf0a70/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":611,\"height\":499,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:58:31.272Z"
@@ -10,10 +10,6 @@
   "description": "Imagina por un momento como se vería tu día si no pudieras leer o escribir.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/desarrollo-comunitario",
-   "title": "Desarrollo Comunitario"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5BwmumPfwYu58j23IfUxqF/cb0058e76420c984aaa1cc3a40bf0a70/2014-02-DesarollocomunitarioVAMOS-pdf.png",
    "width": 611,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:06.887Z\"},\"slug\":\"conociendo-un-htc-0\",\"title\":\"Conociendo a un HTC\",\"publishDate\":\"2020-09-21T00:00:00.000Z\",\"description\":\"La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de latercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11wCYwquHe4ciu7nBIi71N/2f78af5befb64df97a34d99622cf6aa2/ninos_en_nieve_0.jpg\",\"width\":325,\"height\":337,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/conociendo-un-htc-0\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:06.887Z\"},\"slug\":\"conociendo-un-htc-0\",\"title\":\"Conociendo a un HTC\",\"publishDate\":\"2020-09-21T00:00:00.000Z\",\"description\":\"La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de latercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11wCYwquHe4ciu7nBIi71N/2f78af5befb64df97a34d99622cf6aa2/ninos_en_nieve_0.jpg\",\"width\":325,\"height\":337,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/conociendo-un-htc-0\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:19:06.887Z"
@@ -10,10 +10,6 @@
   "description": "La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de latercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/11wCYwquHe4ciu7nBIi71N/2f78af5befb64df97a34d99622cf6aa2/ninos_en_nieve_0.jpg",
    "width": 325,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

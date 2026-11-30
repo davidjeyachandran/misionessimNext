@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:54.252Z\"},\"slug\":\"karaoke-para-cristo\",\"title\":\"Karaoke para Cristo\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"En este país vemos lugares de karaoke porque a la gente le encanta la música y le fascina cantar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2MSwrslzqgmxdxHMET8jn7/19d7f2a35fbef4baf7786bca70c99b16/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":1123,\"height\":564,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:54.252Z\"},\"slug\":\"karaoke-para-cristo\",\"title\":\"Karaoke para Cristo\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"En este país vemos lugares de karaoke porque a la gente le encanta la música y le fascina cantar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2MSwrslzqgmxdxHMET8jn7/19d7f2a35fbef4baf7786bca70c99b16/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":1123,\"height\":564,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:54.252Z"
@@ -10,6 +10,10 @@
   "description": "En este país vemos lugares de karaoke porque a la gente le encanta la música y le fascina cantar.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2MSwrslzqgmxdxHMET8jn7/19d7f2a35fbef4baf7786bca70c99b16/2016-08-EvangelismoVAMOS-pdf.png",
    "width": 1123,
@@ -104,10 +108,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/evangelismo-eficaz",
-   "title": "Evangelismo eficaz"
   }
  }
 }

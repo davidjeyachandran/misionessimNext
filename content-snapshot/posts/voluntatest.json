@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:49.663Z\"},\"slug\":\"voluntatest\",\"title\":\"VoluntaTest\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Seguro que hay una casilla con la que más te identifiques, o eres una combinación de algunas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zcILFgdAV1ohcsKciCAiV/1c49d6d4255bf9fd309b489f46716a35/duda.jpg\",\"width\":833,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/voluntatest\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:49.663Z\"},\"slug\":\"voluntatest\",\"title\":\"VoluntaTest\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Seguro que hay una casilla con la que más te identifiques, o eres una combinación de algunas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zcILFgdAV1ohcsKciCAiV/1c49d6d4255bf9fd309b489f46716a35/duda.jpg\",\"width\":833,\"height\":798,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/voluntatest\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:55:49.663Z"
@@ -10,6 +10,10 @@
   "description": "Seguro que hay una casilla con la que más te identifiques, o eres una combinación de algunas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/zcILFgdAV1ohcsKciCAiV/1c49d6d4255bf9fd309b489f46716a35/duda.jpg",
    "width": 833,
@@ -128,10 +132,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/voluntariado",
-   "title": "Voluntariado"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:45.520Z\"},\"slug\":\"el-equilibrio-en-nuestras-vidas\",\"title\":\"El equilibrio en nuestras vidas\",\"publishDate\":\"2012-06-01T00:03:00.000Z\",\"description\":\"Los seguidores de diferentes religiones del mundo consideran sus templos como lugares sagrados, por eso los tratan con gran reverencia y evitan que cualquier co\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GsGncKQziMngcVv5bpoPW/1049e99fdb7da0c05b9a3e4959d75997/doc-3_5.jpg\",\"width\":420,\"height\":420,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:45.520Z\"},\"slug\":\"el-equilibrio-en-nuestras-vidas\",\"title\":\"El equilibrio en nuestras vidas\",\"publishDate\":\"2012-06-01T00:03:00.000Z\",\"description\":\"Los seguidores de diferentes religiones del mundo consideran sus templos como lugares sagrados, por eso los tratan con gran reverencia y evitan que cualquier co\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GsGncKQziMngcVv5bpoPW/1049e99fdb7da0c05b9a3e4959d75997/doc-3_5.jpg\",\"width\":420,\"height\":420,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:45.520Z"
@@ -10,6 +10,10 @@
   "description": "Los seguidores de diferentes religiones del mundo consideran sus templos como lugares sagrados, por eso los tratan con gran reverencia y evitan que cualquier co",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4GsGncKQziMngcVv5bpoPW/1049e99fdb7da0c05b9a3e4959d75997/doc-3_5.jpg",
    "width": 420,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
   }
  }
 }

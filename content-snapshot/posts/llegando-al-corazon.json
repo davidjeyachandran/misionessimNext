@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:03.609Z\"},\"slug\":\"llegando-al-corazon\",\"title\":\"Llegando al corazón\",\"publishDate\":\"2011-11-01T00:02:00.000Z\",\"description\":\"Imagina que llega a tu casa una carta; en ella dice que has ganado 1 millón de dólares libre de impuestos y que sólo debes pasar a reclamarlo en el banco más ce\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4v7fvl7Ef5ZgELkFr0rK9H/4cf6cea7767aa3fd61974af001f9e518/doc-2_6.png\",\"width\":928,\"height\":620,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:03.609Z\"},\"slug\":\"llegando-al-corazon\",\"title\":\"Llegando al corazón\",\"publishDate\":\"2011-11-01T00:02:00.000Z\",\"description\":\"Imagina que llega a tu casa una carta; en ella dice que has ganado 1 millón de dólares libre de impuestos y que sólo debes pasar a reclamarlo en el banco más ce\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4v7fvl7Ef5ZgELkFr0rK9H/4cf6cea7767aa3fd61974af001f9e518/doc-2_6.png\",\"width\":928,\"height\":620,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:03.609Z"
@@ -10,10 +10,6 @@
   "description": "Imagina que llega a tu casa una carta; en ella dice que has ganado 1 millón de dólares libre de impuestos y que sólo debes pasar a reclamarlo en el banco más ce",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/traduccion-de-la-biblia",
-   "title": "Traducción de la Biblia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4v7fvl7Ef5ZgELkFr0rK9H/4cf6cea7767aa3fd61974af001f9e518/doc-2_6.png",
    "width": 928,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/traduccion-de-la-biblia",
+   "title": "Traducción de la Biblia"
   }
  }
 }

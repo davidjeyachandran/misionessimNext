@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:50.850Z\"},\"slug\":\"alcanzando-los-hijos-de-david\",\"title\":\"Alcanzando a los hijos de David\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Aunque la religión mayoritaria en el Medio Oriente es el islam, existe de manera minoritaría, pero no menos importante el judaísmo. Los judíos, también conocidos como los hijos de David asímismo necesitan conocer la verdad de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2laGPYLFHd1IbM8FUCV3h7/9323f3e3a229050ff9e02089b12bc1bc/imagen_6_0.jpg\",\"width\":425,\"height\":215,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/alcanzando-los-hijos-de-david\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:50.850Z\"},\"slug\":\"alcanzando-los-hijos-de-david\",\"title\":\"Alcanzando a los hijos de David\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Aunque la religión mayoritaria en el Medio Oriente es el islam, existe de manera minoritaría, pero no menos importante el judaísmo. Los judíos, también conocidos como los hijos de David asímismo necesitan conocer la verdad de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2laGPYLFHd1IbM8FUCV3h7/9323f3e3a229050ff9e02089b12bc1bc/imagen_6_0.jpg\",\"width\":425,\"height\":215,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/alcanzando-los-hijos-de-david\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:22:50.850Z"
@@ -10,6 +10,10 @@
   "description": "Aunque la religión mayoritaria en el Medio Oriente es el islam, existe de manera minoritaría, pero no menos importante el judaísmo. Los judíos, también conocidos como los hijos de David asímismo necesitan conocer la verdad de Cristo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/luz-para-el-medio-oriente",
+   "title": "Luz para el Medio Oriente"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2laGPYLFHd1IbM8FUCV3h7/9323f3e3a229050ff9e02089b12bc1bc/imagen_6_0.jpg",
    "width": 425,
@@ -436,10 +440,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/luz-para-el-medio-oriente",
-   "title": "Luz para el Medio Oriente"
   }
  }
 }

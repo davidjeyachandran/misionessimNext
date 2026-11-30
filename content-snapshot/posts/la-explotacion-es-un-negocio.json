@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:38.480Z\"},\"slug\":\"la-explotacion-es-un-negocio\",\"title\":\"La explotación es un negocio\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Para empezar a combatir tráfico de personas, debemos reconocer que el tráfico es una industria y que el comercio sexual es un negocio. Estas son empresas dirigidas económicamente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sklcJewFQwmQEzehmc0G7/91f843fce75e2e7e20d2ce0952a89acc/pexels-drift-shutterbug-2095948.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:38.480Z\"},\"slug\":\"la-explotacion-es-un-negocio\",\"title\":\"La explotación es un negocio\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Para empezar a combatir tráfico de personas, debemos reconocer que el tráfico es una industria y que el comercio sexual es un negocio. Estas son empresas dirigidas económicamente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sklcJewFQwmQEzehmc0G7/91f843fce75e2e7e20d2ce0952a89acc/pexels-drift-shutterbug-2095948.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:38.480Z"
@@ -10,10 +10,6 @@
   "description": "Para empezar a combatir tráfico de personas, debemos reconocer que el tráfico es una industria y que el comercio sexual es un negocio. Estas son empresas dirigidas económicamente.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5sklcJewFQwmQEzehmc0G7/91f843fce75e2e7e20d2ce0952a89acc/pexels-drift-shutterbug-2095948.jpg",
    "width": 6000,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
   }
  }
 }

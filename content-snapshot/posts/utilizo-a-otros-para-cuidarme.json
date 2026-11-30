@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:47.997Z\"},\"slug\":\"utilizo-a-otros-para-cuidarme\",\"title\":\"Utilizó a otros para cuidarme\",\"publishDate\":\"2012-06-01T00:09:00.000Z\",\"description\":\"Mi equipo había salido del país por visa, entre ellos mis dos compañeras solteras con quienes compartía el apartamento y mi líder, pero todavía estaba en la ciu\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ztRYxQvfxLXcXnFNLS82K/4a28bd0b4c3f7798a482a507e01c3702/doc-9_2.jpg\",\"width\":528,\"height\":660,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:47.997Z\"},\"slug\":\"utilizo-a-otros-para-cuidarme\",\"title\":\"Utilizó a otros para cuidarme\",\"publishDate\":\"2012-06-01T00:09:00.000Z\",\"description\":\"Mi equipo había salido del país por visa, entre ellos mis dos compañeras solteras con quienes compartía el apartamento y mi líder, pero todavía estaba en la ciu\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ztRYxQvfxLXcXnFNLS82K/4a28bd0b4c3f7798a482a507e01c3702/doc-9_2.jpg\",\"width\":528,\"height\":660,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:47.997Z"
@@ -10,6 +10,10 @@
   "description": "Mi equipo había salido del país por visa, entre ellos mis dos compañeras solteras con quienes compartía el apartamento y mi líder, pero todavía estaba en la ciu",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7ztRYxQvfxLXcXnFNLS82K/4a28bd0b4c3f7798a482a507e01c3702/doc-9_2.jpg",
    "width": 528,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:02.505Z\"},\"slug\":\"misiones-servicio-y-voluntariado\",\"title\":\"Misiones, servicio y voluntariado\",\"publishDate\":\"2020-09-28T00:00:00.000Z\",\"description\":\"Las misiones, en palabras sencillas, son el encargo que Jesucristo nos dejó antes de Su ascensión al cielo. Se basa en la Gran Comisión de Mateo 28:19-20. El servicio, es el ejemplo que Cristo nos dejó. Los cristianos llamamos ‘servicio’ a todo trabajo o ayuda brindada a otros, sabiendo que lo hacemos como para Dios.\\n\\nY ¿el voluntariado?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MdvkirWjDPixMu6ayuh9L/563142940dae845bd8dda4ee8a09834c/reunion.jpg\",\"width\":617,\"height\":569,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/misiones-servicio-y-voluntariado\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:02.505Z\"},\"slug\":\"misiones-servicio-y-voluntariado\",\"title\":\"Misiones, servicio y voluntariado\",\"publishDate\":\"2020-09-28T00:00:00.000Z\",\"description\":\"Las misiones, en palabras sencillas, son el encargo que Jesucristo nos dejó antes de Su ascensión al cielo. Se basa en la Gran Comisión de Mateo 28:19-20. El servicio, es el ejemplo que Cristo nos dejó. Los cristianos llamamos ‘servicio’ a todo trabajo o ayuda brindada a otros, sabiendo que lo hacemos como para Dios.\\n\\nY ¿el voluntariado?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MdvkirWjDPixMu6ayuh9L/563142940dae845bd8dda4ee8a09834c/reunion.jpg\",\"width\":617,\"height\":569,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/misiones-servicio-y-voluntariado\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:55:02.505Z"
@@ -10,10 +10,6 @@
   "description": "Las misiones, en palabras sencillas, son el encargo que Jesucristo nos dejó antes de Su ascensión al cielo. Se basa en la Gran Comisión de Mateo 28:19-20. El servicio, es el ejemplo que Cristo nos dejó. Los cristianos llamamos ‘servicio’ a todo trabajo o ayuda brindada a otros, sabiendo que lo hacemos como para Dios.\n\nY ¿el voluntariado?",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/voluntariado",
-   "title": "Voluntariado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/MdvkirWjDPixMu6ayuh9L/563142940dae845bd8dda4ee8a09834c/reunion.jpg",
    "width": 617,
@@ -110,6 +106,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
   }
  }
 }

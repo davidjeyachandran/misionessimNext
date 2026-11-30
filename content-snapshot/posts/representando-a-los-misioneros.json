@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:26.288Z\"},\"slug\":\"representando-a-los-misioneros\",\"title\":\"Representando a los misioneros\",\"publishDate\":\"2024-06-01T00:18:00.000Z\",\"description\":\"Mientras que trabajan en el campo misionero, los misioneros tienen una persona o familia que los representan dentro de la Iglesia Bautista Vida Nueva Arequipa e\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4HZBS9Qepz0MwGr41hJqN5/b6b19d46d8d8cf86a33de0903b779199/doc-18_3.jpg\",\"width\":818,\"height\":450,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:26.288Z\"},\"slug\":\"representando-a-los-misioneros\",\"title\":\"Representando a los misioneros\",\"publishDate\":\"2024-06-01T00:18:00.000Z\",\"description\":\"Mientras que trabajan en el campo misionero, los misioneros tienen una persona o familia que los representan dentro de la Iglesia Bautista Vida Nueva Arequipa e\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4HZBS9Qepz0MwGr41hJqN5/b6b19d46d8d8cf86a33de0903b779199/doc-18_3.jpg\",\"width\":818,\"height\":450,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:26.288Z"
@@ -10,10 +10,6 @@
   "description": "Mientras que trabajan en el campo misionero, los misioneros tienen una persona o familia que los representan dentro de la Iglesia Bautista Vida Nueva Arequipa e",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4HZBS9Qepz0MwGr41hJqN5/b6b19d46d8d8cf86a33de0903b779199/doc-18_3.jpg",
    "width": 818,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

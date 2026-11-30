@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:52.278Z\"},\"slug\":\"misioneros-reales\",\"title\":\"Misioneros reales\",\"publishDate\":\"2012-07-01T00:07:00.000Z\",\"description\":\"Los misioneros y líderes siempre están siendo observados, la gente espera mucho de ellos e incluso ellos mismos tienen presiones personales.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76EwgFo2IqryrKe1trkfj2/4eca97832cad378aeb51abee4b59da6a/doc-7_3.jpg\",\"width\":564,\"height\":425,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:52.278Z\"},\"slug\":\"misioneros-reales\",\"title\":\"Misioneros reales\",\"publishDate\":\"2012-07-01T00:07:00.000Z\",\"description\":\"Los misioneros y líderes siempre están siendo observados, la gente espera mucho de ellos e incluso ellos mismos tienen presiones personales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76EwgFo2IqryrKe1trkfj2/4eca97832cad378aeb51abee4b59da6a/doc-7_3.jpg\",\"width\":564,\"height\":425,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:52.278Z"
@@ -10,6 +10,10 @@
   "description": "Los misioneros y líderes siempre están siendo observados, la gente espera mucho de ellos e incluso ellos mismos tienen presiones personales.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/76EwgFo2IqryrKe1trkfj2/4eca97832cad378aeb51abee4b59da6a/doc-7_3.jpg",
    "width": 564,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/agotamiento",
-   "title": "Agotamiento"
   }
  }
 }

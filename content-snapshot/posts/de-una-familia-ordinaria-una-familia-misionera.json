@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:36.897Z\"},\"slug\":\"de-una-familia-ordinaria-una-familia-misionera\",\"title\":\"De una familia ordinaria a una familia misionera\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"“¿Te bañaste?”, “¿usaste jabón?”, le preguntó Carmen a un niño huérfano mientras asentía la cabeza para decir que sí.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7aFgdpGemj2p8zd3ihmI31/25ba0c5df6977f262facb41d7018d6af/de_una_familia_ordinaria_a_una_familia_misionera.jpg\",\"width\":707,\"height\":398,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/de-una-familia-ordinaria-una-familia-misionera\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:36.897Z\"},\"slug\":\"de-una-familia-ordinaria-una-familia-misionera\",\"title\":\"De una familia ordinaria a una familia misionera\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"“¿Te bañaste?”, “¿usaste jabón?”, le preguntó Carmen a un niño huérfano mientras asentía la cabeza para decir que sí.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7aFgdpGemj2p8zd3ihmI31/25ba0c5df6977f262facb41d7018d6af/de_una_familia_ordinaria_a_una_familia_misionera.jpg\",\"width\":707,\"height\":398,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/de-una-familia-ordinaria-una-familia-misionera\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:22:36.897Z"
@@ -10,6 +10,10 @@
   "description": "“¿Te bañaste?”, “¿usaste jabón?”, le preguntó Carmen a un niño huérfano mientras asentía la cabeza para decir que sí.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7aFgdpGemj2p8zd3ihmI31/25ba0c5df6977f262facb41d7018d6af/de_una_familia_ordinaria_a_una_familia_misionera.jpg",
    "width": 707,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familias-misioneras",
-   "title": "Familias Misioneras"
   }
  }
 }

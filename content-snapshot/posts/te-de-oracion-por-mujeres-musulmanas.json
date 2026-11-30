@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:01.244Z\"},\"slug\":\"te-de-oracion-por-mujeres-musulmanas\",\"title\":\"Té de oración por mujeres musulmanas\",\"publishDate\":\"2015-02-01T00:41:00.000Z\",\"description\":\"Dios ama a las mujeres musulmanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P45WqBopwjQtMm9CVVl3H/fa46bc2fba5e3f9b7d5ba5510447cb34/doc-41_3.png\",\"width\":436,\"height\":469,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:01.244Z\"},\"slug\":\"te-de-oracion-por-mujeres-musulmanas\",\"title\":\"Té de oración por mujeres musulmanas\",\"publishDate\":\"2015-02-01T00:41:00.000Z\",\"description\":\"Dios ama a las mujeres musulmanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P45WqBopwjQtMm9CVVl3H/fa46bc2fba5e3f9b7d5ba5510447cb34/doc-41_3.png\",\"width\":436,\"height\":469,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:13:01.244Z"
@@ -10,6 +10,10 @@
   "description": "Dios ama a las mujeres musulmanas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5P45WqBopwjQtMm9CVVl3H/fa46bc2fba5e3f9b7d5ba5510447cb34/doc-41_3.png",
    "width": 436,
@@ -64,10 +68,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

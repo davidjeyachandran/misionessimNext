@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.363Z\"},\"slug\":\"mas-que-una-estrategia-una-plataforma-misionera\",\"title\":\"Más que una estrategia, una plataforma misionera\",\"publishDate\":\"2026-09-01T00:25:00.000Z\",\"description\":\"El deporte puede ser más que un pasatiempo o un ministerio temporal en la iglesia y también puede aplicarse en el campo misionero, dice el director de Sports Fr\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ELVlVv6hWyshW16B8hmYt/30d6efa2510e9213b19de441e44fb37b/doc-25_3.jpg\",\"width\":1652,\"height\":884,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.363Z\"},\"slug\":\"mas-que-una-estrategia-una-plataforma-misionera\",\"title\":\"Más que una estrategia, una plataforma misionera\",\"publishDate\":\"2026-09-01T00:25:00.000Z\",\"description\":\"El deporte puede ser más que un pasatiempo o un ministerio temporal en la iglesia y también puede aplicarse en el campo misionero, dice el director de Sports Fr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ELVlVv6hWyshW16B8hmYt/30d6efa2510e9213b19de441e44fb37b/doc-25_3.jpg\",\"width\":1652,\"height\":884,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:17:27.363Z"
@@ -10,6 +10,10 @@
   "description": "El deporte puede ser más que un pasatiempo o un ministerio temporal en la iglesia y también puede aplicarse en el campo misionero, dice el director de Sports Fr",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6ELVlVv6hWyshW16B8hmYt/30d6efa2510e9213b19de441e44fb37b/doc-25_3.jpg",
    "width": 1652,
@@ -160,10 +164,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

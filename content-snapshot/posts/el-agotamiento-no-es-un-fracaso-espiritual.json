@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:53.214Z\"},\"slug\":\"el-agotamiento-no-es-un-fracaso-espiritual\",\"title\":\"El agotamiento no es un fracaso espiritual\",\"publishDate\":\"2012-07-01T00:09:00.000Z\",\"description\":\"Si estás sufriendo de agotamiento o estás muy cerca de caer en él, no sientas que eres menos espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RQElZuL9VcV9QmrmilLE3/0554f54606c485785cc724ec133cc266/doc-9_2.jpg\",\"width\":806,\"height\":460,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:53.214Z\"},\"slug\":\"el-agotamiento-no-es-un-fracaso-espiritual\",\"title\":\"El agotamiento no es un fracaso espiritual\",\"publishDate\":\"2012-07-01T00:09:00.000Z\",\"description\":\"Si estás sufriendo de agotamiento o estás muy cerca de caer en él, no sientas que eres menos espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RQElZuL9VcV9QmrmilLE3/0554f54606c485785cc724ec133cc266/doc-9_2.jpg\",\"width\":806,\"height\":460,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:53.214Z"
@@ -10,10 +10,6 @@
   "description": "Si estás sufriendo de agotamiento o estás muy cerca de caer en él, no sientas que eres menos espiritual.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/agotamiento",
-   "title": "Agotamiento"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6RQElZuL9VcV9QmrmilLE3/0554f54606c485785cc724ec133cc266/doc-9_2.jpg",
    "width": 806,
@@ -68,6 +64,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
   }
  }
 }

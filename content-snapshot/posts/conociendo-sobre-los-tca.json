@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:31.836Z\"},\"slug\":\"conociendo-sobre-los-tca\",\"title\":\"Conociendo sobre los TCA\",\"publishDate\":\"2021-02-19T00:03:53.000Z\",\"description\":\"Los Trastornos de la Conducta Alimentaria (TCA) son afecciones graves de salud mental que afectan a millones de personas en el mundo. En el desarrollo de estos trastornos están implicados factores biológicos, psicológicos y socioculturales. Pueden afectar a personas de cualquier edad, sexo, raza o nivel socioeconómico, aunque lo más frecuente es que se inicien\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/KAiBAbiN3osj2azh9ESH6/135ff899f3f8e586c237bbb922ff12df/conociendo-sobre-los-tca.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:31.836Z\"},\"slug\":\"conociendo-sobre-los-tca\",\"title\":\"Conociendo sobre los TCA\",\"publishDate\":\"2021-02-19T00:03:53.000Z\",\"description\":\"Los Trastornos de la Conducta Alimentaria (TCA) son afecciones graves de salud mental que afectan a millones de personas en el mundo. En el desarrollo de estos trastornos están implicados factores biológicos, psicológicos y socioculturales. Pueden afectar a personas de cualquier edad, sexo, raza o nivel socioeconómico, aunque lo más frecuente es que se inicien\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/KAiBAbiN3osj2azh9ESH6/135ff899f3f8e586c237bbb922ff12df/conociendo-sobre-los-tca.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:31.836Z"
@@ -14,10 +14,6 @@
    "Vida espiritual"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/KAiBAbiN3osj2azh9ESH6/135ff899f3f8e586c237bbb922ff12df/conociendo-sobre-los-tca.jpg",
    "width": 1280,
@@ -204,6 +200,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
   }
  }
 }

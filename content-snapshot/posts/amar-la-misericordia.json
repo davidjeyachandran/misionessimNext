@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:12.818Z\"},\"slug\":\"amar-la-misericordia\",\"title\":\"Amar la Misericordia\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"Sebastián Saraño con su esposa Sonia quieren que la gente sepa que su iglesia es más que cuatro paredes en donde suenan hermosos himnos y alabanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7mv76fTcZNcIfGzeqeBEW0/9cedf122f66d5008a7cae346d305fa93/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":515,\"height\":383,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:12.818Z\"},\"slug\":\"amar-la-misericordia\",\"title\":\"Amar la Misericordia\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"Sebastián Saraño con su esposa Sonia quieren que la gente sepa que su iglesia es más que cuatro paredes en donde suenan hermosos himnos y alabanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7mv76fTcZNcIfGzeqeBEW0/9cedf122f66d5008a7cae346d305fa93/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":515,\"height\":383,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:43:12.818Z"
@@ -10,6 +10,10 @@
   "description": "Sebastián Saraño con su esposa Sonia quieren que la gente sepa que su iglesia es más que cuatro paredes en donde suenan hermosos himnos y alabanzas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7mv76fTcZNcIfGzeqeBEW0/9cedf122f66d5008a7cae346d305fa93/2014-02-DesarollocomunitarioVAMOS-pdf.png",
    "width": 515,
@@ -210,10 +214,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/desarrollo-comunitario",
-   "title": "Desarrollo Comunitario"
   }
  }
 }

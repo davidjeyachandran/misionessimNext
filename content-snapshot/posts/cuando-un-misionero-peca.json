@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:20.895Z\"},\"slug\":\"cuando-un-misionero-peca\",\"title\":\"Cuando un misionero peca\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Cuando estás fuera de tu país y de la cobertura espiritual de tu iglesia, la tentación es mayor. Satanás está como un león rugiente buscando a quién devorar (1 Pedro 5:18).\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Isys4zc7BTa8YoIwIcNko/75904ec3a3340928d833dbfa2aa172d1/pexels-nathan-cowley-897817.jpg\",\"width\":5760,\"height\":3840,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:20.895Z\"},\"slug\":\"cuando-un-misionero-peca\",\"title\":\"Cuando un misionero peca\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Cuando estás fuera de tu país y de la cobertura espiritual de tu iglesia, la tentación es mayor. Satanás está como un león rugiente buscando a quién devorar (1 Pedro 5:18).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Isys4zc7BTa8YoIwIcNko/75904ec3a3340928d833dbfa2aa172d1/pexels-nathan-cowley-897817.jpg\",\"width\":5760,\"height\":3840,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:57:20.895Z"
@@ -10,10 +10,6 @@
   "description": "Cuando estás fuera de tu país y de la cobertura espiritual de tu iglesia, la tentación es mayor. Satanás está como un león rugiente buscando a quién devorar (1 Pedro 5:18).",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/cuidado-integral-del-misionero",
-   "title": "Cuidado integral del misionero"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2Isys4zc7BTa8YoIwIcNko/75904ec3a3340928d833dbfa2aa172d1/pexels-nathan-cowley-897817.jpg",
    "width": 5760,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
   }
  }
 }

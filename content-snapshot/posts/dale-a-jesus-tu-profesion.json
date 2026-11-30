@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:19.462Z\"},\"slug\":\"dale-a-jesus-tu-profesion\",\"title\":\"¡Dale a Jesús tu profesión!\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Somos más globales que nunca. Nuestro trabajo afecta a otros. Nuevamente, comprométete a seguir la misericordia y la justicia en cada punto en el cual tu trabajo y tu organización se intersecten con otras personas alrededor del mundo.\\nDave English\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/NUFsIf9uSBfY7XJBtWK9C/936c613b8fa297031bd3258e3fc8f89d/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":388,\"height\":533,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:19.462Z\"},\"slug\":\"dale-a-jesus-tu-profesion\",\"title\":\"¡Dale a Jesús tu profesión!\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Somos más globales que nunca. Nuestro trabajo afecta a otros. Nuevamente, comprométete a seguir la misericordia y la justicia en cada punto en el cual tu trabajo y tu organización se intersecten con otras personas alrededor del mundo.\\nDave English\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/NUFsIf9uSBfY7XJBtWK9C/936c613b8fa297031bd3258e3fc8f89d/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":388,\"height\":533,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:55:19.462Z"
@@ -10,10 +10,6 @@
   "description": "Somos más globales que nunca. Nuestro trabajo afecta a otros. Nuevamente, comprométete a seguir la misericordia y la justicia en cada punto en el cual tu trabajo y tu organización se intersecten con otras personas alrededor del mundo.\nDave English",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/NUFsIf9uSBfY7XJBtWK9C/936c613b8fa297031bd3258e3fc8f89d/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
    "width": 388,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

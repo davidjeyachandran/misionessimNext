@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:01.574Z\"},\"slug\":\"dios-no-ha-terminado-conmigo-aun\",\"title\":\"Dios no ha terminado conmigo aun\",\"publishDate\":\"2020-09-27T04:42:41.000Z\",\"description\":\"“Mi familia no está muy bien económicamente, ¿y yo voy a gastarme todo este dinero? ¿Esto está bien? Creo que más bien sólo voy a mandar algo de dinero a las personas en Haití.” Esos pensamientos surgieron en Kaisa* justo antes de un viaje misionero a Haití, a donde Dios le había mandado ir. A\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4hYbR0uAWojDRDtCqv02Aw/3deced3d6a092109c511c12a636e92e6/dios-no-ha-terminado-conmigo-aun.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:01.574Z\"},\"slug\":\"dios-no-ha-terminado-conmigo-aun\",\"title\":\"Dios no ha terminado conmigo aun\",\"publishDate\":\"2020-09-27T04:42:41.000Z\",\"description\":\"“Mi familia no está muy bien económicamente, ¿y yo voy a gastarme todo este dinero? ¿Esto está bien? Creo que más bien sólo voy a mandar algo de dinero a las personas en Haití.” Esos pensamientos surgieron en Kaisa* justo antes de un viaje misionero a Haití, a donde Dios le había mandado ir. A\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4hYbR0uAWojDRDtCqv02Aw/3deced3d6a092109c511c12a636e92e6/dios-no-ha-terminado-conmigo-aun.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:15:01.574Z"
@@ -13,6 +13,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4hYbR0uAWojDRDtCqv02Aw/3deced3d6a092109c511c12a636e92e6/dios-no-ha-terminado-conmigo-aun.jpg",
    "width": 1280,
@@ -131,10 +135,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
   }
  }
 }

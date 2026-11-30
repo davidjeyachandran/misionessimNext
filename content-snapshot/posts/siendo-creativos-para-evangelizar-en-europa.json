@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:00.419Z\"},\"slug\":\"siendo-creativos-para-evangelizar-en-europa\",\"title\":\"Siendo creativos para evangelizar en Europa\",\"publishDate\":\"2011-09-01T00:06:00.000Z\",\"description\":\"Hay oportunidades misioneras para enviar misioneros latinos a Europa, pero necesitamos ser creativos en la forma de hacerlo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13ykqIvhFB6LCfNy7o9nkU/3afae2dabe292abfebcf00e93e773a50/doc-6_4.jpg\",\"width\":800,\"height\":432,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:00.419Z\"},\"slug\":\"siendo-creativos-para-evangelizar-en-europa\",\"title\":\"Siendo creativos para evangelizar en Europa\",\"publishDate\":\"2011-09-01T00:06:00.000Z\",\"description\":\"Hay oportunidades misioneras para enviar misioneros latinos a Europa, pero necesitamos ser creativos en la forma de hacerlo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13ykqIvhFB6LCfNy7o9nkU/3afae2dabe292abfebcf00e93e773a50/doc-6_4.jpg\",\"width\":800,\"height\":432,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:00.419Z"
@@ -10,6 +10,10 @@
   "description": "Hay oportunidades misioneras para enviar misioneros latinos a Europa, pero necesitamos ser creativos en la forma de hacerlo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/13ykqIvhFB6LCfNy7o9nkU/3afae2dabe292abfebcf00e93e773a50/doc-6_4.jpg",
    "width": 800,
@@ -184,10 +188,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/donde-cristo-ya-no-es-conocido",
-   "title": "Donde Cristo ya no es conocido"
   }
  }
 }

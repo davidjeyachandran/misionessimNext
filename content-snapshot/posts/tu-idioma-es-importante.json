@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:05.243Z\"},\"slug\":\"tu-idioma-es-importante\",\"title\":\"Tu idioma es importante\",\"publishDate\":\"2011-11-01T00:04:00.000Z\",\"description\":\"En muchos lugares, la entrada de traductores a las tribus y comunidades indígenas está prohibida.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/290yrrqzOvletD2LY16wV1/8c16e99dbc9c450a3b2708bc39bd4094/doc-4_3.png\",\"width\":514,\"height\":402,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:05.243Z\"},\"slug\":\"tu-idioma-es-importante\",\"title\":\"Tu idioma es importante\",\"publishDate\":\"2011-11-01T00:04:00.000Z\",\"description\":\"En muchos lugares, la entrada de traductores a las tribus y comunidades indígenas está prohibida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/290yrrqzOvletD2LY16wV1/8c16e99dbc9c450a3b2708bc39bd4094/doc-4_3.png\",\"width\":514,\"height\":402,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:05.243Z"
@@ -10,6 +10,10 @@
   "description": "En muchos lugares, la entrada de traductores a las tribus y comunidades indígenas está prohibida.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/traduccion-de-la-biblia",
+   "title": "Traducción de la Biblia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/290yrrqzOvletD2LY16wV1/8c16e99dbc9c450a3b2708bc39bd4094/doc-4_3.png",
    "width": 514,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/traduccion-de-la-biblia",
-   "title": "Traducción de la Biblia"
   }
  }
 }

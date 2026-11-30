@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:23.895Z\"},\"slug\":\"expectativas-saludables-para-la-reentrada\",\"title\":\"Expectativas saludables para la reentrada\",\"publishDate\":\"2026-12-01T00:28:00.000Z\",\"description\":\"Regresar al país de origen es uno de los mayores desafíos que enfrentan los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iLZMOFvjHQU5yno7bvlgz/dd8289f094dc5a9e8af79219b894fd2d/doc-28_4.jpg\",\"width\":603,\"height\":473,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:23.895Z\"},\"slug\":\"expectativas-saludables-para-la-reentrada\",\"title\":\"Expectativas saludables para la reentrada\",\"publishDate\":\"2026-12-01T00:28:00.000Z\",\"description\":\"Regresar al país de origen es uno de los mayores desafíos que enfrentan los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iLZMOFvjHQU5yno7bvlgz/dd8289f094dc5a9e8af79219b894fd2d/doc-28_4.jpg\",\"width\":603,\"height\":473,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-30T00:13:23.895Z"
@@ -10,10 +10,6 @@
   "description": "Regresar al país de origen es uno de los mayores desafíos que enfrentan los misioneros.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "expectativas-vs-realidad",
-   "title": "Expectativas vs Realidad"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5iLZMOFvjHQU5yno7bvlgz/dd8289f094dc5a9e8af79219b894fd2d/doc-28_4.jpg",
    "width": 603,
@@ -260,6 +256,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
   }
  }
 }

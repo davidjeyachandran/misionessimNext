@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:58.774Z\"},\"slug\":\"el-poder-que-vence-las-tinieblas\",\"title\":\"El poder que vence las tinieblas\",\"publishDate\":\"2012-08-01T00:06:00.000Z\",\"description\":\"El ambiente espiritual es cargado, Según el testimonio de todos los misioneros que trabajan en un país de acceso restringido al Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/NOG3oP93fByA7PXrExGsf/ad09aad3cf19283a37b44d44fed86136/doc-6_2.jpg\",\"width\":468,\"height\":512,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:58.774Z\"},\"slug\":\"el-poder-que-vence-las-tinieblas\",\"title\":\"El poder que vence las tinieblas\",\"publishDate\":\"2012-08-01T00:06:00.000Z\",\"description\":\"El ambiente espiritual es cargado, Según el testimonio de todos los misioneros que trabajan en un país de acceso restringido al Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/NOG3oP93fByA7PXrExGsf/ad09aad3cf19283a37b44d44fed86136/doc-6_2.jpg\",\"width\":468,\"height\":512,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:58.774Z"
@@ -10,6 +10,10 @@
   "description": "El ambiente espiritual es cargado, Según el testimonio de todos los misioneros que trabajan en un país de acceso restringido al Evangelio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-paises-restringidos",
+   "title": "Trabajo en Países Restringidos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/NOG3oP93fByA7PXrExGsf/ad09aad3cf19283a37b44d44fed86136/doc-6_2.jpg",
    "width": 468,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-paises-restringidos",
-   "title": "Trabajo en Países Restringidos"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:53.770Z\"},\"slug\":\"como-se-forma-parte-de-la-tercera-cultura\",\"title\":\"¿Cómo se forma parte de la tercera cultura?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"Para formar parte de la tercera cultura,hay dos características que marcan a sus integrantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71sx6uCuCnubq9JvJHl2OP/f48164f2de6d12e6d9bdf7f92f816c9d/familia_htc.jpg\",\"width\":470,\"height\":328,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/como-se-forma-parte-de-la-tercera-cultura\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:18:53.770Z\"},\"slug\":\"como-se-forma-parte-de-la-tercera-cultura\",\"title\":\"¿Cómo se forma parte de la tercera cultura?\",\"publishDate\":\"2020-09-22T00:00:00.000Z\",\"description\":\"Para formar parte de la tercera cultura,hay dos características que marcan a sus integrantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71sx6uCuCnubq9JvJHl2OP/f48164f2de6d12e6d9bdf7f92f816c9d/familia_htc.jpg\",\"width\":470,\"height\":328,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/como-se-forma-parte-de-la-tercera-cultura\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:18:53.770Z"
@@ -10,6 +10,10 @@
   "description": "Para formar parte de la tercera cultura,hay dos características que marcan a sus integrantes.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/71sx6uCuCnubq9JvJHl2OP/f48164f2de6d12e6d9bdf7f92f816c9d/familia_htc.jpg",
    "width": 470,
@@ -164,10 +168,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

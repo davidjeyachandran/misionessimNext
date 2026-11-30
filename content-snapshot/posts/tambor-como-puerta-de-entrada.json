@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:56.492Z\"},\"slug\":\"tambor-como-puerta-de-entrada\",\"title\":\"Tambor como puerta de entrada\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Estaba trabajando en el aprendizaje de la lengua local, de manera que pudiera iniciar el ministerio de enseñanza bíblica, cuando me intrigó un inusual rasgo cultural...\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30lEXNuc3H9di5WxCRgeaA/04f229a988b65b7cfb6e333e0b2f7fbe/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":432,\"height\":510,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:56.492Z\"},\"slug\":\"tambor-como-puerta-de-entrada\",\"title\":\"Tambor como puerta de entrada\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Estaba trabajando en el aprendizaje de la lengua local, de manera que pudiera iniciar el ministerio de enseñanza bíblica, cuando me intrigó un inusual rasgo cultural...\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30lEXNuc3H9di5WxCRgeaA/04f229a988b65b7cfb6e333e0b2f7fbe/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":432,\"height\":510,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:56.492Z"
@@ -10,6 +10,10 @@
   "description": "Estaba trabajando en el aprendizaje de la lengua local, de manera que pudiera iniciar el ministerio de enseñanza bíblica, cuando me intrigó un inusual rasgo cultural...",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/30lEXNuc3H9di5WxCRgeaA/04f229a988b65b7cfb6e333e0b2f7fbe/2016-08-EvangelismoVAMOS-pdf.png",
    "width": 432,
@@ -104,10 +108,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/evangelismo-eficaz",
-   "title": "Evangelismo eficaz"
   }
  }
 }

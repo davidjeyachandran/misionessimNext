@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:20.968Z\"},\"slug\":\"soy-diferente\",\"title\":\"¿Soy Diferente?\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"“Pienso que todos tenemos alguna discapacidad, sólo que a mí se me nota.” Juan Diego, joven ecuatoriano a quien se le diagnosticó Distrofia Muscular Duchenne a la edad de 3 años.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2eD8Y88xeR1tbIE0DZ1MdL/710a1b329ba3d6825c889ac6b282ff51/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":306,\"height\":540,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:20.968Z\"},\"slug\":\"soy-diferente\",\"title\":\"¿Soy Diferente?\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"“Pienso que todos tenemos alguna discapacidad, sólo que a mí se me nota.” Juan Diego, joven ecuatoriano a quien se le diagnosticó Distrofia Muscular Duchenne a la edad de 3 años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2eD8Y88xeR1tbIE0DZ1MdL/710a1b329ba3d6825c889ac6b282ff51/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":306,\"height\":540,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:20.968Z"
@@ -10,6 +10,10 @@
   "description": "“Pienso que todos tenemos alguna discapacidad, sólo que a mí se me nota.” Juan Diego, joven ecuatoriano a quien se le diagnosticó Distrofia Muscular Duchenne a la edad de 3 años.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2eD8Y88xeR1tbIE0DZ1MdL/710a1b329ba3d6825c889ac6b282ff51/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
    "width": 306,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/limitaciones-que-no-limitan",
-   "title": "Limitaciones que No Limitan"
   }
  }
 }

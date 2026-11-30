@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:02.773Z\"},\"slug\":\"regalo-o-maldicion\",\"title\":\"¿Regalo o maldición?\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"En Proverbios 18:22 leemos “Él que halla esposa, halla algo bueno y alcanza el favor del Señor”, y pensamos, si el que se casa encuentra algo bueno, ¿qué hay de aquel que no se casa? Este tipo de pensamientos pueden inundar nuestra cabeza cuando los años pasan y aún no hemos encontrado a “la pareja ideal”. Sin embargo, al quedarnos con esa parte no estamos viendo la fotografía completa.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yBkdfge2yskerz5idBkcL/327429d1c67f873c8d96164891c526ed/2016-04-SolteriaVAMOS-pdf.png\",\"width\":556,\"height\":481,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:02.773Z\"},\"slug\":\"regalo-o-maldicion\",\"title\":\"¿Regalo o maldición?\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"En Proverbios 18:22 leemos “Él que halla esposa, halla algo bueno y alcanza el favor del Señor”, y pensamos, si el que se casa encuentra algo bueno, ¿qué hay de aquel que no se casa? Este tipo de pensamientos pueden inundar nuestra cabeza cuando los años pasan y aún no hemos encontrado a “la pareja ideal”. Sin embargo, al quedarnos con esa parte no estamos viendo la fotografía completa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yBkdfge2yskerz5idBkcL/327429d1c67f873c8d96164891c526ed/2016-04-SolteriaVAMOS-pdf.png\",\"width\":556,\"height\":481,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:02.773Z"
@@ -10,6 +10,10 @@
   "description": "En Proverbios 18:22 leemos “Él que halla esposa, halla algo bueno y alcanza el favor del Señor”, y pensamos, si el que se casa encuentra algo bueno, ¿qué hay de aquel que no se casa? Este tipo de pensamientos pueden inundar nuestra cabeza cuando los años pasan y aún no hemos encontrado a “la pareja ideal”. Sin embargo, al quedarnos con esa parte no estamos viendo la fotografía completa.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria-un-regalo",
+   "title": "La soltería, un regalo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2yBkdfge2yskerz5idBkcL/327429d1c67f873c8d96164891c526ed/2016-04-SolteriaVAMOS-pdf.png",
    "width": 556,
@@ -104,10 +108,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria-un-regalo",
-   "title": "La soltería, un regalo"
   }
  }
 }

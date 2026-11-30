@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:10.091Z\"},\"slug\":\"emanando-la-fragancia-dulce-de-cristo\",\"title\":\"Emanando la fragancia dulce de cristo\",\"publishDate\":\"2020-09-28T23:52:14.000Z\",\"description\":\"El voluntariado es la respuesta instantánea al llamado de Dios, es decidir dar un paso adelante sin que nadie te obligue a hacerlo. Y se traduce también en agradecimiento a lo que Dios hace por nosotros, expresado en nuestras acciones hacia los demás. El voluntario debe estar preparado a ayudar a los demás dejando de\",\"categories\":[\"Capacitación\",\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ZiJC4sjR28LmkIB1PHGpA/e226f8004f8bb21bc9934d82d336e2fe/emanando-la-fragancia-dulce-de-cristo.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:10.091Z\"},\"slug\":\"emanando-la-fragancia-dulce-de-cristo\",\"title\":\"Emanando la fragancia dulce de cristo\",\"publishDate\":\"2020-09-28T23:52:14.000Z\",\"description\":\"El voluntariado es la respuesta instantánea al llamado de Dios, es decidir dar un paso adelante sin que nadie te obligue a hacerlo. Y se traduce también en agradecimiento a lo que Dios hace por nosotros, expresado en nuestras acciones hacia los demás. El voluntario debe estar preparado a ayudar a los demás dejando de\",\"categories\":[\"Capacitación\",\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ZiJC4sjR28LmkIB1PHGpA/e226f8004f8bb21bc9934d82d336e2fe/emanando-la-fragancia-dulce-de-cristo.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:10.091Z"
@@ -14,6 +14,10 @@
    "Voluntariado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6ZiJC4sjR28LmkIB1PHGpA/e226f8004f8bb21bc9934d82d336e2fe/emanando-la-fragancia-dulce-de-cristo.jpg",
    "width": 1279,
@@ -180,10 +184,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/voluntariado",
-   "title": "Voluntariado"
   }
  }
 }

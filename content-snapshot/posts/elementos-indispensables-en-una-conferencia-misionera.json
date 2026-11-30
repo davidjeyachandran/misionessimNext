@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:23.573Z\"},\"slug\":\"elementos-indispensables-en-una-conferencia-misionera\",\"title\":\"Elementos indispensables en una conferencia misionera\",\"publishDate\":\"2024-06-01T00:14:00.000Z\",\"description\":\"La celebración de una conferencia misionera puede ser el evento más impactante del año, especialmente si es objeto de una cuidadosa preparación.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54RGAoxcN2NIT236c1VNcQ/1ada3a090eaddc30ad3c456a4bbc51b6/doc-14_3.jpg\",\"width\":316,\"height\":386,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:23.573Z\"},\"slug\":\"elementos-indispensables-en-una-conferencia-misionera\",\"title\":\"Elementos indispensables en una conferencia misionera\",\"publishDate\":\"2024-06-01T00:14:00.000Z\",\"description\":\"La celebración de una conferencia misionera puede ser el evento más impactante del año, especialmente si es objeto de una cuidadosa preparación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54RGAoxcN2NIT236c1VNcQ/1ada3a090eaddc30ad3c456a4bbc51b6/doc-14_3.jpg\",\"width\":316,\"height\":386,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:23.573Z"
@@ -10,10 +10,6 @@
   "description": "La celebración de una conferencia misionera puede ser el evento más impactante del año, especialmente si es objeto de una cuidadosa preparación.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/54RGAoxcN2NIT236c1VNcQ/1ada3a090eaddc30ad3c456a4bbc51b6/doc-14_3.jpg",
    "width": 316,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

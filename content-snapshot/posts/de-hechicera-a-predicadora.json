@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:51.012Z\"},\"slug\":\"de-hechicera-a-predicadora\",\"title\":\"De hechicera a predicadora\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Si le preguntas a un creyente de origen hindú cómo llegó a la fe en Jesús, a menudo te dirá que Jesús es el único que pudo curarlo de una enfermedad o liberarlo de algún tormento espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uElxJ5SHEjysL4IJUbqE5/0acfd856fcf4e5caa195307107ae4fcc/sin_titulo_39.png\",\"width\":699,\"height\":531,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:51.012Z\"},\"slug\":\"de-hechicera-a-predicadora\",\"title\":\"De hechicera a predicadora\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Si le preguntas a un creyente de origen hindú cómo llegó a la fe en Jesús, a menudo te dirá que Jesús es el único que pudo curarlo de una enfermedad o liberarlo de algún tormento espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uElxJ5SHEjysL4IJUbqE5/0acfd856fcf4e5caa195307107ae4fcc/sin_titulo_39.png\",\"width\":699,\"height\":531,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:36:51.012Z"
@@ -10,6 +10,10 @@
   "description": "Si le preguntas a un creyente de origen hindú cómo llegó a la fe en Jesús, a menudo te dirá que Jesús es el único que pudo curarlo de una enfermedad o liberarlo de algún tormento espiritual.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6uElxJ5SHEjysL4IJUbqE5/0acfd856fcf4e5caa195307107ae4fcc/sin_titulo_39.png",
    "width": 699,
@@ -232,10 +236,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:34.470Z\"},\"slug\":\"es-mas-que-un-juego\",\"title\":\"Es más que un juego\",\"publishDate\":\"2012-04-01T00:02:00.000Z\",\"description\":\"De pronto Jaime le gritó a la maestra de Escuela Dominical: ¡Claro que estoy enojado con Dios! y un silencio penetrante atravesó la clase.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5BIdfgAeYREWNk7y7heS3w/0f46c066f05cf22b029143e2dbabb88b/doc-2_4.jpg\",\"width\":803,\"height\":649,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5R9VKQc5hADAFNpN5KqDmI\"},\"slug\":\"/trabajando-con-ninos\",\"title\":\"Trabajando con Niños\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:34.470Z\"},\"slug\":\"es-mas-que-un-juego\",\"title\":\"Es más que un juego\",\"publishDate\":\"2012-04-01T00:02:00.000Z\",\"description\":\"De pronto Jaime le gritó a la maestra de Escuela Dominical: ¡Claro que estoy enojado con Dios! y un silencio penetrante atravesó la clase.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5R9VKQc5hADAFNpN5KqDmI\"},\"slug\":\"/trabajando-con-ninos\",\"title\":\"Trabajando con Niños\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5BIdfgAeYREWNk7y7heS3w/0f46c066f05cf22b029143e2dbabb88b/doc-2_4.jpg\",\"width\":803,\"height\":649,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:34.470Z"
@@ -10,6 +10,10 @@
   "description": "De pronto Jaime le gritó a la maestra de Escuela Dominical: ¡Claro que estoy enojado con Dios! y un silencio penetrante atravesó la clase.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajando-con-ninos",
+   "title": "Trabajando con Niños"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5BIdfgAeYREWNk7y7heS3w/0f46c066f05cf22b029143e2dbabb88b/doc-2_4.jpg",
    "width": 803,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajando-con-ninos",
-   "title": "Trabajando con Niños"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:08.069Z\"},\"slug\":\"cinco-pasos-para-crecer-en-responsabilidad-compromiso\",\"title\":\"Cinco pasos para crecer en responsabilidad  compromiso\",\"publishDate\":\"2020-09-28T00:00:00.000Z\",\"description\":\"No olvidemos que nuestra mayor responsabilidad y compromiso es con el Señor. Naturalmente la oración, el estudio de la palabra y una mirada permanente al mejor modelo, Jesús, será la mejor ayuda.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7JLlJUWQY4hGNhavVLejsE/8e6b82b760d5aa45fd16066c6c078a81/mujer_maravilla.jpg\",\"width\":406,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/cinco-pasos-para-crecer-en-responsabilidad-compromiso\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:08.069Z\"},\"slug\":\"cinco-pasos-para-crecer-en-responsabilidad-compromiso\",\"title\":\"Cinco pasos para crecer en responsabilidad  compromiso\",\"publishDate\":\"2020-09-28T00:00:00.000Z\",\"description\":\"No olvidemos que nuestra mayor responsabilidad y compromiso es con el Señor. Naturalmente la oración, el estudio de la palabra y una mirada permanente al mejor modelo, Jesús, será la mejor ayuda.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7JLlJUWQY4hGNhavVLejsE/8e6b82b760d5aa45fd16066c6c078a81/mujer_maravilla.jpg\",\"width\":406,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/cinco-pasos-para-crecer-en-responsabilidad-compromiso\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:55:08.069Z"
@@ -10,6 +10,10 @@
   "description": "No olvidemos que nuestra mayor responsabilidad y compromiso es con el Señor. Naturalmente la oración, el estudio de la palabra y una mirada permanente al mejor modelo, Jesús, será la mejor ayuda.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7JLlJUWQY4hGNhavVLejsE/8e6b82b760d5aa45fd16066c6c078a81/mujer_maravilla.jpg",
    "width": 406,
@@ -198,10 +202,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/voluntariado",
-   "title": "Voluntariado"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:58.233Z\"},\"slug\":\"y-la-seguridad-una-conversacion-necesaria\",\"title\":\"¿Y la seguridad? Una conversación necesaria\",\"publishDate\":\"2026-06-01T00:25:00.000Z\",\"description\":\"Reconocemos con honestidad que algunas áreas son sensibles en cuanto a la seguridad.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Jr1G4Q5QwEtVFBWW5jaAv/6d355c690356ada1581257dd1c077087/doc-25_3.jpg\",\"width\":533,\"height\":500,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:58.233Z\"},\"slug\":\"y-la-seguridad-una-conversacion-necesaria\",\"title\":\"¿Y la seguridad? Una conversación necesaria\",\"publishDate\":\"2026-06-01T00:25:00.000Z\",\"description\":\"Reconocemos con honestidad que algunas áreas son sensibles en cuanto a la seguridad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Jr1G4Q5QwEtVFBWW5jaAv/6d355c690356ada1581257dd1c077087/doc-25_3.jpg\",\"width\":533,\"height\":500,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:58.233Z"
@@ -10,6 +10,10 @@
   "description": "Reconocemos con honestidad que algunas áreas son sensibles en cuanto a la seguridad.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6Jr1G4Q5QwEtVFBWW5jaAv/6d355c690356ada1581257dd1c077087/doc-25_3.jpg",
    "width": 533,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

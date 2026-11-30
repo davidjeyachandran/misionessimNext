@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.772Z\"},\"slug\":\"sembrando-semillas-que-dan-fruto-eterno\",\"title\":\"Sembrando semillas que dan fruto eterno\",\"publishDate\":\"2026-09-01T00:14:00.000Z\",\"description\":\"Desde niña he sentido una gran pasión por la creación de Dios, especialmente por las plantas y las flores.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UrsTDb88AyDdmlwxCCutM/6c03e51e4fd5e5a3881870965134f99e/doc-14_3.jpg\",\"width\":555,\"height\":643,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.772Z\"},\"slug\":\"sembrando-semillas-que-dan-fruto-eterno\",\"title\":\"Sembrando semillas que dan fruto eterno\",\"publishDate\":\"2026-09-01T00:14:00.000Z\",\"description\":\"Desde niña he sentido una gran pasión por la creación de Dios, especialmente por las plantas y las flores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UrsTDb88AyDdmlwxCCutM/6c03e51e4fd5e5a3881870965134f99e/doc-14_3.jpg\",\"width\":555,\"height\":643,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:17:27.772Z"
@@ -10,10 +10,6 @@
   "description": "Desde niña he sentido una gran pasión por la creación de Dios, especialmente por las plantas y las flores.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4UrsTDb88AyDdmlwxCCutM/6c03e51e4fd5e5a3881870965134f99e/doc-14_3.jpg",
    "width": 555,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:51.619Z\"},\"slug\":\"levantate-profesional\",\"title\":\"Levántate, profesional\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"Levántate, profesional\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2b2x5Glan6yBe2tlHtfzCL/f860ab0eca210fcadbdfb3d4941db27b/oficina.jpg\",\"width\":453,\"height\":313,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/levantate-profesional\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:51.619Z\"},\"slug\":\"levantate-profesional\",\"title\":\"Levántate, profesional\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"Levántate, profesional\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2b2x5Glan6yBe2tlHtfzCL/f860ab0eca210fcadbdfb3d4941db27b/oficina.jpg\",\"width\":453,\"height\":313,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/levantate-profesional\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:17:51.619Z"
@@ -10,10 +10,6 @@
   "description": "Levántate, profesional",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2b2x5Glan6yBe2tlHtfzCL/f860ab0eca210fcadbdfb3d4941db27b/oficina.jpg",
    "width": 453,
@@ -98,6 +94,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
   }
  }
 }

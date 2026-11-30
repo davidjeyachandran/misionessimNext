@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:23.087Z\"},\"slug\":\"inspirados-a-la-accion\",\"title\":\"Inspirados a la acción\",\"publishDate\":\"2024-06-01T00:12:00.000Z\",\"description\":\"El año pasado el COBAMIH (Cooperación Bautista Misionera de Honduras) hizo dos congresos de movilización misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3mdKOxlf6UQLCZA0aNuPZv/e4d55bc5953b93470b3a44b07a0d1d72/doc-12_3.jpg\",\"width\":130,\"height\":168,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:23.087Z\"},\"slug\":\"inspirados-a-la-accion\",\"title\":\"Inspirados a la acción\",\"publishDate\":\"2024-06-01T00:12:00.000Z\",\"description\":\"El año pasado el COBAMIH (Cooperación Bautista Misionera de Honduras) hizo dos congresos de movilización misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3mdKOxlf6UQLCZA0aNuPZv/e4d55bc5953b93470b3a44b07a0d1d72/doc-12_3.jpg\",\"width\":130,\"height\":168,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:23.087Z"
@@ -10,10 +10,6 @@
   "description": "El año pasado el COBAMIH (Cooperación Bautista Misionera de Honduras) hizo dos congresos de movilización misionera.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3mdKOxlf6UQLCZA0aNuPZv/e4d55bc5953b93470b3a44b07a0d1d72/doc-12_3.jpg",
    "width": 130,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

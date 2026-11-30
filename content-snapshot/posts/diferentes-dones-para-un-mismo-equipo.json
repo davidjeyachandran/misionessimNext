@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:44.777Z\"},\"slug\":\"diferentes-dones-para-un-mismo-equipo\",\"title\":\"Diferentes dones para un mismo equipo\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Neal Pirolo escribió el libro “Sirviendo a los Obreros”, donde afirma que ningún misionero debería salir de su país sin un equipo fuerte e integrado, con personas con conocimiento misionero, entusiastas y tan comprometidas como el mismo misionero que va al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/75IIxCUXE25cKYZijT5Il5/010144a6852c72a0cc8a25f89c1e0ca7/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":292,\"height\":533,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:44.777Z\"},\"slug\":\"diferentes-dones-para-un-mismo-equipo\",\"title\":\"Diferentes dones para un mismo equipo\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Neal Pirolo escribió el libro “Sirviendo a los Obreros”, donde afirma que ningún misionero debería salir de su país sin un equipo fuerte e integrado, con personas con conocimiento misionero, entusiastas y tan comprometidas como el mismo misionero que va al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/75IIxCUXE25cKYZijT5Il5/010144a6852c72a0cc8a25f89c1e0ca7/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":292,\"height\":533,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:57:44.777Z"
@@ -10,6 +10,10 @@
   "description": "Neal Pirolo escribió el libro “Sirviendo a los Obreros”, donde afirma que ningún misionero debería salir de su país sin un equipo fuerte e integrado, con personas con conocimiento misionero, entusiastas y tan comprometidas como el mismo misionero que va al campo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/75IIxCUXE25cKYZijT5Il5/010144a6852c72a0cc8a25f89c1e0ca7/2015-12-CuidadoIntegralVAMOS-pdf.png",
    "width": 292,
@@ -184,10 +188,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidado-integral-del-misionero",
-   "title": "Cuidado integral del misionero"
   }
  }
 }

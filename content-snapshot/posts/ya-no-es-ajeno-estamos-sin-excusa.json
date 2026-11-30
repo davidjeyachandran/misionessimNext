@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:17.869Z\"},\"slug\":\"ya-no-es-ajeno-estamos-sin-excusa\",\"title\":\"Ya no es ajeno, estamos sin excusa\",\"publishDate\":\"2024-09-01T00:15:00.000Z\",\"description\":\"Particularmente, en Venezuela, los rostros de los que están en situación de calle ya dejaron de ser ajenos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1I5I9h1nbFdQ6D1ZYCIpIp/07726d21a39b3ceddfd6f3ae4a8d07e3/doc-15_3.jpg\",\"width\":488,\"height\":674,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:17.869Z\"},\"slug\":\"ya-no-es-ajeno-estamos-sin-excusa\",\"title\":\"Ya no es ajeno, estamos sin excusa\",\"publishDate\":\"2024-09-01T00:15:00.000Z\",\"description\":\"Particularmente, en Venezuela, los rostros de los que están en situación de calle ya dejaron de ser ajenos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1I5I9h1nbFdQ6D1ZYCIpIp/07726d21a39b3ceddfd6f3ae4a8d07e3/doc-15_3.jpg\",\"width\":488,\"height\":674,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:17.869Z"
@@ -10,10 +10,6 @@
   "description": "Particularmente, en Venezuela, los rostros de los que están en situación de calle ya dejaron de ser ajenos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1I5I9h1nbFdQ6D1ZYCIpIp/07726d21a39b3ceddfd6f3ae4a8d07e3/doc-15_3.jpg",
    "width": 488,
@@ -308,6 +304,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
   }
  }
 }

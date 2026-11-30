@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:15.465Z\"},\"slug\":\"expectativas-irrealistas-que-misioneros-latinos-pueden-tener\",\"title\":\"Expectativas irrealistas que misioneros latinos pueden tener\",\"publishDate\":\"2026-12-01T00:11:00.000Z\",\"description\":\"Realidad: Cada cultura tiene valores, costumbres e historias distintas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6E0BW2oZGILMlZAhvbXSL9/b3e9391abb56efd429d0ab13fa580fc4/doc-11_3.jpg\",\"width\":439,\"height\":626,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:15.465Z\"},\"slug\":\"expectativas-irrealistas-que-misioneros-latinos-pueden-tener\",\"title\":\"Expectativas irrealistas que misioneros latinos pueden tener\",\"publishDate\":\"2026-12-01T00:11:00.000Z\",\"description\":\"Realidad: Cada cultura tiene valores, costumbres e historias distintas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6E0BW2oZGILMlZAhvbXSL9/b3e9391abb56efd429d0ab13fa580fc4/doc-11_3.jpg\",\"width\":439,\"height\":626,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-30T00:13:15.465Z"
@@ -10,6 +10,10 @@
   "description": "Realidad: Cada cultura tiene valores, costumbres e historias distintas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6E0BW2oZGILMlZAhvbXSL9/b3e9391abb56efd429d0ab13fa580fc4/doc-11_3.jpg",
    "width": 439,
@@ -328,10 +332,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "expectativas-vs-realidad",
-   "title": "Expectativas vs Realidad"
   }
  }
 }

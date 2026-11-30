@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:20.153Z\"},\"slug\":\"12-puntos-a-tomar-en-cuenta-para-ministrar-comunidades\",\"title\":\"12 puntos a tomar en cuenta para ministrar comunidades\",\"publishDate\":\"2021-07-08T08:27:46.000Z\",\"description\":\"1.     Debemos conocer la comunidad. Quiénes son y cuáles son sus necesidades. 2.     Debemos conocer su cosmovisión. (Valores, creencias, cultura, idioma). 3.     En el desarrollo comunitario, aunque queremos hacer cambios en la comunidad, debemos esperar hasta que de ellos nazca el deseo de cambiar y mejorar, eso como resultado de nuestras oraciones y del ejemplo\",\"categories\":[\"Discipulado\",\"Iglesia\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2G1VSj87MZ8UynoywplFJn/e9965fbbce235058c28ed8612196e7be/12-puntos-a-tomar-en-cuenta-para-ministrar-comunidades.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:20.153Z\"},\"slug\":\"12-puntos-a-tomar-en-cuenta-para-ministrar-comunidades\",\"title\":\"12 puntos a tomar en cuenta para ministrar comunidades\",\"publishDate\":\"2021-07-08T08:27:46.000Z\",\"description\":\"1.     Debemos conocer la comunidad. Quiénes son y cuáles son sus necesidades. 2.     Debemos conocer su cosmovisión. (Valores, creencias, cultura, idioma). 3.     En el desarrollo comunitario, aunque queremos hacer cambios en la comunidad, debemos esperar hasta que de ellos nazca el deseo de cambiar y mejorar, eso como resultado de nuestras oraciones y del ejemplo\",\"categories\":[\"Discipulado\",\"Iglesia\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2G1VSj87MZ8UynoywplFJn/e9965fbbce235058c28ed8612196e7be/12-puntos-a-tomar-en-cuenta-para-ministrar-comunidades.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:13:20.153Z"
@@ -14,6 +14,10 @@
    "Misión Urbana"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2G1VSj87MZ8UynoywplFJn/e9965fbbce235058c28ed8612196e7be/12-puntos-a-tomar-en-cuenta-para-ministrar-comunidades.jpg",
    "width": 1279,
@@ -282,10 +286,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-movilizacion-es-discipulado",
-   "title": "La movilización es discipulado"
   }
  }
 }

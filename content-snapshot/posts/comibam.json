@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:07.887Z\"},\"slug\":\"comibam\",\"title\":\"COMIBAM\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"COOPERACIÓN MISIONERA IBEROAMERICANA\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3OcCSnvd6yfq3JSv7TzOef/197c216085155f0e515b9bc6deb29a57/2014-07-AlianzasVAMOS-pdf.png\",\"width\":416,\"height\":124,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:07.887Z\"},\"slug\":\"comibam\",\"title\":\"COMIBAM\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"COOPERACIÓN MISIONERA IBEROAMERICANA\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3OcCSnvd6yfq3JSv7TzOef/197c216085155f0e515b9bc6deb29a57/2014-07-AlianzasVAMOS-pdf.png\",\"width\":416,\"height\":124,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:01:07.887Z"
@@ -10,6 +10,10 @@
   "description": "COOPERACIÓN MISIONERA IBEROAMERICANA",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3OcCSnvd6yfq3JSv7TzOef/197c216085155f0e515b9bc6deb29a57/2014-07-AlianzasVAMOS-pdf.png",
    "width": 416,
@@ -116,10 +120,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alianzas-estrategicas",
-   "title": "Alianzas Estratégicas"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:17.405Z\"},\"slug\":\"jesus-ve-con-amor-y-compasion\",\"title\":\"Jesús ve con amor y compasión\",\"publishDate\":\"2024-09-01T00:14:00.000Z\",\"description\":\"“He comprendido que a través de lo que hago, sin importar el área en la que trabaje (ya sea cocinando, limpiando, dando clases, atendiendo a los padres, acompañ\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2LY9auGVlojXo9AOnmt0gg/4b0633932996411aeb657a73d279c360/doc-14_4.jpg\",\"width\":704,\"height\":475,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:17.405Z\"},\"slug\":\"jesus-ve-con-amor-y-compasion\",\"title\":\"Jesús ve con amor y compasión\",\"publishDate\":\"2024-09-01T00:14:00.000Z\",\"description\":\"“He comprendido que a través de lo que hago, sin importar el área en la que trabaje (ya sea cocinando, limpiando, dando clases, atendiendo a los padres, acompañ\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2LY9auGVlojXo9AOnmt0gg/4b0633932996411aeb657a73d279c360/doc-14_4.jpg\",\"width\":704,\"height\":475,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:17.405Z"
@@ -10,10 +10,6 @@
   "description": "“He comprendido que a través de lo que hago, sin importar el área en la que trabaje (ya sea cocinando, limpiando, dando clases, atendiendo a los padres, acompañ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2LY9auGVlojXo9AOnmt0gg/4b0633932996411aeb657a73d279c360/doc-14_4.jpg",
    "width": 704,
@@ -212,6 +208,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
   }
  }
 }

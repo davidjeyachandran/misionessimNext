@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:42.748Z\"},\"slug\":\"torturado-y-rescatado-en-el-escape\",\"title\":\"Torturado y rescatado en el escape\",\"publishDate\":\"2014-05-01T00:18:00.000Z\",\"description\":\"“La diferencia entre mi vida en Corea del Norte y mi vida ahora en Seúl es demasiado grande.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5LZSmpBALZloj9PSpbEXrB/96d150e8a7b465cc2f6e73ef11be6e46/doc-18_2.jpg\",\"width\":700,\"height\":400,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:42.748Z\"},\"slug\":\"torturado-y-rescatado-en-el-escape\",\"title\":\"Torturado y rescatado en el escape\",\"publishDate\":\"2014-05-01T00:18:00.000Z\",\"description\":\"“La diferencia entre mi vida en Corea del Norte y mi vida ahora en Seúl es demasiado grande.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5LZSmpBALZloj9PSpbEXrB/96d150e8a7b465cc2f6e73ef11be6e46/doc-18_2.jpg\",\"width\":700,\"height\":400,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:42.748Z"
@@ -10,10 +10,6 @@
   "description": "“La diferencia entre mi vida en Corea del Norte y mi vida ahora en Seúl es demasiado grande.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5LZSmpBALZloj9PSpbEXrB/96d150e8a7b465cc2f6e73ef11be6e46/doc-18_2.jpg",
    "width": 700,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
   }
  }
 }

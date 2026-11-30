@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:25.313Z\"},\"slug\":\"los-que-ministran\",\"title\":\"Los que ministran\",\"publishDate\":\"2024-06-01T00:16:00.000Z\",\"description\":\"Algo muy importante es que los expositores sean personas que puedan transmitir con verdadera pasión su amor por alcanzar a las naciones para Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5wQgvuiUJcWKfWyWcMLnCH/a7d88223716ed91868d428b514225d5a/doc-16_4.jpg\",\"width\":795,\"height\":721,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:25.313Z\"},\"slug\":\"los-que-ministran\",\"title\":\"Los que ministran\",\"publishDate\":\"2024-06-01T00:16:00.000Z\",\"description\":\"Algo muy importante es que los expositores sean personas que puedan transmitir con verdadera pasión su amor por alcanzar a las naciones para Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5wQgvuiUJcWKfWyWcMLnCH/a7d88223716ed91868d428b514225d5a/doc-16_4.jpg\",\"width\":795,\"height\":721,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:25.313Z"
@@ -10,10 +10,6 @@
   "description": "Algo muy importante es que los expositores sean personas que puedan transmitir con verdadera pasión su amor por alcanzar a las naciones para Cristo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5wQgvuiUJcWKfWyWcMLnCH/a7d88223716ed91868d428b514225d5a/doc-16_4.jpg",
    "width": 795,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

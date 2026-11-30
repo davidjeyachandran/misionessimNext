@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:34.027Z\"},\"slug\":\"me-hice-un-piercing-en-la-nariz\",\"title\":\"Me hice un piercing en la nariz\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Un piercing en la nariz es sentido de pertenencia en la comunidad. Algunas mujeres cristianas no lo harían porque te hace ver “demasiado Hindú”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5glLycY2OD63ERu8hNqre8/d0d8ac4b037a8b837ea1492055d683eb/2016-10-ContextualizacionVAMOS-pdf.png\",\"width\":394,\"height\":501,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:34.027Z\"},\"slug\":\"me-hice-un-piercing-en-la-nariz\",\"title\":\"Me hice un piercing en la nariz\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Un piercing en la nariz es sentido de pertenencia en la comunidad. Algunas mujeres cristianas no lo harían porque te hace ver “demasiado Hindú”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5glLycY2OD63ERu8hNqre8/d0d8ac4b037a8b837ea1492055d683eb/2016-10-ContextualizacionVAMOS-pdf.png\",\"width\":394,\"height\":501,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:00:34.027Z"
@@ -10,6 +10,10 @@
   "description": "Un piercing en la nariz es sentido de pertenencia en la comunidad. Algunas mujeres cristianas no lo harían porque te hace ver “demasiado Hindú”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5glLycY2OD63ERu8hNqre8/d0d8ac4b037a8b837ea1492055d683eb/2016-10-ContextualizacionVAMOS-pdf.png",
    "width": 394,
@@ -92,10 +96,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-contextualizacion",
-   "title": "La contextualización "
   }
  }
 }

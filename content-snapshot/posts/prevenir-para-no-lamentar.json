@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:46.582Z\"},\"slug\":\"prevenir-para-no-lamentar\",\"title\":\"Prevenir para no lamentar\",\"publishDate\":\"2012-06-01T00:06:00.000Z\",\"description\":\"Luis y su familia fueron hace más de un año a vivir a una ciudad de Bolivia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1OWCXN2w7IJ6QDfWrDggHv/972c3704fe19e2b5b6c2ffa1a9e82eff/doc-6_3.jpg\",\"width\":402,\"height\":545,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:46.582Z\"},\"slug\":\"prevenir-para-no-lamentar\",\"title\":\"Prevenir para no lamentar\",\"publishDate\":\"2012-06-01T00:06:00.000Z\",\"description\":\"Luis y su familia fueron hace más de un año a vivir a una ciudad de Bolivia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1OWCXN2w7IJ6QDfWrDggHv/972c3704fe19e2b5b6c2ffa1a9e82eff/doc-6_3.jpg\",\"width\":402,\"height\":545,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:46.582Z"
@@ -10,10 +10,6 @@
   "description": "Luis y su familia fueron hace más de un año a vivir a una ciudad de Bolivia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1OWCXN2w7IJ6QDfWrDggHv/972c3704fe19e2b5b6c2ffa1a9e82eff/doc-6_3.jpg",
    "width": 402,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
   }
  }
 }

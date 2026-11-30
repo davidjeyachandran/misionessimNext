@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:22.901Z\"},\"slug\":\"no-es-un-viaje-turistico\",\"title\":\"No es un Viaje Turístico\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"“Un día, una joven de un equipo bajó apresuradamente por las escaleras declarando que los aparatos del baño, sencillamente no funcionaban. Su actitud hirió a los misioneros y a los creyentes nacionales que habían trabajado duro en espera de su llegada. A la mañana siguiente, yo le entregué un boleto de avión para que regresara a su casa. Ella lo rechazó y corrigió su actitud. El equipo donde no hay quejas es un gran equipo”, dijo Scott Martin, Director de la Misión de Estudiantes del ministerio universitario Chi Alpha.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4gU1l7XR70v5kDqPwAFPf7/eeb58fc1799099350c003b7edf3fdf0b/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":513,\"height\":564,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:22.901Z\"},\"slug\":\"no-es-un-viaje-turistico\",\"title\":\"No es un Viaje Turístico\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"“Un día, una joven de un equipo bajó apresuradamente por las escaleras declarando que los aparatos del baño, sencillamente no funcionaban. Su actitud hirió a los misioneros y a los creyentes nacionales que habían trabajado duro en espera de su llegada. A la mañana siguiente, yo le entregué un boleto de avión para que regresara a su casa. Ella lo rechazó y corrigió su actitud. El equipo donde no hay quejas es un gran equipo”, dijo Scott Martin, Director de la Misión de Estudiantes del ministerio universitario Chi Alpha.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4gU1l7XR70v5kDqPwAFPf7/eeb58fc1799099350c003b7edf3fdf0b/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":513,\"height\":564,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:59:22.901Z"
@@ -10,6 +10,10 @@
   "description": "“Un día, una joven de un equipo bajó apresuradamente por las escaleras declarando que los aparatos del baño, sencillamente no funcionaban. Su actitud hirió a los misioneros y a los creyentes nacionales que habían trabajado duro en espera de su llegada. A la mañana siguiente, yo le entregué un boleto de avión para que regresara a su casa. Ella lo rechazó y corrigió su actitud. El equipo donde no hay quejas es un gran equipo”, dijo Scott Martin, Director de la Misión de Estudiantes del ministerio universitario Chi Alpha.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4gU1l7XR70v5kDqPwAFPf7/eeb58fc1799099350c003b7edf3fdf0b/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
    "width": 513,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
   }
  }
 }

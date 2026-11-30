@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:36.954Z\"},\"slug\":\"la-vida-misionera-expectativa-vs-realidad\",\"title\":\"La vida misionera: expectativa vs. realidad\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Durante la preparación para salir al campo e incluso durante los primeros meses allí, los nuevos misioneros tienen una idea de cómo será estar en el país al que han sido llamados: el trabajo que realizarán, la gente con la que se relacionarán y las cosas que lograrán. Muchas veces la diferencia entre las expectativas y la realidad es abismal.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1WtdXsLnKRKDl7cypXIUrc/03ffa5e13e2f6a4a5e218d341185f0f1/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":1274,\"height\":251,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:36.954Z\"},\"slug\":\"la-vida-misionera-expectativa-vs-realidad\",\"title\":\"La vida misionera: expectativa vs. realidad\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Durante la preparación para salir al campo e incluso durante los primeros meses allí, los nuevos misioneros tienen una idea de cómo será estar en el país al que han sido llamados: el trabajo que realizarán, la gente con la que se relacionarán y las cosas que lograrán. Muchas veces la diferencia entre las expectativas y la realidad es abismal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1WtdXsLnKRKDl7cypXIUrc/03ffa5e13e2f6a4a5e218d341185f0f1/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":1274,\"height\":251,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:57:36.954Z"
@@ -10,10 +10,6 @@
   "description": "Durante la preparación para salir al campo e incluso durante los primeros meses allí, los nuevos misioneros tienen una idea de cómo será estar en el país al que han sido llamados: el trabajo que realizarán, la gente con la que se relacionarán y las cosas que lograrán. Muchas veces la diferencia entre las expectativas y la realidad es abismal.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/cuidado-integral-del-misionero",
-   "title": "Cuidado integral del misionero"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1WtdXsLnKRKDl7cypXIUrc/03ffa5e13e2f6a4a5e218d341185f0f1/2015-12-CuidadoIntegralVAMOS-pdf.png",
    "width": 1274,
@@ -156,6 +152,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
   }
  }
 }

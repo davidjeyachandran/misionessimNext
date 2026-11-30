@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:57.527Z\"},\"slug\":\"una-triste-realidad\",\"title\":\"Una triste realidad\",\"publishDate\":\"2011-09-01T00:03:00.000Z\",\"description\":\"Según el movimiento misionero Back to Europe, cerca de 1.8 millones de personas en Europa dejan las iglesias convencionales cada año.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54wsv8OYyPA7MqR3oS2ci9/9b1a3e852a28c6ddd29b1e1d602b413a/doc-3_4.jpg\",\"width\":880,\"height\":605,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:57.527Z\"},\"slug\":\"una-triste-realidad\",\"title\":\"Una triste realidad\",\"publishDate\":\"2011-09-01T00:03:00.000Z\",\"description\":\"Según el movimiento misionero Back to Europe, cerca de 1.8 millones de personas en Europa dejan las iglesias convencionales cada año.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54wsv8OYyPA7MqR3oS2ci9/9b1a3e852a28c6ddd29b1e1d602b413a/doc-3_4.jpg\",\"width\":880,\"height\":605,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:57.527Z"
@@ -10,6 +10,10 @@
   "description": "Según el movimiento misionero Back to Europe, cerca de 1.8 millones de personas en Europa dejan las iglesias convencionales cada año.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/54wsv8OYyPA7MqR3oS2ci9/9b1a3e852a28c6ddd29b1e1d602b413a/doc-3_4.jpg",
    "width": 880,
@@ -244,10 +248,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/donde-cristo-ya-no-es-conocido",
-   "title": "Donde Cristo ya no es conocido"
   }
  }
 }

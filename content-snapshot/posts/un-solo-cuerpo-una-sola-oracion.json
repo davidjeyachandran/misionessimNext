@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:44.797Z\"},\"slug\":\"un-solo-cuerpo-una-sola-oracion\",\"title\":\"Un solo cuerpo, una sola oración\",\"publishDate\":\"2014-05-01T00:21:00.000Z\",\"description\":\"El Día mundial de la oración por la Iglesia Perseguida es una iniciativa de la Alianza Evangélica Mundial.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bWCez15r5kIGFsfii4AZj/43c5ef5742a97fa8b1fdbde0fb55e721/doc-21_3.jpg\",\"width\":269,\"height\":248,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:44.797Z\"},\"slug\":\"un-solo-cuerpo-una-sola-oracion\",\"title\":\"Un solo cuerpo, una sola oración\",\"publishDate\":\"2014-05-01T00:21:00.000Z\",\"description\":\"El Día mundial de la oración por la Iglesia Perseguida es una iniciativa de la Alianza Evangélica Mundial.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bWCez15r5kIGFsfii4AZj/43c5ef5742a97fa8b1fdbde0fb55e721/doc-21_3.jpg\",\"width\":269,\"height\":248,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:44.797Z"
@@ -10,10 +10,6 @@
   "description": "El Día mundial de la oración por la Iglesia Perseguida es una iniciativa de la Alianza Evangélica Mundial.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5bWCez15r5kIGFsfii4AZj/43c5ef5742a97fa8b1fdbde0fb55e721/doc-21_3.jpg",
    "width": 269,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
   }
  }
 }

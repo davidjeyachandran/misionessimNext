@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:36.690Z\"},\"slug\":\"consejos-para-los-matrimonios-que-van-al-campo-misionero\",\"title\":\"Consejos para los matrimonios que van al campo misionero\",\"publishDate\":\"2020-10-26T18:06:38.000Z\",\"description\":\"Si están casados y están considerando servir en el campo misionero: Elena, misionera con IMB en el Sudeste Asiático y Carlos y Liliveth Sánchez, sirviendo con JUCUM en Francia Disfruten de la luna de miel El matrimonio en sí mismo es una experiencia intercultural. No querrás complicarlo al lidiar con el choque cultural y el\",\"categories\":[\"Familia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fXBTSbj6iyavQJmQuAXc0/805a32fdda0baba6651b7baaf68b917d/consejos-para-los-matrimonios-que-van-al-campo-misionero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:36.690Z\"},\"slug\":\"consejos-para-los-matrimonios-que-van-al-campo-misionero\",\"title\":\"Consejos para los matrimonios que van al campo misionero\",\"publishDate\":\"2020-10-26T18:06:38.000Z\",\"description\":\"Si están casados y están considerando servir en el campo misionero: Elena, misionera con IMB en el Sudeste Asiático y Carlos y Liliveth Sánchez, sirviendo con JUCUM en Francia Disfruten de la luna de miel El matrimonio en sí mismo es una experiencia intercultural. No querrás complicarlo al lidiar con el choque cultural y el\",\"categories\":[\"Familia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fXBTSbj6iyavQJmQuAXc0/805a32fdda0baba6651b7baaf68b917d/consejos-para-los-matrimonios-que-van-al-campo-misionero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:36.690Z"
@@ -13,6 +13,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1fXBTSbj6iyavQJmQuAXc0/805a32fdda0baba6651b7baaf68b917d/consejos-para-los-matrimonios-que-van-al-campo-misionero.jpg",
    "width": 1280,
@@ -275,10 +279,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/matrimonio-misionero",
-   "title": "Matrimonio misionero"
   }
  }
 }

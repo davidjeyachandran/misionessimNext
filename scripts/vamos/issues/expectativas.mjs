@@ -1,6 +1,6 @@
 /**
  * VAMOS — «Expectativas y realidades», diciembre 2026
- * (revista 5GrBFYuCZFXL3Agb7XGJ6X, slug expectativas-vs-realidad).
+ * (revista 5GrBFYuCZFXL3Agb7XGJ6X, slug expectativas-realidades).
  *
  * A magazine of short pieces: many one-page testimonies, Q&A grids and
  * expectativa/realidad tables. Most headlines are outlined vector art, so

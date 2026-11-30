@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:19.797Z\"},\"slug\":\"no-estropear-la-labor-de-campo\",\"title\":\"No Estropear la Labor de Campo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"En África occidental, un joven voluntario de misión a corto plazo, trabajó un tiempo con un misionero, que también era doctor e iniciador de nuevas iglesias\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GspMASlAJklv5jnWzNf3M/b7b2e65cc318c113488ff5a3f8e608ae/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":605,\"height\":531,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:19.797Z\"},\"slug\":\"no-estropear-la-labor-de-campo\",\"title\":\"No Estropear la Labor de Campo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"En África occidental, un joven voluntario de misión a corto plazo, trabajó un tiempo con un misionero, que también era doctor e iniciador de nuevas iglesias\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GspMASlAJklv5jnWzNf3M/b7b2e65cc318c113488ff5a3f8e608ae/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":605,\"height\":531,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:59:19.797Z"
@@ -10,10 +10,6 @@
   "description": "En África occidental, un joven voluntario de misión a corto plazo, trabajó un tiempo con un misionero, que también era doctor e iniciador de nuevas iglesias",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4GspMASlAJklv5jnWzNf3M/b7b2e65cc318c113488ff5a3f8e608ae/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
    "width": 605,
@@ -120,6 +116,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
   }
  }
 }

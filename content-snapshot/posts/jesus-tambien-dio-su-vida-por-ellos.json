@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:00.805Z\"},\"slug\":\"jesus-tambien-dio-su-vida-por-ellos\",\"title\":\"Jesús también dio su vida por ellos\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"El mundo musulmán es un lugar donde Cristo no ha sido predicado. “Los musulmanes son un pueblo sediento de Dios, pero que busca en un camino incorrecto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/69Sdqu4oJtPvpP6z8P9egb/320105b0d59102608ab3352c0f8273f3/pexels-janko-ferlic-590491_1.jpg\",\"width\":3069,\"height\":2048,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesus-tambien-dio-su-vida-por-ellos\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:00.805Z\"},\"slug\":\"jesus-tambien-dio-su-vida-por-ellos\",\"title\":\"Jesús también dio su vida por ellos\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"El mundo musulmán es un lugar donde Cristo no ha sido predicado. “Los musulmanes son un pueblo sediento de Dios, pero que busca en un camino incorrecto.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/69Sdqu4oJtPvpP6z8P9egb/320105b0d59102608ab3352c0f8273f3/pexels-janko-ferlic-590491_1.jpg\",\"width\":3069,\"height\":2048,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesus-tambien-dio-su-vida-por-ellos\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:57:00.805Z"
@@ -10,10 +10,6 @@
   "description": "El mundo musulmán es un lugar donde Cristo no ha sido predicado. “Los musulmanes son un pueblo sediento de Dios, pero que busca en un camino incorrecto.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/69Sdqu4oJtPvpP6z8P9egb/320105b0d59102608ab3352c0f8273f3/pexels-janko-ferlic-590491_1.jpg",
    "width": 3069,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
   }
  }
 }

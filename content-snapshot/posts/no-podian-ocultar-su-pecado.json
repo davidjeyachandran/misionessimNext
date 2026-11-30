@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:15.857Z\"},\"slug\":\"no-podian-ocultar-su-pecado\",\"title\":\"No podían ocultar su pecado\",\"publishDate\":\"2024-09-01T00:12:00.000Z\",\"description\":\"En tiempos de Cristo, las prostitutas y los recaudadores de impuestos eran considerados los más pecadores de los pecadores.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GPrlmBoUXVFS1wFhc12e5/25b916d579d0a226c3a197cc471df1f1/doc-12_4.jpg\",\"width\":417,\"height\":208,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:15.857Z\"},\"slug\":\"no-podian-ocultar-su-pecado\",\"title\":\"No podían ocultar su pecado\",\"publishDate\":\"2024-09-01T00:12:00.000Z\",\"description\":\"En tiempos de Cristo, las prostitutas y los recaudadores de impuestos eran considerados los más pecadores de los pecadores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GPrlmBoUXVFS1wFhc12e5/25b916d579d0a226c3a197cc471df1f1/doc-12_4.jpg\",\"width\":417,\"height\":208,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:15.857Z"
@@ -10,10 +10,6 @@
   "description": "En tiempos de Cristo, las prostitutas y los recaudadores de impuestos eran considerados los más pecadores de los pecadores.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2GPrlmBoUXVFS1wFhc12e5/25b916d579d0a226c3a197cc471df1f1/doc-12_4.jpg",
    "width": 417,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
   }
  }
 }

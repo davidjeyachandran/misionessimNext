@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:49.631Z\"},\"slug\":\"oportunidades-para-servir\",\"title\":\"Oportunidades para servir\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"Oportunidad Ministerial Ministerio Migrante/Refugiado En Grecia, Reino Unido, Alemania, e Italia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6NHY6uaZuysfruvkNtov13/a94a8bad5b98a2a5a78d35f85d09730b/refugiados.jpg\",\"width\":616,\"height\":350,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/oportunidades-para-servir\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:49.631Z\"},\"slug\":\"oportunidades-para-servir\",\"title\":\"Oportunidades para servir\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"Oportunidad Ministerial Ministerio Migrante/Refugiado En Grecia, Reino Unido, Alemania, e Italia\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6NHY6uaZuysfruvkNtov13/a94a8bad5b98a2a5a78d35f85d09730b/refugiados.jpg\",\"width\":616,\"height\":350,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/oportunidades-para-servir\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:54:49.631Z"
@@ -10,10 +10,6 @@
   "description": "Oportunidad Ministerial Ministerio Migrante/Refugiado En Grecia, Reino Unido, Alemania, e Italia",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6NHY6uaZuysfruvkNtov13/a94a8bad5b98a2a5a78d35f85d09730b/refugiados.jpg",
    "width": 616,
@@ -304,6 +300,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
   }
  }
 }

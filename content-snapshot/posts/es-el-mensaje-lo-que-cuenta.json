@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:11.573Z\"},\"slug\":\"es-el-mensaje-lo-que-cuenta\",\"title\":\"Es el mensaje lo que cuenta\",\"publishDate\":\"2011-12-01T00:06:00.000Z\",\"description\":\"Jesús dio Su mensaje con una visión simple, clara y desafiante. Esto es lo que necesitamos hacer cuando nos comunicamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5jdB9J4sCuQcg7eXL2SXYl/7de4014b22426b63087e5315b1f5d5e1/doc-6_2.jpg\",\"width\":511,\"height\":437,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:11.573Z\"},\"slug\":\"es-el-mensaje-lo-que-cuenta\",\"title\":\"Es el mensaje lo que cuenta\",\"publishDate\":\"2011-12-01T00:06:00.000Z\",\"description\":\"Jesús dio Su mensaje con una visión simple, clara y desafiante. Esto es lo que necesitamos hacer cuando nos comunicamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5jdB9J4sCuQcg7eXL2SXYl/7de4014b22426b63087e5315b1f5d5e1/doc-6_2.jpg\",\"width\":511,\"height\":437,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:11.573Z"
@@ -10,6 +10,10 @@
   "description": "Jesús dio Su mensaje con una visión simple, clara y desafiante. Esto es lo que necesitamos hacer cuando nos comunicamos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5jdB9J4sCuQcg7eXL2SXYl/7de4014b22426b63087e5315b1f5d5e1/doc-6_2.jpg",
    "width": 511,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/comunicacion-integral",
-   "title": "Comunicación Integral"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:45.028Z\"},\"slug\":\"buena-salud-para-estar-en-el-campo-de-batalla\",\"title\":\"Buena salud para estar en el campo de batalla\",\"publishDate\":\"2012-06-01T00:02:00.000Z\",\"description\":\"Todo siervo de Dios es tan susceptible a sufrir enfermedades y problemas de salud como cualquier otra persona.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30EV0sINgyUQhi8tecfgxx/17b6c86d032d5dafabbc8a516985b79a/doc-2_4.jpg\",\"width\":673,\"height\":690,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:45.028Z\"},\"slug\":\"buena-salud-para-estar-en-el-campo-de-batalla\",\"title\":\"Buena salud para estar en el campo de batalla\",\"publishDate\":\"2012-06-01T00:02:00.000Z\",\"description\":\"Todo siervo de Dios es tan susceptible a sufrir enfermedades y problemas de salud como cualquier otra persona.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30EV0sINgyUQhi8tecfgxx/17b6c86d032d5dafabbc8a516985b79a/doc-2_4.jpg\",\"width\":673,\"height\":690,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:45.028Z"
@@ -10,10 +10,6 @@
   "description": "Todo siervo de Dios es tan susceptible a sufrir enfermedades y problemas de salud como cualquier otra persona.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/30EV0sINgyUQhi8tecfgxx/17b6c86d032d5dafabbc8a516985b79a/doc-2_4.jpg",
    "width": 673,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
   }
  }
 }

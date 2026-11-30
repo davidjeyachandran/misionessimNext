@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:26.670Z\"},\"slug\":\"4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica\",\"title\":\"4 puntos claves para  elegir correctamente una  herramienta tecnológica\",\"publishDate\":\"2021-04-18T21:23:32.000Z\",\"description\":\"La tecnología nos permite llegar a lugares donde antes no podíamos y hace que la distancia no sea una limitación. Hoy en día, existen muchas herramientas que pueden ser aprovechadas con el propósito de compartir el Evangelio, desarrollar el ministerio y hacer discípulos. Sin embargo, eso no significa que todas las herramientas sean adecuadas para\",\"categories\":[\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/378S34AGfpGHFw84xpJTQQ/e7ff59668bc492d0bccb6d9b84940e1e/4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:26.670Z\"},\"slug\":\"4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica\",\"title\":\"4 puntos claves para  elegir correctamente una  herramienta tecnológica\",\"publishDate\":\"2021-04-18T21:23:32.000Z\",\"description\":\"La tecnología nos permite llegar a lugares donde antes no podíamos y hace que la distancia no sea una limitación. Hoy en día, existen muchas herramientas que pueden ser aprovechadas con el propósito de compartir el Evangelio, desarrollar el ministerio y hacer discípulos. Sin embargo, eso no significa que todas las herramientas sean adecuadas para\",\"categories\":[\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/378S34AGfpGHFw84xpJTQQ/e7ff59668bc492d0bccb6d9b84940e1e/4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:13:26.670Z"
@@ -14,6 +14,10 @@
    "Tecnología"
   ],
   "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/378S34AGfpGHFw84xpJTQQ/e7ff59668bc492d0bccb6d9b84940e1e/4-puntos-claves-para-elegir-correctamente-una-herramienta-tecnologica.jpg",
    "width": 1280,
@@ -210,10 +214,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
   }
  }
 }

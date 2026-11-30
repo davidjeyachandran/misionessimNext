@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:53:38.925Z\"},\"slug\":\"mas-importante-aun-oren-para-que-podamos-ser-fieles\",\"title\":\"“MÁS IMPORTANTE AÚN, OREN PARA QUE PODAMOS SER FIELES”\",\"publishDate\":\"2014-09-01T00:00:00.000Z\",\"description\":\"El Dr. Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5PoHctRW8P8R5ohlSJYvft/306ff472225e94c2d6dac402c76701cc/2014-09-LlamadoVAMOS-pdf.png\",\"width\":647,\"height\":527,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:53:38.925Z\"},\"slug\":\"mas-importante-aun-oren-para-que-podamos-ser-fieles\",\"title\":\"“MÁS IMPORTANTE AÚN, OREN PARA QUE PODAMOS SER FIELES”\",\"publishDate\":\"2014-09-01T00:00:00.000Z\",\"description\":\"El Dr. Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5PoHctRW8P8R5ohlSJYvft/306ff472225e94c2d6dac402c76701cc/2014-09-LlamadoVAMOS-pdf.png\",\"width\":647,\"height\":527,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:53:38.925Z"
@@ -10,6 +10,10 @@
   "description": "El Dr. Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/llamado-y-voluntad-de-dios",
+   "title": "Llamado y Voluntad de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5PoHctRW8P8R5ohlSJYvft/306ff472225e94c2d6dac402c76701cc/2014-09-LlamadoVAMOS-pdf.png",
    "width": 647,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/llamado-y-voluntad-de-dios",
-   "title": "Llamado y Voluntad de Dios"
   }
  }
 }

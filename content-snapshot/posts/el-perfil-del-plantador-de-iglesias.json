@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:00.672Z\"},\"slug\":\"el-perfil-del-plantador-de-iglesias\",\"title\":\"El perfil del plantador de iglesias\",\"publishDate\":\"2020-02-03T17:00:01.000Z\",\"description\":\"El perfil de un plantador de iglesias depende de la cultura o grupo a alcanzar. Aunque hay características afines que todo plantador debe tener: Por Pastor Oscar Arias, Alianza Misionera CristoCentro Internacional, Cuba Dios de la ciudad Plantando de iglesias en Bangkok Es domingo por la tarde, los bangkokianos toman el tren aéreo, bus o\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rfeHT8He7q8Vh2f8t6jrC/5b81b0299811c2eefecc383bb9a0e225/el-perfil-del-plantador-de-iglesias.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:00.672Z\"},\"slug\":\"el-perfil-del-plantador-de-iglesias\",\"title\":\"El perfil del plantador de iglesias\",\"publishDate\":\"2020-02-03T17:00:01.000Z\",\"description\":\"El perfil de un plantador de iglesias depende de la cultura o grupo a alcanzar. Aunque hay características afines que todo plantador debe tener: Por Pastor Oscar Arias, Alianza Misionera CristoCentro Internacional, Cuba Dios de la ciudad Plantando de iglesias en Bangkok Es domingo por la tarde, los bangkokianos toman el tren aéreo, bus o\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rfeHT8He7q8Vh2f8t6jrC/5b81b0299811c2eefecc383bb9a0e225/el-perfil-del-plantador-de-iglesias.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:00.672Z"
@@ -13,10 +13,6 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6rfeHT8He7q8Vh2f8t6jrC/5b81b0299811c2eefecc383bb9a0e225/el-perfil-del-plantador-de-iglesias.jpg",
    "width": 1280,
@@ -455,6 +451,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
   }
  }
 }

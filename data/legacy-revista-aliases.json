@@ -2,6 +2,7 @@
   "_comment": "Frozen snapshot of the WordPress /la-revista/ URL space, captured 2026-08-18 by crawling the live site before it is decommissioned. slugAliases: legacy slug -> current /revistavamos/ slug (they differ). liveOnNewSite: legacy slugs that are ALSO live, canonical URLs on the new site pointing at a DIFFERENT edition - alias them under /la-revista/ only, never under /revistavamos/. pdfToSlug: every /wp-content/ magazine PDF -> the edition page that now carries it.",
   "capturedAt": "2026-08-18",
   "slugAliases": {
+    "expectativas-vs-realidad": "expectativas-realidades",
     "al-100-el-latino-en-misiones": "latinos-al-100",
     "alcanzando-a-los-aprendices-de-orales": "alcanzando-los-aprendices-de-orales",
     "de-pastor-a-pastor": "de-pastor-pastor",

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:34.304Z\"},\"slug\":\"consejos-a-los-influencers\",\"title\":\"Consejos a los influencers\",\"publishDate\":\"2024-06-19T23:11:59.000Z\",\"description\":\"Mi consejo lo resumo en 3 palabras: mente, corazón y manos.Mente: El llamado al influencer cristiano es a profundizar en su fe, ¿qué tanto estamos llenando nuestra mente con la Palabra de Dios?Corazón: El problema de un mundo caído por el pecado es que tiende a evaluar el éxito por el producto de las acciones\",\"categories\":[\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41D6zaTWlTxi6UXrpJ2zq4/26b609e8535c05cf4c1da5eb7d75244b/consejos-a-los-influencers.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:34.304Z\"},\"slug\":\"consejos-a-los-influencers\",\"title\":\"Consejos a los influencers\",\"publishDate\":\"2024-06-19T23:11:59.000Z\",\"description\":\"Mi consejo lo resumo en 3 palabras: mente, corazón y manos.Mente: El llamado al influencer cristiano es a profundizar en su fe, ¿qué tanto estamos llenando nuestra mente con la Palabra de Dios?Corazón: El problema de un mundo caído por el pecado es que tiende a evaluar el éxito por el producto de las acciones\",\"categories\":[\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41D6zaTWlTxi6UXrpJ2zq4/26b609e8535c05cf4c1da5eb7d75244b/consejos-a-los-influencers.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:34.304Z"
@@ -14,6 +14,10 @@
    "Tecnología"
   ],
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/41D6zaTWlTxi6UXrpJ2zq4/26b609e8535c05cf4c1da5eb7d75244b/consejos-a-los-influencers.jpg",
    "width": 1280,
@@ -214,10 +218,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

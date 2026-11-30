@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:57.906Z\"},\"slug\":\"yo-soy-ejemplo\",\"title\":\"Yo soy ejemplo\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"El pastor, un facilitador hacia las misiones\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/9WjuMyaMIfalrpxBj3fnU/ecc382e7d4fb9aa7e191ec0405e76344/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":447,\"height\":499,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:57.906Z\"},\"slug\":\"yo-soy-ejemplo\",\"title\":\"Yo soy ejemplo\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"El pastor, un facilitador hacia las misiones\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/9WjuMyaMIfalrpxBj3fnU/ecc382e7d4fb9aa7e191ec0405e76344/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":447,\"height\":499,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:55:57.906Z"

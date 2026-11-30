@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.316Z\"},\"slug\":\"una-iglesia-relevante-conecta-fe-y-vida-cotidiana\",\"title\":\"Una iglesia relevante conecta fe y vida cotidiana\",\"publishDate\":\"2026-09-01T00:04:00.000Z\",\"description\":\"Cuando la iglesia no es relevante es porque las personas sienten que no se les considera, cuando esta solo cubre la parte espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76xGS4h9ruGLKA2mLVKEPE/cec9690f95b835f5be1dcf3fd9a8aefd/doc-4_4.jpg\",\"width\":1027,\"height\":896,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.316Z\"},\"slug\":\"una-iglesia-relevante-conecta-fe-y-vida-cotidiana\",\"title\":\"Una iglesia relevante conecta fe y vida cotidiana\",\"publishDate\":\"2026-09-01T00:04:00.000Z\",\"description\":\"Cuando la iglesia no es relevante es porque las personas sienten que no se les considera, cuando esta solo cubre la parte espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/76xGS4h9ruGLKA2mLVKEPE/cec9690f95b835f5be1dcf3fd9a8aefd/doc-4_4.jpg\",\"width\":1027,\"height\":896,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:17:28.316Z"
@@ -10,6 +10,10 @@
   "description": "Cuando la iglesia no es relevante es porque las personas sienten que no se les considera, cuando esta solo cubre la parte espiritual.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/76xGS4h9ruGLKA2mLVKEPE/cec9690f95b835f5be1dcf3fd9a8aefd/doc-4_4.jpg",
    "width": 1027,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

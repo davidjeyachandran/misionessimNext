@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:28.917Z\"},\"slug\":\"comision-de-oracion\",\"title\":\"Comisión de oración\",\"publishDate\":\"2024-06-01T00:25:00.000Z\",\"description\":\"Esta comisión debe organizarse y funcionar tan pronto como se determine la fecha del evento misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3yxqCcdbsxvk8LR6K4kQOY/556a503fabf86cd20335df43fefdcba1/doc-25_4.jpg\",\"width\":862,\"height\":552,\"description\":null},\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:28.917Z\"},\"slug\":\"comision-de-oracion\",\"title\":\"Comisión de oración\",\"publishDate\":\"2024-06-01T00:25:00.000Z\",\"description\":\"Esta comisión debe organizarse y funcionar tan pronto como se determine la fecha del evento misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3yxqCcdbsxvk8LR6K4kQOY/556a503fabf86cd20335df43fefdcba1/doc-25_4.jpg\",\"width\":862,\"height\":552,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:28.917Z"
@@ -10,10 +10,6 @@
   "description": "Esta comisión debe organizarse y funcionar tan pronto como se determine la fecha del evento misionero.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3yxqCcdbsxvk8LR6K4kQOY/556a503fabf86cd20335df43fefdcba1/doc-25_4.jpg",
    "width": 862,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
   }
  }
 }

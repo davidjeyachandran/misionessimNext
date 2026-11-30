@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:13.718Z\"},\"slug\":\"el-medio-oriente-dice-ven-y-ayudanos\",\"title\":\"El Medio Oriente dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:13:00.000Z\",\"description\":\"El Medio Oriente sigue siendo una de las regiones menos alcanzadas del mundo, con comunidades que tienen poco o ningún acceso al evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ByvFBwy8BbP367BQ2vsSI/38890132c49c7e6e362213f4249caee6/doc-13_5.jpg\",\"width\":517,\"height\":1131,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:13.718Z\"},\"slug\":\"el-medio-oriente-dice-ven-y-ayudanos\",\"title\":\"El Medio Oriente dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:13:00.000Z\",\"description\":\"El Medio Oriente sigue siendo una de las regiones menos alcanzadas del mundo, con comunidades que tienen poco o ningún acceso al evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6ByvFBwy8BbP367BQ2vsSI/38890132c49c7e6e362213f4249caee6/doc-13_5.jpg\",\"width\":517,\"height\":1131,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:13.718Z"
@@ -10,6 +10,10 @@
   "description": "El Medio Oriente sigue siendo una de las regiones menos alcanzadas del mundo, con comunidades que tienen poco o ningún acceso al evangelio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6ByvFBwy8BbP367BQ2vsSI/38890132c49c7e6e362213f4249caee6/doc-13_5.jpg",
    "width": 517,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

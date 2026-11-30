@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:38.643Z\"},\"slug\":\"por-que-no-estamos-siendo-perseguidos\",\"title\":\"¿Por qué no estamos siendo perseguidos?\",\"publishDate\":\"2014-05-01T00:03:00.000Z\",\"description\":\"A muchos hermanos cuando les preguntamos sobre persecución, después de pasarles algún video y mostrarles unas fotos, siempren mencionan lo agradecidos que ellos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3OZQf01tcbTtQyJubMTOcT/e11268c770978aec398c5ab45e536f5e/doc-3_4.jpg\",\"width\":668,\"height\":445,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:38.643Z\"},\"slug\":\"por-que-no-estamos-siendo-perseguidos\",\"title\":\"¿Por qué no estamos siendo perseguidos?\",\"publishDate\":\"2014-05-01T00:03:00.000Z\",\"description\":\"A muchos hermanos cuando les preguntamos sobre persecución, después de pasarles algún video y mostrarles unas fotos, siempren mencionan lo agradecidos que ellos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3OZQf01tcbTtQyJubMTOcT/e11268c770978aec398c5ab45e536f5e/doc-3_4.jpg\",\"width\":668,\"height\":445,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:38.643Z"
@@ -10,6 +10,10 @@
   "description": "A muchos hermanos cuando les preguntamos sobre persecución, después de pasarles algún video y mostrarles unas fotos, siempren mencionan lo agradecidos que ellos",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3OZQf01tcbTtQyJubMTOcT/e11268c770978aec398c5ab45e536f5e/doc-3_4.jpg",
    "width": 668,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
   }
  }
 }

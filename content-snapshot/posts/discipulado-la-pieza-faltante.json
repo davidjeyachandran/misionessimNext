@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:55.124Z\"},\"slug\":\"discipulado-la-pieza-faltante\",\"title\":\"Discipulado, la pieza faltante\",\"publishDate\":\"2015-02-01T00:28:00.000Z\",\"description\":\"El discipulado es mucho más que predicar, es la transferencia de vida uno a uno. Trabajar con musulmanes no es cosa de otro mundo, todo se basa en discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1D3rITVQ5zrkLNIJdzGzoK/c59b45c5bb53e2d21412e0f6100cca37/doc-28_3.png\",\"width\":1120,\"height\":745,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:55.124Z\"},\"slug\":\"discipulado-la-pieza-faltante\",\"title\":\"Discipulado, la pieza faltante\",\"publishDate\":\"2015-02-01T00:28:00.000Z\",\"description\":\"El discipulado es mucho más que predicar, es la transferencia de vida uno a uno. Trabajar con musulmanes no es cosa de otro mundo, todo se basa en discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1D3rITVQ5zrkLNIJdzGzoK/c59b45c5bb53e2d21412e0f6100cca37/doc-28_3.png\",\"width\":1120,\"height\":745,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:55.124Z"
@@ -10,10 +10,6 @@
   "description": "El discipulado es mucho más que predicar, es la transferencia de vida uno a uno. Trabajar con musulmanes no es cosa de otro mundo, todo se basa en discipulado.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1D3rITVQ5zrkLNIJdzGzoK/c59b45c5bb53e2d21412e0f6100cca37/doc-28_3.png",
    "width": 1120,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:05.803Z\"},\"slug\":\"norte-de-africa-dice-ven-y-ayudanos\",\"title\":\"Norte de África dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:11:00.000Z\",\"description\":\"El ministerio en el Norte de África no es ruidoso.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/55s8dqDYujchopDuKCEFOy/c86a344e815d5afd487ec97181308695/doc-11_3.jpg\",\"width\":435,\"height\":626,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:05.803Z\"},\"slug\":\"norte-de-africa-dice-ven-y-ayudanos\",\"title\":\"Norte de África dice: ¡VEN y ayúdanos!\",\"publishDate\":\"2026-06-01T00:11:00.000Z\",\"description\":\"El ministerio en el Norte de África no es ruidoso.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/55s8dqDYujchopDuKCEFOy/c86a344e815d5afd487ec97181308695/doc-11_3.jpg\",\"width\":435,\"height\":626,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:05.803Z"
@@ -10,6 +10,10 @@
   "description": "El ministerio en el Norte de África no es ruidoso.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/55s8dqDYujchopDuKCEFOy/c86a344e815d5afd487ec97181308695/doc-11_3.jpg",
    "width": 435,
@@ -184,10 +188,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:21.193Z\"},\"slug\":\"expectativas-equilibradas-consejos-desde-la-experiencia-misionera\",\"title\":\"Expectativas equilibradas: consejos desde la experiencia misionera\",\"publishDate\":\"2026-12-01T00:21:00.000Z\",\"description\":\"En medio de la pandemia, Yelen emprendió un viaje inesperado hacia Europa. No tenía grandes expectativas, pero Dios abrió las puertas y le permitió quedarse.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OQmDbmY6O0tfRTD9TqG4v/653ace06ed9cb3d17e3511addfe58be0/doc-21_4.jpg\",\"width\":399,\"height\":527,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:21.193Z\"},\"slug\":\"expectativas-equilibradas-consejos-desde-la-experiencia-misionera\",\"title\":\"Expectativas equilibradas: consejos desde la experiencia misionera\",\"publishDate\":\"2026-12-01T00:21:00.000Z\",\"description\":\"En medio de la pandemia, Yelen emprendió un viaje inesperado hacia Europa. No tenía grandes expectativas, pero Dios abrió las puertas y le permitió quedarse.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OQmDbmY6O0tfRTD9TqG4v/653ace06ed9cb3d17e3511addfe58be0/doc-21_4.jpg\",\"width\":399,\"height\":527,\"description\":null}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-30T00:13:21.193Z"
@@ -10,10 +10,6 @@
   "description": "En medio de la pandemia, Yelen emprendió un viaje inesperado hacia Europa. No tenía grandes expectativas, pero Dios abrió las puertas y le permitió quedarse.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "expectativas-vs-realidad",
-   "title": "Expectativas vs Realidad"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4OQmDbmY6O0tfRTD9TqG4v/653ace06ed9cb3d17e3511addfe58be0/doc-21_4.jpg",
    "width": 399,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
   }
  }
 }

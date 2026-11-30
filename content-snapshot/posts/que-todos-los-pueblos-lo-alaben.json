@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:32.996Z\"},\"slug\":\"que-todos-los-pueblos-lo-alaben\",\"title\":\"¡Qué TODOS los pueblos lo alaben!\",\"publishDate\":\"2017-07-03T00:00:00.000Z\",\"description\":\"Los pueblos indígenas y tribales también necesitan conocer de Cristo, y el campo misionero en la selva tiene muchas cosas por descubrir. Es una aventura que día a día se vive de la mano de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7fIcHMM2X0dIW0FKFlgbRy/30ccfd51884ccfbddc3f4a21910f566b/misiones-selva.png\",\"width\":625,\"height\":721,\"description\":\"Hero blog image for <a href=\\\"/content/que-todos-los-pueblos-lo-alaben\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7ntpgZSqWNSYlWYKvxblLr\"},\"slug\":\"/trabajo-en-la-selva\",\"title\":\"Trabajo en la selva\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:32.996Z\"},\"slug\":\"que-todos-los-pueblos-lo-alaben\",\"title\":\"¡Qué TODOS los pueblos lo alaben!\",\"publishDate\":\"2017-07-03T00:00:00.000Z\",\"description\":\"Los pueblos indígenas y tribales también necesitan conocer de Cristo, y el campo misionero en la selva tiene muchas cosas por descubrir. Es una aventura que día a día se vive de la mano de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7ntpgZSqWNSYlWYKvxblLr\"},\"slug\":\"/trabajo-en-la-selva\",\"title\":\"Trabajo en la selva\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7fIcHMM2X0dIW0FKFlgbRy/30ccfd51884ccfbddc3f4a21910f566b/misiones-selva.png\",\"width\":625,\"height\":721,\"description\":\"Hero blog image for <a href=\\\"/content/que-todos-los-pueblos-lo-alaben\\\">vista</a>\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:28:32.996Z"
@@ -10,10 +10,6 @@
   "description": "Los pueblos indígenas y tribales también necesitan conocer de Cristo, y el campo misionero en la selva tiene muchas cosas por descubrir. Es una aventura que día a día se vive de la mano de Dios.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trabajo-en-la-selva",
-   "title": "Trabajo en la selva"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7fIcHMM2X0dIW0FKFlgbRy/30ccfd51884ccfbddc3f4a21910f566b/misiones-selva.png",
    "width": 625,
@@ -68,6 +64,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trabajo-en-la-selva",
+   "title": "Trabajo en la selva"
   }
  }
 }

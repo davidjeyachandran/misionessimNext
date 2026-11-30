@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:34.568Z\"},\"slug\":\"amigos-de-los-migrantes\",\"title\":\"Amigos de los migrantes\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Se estima que hay más de 6.7 millones de migrantes en Malasia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/K48qemLAWso7mftfZNva0/86623b1c0437f095e449d83ab1759425/pexels-marcelo-renda-4213026.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:34.568Z\"},\"slug\":\"amigos-de-los-migrantes\",\"title\":\"Amigos de los migrantes\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Se estima que hay más de 6.7 millones de migrantes en Malasia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/K48qemLAWso7mftfZNva0/86623b1c0437f095e449d83ab1759425/pexels-marcelo-renda-4213026.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:01:34.568Z"
@@ -10,10 +10,6 @@
   "description": "Se estima que hay más de 6.7 millones de migrantes en Malasia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/recibiendo-las-naciones-0",
-   "title": "Recibiendo a las naciones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/K48qemLAWso7mftfZNva0/86623b1c0437f095e449d83ab1759425/pexels-marcelo-renda-4213026.jpg",
    "width": 5472,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
   }
  }
 }

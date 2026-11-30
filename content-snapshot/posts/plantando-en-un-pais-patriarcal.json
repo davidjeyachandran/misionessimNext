@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:06.349Z\"},\"slug\":\"plantando-en-un-pais-patriarcal\",\"title\":\"Plantando en un país patriarcal\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"El que viene a mí, no lo hecho fuera\\n\\nUn día, un joven vino a mi casa a pedirme trabajo, mientras le pedía al Señor que me muestre como hacer discípulos en un país patriarcal, y que como mujer no podía salir mucho ni me daban la oportunidad de predicar a los hombres.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6qz7ha5yhXZCiyxkXcjlUh/954a7fb72e4f110d8ce4f095b8a51c8e/plantando_en_un_pais_patriarcal.jpg\",\"width\":401,\"height\":464,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/plantando-en-un-pais-patriarcal\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:06.349Z\"},\"slug\":\"plantando-en-un-pais-patriarcal\",\"title\":\"Plantando en un país patriarcal\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"El que viene a mí, no lo hecho fuera\\n\\nUn día, un joven vino a mi casa a pedirme trabajo, mientras le pedía al Señor que me muestre como hacer discípulos en un país patriarcal, y que como mujer no podía salir mucho ni me daban la oportunidad de predicar a los hombres.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6qz7ha5yhXZCiyxkXcjlUh/954a7fb72e4f110d8ce4f095b8a51c8e/plantando_en_un_pais_patriarcal.jpg\",\"width\":401,\"height\":464,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/plantando-en-un-pais-patriarcal\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:23:06.349Z"
@@ -10,10 +10,6 @@
   "description": "El que viene a mí, no lo hecho fuera\n\nUn día, un joven vino a mi casa a pedirme trabajo, mientras le pedía al Señor que me muestre como hacer discípulos en un país patriarcal, y que como mujer no podía salir mucho ni me daban la oportunidad de predicar a los hombres.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6qz7ha5yhXZCiyxkXcjlUh/954a7fb72e4f110d8ce4f095b8a51c8e/plantando_en_un_pais_patriarcal.jpg",
    "width": 401,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
   }
  }
 }
