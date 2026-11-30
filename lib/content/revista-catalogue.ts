@@ -39,15 +39,5 @@ export function buildRevistaCatalogue<T extends RevistaCatalogueEntry>(
     });
 }
 
-/**
- * Whether an edition has reached its Fecha and may be listed. An edition can
- * be published in Contentful ahead of its month so its own page is reachable
- * by direct URL, but it stays off the listing, sitemap, search and prev/next
- * links until `now` reaches its Fecha. The site is static, so `now` is the
- * build time: an upcoming edition appears with the first deploy on or after
- * its Fecha. A missing or unreadable Fecha never hides an edition.
- */
-export function isRevistaReleased(fecha: string, now: Date = new Date()): boolean {
-  const at = Date.parse(fecha);
-  return Number.isNaN(at) || at <= now.getTime();
-}
+/** An edition is listed once its Fecha arrives; see isReleased. */
+export { isReleased as isRevistaReleased } from "./release-date";

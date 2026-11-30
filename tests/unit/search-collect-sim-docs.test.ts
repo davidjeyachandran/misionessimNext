@@ -29,6 +29,11 @@ describe("collectSimDocs", () => {
     }
   });
 
+  it("never indexes posts or editions dated after today", () => {
+    const today = new Date().toISOString().slice(0, 10);
+    for (const { doc } of docs) expect(doc.date <= today).toBe(true);
+  });
+
   it("leaves out noindexed and redirected duplicates, like the sitemap", () => {
     const slugs = new Set(docs.map((d) => d.key));
     for (const e of [...duplicatePosts.noindex, ...duplicatePosts.redirects]) {

@@ -7,7 +7,7 @@
 // readers the site renders from: the committed snapshot, no API calls.
 
 import {
-  getAllBlogPostSlugs,
+  getReleasedBlogPostSlugs,
   getReleasedRevistas,
   getBlogPostBySlug,
   publishDateToSegment,
@@ -59,7 +59,7 @@ export async function collectSimDocs(options: { limit?: number } = {}): Promise<
     else skipped.push({ url: doc.doc.url, lang: lang.lang });
   };
 
-  const posts = (await getAllBlogPostSlugs()).filter((p) => !isExcludedFromSitemap(p.slug));
+  const posts = (await getReleasedBlogPostSlugs()).filter((p) => !isExcludedFromSitemap(p.slug));
   for (const { slug } of posts.slice(0, options.limit ?? posts.length)) {
     const post = await getBlogPostBySlug(slug);
     if (!post?.publishDate) continue;

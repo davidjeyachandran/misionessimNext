@@ -8,7 +8,6 @@ import {
 } from "./content/edition-navigation";
 import {
   buildRevistaCatalogue,
-  isRevistaReleased,
   normalizeRevistaSlug as normalizeStoredRevistaSlug,
 } from "./content/revista-catalogue";
 import { type ContentfulClient, createContentfulClient } from "./contentful/client";
@@ -25,6 +24,7 @@ import {
   shouldUseSnapshot,
 } from "./contentful/snapshot";
 import { revistaPdfPath as buildRevistaPdfPath } from "./publishing/paths";
+import { isReleased } from "./content/release-date";
 
 // ---------------------------------------------------------------------------
 // Where content comes from
@@ -151,12 +151,30 @@ const getCanonicalEntries = buildMemo(async (): Promise<RawEntry[]> => {
   return buildBlogCatalogue(all);
 });
 
+// Posts whose publishDate has arrived — what every listing shows. Articles of
+// an edition published ahead of its month keep their own pages (built from the
+// full catalogue) but stay off the blog index, archives, sitemap and search
+// until the first build on or after their date.
+const getReleasedEntries = buildMemo(async (): Promise<RawEntry[]> => {
+  const now = new Date();
+  return (await getCanonicalEntries()).filter((e) => isReleased(e.publishDate ?? "", now));
+});
+
 // ---------------------------------------------------------------------------
 // Listing queries (operate on the cached, de-duplicated catalogue)
 
 export const getAllBlogPostSlugs = cache(
   async (): Promise<{ slug: string; publishDate: string }[]> => {
     const entries = await getCanonicalEntries();
+    return entries.map((e) => ({ slug: e.slug, publishDate: e.publishDate ?? "" }));
+  },
+);
+
+// The released subset of getAllBlogPostSlugs, for the sitemap and search.
+// generateStaticParams keeps the full list so held-back posts still build.
+export const getReleasedBlogPostSlugs = cache(
+  async (): Promise<{ slug: string; publishDate: string }[]> => {
+    const entries = await getReleasedEntries();
     return entries.map((e) => ({ slug: e.slug, publishDate: e.publishDate ?? "" }));
   },
 );
@@ -177,7 +195,7 @@ export const getBlogPostCardsBySlugs = cache(
 
 export const getBlogPosts = cache(
   async (limit = 12, skip = 0): Promise<{ total: number; items: BlogPostCard[] }> => {
-    const entries = await getCanonicalEntries();
+    const entries = await getReleasedEntries();
     return {
       total: entries.length,
       items: entries.slice(skip, skip + limit).map(toCard),
@@ -215,7 +233,7 @@ export interface TaxonomyTerm {
 type TaxonomyKind = "categories" | "tags";
 
 async function aggregateTerms(kind: TaxonomyKind): Promise<TaxonomyTerm[]> {
-  const entries = await getCanonicalEntries();
+  const entries = await getReleasedEntries();
   const bySlug = new Map<string, TaxonomyTerm>();
   for (const e of entries) {
     for (const value of e[kind] ?? []) {
@@ -249,7 +267,7 @@ async function archiveBySlug(
   limit: number,
   skip: number,
 ): Promise<TermArchive> {
-  const entries = await getCanonicalEntries();
+  const entries = await getReleasedEntries();
   let name = "";
   const matching = entries.filter((e) => {
     const hit = (e[kind] ?? []).find((v) => slugify(v) === slug);
@@ -374,7 +392,7 @@ export const getAllRevistas = buildMemo(async (): Promise<RevistaCard[]> => {
 // the edition is released.
 export async function getReleasedRevistas(): Promise<RevistaCard[]> {
   const now = new Date();
-  return (await getAllRevistas()).filter((r) => isRevistaReleased(r.fecha, now));
+  return (await getAllRevistas()).filter((r) => isReleased(r.fecha, now));
 }
 
 export interface RevistaNeighbours {
@@ -391,7 +409,7 @@ export interface RevistaNeighbours {
 export async function getRevistaNeighbours(slug: string): Promise<RevistaNeighbours> {
   const all = await getAllRevistas();
   const now = new Date();
-  const listed = (r: RevistaCard) => r.slug === slug || isRevistaReleased(r.fecha, now);
+  const listed = (r: RevistaCard) => r.slug === slug || isReleased(r.fecha, now);
   const visible = all.filter(listed);
   const i = visible.findIndex((r) => r.slug === slug);
   if (i === -1) return { previous: null, next: null };
@@ -450,7 +468,12 @@ export const getPostNavigation = cache(
     // No edition (or an edition that is no longer published): the blog itself
     // is the sequence. It runs newest first, so the previous article is the
     // older neighbour.
-    const entries = await getCanonicalEntries();
+    // Released posts only, so no neighbour link gives away a held-back post;
+    // a held-back post itself still finds its place among them.
+    const now = new Date();
+    const entries = (await getCanonicalEntries()).filter(
+      (e) => e.slug === slug || isReleased(e.publishDate ?? "", now),
+    );
     const at = entries.findIndex((e) => e.slug === slug);
     if (at === -1) return NO_NAVIGATION;
     return {

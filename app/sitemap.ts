@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { PER_PAGE as BLOG_PER_PAGE } from "./blog/_lib/config";
 import { PER_PAGE as REVISTA_PER_PAGE } from "./revistavamos/_lib/config";
 import {
-  getAllBlogPostSlugs,
+  getReleasedBlogPostSlugs,
   getAllCategories,
   getReleasedRevistas,
   getAllTags,
@@ -30,7 +30,7 @@ function fileUrl(path: string): string {
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [posts, categories, tags, revistas] = await Promise.all([
-    getAllBlogPostSlugs(),
+    getReleasedBlogPostSlugs(),
     getAllCategories(),
     getAllTags(),
     getReleasedRevistas(),
@@ -83,7 +83,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   // Noindexed and redirected near-duplicates are left out. `posts` itself stays
-  // whole: the listing pages below paginate over the full catalogue.
+  // whole: the listing pages below paginate over the same released catalogue
+  // the blog index renders (held-back, future-dated posts are already gone).
   const postEntries: MetadataRoute.Sitemap = posts
     .filter((p) => !isExcludedFromSitemap(p.slug))
     .map((p) => ({
