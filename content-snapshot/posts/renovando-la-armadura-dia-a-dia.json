@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:21.010Z\"},\"slug\":\"renovando-la-armadura-dia-a-dia\",\"title\":\"Renovando la armadura día a día\",\"publishDate\":\"2013-10-01T00:07:00.000Z\",\"description\":\"“Hace unas semanas conocí a una hermosa familia, que empezaba su nueva vida en Cristo, buscaban a Dios en Palabra y oración enamorándose cada vez más de Él.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/77zb4xo5nNdcCWsO6pgwTN/ca1637543c7cecace1b29b23c0887d26/doc-7_2.jpg\",\"width\":451,\"height\":298,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:21.010Z\"},\"slug\":\"renovando-la-armadura-dia-a-dia\",\"title\":\"Renovando la armadura día a día\",\"publishDate\":\"2013-10-01T00:07:00.000Z\",\"description\":\"“Hace unas semanas conocí a una hermosa familia, que empezaba su nueva vida en Cristo, buscaban a Dios en Palabra y oración enamorándose cada vez más de Él.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/77zb4xo5nNdcCWsO6pgwTN/ca1637543c7cecace1b29b23c0887d26/doc-7_2.jpg\",\"width\":451,\"height\":298,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:21.010Z"
@@ -10,10 +10,6 @@
   "description": "“Hace unas semanas conocí a una hermosa familia, que empezaba su nueva vida en Cristo, buscaban a Dios en Palabra y oración enamorándose cada vez más de Él.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/77zb4xo5nNdcCWsO6pgwTN/ca1637543c7cecace1b29b23c0887d26/doc-7_2.jpg",
    "width": 451,
@@ -56,6 +52,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:23.296Z\"},\"slug\":\"estamos-equipados-para-dialogar-con-el-mundo-de-hoy\",\"title\":\"¿Estamos equipados para  dialogar con el mundo de hoy?\",\"publishDate\":\"2021-10-28T20:18:41.000Z\",\"description\":\"Priscila Fonseca, profesora en RTM Academy, comparte que sí existen iglesias altamente capacitadas en temas de apologética, el estudio de la cultural actual y las grandes preguntas. “Gracias a Dios, hay iglesias que en sus clases dominicales están equipando a las nuevas generaciones de manera correcta en la apologética, esto es, sin descuidar su fe.\",\"categories\":[\"Iglesia\",\"Pastor\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ZTNjVPsc5cK95JH2vC7rM/7703b7a48c7198977f10a9df6a68ecdd/estamos-equipados-para-dialogar-con-el-mundo-de-hoy.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:23.296Z\"},\"slug\":\"estamos-equipados-para-dialogar-con-el-mundo-de-hoy\",\"title\":\"¿Estamos equipados para  dialogar con el mundo de hoy?\",\"publishDate\":\"2021-10-28T20:18:41.000Z\",\"description\":\"Priscila Fonseca, profesora en RTM Academy, comparte que sí existen iglesias altamente capacitadas en temas de apologética, el estudio de la cultural actual y las grandes preguntas. “Gracias a Dios, hay iglesias que en sus clases dominicales están equipando a las nuevas generaciones de manera correcta en la apologética, esto es, sin descuidar su fe.\",\"categories\":[\"Iglesia\",\"Pastor\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ZTNjVPsc5cK95JH2vC7rM/7703b7a48c7198977f10a9df6a68ecdd/estamos-equipados-para-dialogar-con-el-mundo-de-hoy.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:23.296Z"
@@ -14,6 +14,10 @@
    "Vida espiritual"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/ZTNjVPsc5cK95JH2vC7rM/7703b7a48c7198977f10a9df6a68ecdd/estamos-equipados-para-dialogar-con-el-mundo-de-hoy.jpg",
    "width": 1280,
@@ -266,10 +270,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

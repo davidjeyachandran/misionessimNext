@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:04.860Z\"},\"slug\":\"autocuidado-el-gran-desafio-para-el-obrero\",\"title\":\"Autocuidado: El gran desafío para el obrero\",\"publishDate\":\"2022-03-12T23:45:50.000Z\",\"description\":\"Hicimos una encuesta a varios obreros, pastores, misioneros, y entre las respuestas comunes encontramos 4 principales razones por las que es difícil aplicar cuidado con uno mismo. 1. Culpabilidad frente al cuidado personal Una gran parte de la aversión de las personas al autocuidado es sentirse culpable por tomarse el tiempo para sí mismos. Algunos\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/23Nlw4hHMa5pg5dShXGzQq/524712a7858f0c1c88597d1eac9c1a08/autocuidado-el-gran-desafio-para-el-obrero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:04.860Z\"},\"slug\":\"autocuidado-el-gran-desafio-para-el-obrero\",\"title\":\"Autocuidado: El gran desafío para el obrero\",\"publishDate\":\"2022-03-12T23:45:50.000Z\",\"description\":\"Hicimos una encuesta a varios obreros, pastores, misioneros, y entre las respuestas comunes encontramos 4 principales razones por las que es difícil aplicar cuidado con uno mismo. 1. Culpabilidad frente al cuidado personal Una gran parte de la aversión de las personas al autocuidado es sentirse culpable por tomarse el tiempo para sí mismos. Algunos\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/23Nlw4hHMa5pg5dShXGzQq/524712a7858f0c1c88597d1eac9c1a08/autocuidado-el-gran-desafio-para-el-obrero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:04.860Z"
@@ -13,10 +13,6 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/autocuidado",
-   "title": "Autocuidado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/23Nlw4hHMa5pg5dShXGzQq/524712a7858f0c1c88597d1eac9c1a08/autocuidado-el-gran-desafio-para-el-obrero.jpg",
    "width": 1280,
@@ -190,6 +186,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/autocuidado",
+   "title": "Autocuidado"
   }
  }
 }

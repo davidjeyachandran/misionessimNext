@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:22.961Z\"},\"slug\":\"las-mujeres-intrepidas-de-sim\",\"title\":\"Las mujeres intrépidas de SIM\",\"publishDate\":\"2020-01-28T16:44:55.000Z\",\"description\":\"Margaret Searle y su esposo Will viajaron por los remansos del Amazonas durante los años 30 y en los años 40 en una casa flotante. Durante sus viajes, sembraron iglesias, distribuyeron literatura, y ayudaron a empezar escuelas. Incluso al final de su carrera de 52 años, Margaret continuó sus viajes a lo profundo de los\",\"categories\":[\"Capacitación\",\"Evangelismo, movilización y discipulado\",\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Cd0tOVHzUI9t7RPpDYGsV/7de497f72549365d5c7e57cd6efa3bb9/las-mujeres-intrepidas-de-sim.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:22.961Z\"},\"slug\":\"las-mujeres-intrepidas-de-sim\",\"title\":\"Las mujeres intrépidas de SIM\",\"publishDate\":\"2020-01-28T16:44:55.000Z\",\"description\":\"Margaret Searle y su esposo Will viajaron por los remansos del Amazonas durante los años 30 y en los años 40 en una casa flotante. Durante sus viajes, sembraron iglesias, distribuyeron literatura, y ayudaron a empezar escuelas. Incluso al final de su carrera de 52 años, Margaret continuó sus viajes a lo profundo de los\",\"categories\":[\"Capacitación\",\"Evangelismo, movilización y discipulado\",\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Cd0tOVHzUI9t7RPpDYGsV/7de497f72549365d5c7e57cd6efa3bb9/las-mujeres-intrepidas-de-sim.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:22.961Z"
@@ -15,6 +15,10 @@
    "Llamado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/aniversario-de-sim",
+   "title": "Aniversario de SIM"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4Cd0tOVHzUI9t7RPpDYGsV/7de497f72549365d5c7e57cd6efa3bb9/las-mujeres-intrepidas-de-sim.jpg",
    "width": 1280,
@@ -261,10 +265,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/aniversario-de-sim",
-   "title": "Aniversario de SIM"
   }
  }
 }

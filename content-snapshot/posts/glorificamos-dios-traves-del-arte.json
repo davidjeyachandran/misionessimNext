@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:27.661Z\"},\"slug\":\"glorificamos-dios-traves-del-arte\",\"title\":\"Glorificamos a Dios a través del arte\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Estamos hechos a la imagen de Dios el Creador, el arte brota del centro de nuestro ser, está en nuestra carne y huesos (Salmos 150:6).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4gjyxZ3ESpbnn60LM26y7q/010903d6e160bbd775776f8a7ebfa2d7/mariposas_fuertes.jpg\",\"width\":446,\"height\":440,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/glorificamos-dios-traves-del-arte\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:27.661Z\"},\"slug\":\"glorificamos-dios-traves-del-arte\",\"title\":\"Glorificamos a Dios a través del arte\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Estamos hechos a la imagen de Dios el Creador, el arte brota del centro de nuestro ser, está en nuestra carne y huesos (Salmos 150:6).\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4gjyxZ3ESpbnn60LM26y7q/010903d6e160bbd775776f8a7ebfa2d7/mariposas_fuertes.jpg\",\"width\":446,\"height\":440,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/glorificamos-dios-traves-del-arte\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:26:27.661Z"
@@ -10,6 +10,10 @@
   "description": "Estamos hechos a la imagen de Dios el Creador, el arte brota del centro de nuestro ser, está en nuestra carne y huesos (Salmos 150:6).",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4gjyxZ3ESpbnn60LM26y7q/010903d6e160bbd775776f8a7ebfa2d7/mariposas_fuertes.jpg",
    "width": 446,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/arte-en-misiones",
-   "title": "Arte en misiones"
   }
  }
 }

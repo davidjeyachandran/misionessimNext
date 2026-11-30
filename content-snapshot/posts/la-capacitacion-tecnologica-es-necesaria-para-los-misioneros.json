@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:12.585Z\"},\"slug\":\"la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\",\"title\":\"La capacitación tecnológica es  necesaria para los misioneros\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Los candidatos misioneros deben cumplir con cierto perfil, de acuerdo con el área de servicio en la que se vayan a desempeñar. Pero, junto con la capacitación bíblica, de liderazgo y manejo de equipos, ¿será importante que se capaciten también en el uso de la tecnología?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32rqQIMtAEgdFs2VL3tDYK/349cb9c357b2b37bbc5b4a67b412274d/sin_titulo_16.png\",\"width\":696,\"height\":609,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:12.585Z\"},\"slug\":\"la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\",\"title\":\"La capacitación tecnológica es  necesaria para los misioneros\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Los candidatos misioneros deben cumplir con cierto perfil, de acuerdo con el área de servicio en la que se vayan a desempeñar. Pero, junto con la capacitación bíblica, de liderazgo y manejo de equipos, ¿será importante que se capaciten también en el uso de la tecnología?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32rqQIMtAEgdFs2VL3tDYK/349cb9c357b2b37bbc5b4a67b412274d/sin_titulo_16.png\",\"width\":696,\"height\":609,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/la-capacitacion-tecnologica-es-necesaria-para-los-misioneros\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:57:12.585Z"
@@ -10,6 +10,10 @@
   "description": "Los candidatos misioneros deben cumplir con cierto perfil, de acuerdo con el área de servicio en la que se vayan a desempeñar. Pero, junto con la capacitación bíblica, de liderazgo y manejo de equipos, ¿será importante que se capaciten también en el uso de la tecnología?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/32rqQIMtAEgdFs2VL3tDYK/349cb9c357b2b37bbc5b4a67b412274d/sin_titulo_16.png",
    "width": 696,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
   }
  }
 }

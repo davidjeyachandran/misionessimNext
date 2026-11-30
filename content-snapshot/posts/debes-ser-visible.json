@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:25.206Z\"},\"slug\":\"debes-ser-visible\",\"title\":\"Debes ser visible\",\"publishDate\":\"2022-12-01T00:31:00.000Z\",\"description\":\"No podemos recaudar fondos si no tenemos credibilidad con el pastor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/44MaOXSXqQBAVvvLC6aiQZ/406e5a05875a42f439eb9e9aeae991dd/doc-31_3.jpg\",\"width\":172,\"height\":226,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:25.206Z\"},\"slug\":\"debes-ser-visible\",\"title\":\"Debes ser visible\",\"publishDate\":\"2022-12-01T00:31:00.000Z\",\"description\":\"No podemos recaudar fondos si no tenemos credibilidad con el pastor.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/44MaOXSXqQBAVvvLC6aiQZ/406e5a05875a42f439eb9e9aeae991dd/doc-31_3.jpg\",\"width\":172,\"height\":226,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:25.206Z"
@@ -10,10 +10,6 @@
   "description": "No podemos recaudar fondos si no tenemos credibilidad con el pastor.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/44MaOXSXqQBAVvvLC6aiQZ/406e5a05875a42f439eb9e9aeae991dd/doc-31_3.jpg",
    "width": 172,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

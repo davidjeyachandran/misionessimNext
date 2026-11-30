@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:25.110Z\"},\"slug\":\"amar-a-los-marginados\",\"title\":\"Amar a los marginados\",\"publishDate\":\"2024-09-01T00:28:00.000Z\",\"description\":\"La Clínica Doro, en Sudán del Sur, ya atendía a una comunidad enorme, pero la necesidad creció aún más rápidamente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2URPdQcnWLpfFDljeXPp8i/ee26ccca8cc18d31b31656a3fb41eabd/doc-28_6.jpg\",\"width\":623,\"height\":427,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:25.110Z\"},\"slug\":\"amar-a-los-marginados\",\"title\":\"Amar a los marginados\",\"publishDate\":\"2024-09-01T00:28:00.000Z\",\"description\":\"La Clínica Doro, en Sudán del Sur, ya atendía a una comunidad enorme, pero la necesidad creció aún más rápidamente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2URPdQcnWLpfFDljeXPp8i/ee26ccca8cc18d31b31656a3fb41eabd/doc-28_6.jpg\",\"width\":623,\"height\":427,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:25.110Z"
@@ -10,6 +10,10 @@
   "description": "La Clínica Doro, en Sudán del Sur, ya atendía a una comunidad enorme, pero la necesidad creció aún más rápidamente.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2URPdQcnWLpfFDljeXPp8i/ee26ccca8cc18d31b31656a3fb41eabd/doc-28_6.jpg",
    "width": 623,
@@ -196,10 +200,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

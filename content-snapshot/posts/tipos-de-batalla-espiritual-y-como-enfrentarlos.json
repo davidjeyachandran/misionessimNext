@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:49.631Z\"},\"slug\":\"tipos-de-batalla-espiritual-y-como-enfrentarlos\",\"title\":\"Tipos de batalla espiritual y cómo enfrentarlos\",\"publishDate\":\"2026-03-01T00:26:00.000Z\",\"description\":\"mente y el corazón: pensamientos negativos, tentaciones, culpa, miedo, apatía espiritual. • Ejemplos: Autoimagen distorsionada, ansiedad, hábitos ocultos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6GVucdeYtjpzEyCIjdeQyO/e81c2998b0afcb7430f2667cc979a285/doc-26_3.jpg\",\"width\":732,\"height\":720,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:49.631Z\"},\"slug\":\"tipos-de-batalla-espiritual-y-como-enfrentarlos\",\"title\":\"Tipos de batalla espiritual y cómo enfrentarlos\",\"publishDate\":\"2026-03-01T00:26:00.000Z\",\"description\":\"mente y el corazón: pensamientos negativos, tentaciones, culpa, miedo, apatía espiritual. • Ejemplos: Autoimagen distorsionada, ansiedad, hábitos ocultos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6GVucdeYtjpzEyCIjdeQyO/e81c2998b0afcb7430f2667cc979a285/doc-26_3.jpg\",\"width\":732,\"height\":720,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:49.631Z"
@@ -10,10 +10,6 @@
   "description": "mente y el corazón: pensamientos negativos, tentaciones, culpa, miedo, apatía espiritual. • Ejemplos: Autoimagen distorsionada, ansiedad, hábitos ocultos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6GVucdeYtjpzEyCIjdeQyO/e81c2998b0afcb7430f2667cc979a285/doc-26_3.jpg",
    "width": 732,
@@ -260,6 +256,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
   }
  }
 }

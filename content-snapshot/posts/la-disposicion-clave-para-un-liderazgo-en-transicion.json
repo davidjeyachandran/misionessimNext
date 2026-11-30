@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:43.993Z\"},\"slug\":\"la-disposicion-clave-para-un-liderazgo-en-transicion\",\"title\":\"La disposición: clave para un liderazgo en transición\",\"publishDate\":\"2023-03-01T00:07:00.000Z\",\"description\":\"La vida es una transición continua. El liderazgo como parte de la vida es transición.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53xexVtDZBZ21G7Mrulo6j/f4a7b99db1d3204817d787c756d3c336/doc-7_3.jpg\",\"width\":141,\"height\":191,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:43.993Z\"},\"slug\":\"la-disposicion-clave-para-un-liderazgo-en-transicion\",\"title\":\"La disposición: clave para un liderazgo en transición\",\"publishDate\":\"2023-03-01T00:07:00.000Z\",\"description\":\"La vida es una transición continua. El liderazgo como parte de la vida es transición.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53xexVtDZBZ21G7Mrulo6j/f4a7b99db1d3204817d787c756d3c336/doc-7_3.jpg\",\"width\":141,\"height\":191,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:43.993Z"
@@ -10,10 +10,6 @@
   "description": "La vida es una transición continua. El liderazgo como parte de la vida es transición.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/53xexVtDZBZ21G7Mrulo6j/f4a7b99db1d3204817d787c756d3c336/doc-7_3.jpg",
    "width": 141,
@@ -224,6 +220,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
   }
  }
 }

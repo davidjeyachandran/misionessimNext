@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:20.054Z\"},\"slug\":\"nos-tenemos-que-amar-a-nosotros-mismos-para-poder-amar-a-los-demas\",\"title\":\"¿Nos tenemos que amar a nosotros mismos para poder amar a los demás?\",\"publishDate\":\"2022-03-12T08:02:38.000Z\",\"description\":\"Hay en la Biblia un llamado a negarnos a nosotros mismos.Pablo nos exhorta además a que no tengamos un concepto de nosotros más alto que el que debemos tener, sino más bien pensemos de nosotros mismos con moderación. Muy distinto a las autoinstrucciones y a la ley de la atracción que promueven las modas de\",\"categories\":[\"Cuidado integral\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ggrxcmeZrlFtWyMryuXFw/4f4064f7668422bea825c21bb49d19d3/nos-tenemos-que-amar-a-nosotros-mismos-para-poder-amar-a-los-demas.jpg\",\"width\":1279,\"height\":720,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:20.054Z\"},\"slug\":\"nos-tenemos-que-amar-a-nosotros-mismos-para-poder-amar-a-los-demas\",\"title\":\"¿Nos tenemos que amar a nosotros mismos para poder amar a los demás?\",\"publishDate\":\"2022-03-12T08:02:38.000Z\",\"description\":\"Hay en la Biblia un llamado a negarnos a nosotros mismos.Pablo nos exhorta además a que no tengamos un concepto de nosotros más alto que el que debemos tener, sino más bien pensemos de nosotros mismos con moderación. Muy distinto a las autoinstrucciones y a la ley de la atracción que promueven las modas de\",\"categories\":[\"Cuidado integral\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ggrxcmeZrlFtWyMryuXFw/4f4064f7668422bea825c21bb49d19d3/nos-tenemos-que-amar-a-nosotros-mismos-para-poder-amar-a-los-demas.jpg\",\"width\":1279,\"height\":720,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:18:20.054Z"
@@ -12,6 +12,10 @@
    "Cuidado integral"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/autocuidado",
+   "title": "Autocuidado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7ggrxcmeZrlFtWyMryuXFw/4f4064f7668422bea825c21bb49d19d3/nos-tenemos-que-amar-a-nosotros-mismos-para-poder-amar-a-los-demas.jpg",
    "width": 1279,
@@ -180,10 +184,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/autocuidado",
-   "title": "Autocuidado"
   }
  }
 }

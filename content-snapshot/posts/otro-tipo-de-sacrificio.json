@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:59.454Z\"},\"slug\":\"otro-tipo-de-sacrificio\",\"title\":\"Otro tipo de sacrificio\",\"publishDate\":\"2011-09-01T00:05:00.000Z\",\"description\":\"No podemos pensar que una cultura fuertemente influenciada por un ateísmo práctico (Dios existe pero no tiene nada que ver con mi vida), vaya a ser un lugar don\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6XVwJDXeVaHHPqUrTrrQAS/93073bd315369800def3f7fb29ef8458/doc-5_4.jpg\",\"width\":492,\"height\":523,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:59.454Z\"},\"slug\":\"otro-tipo-de-sacrificio\",\"title\":\"Otro tipo de sacrificio\",\"publishDate\":\"2011-09-01T00:05:00.000Z\",\"description\":\"No podemos pensar que una cultura fuertemente influenciada por un ateísmo práctico (Dios existe pero no tiene nada que ver con mi vida), vaya a ser un lugar don\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6XVwJDXeVaHHPqUrTrrQAS/93073bd315369800def3f7fb29ef8458/doc-5_4.jpg\",\"width\":492,\"height\":523,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4rahyxfooEwddEKdRuAUWb\"},\"slug\":\"/donde-cristo-ya-no-es-conocido\",\"title\":\"Donde Cristo ya no es conocido\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:59.454Z"
@@ -10,10 +10,6 @@
   "description": "No podemos pensar que una cultura fuertemente influenciada por un ateísmo práctico (Dios existe pero no tiene nada que ver con mi vida), vaya a ser un lugar don",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/donde-cristo-ya-no-es-conocido",
-   "title": "Donde Cristo ya no es conocido"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6XVwJDXeVaHHPqUrTrrQAS/93073bd315369800def3f7fb29ef8458/doc-5_4.jpg",
    "width": 492,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/donde-cristo-ya-no-es-conocido",
+   "title": "Donde Cristo ya no es conocido"
   }
  }
 }

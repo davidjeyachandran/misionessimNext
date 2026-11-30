@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:13.204Z\"},\"slug\":\"sentimiento-de-no-pertenencia\",\"title\":\"Sentimiento de no pertenencia\",\"publishDate\":\"2023-12-01T00:33:00.000Z\",\"description\":\"Te sientes como un espectador queriendo participar de lo que pasa y no puedes. • Sentimiento de soledad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg\",\"width\":768,\"height\":1086,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:13.204Z\"},\"slug\":\"sentimiento-de-no-pertenencia\",\"title\":\"Sentimiento de no pertenencia\",\"publishDate\":\"2023-12-01T00:33:00.000Z\",\"description\":\"Te sientes como un espectador queriendo participar de lo que pasa y no puedes. • Sentimiento de soledad.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg\",\"width\":768,\"height\":1086,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:13.204Z"
@@ -10,6 +10,10 @@
   "description": "Te sientes como un espectador queriendo participar de lo que pasa y no puedes. • Sentimiento de soledad.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg",
    "width": 768,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

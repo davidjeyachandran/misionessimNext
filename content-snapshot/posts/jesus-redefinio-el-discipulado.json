@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:46.514Z\"},\"slug\":\"jesus-redefinio-el-discipulado\",\"title\":\"Jesús redefinió el discipulado\",\"publishDate\":\"2025-06-01T00:02:00.000Z\",\"description\":\"Jesús redefinió el discipulado en Mateo 28, digo redefinió porque el concepto de discipulado ya existía, los maestros de la ley tenían discípulos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3s6CX3SE9bC8g7YZjLAeck/051854697233077468e4a009850fd68a/doc-2_8.jpg\",\"width\":473,\"height\":211,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:46.514Z\"},\"slug\":\"jesus-redefinio-el-discipulado\",\"title\":\"Jesús redefinió el discipulado\",\"publishDate\":\"2025-06-01T00:02:00.000Z\",\"description\":\"Jesús redefinió el discipulado en Mateo 28, digo redefinió porque el concepto de discipulado ya existía, los maestros de la ley tenían discípulos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3s6CX3SE9bC8g7YZjLAeck/051854697233077468e4a009850fd68a/doc-2_8.jpg\",\"width\":473,\"height\":211,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:46.514Z"
@@ -10,10 +10,6 @@
   "description": "Jesús redefinió el discipulado en Mateo 28, digo redefinió porque el concepto de discipulado ya existía, los maestros de la ley tenían discípulos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3s6CX3SE9bC8g7YZjLAeck/051854697233077468e4a009850fd68a/doc-2_8.jpg",
    "width": 473,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
   }
  }
 }

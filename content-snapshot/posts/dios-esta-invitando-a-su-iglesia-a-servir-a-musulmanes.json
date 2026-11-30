@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:58.524Z\"},\"slug\":\"dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes\",\"title\":\"Dios está invitando a su iglesia a servir a musulmanes\",\"publishDate\":\"2023-09-06T04:04:48.000Z\",\"description\":\"Escucha, capacítate, aprende, memoriza, y anda con todas las estrategias posibles a un campo musulmán, y estando allí escucha la voz de Dios y Él te va a guiar de acuerdo con el contexto y el tipo de gente.  Hay varios tipos de musulmanes, grupos étnicos en su diversidad, ellos tienen mucha división en sus\",\"categories\":[\"Islam\",\"Misiones transculturales\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zZWrJrAu2eb44dgZnvQ24/d8bd3f411c6c8e6784482178bb81112e/dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:58.524Z\"},\"slug\":\"dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes\",\"title\":\"Dios está invitando a su iglesia a servir a musulmanes\",\"publishDate\":\"2023-09-06T04:04:48.000Z\",\"description\":\"Escucha, capacítate, aprende, memoriza, y anda con todas las estrategias posibles a un campo musulmán, y estando allí escucha la voz de Dios y Él te va a guiar de acuerdo con el contexto y el tipo de gente.  Hay varios tipos de musulmanes, grupos étnicos en su diversidad, ellos tienen mucha división en sus\",\"categories\":[\"Islam\",\"Misiones transculturales\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zZWrJrAu2eb44dgZnvQ24/d8bd3f411c6c8e6784482178bb81112e/dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:58.524Z"
@@ -14,10 +14,6 @@
    "No alcanzados"
   ],
   "tags": null,
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/zZWrJrAu2eb44dgZnvQ24/d8bd3f411c6c8e6784482178bb81112e/dios-esta-invitando-a-su-iglesia-a-servir-a-musulmanes.jpg",
    "width": 1280,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
   }
  }
 }

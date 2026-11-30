@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:02.211Z\"},\"slug\":\"la-irresistible-atraccion-del-evangelio\",\"title\":\"La irresistible atracción del Evangelio\",\"publishDate\":\"2013-07-01T00:05:00.000Z\",\"description\":\"A principios de 1970 el dictador de Somalia, Siyaad Barre, amenazó con encarcelar a cualquiera que fuera atrapado escuchando transmisiones radiales de capitalis\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1D3moap2dNIrBO4GQORxrH/4b912fb3facf8d083c8abe15fa278a68/doc-5_3.png\",\"width\":434,\"height\":532,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:02.211Z\"},\"slug\":\"la-irresistible-atraccion-del-evangelio\",\"title\":\"La irresistible atracción del Evangelio\",\"publishDate\":\"2013-07-01T00:05:00.000Z\",\"description\":\"A principios de 1970 el dictador de Somalia, Siyaad Barre, amenazó con encarcelar a cualquiera que fuera atrapado escuchando transmisiones radiales de capitalis\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1D3moap2dNIrBO4GQORxrH/4b912fb3facf8d083c8abe15fa278a68/doc-5_3.png\",\"width\":434,\"height\":532,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:02.211Z"
@@ -10,10 +10,6 @@
   "description": "A principios de 1970 el dictador de Somalia, Siyaad Barre, amenazó con encarcelar a cualquiera que fuera atrapado escuchando transmisiones radiales de capitalis",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1D3moap2dNIrBO4GQORxrH/4b912fb3facf8d083c8abe15fa278a68/doc-5_3.png",
    "width": 434,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

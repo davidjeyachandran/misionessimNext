@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:26.089Z\"},\"slug\":\"iglesia-misional-verdadera\",\"title\":\"Iglesia misional verdadera\",\"publishDate\":\"2026-12-01T00:32:00.000Z\",\"description\":\"A veces tenemos expectativas equivocadas sobre nuestro involucramiento en la Misión de Dios, cuando en realidad necesitamos dar pasos más profundos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5DyoBdMRaKKSq8UIRm4u52/3d99c80f1da0c0350a16edebf67fc62a/doc-32_3.jpg\",\"width\":529,\"height\":410,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:26.089Z"
+  },
+  "slug": "iglesia-misional-verdadera",
+  "title": "Iglesia misional verdadera",
+  "publishDate": "2026-12-01T00:32:00.000Z",
+  "description": "A veces tenemos expectativas equivocadas sobre nuestro involucramiento en la Misión de Dios, cuando en realidad necesitamos dar pasos más profundos:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/5DyoBdMRaKKSq8UIRm4u52/3d99c80f1da0c0350a16edebf67fc62a/doc-32_3.jpg",
+   "width": 529,
+   "height": 410,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "A veces tenemos expectativas equivocadas sobre nuestro involucramiento en la Misión de Dios, cuando en realidad necesitamos dar pasos más profundos:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. “Apoyamos económicamente a algunos misioneros, por lo tanto, ya somos una iglesia misional.” Reducir la misión a transferencias de dinero sin discipulado, oración ni participación activa.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. “Las misiones son solo para los que viajan lejos.” Ignorar que cada creyente está llamado a ser sal y luz en su comunidad, trabajo y familia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. “Nuestro rol termina cuando el misionero se va.” Creer que la responsabilidad es solo enviar, sin continuar en oración, cuidado y apoyo constante.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. “La misión es un ministerio más dentro de la iglesia.” Tratarla como un programa secundario en lugar de verla como parte esencial de la identidad de la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. “La misión es responsabilidad de un comité.” Delegar todo a un pequeño grupo en lugar de asumirlo como llamado de toda la congregación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. “La misión es algo que hacemos de vez en cuando.” Verla como un evento ocasional (campañas, viajes cortos) en lugar de un estilo de vida continuo de la iglesia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. “Ya cumplimos porque oramos por los misioneros en la reunión de oración.” Reducir la intercesión a menciones rápidas sin compromiso constante y profundo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "8. “La misión es algo que hacemos para sentirnos bien como iglesia.” Convertirla en un símbolo de identidad sin asumir el costo real de acompañar, enviar y sostener.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Punto final: Una iglesia misional no solo envía dinero o escucha informes: vive la misión en casa, discípula a su gente y acompaña fielmente a quienes sirven lejos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:14.807Z\"},\"slug\":\"como-glorificar-a-dios-con-mi-trabajo\",\"title\":\"¿Cómo glorificar a Dios con mi trabajo?\",\"publishDate\":\"2022-06-02T00:12:00.000Z\",\"description\":\"Cuando un creyente no tiene definido bíblicamente su cosmovisión o manera de ver e interpretar el mundo, su vida laboral y su fe práctica también se verán seria\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/572fysFwYdOjRu9Cgzmfyj/0c51860a3bd6b5edb1026b5dc18d235f/doc-12_4.jpg\",\"width\":200,\"height\":241,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:14.807Z\"},\"slug\":\"como-glorificar-a-dios-con-mi-trabajo\",\"title\":\"¿Cómo glorificar a Dios con mi trabajo?\",\"publishDate\":\"2022-06-02T00:12:00.000Z\",\"description\":\"Cuando un creyente no tiene definido bíblicamente su cosmovisión o manera de ver e interpretar el mundo, su vida laboral y su fe práctica también se verán seria\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/572fysFwYdOjRu9Cgzmfyj/0c51860a3bd6b5edb1026b5dc18d235f/doc-12_4.jpg\",\"width\":200,\"height\":241,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:14.807Z"
@@ -10,10 +10,6 @@
   "description": "Cuando un creyente no tiene definido bíblicamente su cosmovisión o manera de ver e interpretar el mundo, su vida laboral y su fe práctica también se verán seria",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/572fysFwYdOjRu9Cgzmfyj/0c51860a3bd6b5edb1026b5dc18d235f/doc-12_4.jpg",
    "width": 200,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
   }
  }
 }

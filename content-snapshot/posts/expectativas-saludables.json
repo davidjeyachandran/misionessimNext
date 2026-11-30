@@ -1,0 +1,409 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:20.271Z\"},\"slug\":\"expectativas-saludables\",\"title\":\"Expectativas saludables\",\"publishDate\":\"2026-12-01T00:19:00.000Z\",\"description\":\"1. Necesitaré aprender antes de poder servir eficazmente. Espera dedicar tiempo significativo a aprender idioma, cultura, historia y perspectivas locales.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7LHtL7mm1u4bFiPay1630c/a1acfdee59d590fcdedcb0275ace03a6/doc-19_3.jpg\",\"width\":412,\"height\":406,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:20.271Z"
+  },
+  "slug": "expectativas-saludables",
+  "title": "Expectativas saludables",
+  "publishDate": "2026-12-01T00:19:00.000Z",
+  "description": "1. Necesitaré aprender antes de poder servir eficazmente. Espera dedicar tiempo significativo a aprender idioma, cultura, historia y perspectivas locales.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7LHtL7mm1u4bFiPay1630c/a1acfdee59d590fcdedcb0275ace03a6/doc-19_3.jpg",
+   "width": 412,
+   "height": 406,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Necesitaré aprender antes de poder servir eficazmente. Espera dedicar tiempo significativo a aprender idioma, cultura, historia y perspectivas locales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Construir confianza toma tiempo. Las relaciones profundas se ganan con constancia, humildad y presencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Cometeré errores. Los malentendidos culturales y las equivocaciones son parte normal del crecimiento.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. La efectividad ministerial se desarrolla gradualmente. La mayoría de los misioneros se vuelven más efectivos con los años, no en semanas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "5. Dios puede obrar de maneras inesperadas. Las mayores oportunidades ministeriales pueden verse distintas a mis planes iniciales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "6. Algunas personas me recibirán y otras no. El rechazo no es necesariamente señal de fracaso.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "7. Los resultados pueden ser lentos y difíciles de medir. La fidelidad y el discipulado suelen importar más que los números visibles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "8. Necesito a la gente local. La Misión es una asociación, no un esfuerzo solitario.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "9. Mi cultura no es el estándar. Puede haber múltiples formas válidas de resolver problemas, adorar, liderar y comunicarse.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "10. Seguiré creciendo espiritualmente. El campo misionero no es la meta final del discipulado; es otro lugar donde Dios me forma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "11. Experimentaré tanto gozo como dificultad. Habrá momentos significativos y también desalentadores.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "12. Aprender un idioma requerirá paciencia. La fluidez suele llegar tras años de práctica y perseverancia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "13. Necesito límites saludables. El descanso, el tiempo en familia y el autocuidado no son señales de debilidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "14. Las relaciones en el equipo requerirán trabajo. El conflicto y los malentendidos pueden ocurrir incluso entre creyentes comprometidos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "15. Mi familia también enfrentará desafíos. Cónyuges e hijos pasan por ajustes significativos y necesitan apoyo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "16. No tendré todas las respuestas. La humildad y la disposición a aprender son más valiosas que la experiencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "17. Algunas de mis expectativas cambiarán. Parte de la madurez es permitir que la realidad transforme mis supuestos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "18. Puede que no vea todo el impacto de mi trabajo. Muchos misioneros siembran semillas que nunca llegan a ver crecer.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "19. Dios es responsable de los resultados. Mi responsabilidad es la fidelidad, la obediencia y el amor.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "20. El campo misionero me cambiará. Debo esperar transformación personal, no solo logros ministeriales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Expectativas saludables hacia la iglesia enviadora: los misioneros deben esperar que:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• La iglesia los apoye, aunque no siempre entienda todo lo que viven.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• La comunicación a veces sea imperfecta.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Los colaboradores necesiten educación sobre las realidades de las misiones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Las iglesias son socios, no clientes que evalúan desempeño.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Expectativas saludables hacia sí mismos: deben esperar ser:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Fieles, no perfectos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Enseñables, no expertos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Siervos, no héroes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Dependientes de Dios, no autosuficientes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• En crecimiento, no terminados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

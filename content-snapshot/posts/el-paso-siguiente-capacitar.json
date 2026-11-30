@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:25.001Z\"},\"slug\":\"el-paso-siguiente-capacitar\",\"title\":\"El paso siguiente, CAPACITAR\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Tenemos años dedicandonos a la movilización, pero llega un momento que si no hay capacitación, la movilización se vicia y no produce fruto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/rdBHkuCbDzrRG7tAgMZYW/99c9b79d09dd7839160bae15e5d282fe/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":913,\"height\":418,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:25.001Z\"},\"slug\":\"el-paso-siguiente-capacitar\",\"title\":\"El paso siguiente, CAPACITAR\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Tenemos años dedicandonos a la movilización, pero llega un momento que si no hay capacitación, la movilización se vicia y no produce fruto.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/rdBHkuCbDzrRG7tAgMZYW/99c9b79d09dd7839160bae15e5d282fe/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":913,\"height\":418,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:25.001Z"
@@ -10,10 +10,6 @@
   "description": "Tenemos años dedicandonos a la movilización, pero llega un momento que si no hay capacitación, la movilización se vicia y no produce fruto.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-capacitacion-misionera",
-   "title": "La capacitación misionera"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/rdBHkuCbDzrRG7tAgMZYW/99c9b79d09dd7839160bae15e5d282fe/2016-06-CapactiacionVAMOS-pdf.png",
    "width": 913,
@@ -234,6 +230,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
   }
  }
 }

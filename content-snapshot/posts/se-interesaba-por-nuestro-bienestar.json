@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:06.720Z\"},\"slug\":\"se-interesaba-por-nuestro-bienestar\",\"title\":\"Se interesaba por nuestro bienestar\",\"publishDate\":\"2025-03-01T00:19:00.000Z\",\"description\":\"Una pastora de una iglesia que nos apoya constantemente se comunicaba con nosotros para saber cómo estábamos y conocer con interés las implicaciones de servir e\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bykUrFepNhMGLxaAVkql9/dc23027b2734c8c3ef2c564a60a3c157/doc-19_3.jpg\",\"width\":408,\"height\":345,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:06.720Z\"},\"slug\":\"se-interesaba-por-nuestro-bienestar\",\"title\":\"Se interesaba por nuestro bienestar\",\"publishDate\":\"2025-03-01T00:19:00.000Z\",\"description\":\"Una pastora de una iglesia que nos apoya constantemente se comunicaba con nosotros para saber cómo estábamos y conocer con interés las implicaciones de servir e\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5bykUrFepNhMGLxaAVkql9/dc23027b2734c8c3ef2c564a60a3c157/doc-19_3.jpg\",\"width\":408,\"height\":345,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:06.720Z"
@@ -10,10 +10,6 @@
   "description": "Una pastora de una iglesia que nos apoya constantemente se comunicaba con nosotros para saber cómo estábamos y conocer con interés las implicaciones de servir e",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5bykUrFepNhMGLxaAVkql9/dc23027b2734c8c3ef2c564a60a3c157/doc-19_3.jpg",
    "width": 408,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:02.063Z\"},\"slug\":\"por-que-debemos-conocer-la-cultura-y-su-cosmovision\",\"title\":\"Cultura y cosmovisión: por qué importan en la misión\",\"publishDate\":\"2022-09-21T18:20:03.000Z\",\"description\":\"La cosmovisión es cómo un pueblo interpreta el mundo; la cultura, su expresión. Por qué conocer ambas es clave para compartir el Evangelio con empatía.\",\"categories\":[\"Capacitación\",\"Contextualización\",\"Idiomas\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CVl4ycUIrGjKTwAwTFAvd/b102a9b96078be32f3fa9cd3ead80694/por-que-debemos-conocer-la-cultura-y-su-cosmovision.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:02.063Z\"},\"slug\":\"por-que-debemos-conocer-la-cultura-y-su-cosmovision\",\"title\":\"Cultura y cosmovisión: por qué importan en la misión\",\"publishDate\":\"2022-09-21T18:20:03.000Z\",\"description\":\"La cosmovisión es cómo un pueblo interpreta el mundo; la cultura, su expresión. Por qué conocer ambas es clave para compartir el Evangelio con empatía.\",\"categories\":[\"Capacitación\",\"Contextualización\",\"Idiomas\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CVl4ycUIrGjKTwAwTFAvd/b102a9b96078be32f3fa9cd3ead80694/por-que-debemos-conocer-la-cultura-y-su-cosmovision.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-16T03:19:02.063Z"
@@ -15,10 +15,6 @@
    "Llamado"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5CVl4ycUIrGjKTwAwTFAvd/b102a9b96078be32f3fa9cd3ead80694/por-que-debemos-conocer-la-cultura-y-su-cosmovision.jpg",
    "width": 1280,
@@ -351,6 +347,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

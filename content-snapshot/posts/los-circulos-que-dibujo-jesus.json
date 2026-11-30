@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:30.758Z\"},\"slug\":\"los-circulos-que-dibujo-jesus\",\"title\":\"Los círculos que dibujó Jesús\",\"publishDate\":\"2020-01-27T16:58:31.000Z\",\"description\":\"Robert C. Crosby en su libro: “El equipo de la Iglesia” enfatiza en la palabra “círculos de honor” refiriéndose a los círculos o comunidades que Jesús formaba en Su ministerio en la tierra. Jesús dibujó círculos y llamó a las personas a entrar en ellos. Construyó equipos y comunidades de maneras que la gente halló\",\"categories\":[\"Misiones transculturales\",\"Trabajo\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6HDcOtABMEmZM89Y1fMsP7/5e02bfd41bc15fccc9a04b8b2aa37d7f/los-circulos-que-dibujo-jesus.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:30.758Z\"},\"slug\":\"los-circulos-que-dibujo-jesus\",\"title\":\"Los círculos que dibujó Jesús\",\"publishDate\":\"2020-01-27T16:58:31.000Z\",\"description\":\"Robert C. Crosby en su libro: “El equipo de la Iglesia” enfatiza en la palabra “círculos de honor” refiriéndose a los círculos o comunidades que Jesús formaba en Su ministerio en la tierra. Jesús dibujó círculos y llamó a las personas a entrar en ellos. Construyó equipos y comunidades de maneras que la gente halló\",\"categories\":[\"Misiones transculturales\",\"Trabajo\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6HDcOtABMEmZM89Y1fMsP7/5e02bfd41bc15fccc9a04b8b2aa37d7f/los-circulos-que-dibujo-jesus.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:30.758Z"
@@ -14,10 +14,6 @@
    "Trabajo en equipo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6HDcOtABMEmZM89Y1fMsP7/5e02bfd41bc15fccc9a04b8b2aa37d7f/los-circulos-que-dibujo-jesus.jpg",
    "width": 1280,
@@ -218,6 +214,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
   }
  }
 }

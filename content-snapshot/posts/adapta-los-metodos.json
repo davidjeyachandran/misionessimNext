@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:53.209Z\"},\"slug\":\"adapta-los-metodos\",\"title\":\"Adapta los Métodos\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"Julieta Murillo, misionera ecuatoriana que sirvió 10 años en India\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2KJ1V6T2eevesdobOA2rW1/d5b7184a6f9657fc573758462531611d/pexels-anete-lusina-4792738.jpg\",\"width\":6016,\"height\":4016,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:53.209Z\"},\"slug\":\"adapta-los-metodos\",\"title\":\"Adapta los Métodos\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"Julieta Murillo, misionera ecuatoriana que sirvió 10 años en India\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2KJ1V6T2eevesdobOA2rW1/d5b7184a6f9657fc573758462531611d/pexels-anete-lusina-4792738.jpg\",\"width\":6016,\"height\":4016,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:42:53.209Z"
@@ -10,10 +10,6 @@
   "description": "Julieta Murillo, misionera ecuatoriana que sirvió 10 años en India",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/el-discipulado",
-   "title": "El Discipulado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2KJ1V6T2eevesdobOA2rW1/d5b7184a6f9657fc573758462531611d/pexels-anete-lusina-4792738.jpg",
    "width": 6016,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
   }
  }
 }

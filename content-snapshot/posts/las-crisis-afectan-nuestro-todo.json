@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:19.124Z\"},\"slug\":\"las-crisis-afectan-nuestro-todo\",\"title\":\"Las crisis afectan nuestro “todo”\",\"publishDate\":\"2021-01-05T21:49:04.000Z\",\"description\":\"Tiempos de incertidumbre ¿Cómo vive un misionero o una familia misionera que está en el campo y está obligado a obedecer el confinamiento? ¿De qué manera lo afecta el ver que la comunicación con su iglesia se ha interrumpido y que la incertidumbre del futuro lo embarga? ¿Cómo le afecta la pérdida de su libertad\",\"categories\":[\"En el campo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yklVtpE3rJ8GebDXw7To7/297a7604f7f090e0213c248e01189659/las-crisis-afectan-nuestro-todo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:19.124Z\"},\"slug\":\"las-crisis-afectan-nuestro-todo\",\"title\":\"Las crisis afectan nuestro “todo”\",\"publishDate\":\"2021-01-05T21:49:04.000Z\",\"description\":\"Tiempos de incertidumbre ¿Cómo vive un misionero o una familia misionera que está en el campo y está obligado a obedecer el confinamiento? ¿De qué manera lo afecta el ver que la comunicación con su iglesia se ha interrumpido y que la incertidumbre del futuro lo embarga? ¿Cómo le afecta la pérdida de su libertad\",\"categories\":[\"En el campo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yklVtpE3rJ8GebDXw7To7/297a7604f7f090e0213c248e01189659/las-crisis-afectan-nuestro-todo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:19.124Z"
@@ -12,10 +12,6 @@
    "En el campo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/misiones-en-tiempos-de-crisis",
-   "title": "Misiones en tiempos de crisis"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2yklVtpE3rJ8GebDXw7To7/297a7604f7f090e0213c248e01189659/las-crisis-afectan-nuestro-todo.jpg",
    "width": 1280,
@@ -262,6 +258,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/misiones-en-tiempos-de-crisis",
+   "title": "Misiones en tiempos de crisis"
   }
  }
 }

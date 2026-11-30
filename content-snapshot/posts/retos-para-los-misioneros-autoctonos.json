@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:13.531Z\"},\"slug\":\"retos-para-los-misioneros-autoctonos\",\"title\":\"Retos para los misioneros autóctonos\",\"publishDate\":\"2020-10-30T02:30:42.000Z\",\"description\":\"En Myanmar, a pesar de las montañas inclinadas, la oposición, y una nueva ley que estipula que solo el gobierno puede aprobar todas las conversiones religiosas, un pastor indígena dice que el Espíritu Santo no se ha detenido. “Dios se está moviendo rápido en nuestro país, más que nunca, entre los Myanmas y los animistas\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iSaerhCYsLLTUPkkj8kOb/25ab888798f8da59d72e1576e18d90d4/retos-para-los-misioneros-autoctonos.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:13.531Z\"},\"slug\":\"retos-para-los-misioneros-autoctonos\",\"title\":\"Retos para los misioneros autóctonos\",\"publishDate\":\"2020-10-30T02:30:42.000Z\",\"description\":\"En Myanmar, a pesar de las montañas inclinadas, la oposición, y una nueva ley que estipula que solo el gobierno puede aprobar todas las conversiones religiosas, un pastor indígena dice que el Espíritu Santo no se ha detenido. “Dios se está moviendo rápido en nuestro país, más que nunca, entre los Myanmas y los animistas\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iSaerhCYsLLTUPkkj8kOb/25ab888798f8da59d72e1576e18d90d4/retos-para-los-misioneros-autoctonos.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:19:13.531Z"
@@ -14,6 +14,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7iSaerhCYsLLTUPkkj8kOb/25ab888798f8da59d72e1576e18d90d4/retos-para-los-misioneros-autoctonos.jpg",
    "width": 1280,
@@ -188,10 +192,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-budismo",
-   "title": "El Budismo"
   }
  }
 }

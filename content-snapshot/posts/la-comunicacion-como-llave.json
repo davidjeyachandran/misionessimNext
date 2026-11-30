@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:09.980Z\"},\"slug\":\"la-comunicacion-como-llave\",\"title\":\"La comunicación como llave\",\"publishDate\":\"2011-12-01T00:02:00.000Z\",\"description\":\"La comunicación es la llave que abre puertas para que puedas compartir tu llamado, visión, tu fe, las maravillas de cuando Dios obra y las necesidades de oració\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4eBkIxq9pJQ3PFaubmm8jp/2c20f234fcee0516eb5398fbccfc5eb8/doc-2_5.jpg\",\"width\":604,\"height\":490,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:09.980Z\"},\"slug\":\"la-comunicacion-como-llave\",\"title\":\"La comunicación como llave\",\"publishDate\":\"2011-12-01T00:02:00.000Z\",\"description\":\"La comunicación es la llave que abre puertas para que puedas compartir tu llamado, visión, tu fe, las maravillas de cuando Dios obra y las necesidades de oració\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4eBkIxq9pJQ3PFaubmm8jp/2c20f234fcee0516eb5398fbccfc5eb8/doc-2_5.jpg\",\"width\":604,\"height\":490,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:09.980Z"
@@ -10,10 +10,6 @@
   "description": "La comunicación es la llave que abre puertas para que puedas compartir tu llamado, visión, tu fe, las maravillas de cuando Dios obra y las necesidades de oració",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/comunicacion-integral",
-   "title": "Comunicación Integral"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4eBkIxq9pJQ3PFaubmm8jp/2c20f234fcee0516eb5398fbccfc5eb8/doc-2_5.jpg",
    "width": 604,
@@ -44,6 +40,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
   }
  }
 }

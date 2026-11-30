@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:41.824Z\"},\"slug\":\"que-es-plantar-una-iglesia\",\"title\":\"¿Qué es plantar una iglesia?\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"¿Qué es plantar una iglesia?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27wO6POI1jEg9WwLimcXBY/76e63be73a234a9709939ee3ba1a4807/que_es_plantar_una_iglesia.jpg\",\"width\":507,\"height\":402,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-es-plantar-una-iglesia\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:41.824Z\"},\"slug\":\"que-es-plantar-una-iglesia\",\"title\":\"¿Qué es plantar una iglesia?\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"¿Qué es plantar una iglesia?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27wO6POI1jEg9WwLimcXBY/76e63be73a234a9709939ee3ba1a4807/que_es_plantar_una_iglesia.jpg\",\"width\":507,\"height\":402,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-es-plantar-una-iglesia\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:24:41.824Z"
@@ -10,6 +10,10 @@
   "description": "¿Qué es plantar una iglesia?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias",
+   "title": "Plantación de Iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/27wO6POI1jEg9WwLimcXBY/76e63be73a234a9709939ee3ba1a4807/que_es_plantar_una_iglesia.jpg",
    "width": 507,
@@ -68,10 +72,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias",
-   "title": "Plantación de Iglesias"
   }
  }
 }

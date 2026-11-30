@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:31.410Z\"},\"slug\":\"viajes-de-corto-plazo-y-noviazgo\",\"title\":\"Viajes de corto plazo y noviazgo\",\"publishDate\":\"2020-01-27T16:46:36.000Z\",\"description\":\"Nunca antes Janice había experimentado tanta intimidad espiritual como lo había hecho con su compañero Tom. La belleza de Kenia junto con la emoción de la obra de Dios en la iglesia de Kenia pareció ayudar a encender un calor especial entre ellos. Después de algunas conversaciones nocturnas, comenzaron a darse cuenta de que habían\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Familia\",\"Soltería\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Ri1HauYtaA6pwI8qScIie/8482fe5348f81f094de6cacc547fa4db/viajes-de-corto-plazo-y-noviazgo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:31.410Z\"},\"slug\":\"viajes-de-corto-plazo-y-noviazgo\",\"title\":\"Viajes de corto plazo y noviazgo\",\"publishDate\":\"2020-01-27T16:46:36.000Z\",\"description\":\"Nunca antes Janice había experimentado tanta intimidad espiritual como lo había hecho con su compañero Tom. La belleza de Kenia junto con la emoción de la obra de Dios en la iglesia de Kenia pareció ayudar a encender un calor especial entre ellos. Después de algunas conversaciones nocturnas, comenzaron a darse cuenta de que habían\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Familia\",\"Soltería\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Ri1HauYtaA6pwI8qScIie/8482fe5348f81f094de6cacc547fa4db/viajes-de-corto-plazo-y-noviazgo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:20:31.410Z"
@@ -15,10 +15,6 @@
    "Soltería"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2Ri1HauYtaA6pwI8qScIie/8482fe5348f81f094de6cacc547fa4db/viajes-de-corto-plazo-y-noviazgo.jpg",
    "width": 1280,
@@ -265,6 +261,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
   }
  }
 }

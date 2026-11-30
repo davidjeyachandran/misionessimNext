@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:34.346Z\"},\"slug\":\"no-solo-se-trata-de-finanzas\",\"title\":\"No solo se trata de finanzas\",\"publishDate\":\"2022-06-02T00:44:00.000Z\",\"description\":\"Las iglesias enviadoras tienen que sumarse a la visión global.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1DOzBkAirpQBuL9fpLwxZ5/60428f0f753691c0047c3cda65298dd2/doc-44_4.jpg\",\"width\":829,\"height\":556,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:34.346Z\"},\"slug\":\"no-solo-se-trata-de-finanzas\",\"title\":\"No solo se trata de finanzas\",\"publishDate\":\"2022-06-02T00:44:00.000Z\",\"description\":\"Las iglesias enviadoras tienen que sumarse a la visión global.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1DOzBkAirpQBuL9fpLwxZ5/60428f0f753691c0047c3cda65298dd2/doc-44_4.jpg\",\"width\":829,\"height\":556,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:34.346Z"
@@ -10,6 +10,10 @@
   "description": "Las iglesias enviadoras tienen que sumarse a la visión global.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1DOzBkAirpQBuL9fpLwxZ5/60428f0f753691c0047c3cda65298dd2/doc-44_4.jpg",
    "width": 829,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

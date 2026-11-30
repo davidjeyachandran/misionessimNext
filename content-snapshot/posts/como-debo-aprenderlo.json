@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:19.703Z\"},\"slug\":\"como-debo-aprenderlo\",\"title\":\"¿Cómo debo aprenderlo?\",\"publishDate\":\"2022-09-01T00:14:00.000Z\",\"description\":\"• Los candidatos deben estudiar de 1 a 2 años en un instituto de idiomas. • Los estudios deben ser en un instituto, no solo con un ayudante de idioma.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/vxZ2hyLkjWM54FTBA30rt/6e7cc5a6e4d5492a53144c93154914cf/doc-14_6.jpg\",\"width\":373,\"height\":373,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:19.703Z\"},\"slug\":\"como-debo-aprenderlo\",\"title\":\"¿Cómo debo aprenderlo?\",\"publishDate\":\"2022-09-01T00:14:00.000Z\",\"description\":\"• Los candidatos deben estudiar de 1 a 2 años en un instituto de idiomas. • Los estudios deben ser en un instituto, no solo con un ayudante de idioma.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/vxZ2hyLkjWM54FTBA30rt/6e7cc5a6e4d5492a53144c93154914cf/doc-14_6.jpg\",\"width\":373,\"height\":373,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:19.703Z"
@@ -10,10 +10,6 @@
   "description": "• Los candidatos deben estudiar de 1 a 2 años en un instituto de idiomas. • Los estudios deben ser en un instituto, no solo con un ayudante de idioma.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/vxZ2hyLkjWM54FTBA30rt/6e7cc5a6e4d5492a53144c93154914cf/doc-14_6.jpg",
    "width": 373,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

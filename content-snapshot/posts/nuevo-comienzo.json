@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:37.802Z\"},\"slug\":\"nuevo-comienzo\",\"title\":\"Nuevo comienzo\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Más de 1 millón de personas han llegado a Alemania buscando refugio, en su mayoría procedentes de Siria, Iraq, Irán, Afganistán, pero también llegan de Eritrea, otros países subsaharianos y del norte de África. Principalmente ,son de trasfondo musulmán, pero también hay cristianos perseguidos en sus países que buscan ir a lugares más seguro.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bkwWq3Eaz8SayRdWXdnPd/d642ca39fcadf73e100a1578487fc010/pexels-ahmed-akacha-6907100.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:37.802Z\"},\"slug\":\"nuevo-comienzo\",\"title\":\"Nuevo comienzo\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Más de 1 millón de personas han llegado a Alemania buscando refugio, en su mayoría procedentes de Siria, Iraq, Irán, Afganistán, pero también llegan de Eritrea, otros países subsaharianos y del norte de África. Principalmente ,son de trasfondo musulmán, pero también hay cristianos perseguidos en sus países que buscan ir a lugares más seguro.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bkwWq3Eaz8SayRdWXdnPd/d642ca39fcadf73e100a1578487fc010/pexels-ahmed-akacha-6907100.jpg\",\"width\":5472,\"height\":3648,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:01:37.802Z"
@@ -10,10 +10,6 @@
   "description": "Más de 1 millón de personas han llegado a Alemania buscando refugio, en su mayoría procedentes de Siria, Iraq, Irán, Afganistán, pero también llegan de Eritrea, otros países subsaharianos y del norte de África. Principalmente ,son de trasfondo musulmán, pero también hay cristianos perseguidos en sus países que buscan ir a lugares más seguro.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/recibiendo-las-naciones-0",
-   "title": "Recibiendo a las naciones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1bkwWq3Eaz8SayRdWXdnPd/d642ca39fcadf73e100a1578487fc010/pexels-ahmed-akacha-6907100.jpg",
    "width": 5472,
@@ -108,6 +104,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:43.658Z\"},\"slug\":\"cuando-la-mision-duele-y-el-caracter-es-puesto-a-prueba\",\"title\":\"Cuando la misión duele y el carácter es puesto a prueba\",\"publishDate\":\"2025-09-01T00:30:00.000Z\",\"description\":\"La misión cristiana no siempre ocurre en contextos receptivos ni con resultados visibles.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/INawIDueDmxgkVIueAATl/df2c23aa7dede64c0f2df0818d51fa71/doc-30_5.jpg\",\"width\":607,\"height\":607,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:43.658Z\"},\"slug\":\"cuando-la-mision-duele-y-el-caracter-es-puesto-a-prueba\",\"title\":\"Cuando la misión duele y el carácter es puesto a prueba\",\"publishDate\":\"2025-09-01T00:30:00.000Z\",\"description\":\"La misión cristiana no siempre ocurre en contextos receptivos ni con resultados visibles.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/INawIDueDmxgkVIueAATl/df2c23aa7dede64c0f2df0818d51fa71/doc-30_5.jpg\",\"width\":607,\"height\":607,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:43.658Z"
@@ -10,6 +10,10 @@
   "description": "La misión cristiana no siempre ocurre en contextos receptivos ni con resultados visibles.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/INawIDueDmxgkVIueAATl/df2c23aa7dede64c0f2df0818d51fa71/doc-30_5.jpg",
    "width": 607,
@@ -196,10 +200,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
   }
  }
 }

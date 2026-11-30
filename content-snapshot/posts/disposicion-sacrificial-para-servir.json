@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:12.900Z\"},\"slug\":\"disposicion-sacrificial-para-servir\",\"title\":\"Disposición sacrificial para servir\",\"publishDate\":\"2024-09-01T00:07:00.000Z\",\"description\":\"Muchas veces leemos o escuchamos la parábola del buen samaritano y no reflexionamos en que, quizás, en ocasiones actuamos como los religiosos que pasaron por el\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4tCfqLsGkoLpDsJUb4kmoL/a4d2b9caa2239db23215a71701b9c8eb/doc-7_4.jpg\",\"width\":407,\"height\":302,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:12.900Z\"},\"slug\":\"disposicion-sacrificial-para-servir\",\"title\":\"Disposición sacrificial para servir\",\"publishDate\":\"2024-09-01T00:07:00.000Z\",\"description\":\"Muchas veces leemos o escuchamos la parábola del buen samaritano y no reflexionamos en que, quizás, en ocasiones actuamos como los religiosos que pasaron por el\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4tCfqLsGkoLpDsJUb4kmoL/a4d2b9caa2239db23215a71701b9c8eb/doc-7_4.jpg\",\"width\":407,\"height\":302,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:12.900Z"
@@ -10,10 +10,6 @@
   "description": "Muchas veces leemos o escuchamos la parábola del buen samaritano y no reflexionamos en que, quizás, en ocasiones actuamos como los religiosos que pasaron por el",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4tCfqLsGkoLpDsJUb4kmoL/a4d2b9caa2239db23215a71701b9c8eb/doc-7_4.jpg",
    "width": 407,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
   }
  }
 }

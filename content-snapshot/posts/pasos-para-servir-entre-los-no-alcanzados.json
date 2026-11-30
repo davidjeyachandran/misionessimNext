@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:31.051Z\"},\"slug\":\"pasos-para-servir-entre-los-no-alcanzados\",\"title\":\"Pasos para servir entre los no alcanzados\",\"publishDate\":\"2026-06-01T00:18:00.000Z\",\"description\":\"1. Tener amor por la región y sus pueblos, contar con una profesión o habilidades útiles y, sobre todo, un corazón dispuesto a servir entre los grupos de la\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1TLCXwKHNml7W2Ex8gK4sW/d6d8a5605f44b00ca82f8ce961937f21/doc-18_3.jpg\",\"width\":1024,\"height\":883,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:31.051Z\"},\"slug\":\"pasos-para-servir-entre-los-no-alcanzados\",\"title\":\"Pasos para servir entre los no alcanzados\",\"publishDate\":\"2026-06-01T00:18:00.000Z\",\"description\":\"1. Tener amor por la región y sus pueblos, contar con una profesión o habilidades útiles y, sobre todo, un corazón dispuesto a servir entre los grupos de la\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1TLCXwKHNml7W2Ex8gK4sW/d6d8a5605f44b00ca82f8ce961937f21/doc-18_3.jpg\",\"width\":1024,\"height\":883,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:31.051Z"
@@ -10,10 +10,6 @@
   "description": "1. Tener amor por la región y sus pueblos, contar con una profesión o habilidades útiles y, sobre todo, un corazón dispuesto a servir entre los grupos de la",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1TLCXwKHNml7W2Ex8gK4sW/d6d8a5605f44b00ca82f8ce961937f21/doc-18_3.jpg",
    "width": 1024,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
   }
  }
 }

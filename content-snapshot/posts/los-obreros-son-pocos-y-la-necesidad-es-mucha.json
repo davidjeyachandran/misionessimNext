@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.985Z\"},\"slug\":\"los-obreros-son-pocos-y-la-necesidad-es-mucha\",\"title\":\"Los obreros son pocos y la necesidad es mucha\",\"publishDate\":\"2013-07-01T00:08:00.000Z\",\"description\":\"¿Qué razones podrías decir a los latinos en de por qué ir a África?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2p8199lBzmtxmK4qsKffz1/9fdd4405e727ab24c4b56951312becf2/doc-8_3.jpg\",\"width\":629,\"height\":816,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.985Z\"},\"slug\":\"los-obreros-son-pocos-y-la-necesidad-es-mucha\",\"title\":\"Los obreros son pocos y la necesidad es mucha\",\"publishDate\":\"2013-07-01T00:08:00.000Z\",\"description\":\"¿Qué razones podrías decir a los latinos en de por qué ir a África?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2p8199lBzmtxmK4qsKffz1/9fdd4405e727ab24c4b56951312becf2/doc-8_3.jpg\",\"width\":629,\"height\":816,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:25.985Z"
@@ -10,10 +10,6 @@
   "description": "¿Qué razones podrías decir a los latinos en de por qué ir a África?",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2p8199lBzmtxmK4qsKffz1/9fdd4405e727ab24c4b56951312becf2/doc-8_3.jpg",
    "width": 629,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:17.899Z\"},\"slug\":\"errores-comunes-sobre-los-judios\",\"title\":\"Errores comunes sobre los judíos\",\"publishDate\":\"2020-01-29T16:39:30.000Z\",\"description\":\"Muchos cristianos tienen algunos conceptos erróneos sobre los judíos que tenemos que aclarar para romper las barreras entre ellos: Es importante aclarar estos conceptos erróneos para romper algunas de las barreras que han impedido que los cristianos lleguen efectivamente a la gente judía Construyendo puentes No es fácil evangelizar a un pueblo que tiene un\",\"categories\":[\"Misiones transculturales\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7zIHkBXT1kX1jl5Q0E3GJ6/36d584ae9f6d275687082287c44a6d5d/errores-comunes-sobre-los-judios.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:17.899Z\"},\"slug\":\"errores-comunes-sobre-los-judios\",\"title\":\"Errores comunes sobre los judíos\",\"publishDate\":\"2020-01-29T16:39:30.000Z\",\"description\":\"Muchos cristianos tienen algunos conceptos erróneos sobre los judíos que tenemos que aclarar para romper las barreras entre ellos: Es importante aclarar estos conceptos erróneos para romper algunas de las barreras que han impedido que los cristianos lleguen efectivamente a la gente judía Construyendo puentes No es fácil evangelizar a un pueblo que tiene un\",\"categories\":[\"Misiones transculturales\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7zIHkBXT1kX1jl5Q0E3GJ6/36d584ae9f6d275687082287c44a6d5d/errores-comunes-sobre-los-judios.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:17.899Z"
@@ -13,6 +13,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7zIHkBXT1kX1jl5Q0E3GJ6/36d584ae9f6d275687082287c44a6d5d/errores-comunes-sobre-los-judios.jpg",
    "width": 1280,
@@ -293,10 +297,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.362Z\"},\"slug\":\"viaje-seguro\",\"title\":\"Viaje seguro\",\"publishDate\":\"2013-02-01T00:04:00.000Z\",\"description\":\"La seguridad es un elemento de suma importancia cuando se viaja al extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FRyZLLliCRSZyVzh0cgwJ/b7e7531b31538944f63873651d3b8eea/doc-4_3.jpg\",\"width\":733,\"height\":568,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.362Z\"},\"slug\":\"viaje-seguro\",\"title\":\"Viaje seguro\",\"publishDate\":\"2013-02-01T00:04:00.000Z\",\"description\":\"La seguridad es un elemento de suma importancia cuando se viaja al extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FRyZLLliCRSZyVzh0cgwJ/b7e7531b31538944f63873651d3b8eea/doc-4_3.jpg\",\"width\":733,\"height\":568,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:25.362Z"

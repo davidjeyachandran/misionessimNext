@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:30.065Z\"},\"slug\":\"mejor-economia-y-fe\",\"title\":\"Mejor economía y fe\",\"publishDate\":\"2022-06-02T00:38:00.000Z\",\"description\":\"Alfredo, paraguayo, quien sirve en Asia con su negocio desde el año 2004, tiene una tendencia natural de ver y desarrollar ideas de negocios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QyhpbLM2fNwOtXk1ShxSI/4de5d18b53751932bb5814369f582b9d/doc-38_3.jpg\",\"width\":333,\"height\":228,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:30.065Z\"},\"slug\":\"mejor-economia-y-fe\",\"title\":\"Mejor economía y fe\",\"publishDate\":\"2022-06-02T00:38:00.000Z\",\"description\":\"Alfredo, paraguayo, quien sirve en Asia con su negocio desde el año 2004, tiene una tendencia natural de ver y desarrollar ideas de negocios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QyhpbLM2fNwOtXk1ShxSI/4de5d18b53751932bb5814369f582b9d/doc-38_3.jpg\",\"width\":333,\"height\":228,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:30.065Z"
@@ -10,6 +10,10 @@
   "description": "Alfredo, paraguayo, quien sirve en Asia con su negocio desde el año 2004, tiene una tendencia natural de ver y desarrollar ideas de negocios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5QyhpbLM2fNwOtXk1ShxSI/4de5d18b53751932bb5814369f582b9d/doc-38_3.jpg",
    "width": 333,
@@ -184,10 +188,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

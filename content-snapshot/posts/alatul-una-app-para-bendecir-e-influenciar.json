@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:16.542Z\"},\"slug\":\"alatul-una-app-para-bendecir-e-influenciar\",\"title\":\"Alatul: Una app  para bendecir e  influenciar\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Nicolás y Marilyn son una pareja de esposos que trabajan en Medio Oriente en una empresa de tecnología e internet. Ambos preguntaron a Dios en qué debían enfocar su trabajo, y la respuesta que recibieron los llenó de emoción.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1kCvGLHvMeliiJmSGR7onU/4c1626dc8dcfdcf818708b326904d7b4/sin_titulo_22.png\",\"width\":492,\"height\":618,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/alatul-una-app-para-bendecir-e-influenciar\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:16.542Z\"},\"slug\":\"alatul-una-app-para-bendecir-e-influenciar\",\"title\":\"Alatul: Una app  para bendecir e  influenciar\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Nicolás y Marilyn son una pareja de esposos que trabajan en Medio Oriente en una empresa de tecnología e internet. Ambos preguntaron a Dios en qué debían enfocar su trabajo, y la respuesta que recibieron los llenó de emoción.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1kCvGLHvMeliiJmSGR7onU/4c1626dc8dcfdcf818708b326904d7b4/sin_titulo_22.png\",\"width\":492,\"height\":618,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/alatul-una-app-para-bendecir-e-influenciar\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:57:16.542Z"
@@ -10,10 +10,6 @@
   "description": "Nicolás y Marilyn son una pareja de esposos que trabajan en Medio Oriente en una empresa de tecnología e internet. Ambos preguntaron a Dios en qué debían enfocar su trabajo, y la respuesta que recibieron los llenó de emoción.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1kCvGLHvMeliiJmSGR7onU/4c1626dc8dcfdcf818708b326904d7b4/sin_titulo_22.png",
    "width": 492,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
   }
  }
 }

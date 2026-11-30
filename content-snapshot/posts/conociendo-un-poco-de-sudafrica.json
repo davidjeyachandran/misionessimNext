@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:03.675Z\"},\"slug\":\"conociendo-un-poco-de-sudafrica\",\"title\":\"Conociendo un poco de Sudáfrica\",\"publishDate\":\"2013-07-01T00:12:00.000Z\",\"description\":\"Dios puso en mi corazón hacer un viaje de exploración a Sudáfrica en el año 2009, por causa del llamado misionero de servir entre la gente Zulú, lo veía como un\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4v7jEGdIAVKfgrWhBAvkKc/6baf2afadfb8563290c6d93f095de8f6/doc-12_3.jpg\",\"width\":393,\"height\":489,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:03.675Z\"},\"slug\":\"conociendo-un-poco-de-sudafrica\",\"title\":\"Conociendo un poco de Sudáfrica\",\"publishDate\":\"2013-07-01T00:12:00.000Z\",\"description\":\"Dios puso en mi corazón hacer un viaje de exploración a Sudáfrica en el año 2009, por causa del llamado misionero de servir entre la gente Zulú, lo veía como un\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4v7jEGdIAVKfgrWhBAvkKc/6baf2afadfb8563290c6d93f095de8f6/doc-12_3.jpg\",\"width\":393,\"height\":489,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:03.675Z"
@@ -10,10 +10,6 @@
   "description": "Dios puso en mi corazón hacer un viaje de exploración a Sudáfrica en el año 2009, por causa del llamado misionero de servir entre la gente Zulú, lo veía como un",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4v7jEGdIAVKfgrWhBAvkKc/6baf2afadfb8563290c6d93f095de8f6/doc-12_3.jpg",
    "width": 393,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

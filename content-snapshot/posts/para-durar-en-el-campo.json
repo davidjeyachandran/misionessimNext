@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:30.403Z\"},\"slug\":\"para-durar-en-el-campo\",\"title\":\"Para durar en el campo\",\"publishDate\":\"2022-12-01T00:41:00.000Z\",\"description\":\"Desde un punto de vista práctico, el problema del factor de apoyo insuficiente se puede dividir en cuatro variables.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UgPCLjSdV7dyZRMMlzo68/f9febba4fe2a63d45457913f877d22ad/doc-41_4.jpg\",\"width\":370,\"height\":247,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:30.403Z\"},\"slug\":\"para-durar-en-el-campo\",\"title\":\"Para durar en el campo\",\"publishDate\":\"2022-12-01T00:41:00.000Z\",\"description\":\"Desde un punto de vista práctico, el problema del factor de apoyo insuficiente se puede dividir en cuatro variables.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UgPCLjSdV7dyZRMMlzo68/f9febba4fe2a63d45457913f877d22ad/doc-41_4.jpg\",\"width\":370,\"height\":247,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:30.403Z"
@@ -10,10 +10,6 @@
   "description": "Desde un punto de vista práctico, el problema del factor de apoyo insuficiente se puede dividir en cuatro variables.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3UgPCLjSdV7dyZRMMlzo68/f9febba4fe2a63d45457913f877d22ad/doc-41_4.jpg",
    "width": 370,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

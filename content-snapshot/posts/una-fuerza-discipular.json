@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:49.131Z\"},\"slug\":\"una-fuerza-discipular\",\"title\":\"Una fuerza discipular\",\"publishDate\":\"2025-06-01T00:09:00.000Z\",\"description\":\"El pastor Jorge Lonzi, sirve en Argentina.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/14aAGYLDmgynngqBb8CtOM/577a6631a7d91e5179d166432458e8af/doc-9_3.jpg\",\"width\":571,\"height\":587,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:49.131Z\"},\"slug\":\"una-fuerza-discipular\",\"title\":\"Una fuerza discipular\",\"publishDate\":\"2025-06-01T00:09:00.000Z\",\"description\":\"El pastor Jorge Lonzi, sirve en Argentina.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/14aAGYLDmgynngqBb8CtOM/577a6631a7d91e5179d166432458e8af/doc-9_3.jpg\",\"width\":571,\"height\":587,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:49.131Z"
@@ -10,10 +10,6 @@
   "description": "El pastor Jorge Lonzi, sirve en Argentina.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/14aAGYLDmgynngqBb8CtOM/577a6631a7d91e5179d166432458e8af/doc-9_3.jpg",
    "width": 571,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
   }
  }
 }

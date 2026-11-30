@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:13.087Z\"},\"slug\":\"mejor-de-lo-que-pense\",\"title\":\"Mejor de lo que pensé\",\"publishDate\":\"2026-12-01T00:08:00.000Z\",\"description\":\"En varios sentidos mis expectativas resultaron mejor de lo que esperaba.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1L9aYRSt2DSXVkGV5dBIoW/1f640dac206fd5200af3624a5d331838/mejor-de-lo-que-pense.jpg\",\"width\":1067,\"height\":1600,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:13.087Z"
+  },
+  "slug": "mejor-de-lo-que-pense",
+  "title": "Mejor de lo que pensé",
+  "publishDate": "2026-12-01T00:08:00.000Z",
+  "description": "En varios sentidos mis expectativas resultaron mejor de lo que esperaba.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1L9aYRSt2DSXVkGV5dBIoW/1f640dac206fd5200af3624a5d331838/mejor-de-lo-que-pense.jpg",
+   "width": 1067,
+   "height": 1600,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En varios sentidos mis expectativas resultaron mejor de lo que esperaba. En los primeros dos años en Etiopía logré aprender el idioma más rápido de lo que imaginaba. Las amistades que surgieron fueron profundas y marcaron mi vida. Dios me regaló muy buenos amigos y compañeros de misión. El ministerio de música en África fue mucho más allá de lo que había soñado: tantos jóvenes entregaron su vida a Cristo. Dios ya estaba obrando en la vida de un grupo de músicos que llegué a conocer y con los que pude ministrar y crecer en el Señor. La comida fue riquísima. Comer con la mano resultó ser un regalo de Dios para nuestra vida en familia. ¡No más cubiertos!",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Después fuimos a Asia y otra vez Dios me abrió puertas que nunca imaginé. Fui invitado a un mover de Dios del que no esperaba ser parte. Para mí, el solo estar allí y poder compartir de Cristo, orar y animar a otros hubiera sido suficiente, pero Dios me permitió ver y ser parte del discipulado de muchos que llegaron a Cristo y que se multiplicaban en nuevos discípulos. También decidimos tomar aun las dificultades como bendición. Por ejemplo, las salidas semestrales del país para renovar la visa, que alteraban todo nuestro ritmo de vida y nos dejaban con escasez de fondos, nos brindaron descanso, descubrimiento y muchas aventuras en familia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Encontramos la bendición de los parques en Asia que nos dieron aliento de vida en medio del calor sofocante de la mayor parte del año. La conferencia anual de vida espiritual de SIM en la playa se convirtió en la mejor parte del año para mi familia.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "El estudio de idioma en Asia fue muy difícil y frustrante. Tuve problemas gástricos en África y Asia por tanta comida picante. Fue un reto trabajar en las diferencias de visión ministerial entre mi esposa y yo. También tuve que manejar el trauma de ser atacado por personas locales en el campo. El estrés de la necesidad de fondos para la educación de los chicos parecía una cuesta arriba constante, aunque Dios siempre fue fiel. La lucha espiritual en el campo fue intensa. Y lo más difícil de todo fue decir adiós al salir del campo.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Gio, director de SIM Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

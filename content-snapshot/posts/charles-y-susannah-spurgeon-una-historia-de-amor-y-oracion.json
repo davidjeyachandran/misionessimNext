@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:18.117Z\"},\"slug\":\"charles-y-susannah-spurgeon-una-historia-de-amor-y-oracion\",\"title\":\"Charles y Susannah Spurgeon: Una historia de amor y oración\",\"publishDate\":\"2023-01-31T00:00:00.000Z\",\"description\":\"Hace cien o más años atrás, vivió un predicador llamado Carlos. Era un hombre joven que fue bendecido por Dios con una gran sabiduría espiritual y le concedió pastorear una gran iglesia en Londres.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iuN7qEfuuaF6ecSg7a7eX/07e0d61c959a7001e1da3ee90171638d/charles-susana-spurgeon-912x1024.jpeg\",\"width\":800,\"height\":496,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:18.117Z\"},\"slug\":\"charles-y-susannah-spurgeon-una-historia-de-amor-y-oracion\",\"title\":\"Charles y Susannah Spurgeon: Una historia de amor y oración\",\"publishDate\":\"2023-01-31T00:00:00.000Z\",\"description\":\"Hace cien o más años atrás, vivió un predicador llamado Carlos. Era un hombre joven que fue bendecido por Dios con una gran sabiduría espiritual y le concedió pastorear una gran iglesia en Londres.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iuN7qEfuuaF6ecSg7a7eX/07e0d61c959a7001e1da3ee90171638d/charles-susana-spurgeon-912x1024.jpeg\",\"width\":800,\"height\":496,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:09:18.117Z"
@@ -10,10 +10,6 @@
   "description": "Hace cien o más años atrás, vivió un predicador llamado Carlos. Era un hombre joven que fue bendecido por Dios con una gran sabiduría espiritual y le concedió pastorear una gran iglesia en Londres.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3iuN7qEfuuaF6ecSg7a7eX/07e0d61c959a7001e1da3ee90171638d/charles-susana-spurgeon-912x1024.jpeg",
    "width": 800,
@@ -124,6 +120,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
   }
  }
 }

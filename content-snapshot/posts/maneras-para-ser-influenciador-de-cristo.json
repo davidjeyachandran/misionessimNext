@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:05.695Z\"},\"slug\":\"maneras-para-ser-influenciador-de-cristo\",\"title\":\"Maneras para ser influenciador de Cristo\",\"publishDate\":\"2024-03-01T00:09:00.000Z\",\"description\":\"Aunque estamos viviendo en el mundo, nuestros ojos y corazones deben estar puestos en las cosas de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bcYimMcHMkMMEXMmLOYjA/ae54b19d4e4dca7c0d37f597c7e6ee79/doc-9_3.jpg\",\"width\":741,\"height\":361,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:05.695Z\"},\"slug\":\"maneras-para-ser-influenciador-de-cristo\",\"title\":\"Maneras para ser influenciador de Cristo\",\"publishDate\":\"2024-03-01T00:09:00.000Z\",\"description\":\"Aunque estamos viviendo en el mundo, nuestros ojos y corazones deben estar puestos en las cosas de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bcYimMcHMkMMEXMmLOYjA/ae54b19d4e4dca7c0d37f597c7e6ee79/doc-9_3.jpg\",\"width\":741,\"height\":361,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:05.695Z"
@@ -10,6 +10,10 @@
   "description": "Aunque estamos viviendo en el mundo, nuestros ojos y corazones deben estar puestos en las cosas de Dios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1bcYimMcHMkMMEXMmLOYjA/ae54b19d4e4dca7c0d37f597c7e6ee79/doc-9_3.jpg",
    "width": 741,
@@ -196,10 +200,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

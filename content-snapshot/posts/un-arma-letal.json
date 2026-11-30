@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:37.471Z\"},\"slug\":\"un-arma-letal\",\"title\":\"Un arma letal\",\"publishDate\":\"2011-06-01T00:02:00.000Z\",\"description\":\"Una de las armas de guerra más poderosas y de ataque es la oración. En toda victoria de los misioneros en el campo, vemos que la oración es fundamental.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"26LBHQe8w8JAaYfDVUkIfb\"},\"slug\":\"/guerra-espiritual\",\"title\":\"Guerra Espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6jYgCA2cWszXZbMDsoSp41/e8f933a26d04c439fc1c9e1059afac6b/doc-2_3.jpg\",\"width\":496,\"height\":341,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:37.471Z\"},\"slug\":\"un-arma-letal\",\"title\":\"Un arma letal\",\"publishDate\":\"2011-06-01T00:02:00.000Z\",\"description\":\"Una de las armas de guerra más poderosas y de ataque es la oración. En toda victoria de los misioneros en el campo, vemos que la oración es fundamental.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6jYgCA2cWszXZbMDsoSp41/e8f933a26d04c439fc1c9e1059afac6b/doc-2_3.jpg\",\"width\":496,\"height\":341,\"description\":null},\"revista\":{\"sys\":{\"id\":\"26LBHQe8w8JAaYfDVUkIfb\"},\"slug\":\"/guerra-espiritual\",\"title\":\"Guerra Espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:37.471Z"
@@ -10,10 +10,6 @@
   "description": "Una de las armas de guerra más poderosas y de ataque es la oración. En toda victoria de los misioneros en el campo, vemos que la oración es fundamental.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/guerra-espiritual",
-   "title": "Guerra Espiritual"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6jYgCA2cWszXZbMDsoSp41/e8f933a26d04c439fc1c9e1059afac6b/doc-2_3.jpg",
    "width": 496,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/guerra-espiritual",
+   "title": "Guerra Espiritual"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:01.641Z\"},\"slug\":\"requiere-amor-de-lo-alto\",\"title\":\"Requiere amor de lo Alto\",\"publishDate\":\"2026-06-01T00:10:00.000Z\",\"description\":\"El amor por las personas a quienes servimos es, en realidad, lo más importante, más que el rol o trabajo que desempeñamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1tbpzXEGONniFjD23sYKJo/115ba4b0344b141fc3d42865b6740987/doc-10_3.jpg\",\"width\":565,\"height\":770,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:01.641Z\"},\"slug\":\"requiere-amor-de-lo-alto\",\"title\":\"Requiere amor de lo Alto\",\"publishDate\":\"2026-06-01T00:10:00.000Z\",\"description\":\"El amor por las personas a quienes servimos es, en realidad, lo más importante, más que el rol o trabajo que desempeñamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1tbpzXEGONniFjD23sYKJo/115ba4b0344b141fc3d42865b6740987/doc-10_3.jpg\",\"width\":565,\"height\":770,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:01.641Z"
@@ -10,10 +10,6 @@
   "description": "El amor por las personas a quienes servimos es, en realidad, lo más importante, más que el rol o trabajo que desempeñamos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1tbpzXEGONniFjD23sYKJo/115ba4b0344b141fc3d42865b6740987/doc-10_3.jpg",
    "width": 565,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
   }
  }
 }

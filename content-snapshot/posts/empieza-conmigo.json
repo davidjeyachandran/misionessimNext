@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:12.517Z\"},\"slug\":\"empieza-conmigo\",\"title\":\"Empieza conmigo\",\"publishDate\":\"2022-12-01T00:08:00.000Z\",\"description\":\"“Uno de los problemas es que muchas veces nosotros no hemos participado antes financieramente en la obra misionera, si no sabemos dar para la obra, no aprendemo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rUFtUIzi8frWjid3nyEcj/5179a42f16089850718ec74233c8d9ff/doc-8_3.jpg\",\"width\":280,\"height\":210,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:12.517Z\"},\"slug\":\"empieza-conmigo\",\"title\":\"Empieza conmigo\",\"publishDate\":\"2022-12-01T00:08:00.000Z\",\"description\":\"“Uno de los problemas es que muchas veces nosotros no hemos participado antes financieramente en la obra misionera, si no sabemos dar para la obra, no aprendemo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rUFtUIzi8frWjid3nyEcj/5179a42f16089850718ec74233c8d9ff/doc-8_3.jpg\",\"width\":280,\"height\":210,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:12.517Z"
@@ -10,10 +10,6 @@
   "description": "“Uno de los problemas es que muchas veces nosotros no hemos participado antes financieramente en la obra misionera, si no sabemos dar para la obra, no aprendemo",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6rUFtUIzi8frWjid3nyEcj/5179a42f16089850718ec74233c8d9ff/doc-8_3.jpg",
    "width": 280,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

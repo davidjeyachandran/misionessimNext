@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:22.059Z\"},\"slug\":\"solteras-y-mision-expectativas-que-pesan\",\"title\":\"Solteras y misión: expectativas que pesan\",\"publishDate\":\"2026-12-01T00:23:00.000Z\",\"description\":\"En muchas culturas latinas, persiste la expectativa de que las hijas solteras permanezcan en casa hasta el matrimonio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4RDvnjMBfF9kNNNDaZtUT1/b31c84ffb95d3a180a9e520112764f16/doc-23_4.jpg\",\"width\":406,\"height\":408,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:22.059Z"
+  },
+  "slug": "solteras-y-mision-expectativas-que-pesan",
+  "title": "Solteras y misión: expectativas que pesan",
+  "publishDate": "2026-12-01T00:23:00.000Z",
+  "description": "En muchas culturas latinas, persiste la expectativa de que las hijas solteras permanezcan en casa hasta el matrimonio.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4RDvnjMBfF9kNNNDaZtUT1/b31c84ffb95d3a180a9e520112764f16/doc-23_4.jpg",
+   "width": 406,
+   "height": 408,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En muchas culturas latinas, persiste la expectativa de que las hijas solteras permanezcan en casa hasta el matrimonio. Mientras tanto, se les asigna como rol principal el cuidado de sus padres.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Estos estereotipos, profundamente arraigados desde tiempos antiguos, se repiten tanto si se trata de una hija única como si tiene hermanos ya casados. En cualquier caso, se espera que la hija no salga de casa a menos que tenga un esposo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Las presiones sociales son fuertes: lo que se espera de ellas no es que vayan al campo misionero, sino que permanezcan junto a sus padres, acompañándolos y asistiendo en sus necesidades. Así, cuando una mujer soltera comparte su llamado misionero, suele enfrentarse a cuestionamientos. Se piensa en los peligros de ser “una mujer sola” en el campo y, en algunos casos, incluso se la descalifica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Puede ser una lucha, porque si eres la única soltera en la familia, culturalmente creen que tú deberías cuidar a tus padres, pero sientes el llamado del Señor, entonces hay una lucha interna”, comenta la Dra. Jessie Ritchey, consultora en cuidado integral.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Tomar una decisión y hallar paz no es sencillo. Resistir las expectativas culturales puede ser más duro de lo que parece, y el corazón de muchas obreras se llena de preocupaciones que dificultan su salida.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Juana, una misionera peruana, recuerda: “Cuando yo entendía mi llamado por parte del Señor en salir al campo, había una fuerte preocupación por mi mamá. Me preguntaba quién cuidaría de ella. Conversé con una amiga misionera sobre mi lucha y sus consejos me ayudaron a recordar que Dios tenía un tiempo para todo y que, si Él me estaba llamando, una vez más, arreglaría la situación.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Juana también descubrió que no estaba sola: sus hermanos podían y debían compartir la responsabilidad. Entender ello le permitió avanzar con confianza.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Aunque los estereotipos intenten encasillar a las mujeres y dificultar que sigan su llamado, la fe recuerda que Dios está por encima de esas presiones. Él provee personas y recursos adecuados para sostenerlas y traer paz a sus corazones.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

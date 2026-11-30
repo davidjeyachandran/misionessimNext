@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:28.047Z\"},\"slug\":\"toda-la-vida-misionera-pone-a-prueba-nuestro-caracter\",\"title\":\"Toda la vida misionera pone a prueba nuestro carácter\",\"publishDate\":\"2024-12-01T00:15:00.000Z\",\"description\":\"Como hijos de Dios tenemos un modelo de carácter maduro a seguir: el de Jesucristo, quien supo enfrentar cada situación de la vida de una forma madura y sabia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5MJtzIxH96YLaZpgmV0KYL/843f39494b7887cb07067054fe3be37c/doc-15_4.jpg\",\"width\":501,\"height\":450,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:28.047Z\"},\"slug\":\"toda-la-vida-misionera-pone-a-prueba-nuestro-caracter\",\"title\":\"Toda la vida misionera pone a prueba nuestro carácter\",\"publishDate\":\"2024-12-01T00:15:00.000Z\",\"description\":\"Como hijos de Dios tenemos un modelo de carácter maduro a seguir: el de Jesucristo, quien supo enfrentar cada situación de la vida de una forma madura y sabia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5MJtzIxH96YLaZpgmV0KYL/843f39494b7887cb07067054fe3be37c/doc-15_4.jpg\",\"width\":501,\"height\":450,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:28.047Z"
@@ -10,10 +10,6 @@
   "description": "Como hijos de Dios tenemos un modelo de carácter maduro a seguir: el de Jesucristo, quien supo enfrentar cada situación de la vida de una forma madura y sabia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5MJtzIxH96YLaZpgmV0KYL/843f39494b7887cb07067054fe3be37c/doc-15_4.jpg",
    "width": 501,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

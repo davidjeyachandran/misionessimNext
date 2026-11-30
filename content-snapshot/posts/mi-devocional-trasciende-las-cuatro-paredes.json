@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:19.523Z\"},\"slug\":\"mi-devocional-trasciende-las-cuatro-paredes\",\"title\":\"Mi devocional trasciende las cuatro paredes\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Creo que lo más difícil para mí en cuanto a mi vida devocional, comenzó al casarme y entrar al campo, ambas cosas sucedieron casi al mismo tiempo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/56tptdgmEhUncPHmt5GeJS/20cca8312d6e09231055f400199f47c5/2016-12-VidaEspiritualVAMOS-pdf.png\",\"width\":502,\"height\":532,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:19.523Z\"},\"slug\":\"mi-devocional-trasciende-las-cuatro-paredes\",\"title\":\"Mi devocional trasciende las cuatro paredes\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Creo que lo más difícil para mí en cuanto a mi vida devocional, comenzó al casarme y entrar al campo, ambas cosas sucedieron casi al mismo tiempo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/56tptdgmEhUncPHmt5GeJS/20cca8312d6e09231055f400199f47c5/2016-12-VidaEspiritualVAMOS-pdf.png\",\"width\":502,\"height\":532,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:01:19.523Z"
@@ -10,10 +10,6 @@
   "description": "Creo que lo más difícil para mí en cuanto a mi vida devocional, comenzó al casarme y entrar al campo, ambas cosas sucedieron casi al mismo tiempo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mi-vida-espiritual",
-   "title": "Mi Vida Espiritual "
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/56tptdgmEhUncPHmt5GeJS/20cca8312d6e09231055f400199f47c5/2016-12-VidaEspiritualVAMOS-pdf.png",
    "width": 502,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
   }
  }
 }

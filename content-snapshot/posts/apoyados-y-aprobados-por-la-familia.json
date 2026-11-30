@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:29.175Z\"},\"slug\":\"apoyados-y-aprobados-por-la-familia\",\"title\":\"Apoyados y aprobados por la familia\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"En Latinoamérica, el apoyo de la familia es fundamental, ya que sin su apoyo seríamos como un soldado que va solo al campo de batalla, dice Belkis Talbott, hondureña, candidata misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6asfUaUVJZBijbd6NRFqeG/abc23d0b57bec617a0f9c530c675e711/pexels-pixabay-39691.jpg\",\"width\":3669,\"height\":2446,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:29.175Z\"},\"slug\":\"apoyados-y-aprobados-por-la-familia\",\"title\":\"Apoyados y aprobados por la familia\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"En Latinoamérica, el apoyo de la familia es fundamental, ya que sin su apoyo seríamos como un soldado que va solo al campo de batalla, dice Belkis Talbott, hondureña, candidata misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6asfUaUVJZBijbd6NRFqeG/abc23d0b57bec617a0f9c530c675e711/pexels-pixabay-39691.jpg\",\"width\":3669,\"height\":2446,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:02:29.175Z"
@@ -10,6 +10,10 @@
   "description": "En Latinoamérica, el apoyo de la familia es fundamental, ya que sin su apoyo seríamos como un soldado que va solo al campo de batalla, dice Belkis Talbott, hondureña, candidata misionera.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6asfUaUVJZBijbd6NRFqeG/abc23d0b57bec617a0f9c530c675e711/pexels-pixabay-39691.jpg",
    "width": 3669,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

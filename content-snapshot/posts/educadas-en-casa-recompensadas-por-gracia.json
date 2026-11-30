@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:47.983Z\"},\"slug\":\"educadas-en-casa-recompensadas-por-gracia\",\"title\":\"Educadas en casa, recompensadas por gracia\",\"publishDate\":\"2013-04-01T00:07:00.000Z\",\"description\":\"Los esposos Betancourt, misioneros del ILV, fueron con sus dos hijas a las comunidades quechuas del Perú, donde no hay escuela, para trabajar en un programa de \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3TIIAyISxC8v7nKAWvWT1G/9dbc031d0d966ac1f608835ae1b9e0fa/doc-7_2.png\",\"width\":264,\"height\":170,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:47.983Z\"},\"slug\":\"educadas-en-casa-recompensadas-por-gracia\",\"title\":\"Educadas en casa, recompensadas por gracia\",\"publishDate\":\"2013-04-01T00:07:00.000Z\",\"description\":\"Los esposos Betancourt, misioneros del ILV, fueron con sus dos hijas a las comunidades quechuas del Perú, donde no hay escuela, para trabajar en un programa de \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3TIIAyISxC8v7nKAWvWT1G/9dbc031d0d966ac1f608835ae1b9e0fa/doc-7_2.png\",\"width\":264,\"height\":170,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:47.983Z"
@@ -10,10 +10,6 @@
   "description": "Los esposos Betancourt, misioneros del ILV, fueron con sus dos hijas a las comunidades quechuas del Perú, donde no hay escuela, para trabajar en un programa de ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/hijos-de-misioneros",
-   "title": "Hijos de Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3TIIAyISxC8v7nKAWvWT1G/9dbc031d0d966ac1f608835ae1b9e0fa/doc-7_2.png",
    "width": 264,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/hijos-de-misioneros",
+   "title": "Hijos de Misioneros"
   }
  }
 }

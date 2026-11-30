@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:48.214Z\"},\"slug\":\"salud-mental-y-batalla-espiritual\",\"title\":\"Salud mental y batalla espiritual\",\"publishDate\":\"2026-03-01T00:23:00.000Z\",\"description\":\"La relación entre la espiritualidad y la salud mental ha sido, históricamente, un terreno de gran confusión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6PTMnRFl2JZISac2XMPJf1/96e4b11a95275633dffef6df87ec6576/doc-23_4.jpg\",\"width\":1024,\"height\":949,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:48.214Z\"},\"slug\":\"salud-mental-y-batalla-espiritual\",\"title\":\"Salud mental y batalla espiritual\",\"publishDate\":\"2026-03-01T00:23:00.000Z\",\"description\":\"La relación entre la espiritualidad y la salud mental ha sido, históricamente, un terreno de gran confusión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6PTMnRFl2JZISac2XMPJf1/96e4b11a95275633dffef6df87ec6576/doc-23_4.jpg\",\"width\":1024,\"height\":949,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:48.214Z"
@@ -10,10 +10,6 @@
   "description": "La relación entre la espiritualidad y la salud mental ha sido, históricamente, un terreno de gran confusión.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6PTMnRFl2JZISac2XMPJf1/96e4b11a95275633dffef6df87ec6576/doc-23_4.jpg",
    "width": 1024,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
   }
  }
 }

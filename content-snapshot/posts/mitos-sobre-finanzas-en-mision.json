@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:29.091Z\"},\"slug\":\"mitos-sobre-finanzas-en-mision\",\"title\":\"Mitos sobre finanzas en misión\",\"publishDate\":\"2022-12-01T00:37:00.000Z\",\"description\":\"El dinero siempre es un tema difícil de tratar, por esa razón muchos obreros piensan que es mejor no hacer nada hasta que todos los fondos necesarios hayan sido\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3pSbnOg4HRIyoUMjlibNTZ/c8cd70edba3fdb7a768e15076778011b/doc-37_5.jpg\",\"width\":244,\"height\":190,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:29.091Z\"},\"slug\":\"mitos-sobre-finanzas-en-mision\",\"title\":\"Mitos sobre finanzas en misión\",\"publishDate\":\"2022-12-01T00:37:00.000Z\",\"description\":\"El dinero siempre es un tema difícil de tratar, por esa razón muchos obreros piensan que es mejor no hacer nada hasta que todos los fondos necesarios hayan sido\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3pSbnOg4HRIyoUMjlibNTZ/c8cd70edba3fdb7a768e15076778011b/doc-37_5.jpg\",\"width\":244,\"height\":190,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:29.091Z"
@@ -10,6 +10,10 @@
   "description": "El dinero siempre es un tema difícil de tratar, por esa razón muchos obreros piensan que es mejor no hacer nada hasta que todos los fondos necesarios hayan sido",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3pSbnOg4HRIyoUMjlibNTZ/c8cd70edba3fdb7a768e15076778011b/doc-37_5.jpg",
    "width": 244,
@@ -172,10 +176,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

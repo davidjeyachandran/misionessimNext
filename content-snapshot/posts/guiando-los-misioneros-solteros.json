@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:13.452Z\"},\"slug\":\"guiando-los-misioneros-solteros\",\"title\":\"Guiando a los misioneros solteros\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Existen ciertos “misioneros solteros”, los cuales su motivación para ir al campo es precisamente encontrar pareja. Este tipo de motivo debe ser detectado por parte de su iglesia local y agencia misionera antes de salir, ya que no es el correcto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h8TGesTcWQkECVbfgv0z9/ac4a1878754eeaf30f88b0f93ef363e5/revistaamor_0.jpeg\",\"width\":333,\"height\":256,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:13.452Z\"},\"slug\":\"guiando-los-misioneros-solteros\",\"title\":\"Guiando a los misioneros solteros\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Existen ciertos “misioneros solteros”, los cuales su motivación para ir al campo es precisamente encontrar pareja. Este tipo de motivo debe ser detectado por parte de su iglesia local y agencia misionera antes de salir, ya que no es el correcto.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h8TGesTcWQkECVbfgv0z9/ac4a1878754eeaf30f88b0f93ef363e5/revistaamor_0.jpeg\",\"width\":333,\"height\":256,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:20:13.452Z"
@@ -10,10 +10,6 @@
   "description": "Existen ciertos “misioneros solteros”, los cuales su motivación para ir al campo es precisamente encontrar pareja. Este tipo de motivo debe ser detectado por parte de su iglesia local y agencia misionera antes de salir, ya que no es el correcto.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6h8TGesTcWQkECVbfgv0z9/ac4a1878754eeaf30f88b0f93ef363e5/revistaamor_0.jpeg",
    "width": 333,
@@ -279,6 +275,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
   }
  }
 }

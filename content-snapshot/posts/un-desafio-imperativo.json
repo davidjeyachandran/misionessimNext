@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:13.530Z\"},\"slug\":\"un-desafio-imperativo\",\"title\":\"Un desafío imperativo\",\"publishDate\":\"2022-12-01T00:09:00.000Z\",\"description\":\"Dios nos ha llamado a proclamar las Buenas Noticias a todo ser humano y en toda latitud geográfica: que Jesucristo es Señor de señores, y que sólo en Él existe \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3FhrPX820ahJwNAgEURIVa/8e71d4612e452b564155258c96ba3bfd/doc-9_6.jpg\",\"width\":313,\"height\":259,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:13.530Z\"},\"slug\":\"un-desafio-imperativo\",\"title\":\"Un desafío imperativo\",\"publishDate\":\"2022-12-01T00:09:00.000Z\",\"description\":\"Dios nos ha llamado a proclamar las Buenas Noticias a todo ser humano y en toda latitud geográfica: que Jesucristo es Señor de señores, y que sólo en Él existe \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3FhrPX820ahJwNAgEURIVa/8e71d4612e452b564155258c96ba3bfd/doc-9_6.jpg\",\"width\":313,\"height\":259,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:13.530Z"
@@ -10,10 +10,6 @@
   "description": "Dios nos ha llamado a proclamar las Buenas Noticias a todo ser humano y en toda latitud geográfica: que Jesucristo es Señor de señores, y que sólo en Él existe ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3FhrPX820ahJwNAgEURIVa/8e71d4612e452b564155258c96ba3bfd/doc-9_6.jpg",
    "width": 313,
@@ -56,6 +52,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

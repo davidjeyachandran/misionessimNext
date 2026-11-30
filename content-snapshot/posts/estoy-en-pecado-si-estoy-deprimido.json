@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:26.097Z\"},\"slug\":\"estoy-en-pecado-si-estoy-deprimido\",\"title\":\"¿Estoy en pecado si estoy deprimido?\",\"publishDate\":\"2021-02-18T23:57:22.000Z\",\"description\":\"Muchos cristianos tienen la creencia de que es imposible para un verdadero creyente deprimirse a menos que esté en pecado, tenga falta de fe o falta de conocimiento bíblico. Sin embargo, un estudio de la Palabra demuestra que varios profetas se deprimieron: algunos por su propio pecado (como David), y otros por el pecado del\",\"categories\":[\"Cuidado integral\",\"Iglesia\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/uUIp1BhHISef2H59oOEFn/89108a38d8becdee0e984c92b2476bea/estoy-en-pecado-si-estoy-deprimido.jpg\",\"width\":1280,\"height\":849,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:26.097Z\"},\"slug\":\"estoy-en-pecado-si-estoy-deprimido\",\"title\":\"¿Estoy en pecado si estoy deprimido?\",\"publishDate\":\"2021-02-18T23:57:22.000Z\",\"description\":\"Muchos cristianos tienen la creencia de que es imposible para un verdadero creyente deprimirse a menos que esté en pecado, tenga falta de fe o falta de conocimiento bíblico. Sin embargo, un estudio de la Palabra demuestra que varios profetas se deprimieron: algunos por su propio pecado (como David), y otros por el pecado del\",\"categories\":[\"Cuidado integral\",\"Iglesia\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/uUIp1BhHISef2H59oOEFn/89108a38d8becdee0e984c92b2476bea/estoy-en-pecado-si-estoy-deprimido.jpg\",\"width\":1280,\"height\":849,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:26.097Z"
@@ -14,10 +14,6 @@
    "Vida espiritual"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/uUIp1BhHISef2H59oOEFn/89108a38d8becdee0e984c92b2476bea/estoy-en-pecado-si-estoy-deprimido.jpg",
    "width": 1280,
@@ -260,6 +256,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
   }
  }
 }

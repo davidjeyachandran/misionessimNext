@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:47.683Z\"},\"slug\":\"combate-desde-la-victoria-que-ya-tienes\",\"title\":\"Combate desde la victoria que ya tienes\",\"publishDate\":\"2026-03-01T00:22:00.000Z\",\"description\":\"Comúnmente, la lucha espiritual es principalmente ofensiva, no solo defensiva. Es una participación activa en el avance del Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ll6rkDEFhVmyW0kzsJoJy/fe5ce066d9231c4c4717dc4309128541/doc-22_4.jpg\",\"width\":645,\"height\":913,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:47.683Z\"},\"slug\":\"combate-desde-la-victoria-que-ya-tienes\",\"title\":\"Combate desde la victoria que ya tienes\",\"publishDate\":\"2026-03-01T00:22:00.000Z\",\"description\":\"Comúnmente, la lucha espiritual es principalmente ofensiva, no solo defensiva. Es una participación activa en el avance del Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ll6rkDEFhVmyW0kzsJoJy/fe5ce066d9231c4c4717dc4309128541/doc-22_4.jpg\",\"width\":645,\"height\":913,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:47.683Z"
@@ -10,10 +10,6 @@
   "description": "Comúnmente, la lucha espiritual es principalmente ofensiva, no solo defensiva. Es una participación activa en el avance del Reino de Dios.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5ll6rkDEFhVmyW0kzsJoJy/fe5ce066d9231c4c4717dc4309128541/doc-22_4.jpg",
    "width": 645,
@@ -56,6 +52,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
   }
  }
 }

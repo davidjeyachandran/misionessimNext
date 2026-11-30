@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:38.372Z\"},\"slug\":\"ellos-cuidandolos-significaba-que-yo-podia-venir\",\"title\":\"Ellos cuidándolos significaba que yo podía venir\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Ellos cuidándolos significaba que yo podía venir\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Itf0sybxrlsfLiNa4qLJJ/c0663cbfe22c2da6e5d461d1396a2b34/ellos_cuidandolos_significaba_que_yo_podia_venir.jpg\",\"width\":750,\"height\":501,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ellos-cuidandolos-significaba-que-yo-podia-venir\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:38.372Z\"},\"slug\":\"ellos-cuidandolos-significaba-que-yo-podia-venir\",\"title\":\"Ellos cuidándolos significaba que yo podía venir\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Ellos cuidándolos significaba que yo podía venir\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Itf0sybxrlsfLiNa4qLJJ/c0663cbfe22c2da6e5d461d1396a2b34/ellos_cuidandolos_significaba_que_yo_podia_venir.jpg\",\"width\":750,\"height\":501,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ellos-cuidandolos-significaba-que-yo-podia-venir\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:21:38.372Z"
@@ -10,6 +10,10 @@
   "description": "Ellos cuidándolos significaba que yo podía venir",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5Itf0sybxrlsfLiNa4qLJJ/c0663cbfe22c2da6e5d461d1396a2b34/ellos_cuidandolos_significaba_que_yo_podia_venir.jpg",
    "width": 750,
@@ -71,10 +75,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

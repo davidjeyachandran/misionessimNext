@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:10.357Z\"},\"slug\":\"la-base-es-la-biblia\",\"title\":\"La base es la Biblia\",\"publishDate\":\"2022-12-01T00:04:00.000Z\",\"description\":\"La verdad es que debemos poner todo en perspectiva del Reino de Dios y basar nuestro entendimiento en el relato bíblico. 1.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/84wUDzkJ0yRVdZC4iSiHZ/98709b7b8071e4351588ec2ce89480c3/doc-4_4.jpg\",\"width\":226,\"height\":331,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:10.357Z\"},\"slug\":\"la-base-es-la-biblia\",\"title\":\"La base es la Biblia\",\"publishDate\":\"2022-12-01T00:04:00.000Z\",\"description\":\"La verdad es que debemos poner todo en perspectiva del Reino de Dios y basar nuestro entendimiento en el relato bíblico. 1.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/84wUDzkJ0yRVdZC4iSiHZ/98709b7b8071e4351588ec2ce89480c3/doc-4_4.jpg\",\"width\":226,\"height\":331,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:10.357Z"
@@ -10,10 +10,6 @@
   "description": "La verdad es que debemos poner todo en perspectiva del Reino de Dios y basar nuestro entendimiento en el relato bíblico. 1.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/84wUDzkJ0yRVdZC4iSiHZ/98709b7b8071e4351588ec2ce89480c3/doc-4_4.jpg",
    "width": 226,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

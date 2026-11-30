@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:19.649Z\"},\"slug\":\"siete-elementos-de-un-hombre-de-dios\",\"title\":\"Siete elementos de un hombre de Dios\",\"publishDate\":\"2013-10-01T00:04:00.000Z\",\"description\":\"La Valentía: Un hombre valiente es aquel cuya confianza en el poder de Dios lo ayuda a vencer cualquier miedo: Josué 1:9 dice: «Mira que te mando que te esfuerc\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CeFD0olAFnsrutvWuhFAN/2f1effa1e1572a29467f675aa8df733b/doc-4_2.jpg\",\"width\":713,\"height\":447,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:19.649Z\"},\"slug\":\"siete-elementos-de-un-hombre-de-dios\",\"title\":\"Siete elementos de un hombre de Dios\",\"publishDate\":\"2013-10-01T00:04:00.000Z\",\"description\":\"La Valentía: Un hombre valiente es aquel cuya confianza en el poder de Dios lo ayuda a vencer cualquier miedo: Josué 1:9 dice: «Mira que te mando que te esfuerc\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CeFD0olAFnsrutvWuhFAN/2f1effa1e1572a29467f675aa8df733b/doc-4_2.jpg\",\"width\":713,\"height\":447,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:19.649Z"
@@ -10,10 +10,6 @@
   "description": "La Valentía: Un hombre valiente es aquel cuya confianza en el poder de Dios lo ayuda a vencer cualquier miedo: Josué 1:9 dice: «Mira que te mando que te esfuerc",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5CeFD0olAFnsrutvWuhFAN/2f1effa1e1572a29467f675aa8df733b/doc-4_2.jpg",
    "width": 713,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

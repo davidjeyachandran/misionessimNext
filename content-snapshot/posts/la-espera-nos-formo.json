@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:06.930Z\"},\"slug\":\"la-espera-nos-formo\",\"title\":\"La espera nos formó\",\"publishDate\":\"2012-09-01T00:07:00.000Z\",\"description\":\"Pedro y Karen han pasado muchos años a la espera de salir al campo misionero. Ya habrían tirado la toalla, sino fuera porque Dios los ha seguido fortaleciendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FoIVwt2PAi9P4k0LwFsYA/c791955c41b5eb97b8e0d9e0299c99ae/doc-7_2.jpg\",\"width\":465,\"height\":477,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:06.930Z\"},\"slug\":\"la-espera-nos-formo\",\"title\":\"La espera nos formó\",\"publishDate\":\"2012-09-01T00:07:00.000Z\",\"description\":\"Pedro y Karen han pasado muchos años a la espera de salir al campo misionero. Ya habrían tirado la toalla, sino fuera porque Dios los ha seguido fortaleciendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FoIVwt2PAi9P4k0LwFsYA/c791955c41b5eb97b8e0d9e0299c99ae/doc-7_2.jpg\",\"width\":465,\"height\":477,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:06.930Z"
@@ -10,10 +10,6 @@
   "description": "Pedro y Karen han pasado muchos años a la espera de salir al campo misionero. Ya habrían tirado la toalla, sino fuera porque Dios los ha seguido fortaleciendo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/obstaculos-y-perseverancia",
-   "title": "Obstáculos y Perseverancia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2FoIVwt2PAi9P4k0LwFsYA/c791955c41b5eb97b8e0d9e0299c99ae/doc-7_2.jpg",
    "width": 465,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:16.889Z\"},\"slug\":\"olvidate-de-la-forma-en-que-piensas-sobre-el-evangelismo\",\"title\":\"Olvídate de la forma en que piensas sobre el evangelismo\",\"publishDate\":\"2022-06-02T00:15:00.000Z\",\"description\":\"Es necesario enseñar a las iglesias que el evangelismo se ve diferente en el trabajo, no luce como comúnmente lo vemos: puerta a puerta, un drama o en plazas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5jJ6pfAMimp0gSD4kp2pY6/6fbb667c9b7f43de72af4b29ce43daf2/doc-15_3.jpg\",\"width\":349,\"height\":262,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:16.889Z\"},\"slug\":\"olvidate-de-la-forma-en-que-piensas-sobre-el-evangelismo\",\"title\":\"Olvídate de la forma en que piensas sobre el evangelismo\",\"publishDate\":\"2022-06-02T00:15:00.000Z\",\"description\":\"Es necesario enseñar a las iglesias que el evangelismo se ve diferente en el trabajo, no luce como comúnmente lo vemos: puerta a puerta, un drama o en plazas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5jJ6pfAMimp0gSD4kp2pY6/6fbb667c9b7f43de72af4b29ce43daf2/doc-15_3.jpg\",\"width\":349,\"height\":262,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:16.889Z"
@@ -10,10 +10,6 @@
   "description": "Es necesario enseñar a las iglesias que el evangelismo se ve diferente en el trabajo, no luce como comúnmente lo vemos: puerta a puerta, un drama o en plazas.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5jJ6pfAMimp0gSD4kp2pY6/6fbb667c9b7f43de72af4b29ce43daf2/doc-15_3.jpg",
    "width": 349,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
   }
  }
 }

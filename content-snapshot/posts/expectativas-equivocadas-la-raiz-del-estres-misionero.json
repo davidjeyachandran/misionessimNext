@@ -1,0 +1,169 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:21.624Z\"},\"slug\":\"expectativas-equivocadas-la-raiz-del-estres-misionero\",\"title\":\"Expectativas equivocadas: la raíz del estrés misionero\",\"publishDate\":\"2026-12-01T00:22:00.000Z\",\"description\":\"La salud y permanencia del obrero transcultural latino dependen de redefinir el éxito.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ZKkuPQRiYOSCXSvv7lEkt/e1202b250ec6bf109827abdae24ac1f2/doc-22_3.jpg\",\"width\":936,\"height\":456,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:21.624Z"
+  },
+  "slug": "expectativas-equivocadas-la-raiz-del-estres-misionero",
+  "title": "Expectativas equivocadas: la raíz del estrés misionero",
+  "publishDate": "2026-12-01T00:22:00.000Z",
+  "description": "La salud y permanencia del obrero transcultural latino dependen de redefinir el éxito.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4ZKkuPQRiYOSCXSvv7lEkt/e1202b250ec6bf109827abdae24ac1f2/doc-22_3.jpg",
+   "width": 936,
+   "height": 456,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La salud y permanencia del obrero transcultural latino dependen de redefinir el éxito. Cuando la iglesia y misionero logran hacerlo juntos, nace una visión más madura y sostenible del llamado. El estrés del obrero no proviene solo de las condiciones del campo, sino del choque entre expectativas idealizadas y realidades complejas, como explica la Dra. Jessie Scarrow Ritchey en “Como las expectativas se entrecruzan con el estrés en la vida de los obreros transculturales latinos que sirven en el mundo islámico.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Al describir el inicio del trabajo transcultural, Ritchey señala:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“El nivel de estrés alcanza su momento pico durante el primer período en el campo… lo que sugiere que el obrero transcultural necesita más apoyo durante ese ‘período crítico’.” Este momento de vulnerabilidad coincide con la pérdida de fluidez en el idioma materno y la dificultad para comunicarse en la nueva lengua, lo que genera una sensación de aislamiento y fracaso personal.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Más adelante, la autora profundiza en la raíz del problema: “Uno de los elementos generadores globales de estrés es la brecha entre nuestras expectativas y nuestra realidad.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esa brecha se ensancha cuando el obrero intenta reproducir el mismo nivel de resultados que tenía en su cultura de origen. Jessie explica que esta tensión entre lo que se espera y lo que realmente se logra puede convertirse en una fuente constante de frustración y agotamiento.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El estrés se agrava cuando las iglesias enviadoras no comprenden el ritmo lento del ministerio en contextos difíciles.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Las iglesias enviadoras requieren entender que el trabajo dentro del contexto musulmán debe ser considerado como un compromiso de largo plazo.” La presión por resultados inmediatos y medibles, típicos del contexto latinoamericano, impide valorar los procesos de siembra y relación que caracterizan el trabajo en culturas resistentes al Evangelio”, Jessie dijo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esa falta de comprensión genera expectativas poco realistas:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Las expectativas poco realistas casi siempre van de la mano de resultados numéricos y del establecimiento de iglesias tal como lo conocemos en el contexto Latinoamericano.” El resultado es desánimo y sensación de fracaso, incluso cuando el obrero está siendo fiel y efectivo en su contexto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Finalmente, Ritchey advierte sobre las consecuencias de mantener una visión limitada del éxito:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“En iglesias que simplemente no han podido cambiar su manera de pensar sobre lo que significa el éxito, sus obreros ya no están con ellas.” La madurez misionera, concluye, surge cuando tanto el obrero como la iglesia aprenden a medir el éxito no por la cantidad de resultados visibles, sino por la fidelidad, perseverancia y resiliencia que se desarrollan en medio de la realidad del campo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

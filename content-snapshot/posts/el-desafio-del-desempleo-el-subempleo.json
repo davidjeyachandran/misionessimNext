@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:41.392Z\"},\"slug\":\"el-desafio-del-desempleo-el-subempleo\",\"title\":\"El desafío del desempleo, el subempleo\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Según algunas estadísticas, hay un déficit de 1.8 mil millones de empleos a nivel mundial, que va en aumento, sobre todo entre los jóvenes en el mundo árabe y Asia. No es suficiente pensar sólo en términos de creación de puestos de trabajo. Tampoco es suficiente pensar sólo en términos de plantadores de iglesias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gx9F0kKIc4ODeXa3eMYZI/611a2cbc75f94c8e1dabb3176df21eeb/2015-10-BAMVAMOS-pdf.png\",\"width\":763,\"height\":514,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:41.392Z\"},\"slug\":\"el-desafio-del-desempleo-el-subempleo\",\"title\":\"El desafío del desempleo, el subempleo\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Según algunas estadísticas, hay un déficit de 1.8 mil millones de empleos a nivel mundial, que va en aumento, sobre todo entre los jóvenes en el mundo árabe y Asia. No es suficiente pensar sólo en términos de creación de puestos de trabajo. Tampoco es suficiente pensar sólo en términos de plantadores de iglesias.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gx9F0kKIc4ODeXa3eMYZI/611a2cbc75f94c8e1dabb3176df21eeb/2015-10-BAMVAMOS-pdf.png\",\"width\":763,\"height\":514,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:41.392Z"
@@ -10,6 +10,10 @@
   "description": "Según algunas estadísticas, hay un déficit de 1.8 mil millones de empleos a nivel mundial, que va en aumento, sobre todo entre los jóvenes en el mundo árabe y Asia. No es suficiente pensar sólo en términos de creación de puestos de trabajo. Tampoco es suficiente pensar sólo en términos de plantadores de iglesias.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2gx9F0kKIc4ODeXa3eMYZI/611a2cbc75f94c8e1dabb3176df21eeb/2015-10-BAMVAMOS-pdf.png",
    "width": 763,
@@ -76,10 +80,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
   }
  }
 }

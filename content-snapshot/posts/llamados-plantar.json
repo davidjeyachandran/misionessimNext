@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:52.347Z\"},\"slug\":\"llamados-plantar\",\"title\":\"Llamados a plantar\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Mi esposa fue llamada a los 14 años en una prédica en su iglesia y yo fui tocado por Dios para misiones en una prédica del pastor Miguel Creiglow, y a partir de ese momento empezamos a orar para saber “DÓNDE”, “CUÁNDO” Y “CÓMO”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5VjqB20Dkmyj05CVLAWUAc/433ff11b97c429d09cb9bc4c657cc291/llamados_a_plantar.jpg\",\"width\":307,\"height\":313,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/llamados-plantar\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:52.347Z\"},\"slug\":\"llamados-plantar\",\"title\":\"Llamados a plantar\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Mi esposa fue llamada a los 14 años en una prédica en su iglesia y yo fui tocado por Dios para misiones en una prédica del pastor Miguel Creiglow, y a partir de ese momento empezamos a orar para saber “DÓNDE”, “CUÁNDO” Y “CÓMO”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5VjqB20Dkmyj05CVLAWUAc/433ff11b97c429d09cb9bc4c657cc291/llamados_a_plantar.jpg\",\"width\":307,\"height\":313,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/llamados-plantar\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:57:52.347Z"
@@ -10,10 +10,6 @@
   "description": "Mi esposa fue llamada a los 14 años en una prédica en su iglesia y yo fui tocado por Dios para misiones en una prédica del pastor Miguel Creiglow, y a partir de ese momento empezamos a orar para saber “DÓNDE”, “CUÁNDO” Y “CÓMO”.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5VjqB20Dkmyj05CVLAWUAc/433ff11b97c429d09cb9bc4c657cc291/llamados_a_plantar.jpg",
    "width": 307,
@@ -144,6 +140,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:25.335Z\"},\"slug\":\"no-nos-arrepentimos-de-haber-dicho-heme-aqui-enviame-a-mi\",\"title\":\"No nos arrepentimos de haber dicho «Heme aquí, envíame a mí»\",\"publishDate\":\"2024-12-01T00:09:00.000Z\",\"description\":\"Recientemente, Leonardo y Carolina empezaron a servir con Águilas de Paz, en un país de Europa, enfocados en alcanzar a la comunidad albanesa musulmana, donde s\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4hWZcPGQgq3ekitHoKqpzB/3527b0694a25a86a919ee3b7d135ce83/doc-9_3.jpg\",\"width\":613,\"height\":436,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:25.335Z\"},\"slug\":\"no-nos-arrepentimos-de-haber-dicho-heme-aqui-enviame-a-mi\",\"title\":\"No nos arrepentimos de haber dicho «Heme aquí, envíame a mí»\",\"publishDate\":\"2024-12-01T00:09:00.000Z\",\"description\":\"Recientemente, Leonardo y Carolina empezaron a servir con Águilas de Paz, en un país de Europa, enfocados en alcanzar a la comunidad albanesa musulmana, donde s\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4hWZcPGQgq3ekitHoKqpzB/3527b0694a25a86a919ee3b7d135ce83/doc-9_3.jpg\",\"width\":613,\"height\":436,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:25.335Z"
@@ -10,10 +10,6 @@
   "description": "Recientemente, Leonardo y Carolina empezaron a servir con Águilas de Paz, en un país de Europa, enfocados en alcanzar a la comunidad albanesa musulmana, donde s",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4hWZcPGQgq3ekitHoKqpzB/3527b0694a25a86a919ee3b7d135ce83/doc-9_3.jpg",
    "width": 613,
@@ -236,6 +232,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

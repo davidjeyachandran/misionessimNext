@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:25.551Z\"},\"slug\":\"el-cuidado-integral-uno-de-los-grandes-cambios\",\"title\":\"El cuidado integral, uno de los grandes cambios\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“El involucramiento de toda la iglesia es clave en el cuidado del obrero. Se debe informar a la iglesia sobre las necesidades específicas del obrero y, si es posible, nombrar un coordinador de cuidado integral, todo bajo la tutela y supervisión del pastor.”\\nDecio de Carvalho, director ejecutivo de COMIBAM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rDl5y2JHconVqYxGrkoR1/8ad44ac92929304ddf14da1d77471cbc/pexels-karolina-grabowska-4386467.jpg\",\"width\":4235,\"height\":6352,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:25.551Z\"},\"slug\":\"el-cuidado-integral-uno-de-los-grandes-cambios\",\"title\":\"El cuidado integral, uno de los grandes cambios\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“El involucramiento de toda la iglesia es clave en el cuidado del obrero. Se debe informar a la iglesia sobre las necesidades específicas del obrero y, si es posible, nombrar un coordinador de cuidado integral, todo bajo la tutela y supervisión del pastor.”\\nDecio de Carvalho, director ejecutivo de COMIBAM\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rDl5y2JHconVqYxGrkoR1/8ad44ac92929304ddf14da1d77471cbc/pexels-karolina-grabowska-4386467.jpg\",\"width\":4235,\"height\":6352,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:02:25.551Z"
@@ -10,10 +10,6 @@
   "description": "“El involucramiento de toda la iglesia es clave en el cuidado del obrero. Se debe informar a la iglesia sobre las necesidades específicas del obrero y, si es posible, nombrar un coordinador de cuidado integral, todo bajo la tutela y supervisión del pastor.”\nDecio de Carvalho, director ejecutivo de COMIBAM",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1rDl5y2JHconVqYxGrkoR1/8ad44ac92929304ddf14da1d77471cbc/pexels-karolina-grabowska-4386467.jpg",
    "width": 4235,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
   }
  }
 }

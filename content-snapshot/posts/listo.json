@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:29.019Z\"},\"slug\":\"listo\",\"title\":\"¿Listo?\",\"publishDate\":\"2024-12-01T00:17:00.000Z\",\"description\":\"Los candidatos misioneros llenan aplicaciones, se esfuerzan mucho y parecen estar listos para servir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gxZcFdiJvG1Ep8jnu9X45/922a5e20f1b0df5a7921edfd4afcd4eb/doc-17_4.jpg\",\"width\":536,\"height\":357,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:29.019Z\"},\"slug\":\"listo\",\"title\":\"¿Listo?\",\"publishDate\":\"2024-12-01T00:17:00.000Z\",\"description\":\"Los candidatos misioneros llenan aplicaciones, se esfuerzan mucho y parecen estar listos para servir.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gxZcFdiJvG1Ep8jnu9X45/922a5e20f1b0df5a7921edfd4afcd4eb/doc-17_4.jpg\",\"width\":536,\"height\":357,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:29.019Z"
@@ -10,10 +10,6 @@
   "description": "Los candidatos misioneros llenan aplicaciones, se esfuerzan mucho y parecen estar listos para servir.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2gxZcFdiJvG1Ep8jnu9X45/922a5e20f1b0df5a7921edfd4afcd4eb/doc-17_4.jpg",
    "width": 536,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

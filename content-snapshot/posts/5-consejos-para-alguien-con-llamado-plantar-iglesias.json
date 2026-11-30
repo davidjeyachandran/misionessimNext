@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:09.111Z\"},\"slug\":\"5-consejos-para-alguien-con-llamado-plantar-iglesias\",\"title\":\"5 consejos para alguien con llamado a plantar iglesias\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"5 consejos para alguien con llamado a plantar iglesias\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/45oCMeQLAHXWtRSNH5BzIc/85ac8bd8d0ac4cc94ae147fd44438e75/16_0.jpeg\",\"width\":270,\"height\":169,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:09.111Z\"},\"slug\":\"5-consejos-para-alguien-con-llamado-plantar-iglesias\",\"title\":\"5 consejos para alguien con llamado a plantar iglesias\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"5 consejos para alguien con llamado a plantar iglesias\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/45oCMeQLAHXWtRSNH5BzIc/85ac8bd8d0ac4cc94ae147fd44438e75/16_0.jpeg\",\"width\":270,\"height\":169,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:23:09.111Z"
@@ -10,6 +10,10 @@
   "description": "5 consejos para alguien con llamado a plantar iglesias",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/45oCMeQLAHXWtRSNH5BzIc/85ac8bd8d0ac4cc94ae147fd44438e75/16_0.jpeg",
    "width": 270,
@@ -143,10 +147,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
   }
  }
 }

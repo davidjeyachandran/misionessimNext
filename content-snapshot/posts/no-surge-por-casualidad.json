@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:38.071Z\"},\"slug\":\"no-surge-por-casualidad\",\"title\":\"No surge por casualidad\",\"publishDate\":\"2014-05-01T00:02:00.000Z\",\"description\":\"Al igual que en los tiempos bíblicos, hoy en día cuando un cristiano comparte del Evangelio o habla de su fe en Cristo en ciertos lugares puede resultar en pris\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4t4HY9eJDzkEJAhcmKP1ic/be73bd8f8d0cefd9eda4bf5beed98748/doc-2_2.jpg\",\"width\":1095,\"height\":1051,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:38.071Z\"},\"slug\":\"no-surge-por-casualidad\",\"title\":\"No surge por casualidad\",\"publishDate\":\"2014-05-01T00:02:00.000Z\",\"description\":\"Al igual que en los tiempos bíblicos, hoy en día cuando un cristiano comparte del Evangelio o habla de su fe en Cristo en ciertos lugares puede resultar en pris\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4t4HY9eJDzkEJAhcmKP1ic/be73bd8f8d0cefd9eda4bf5beed98748/doc-2_2.jpg\",\"width\":1095,\"height\":1051,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:38.071Z"
@@ -10,10 +10,6 @@
   "description": "Al igual que en los tiempos bíblicos, hoy en día cuando un cristiano comparte del Evangelio o habla de su fe en Cristo en ciertos lugares puede resultar en pris",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4t4HY9eJDzkEJAhcmKP1ic/be73bd8f8d0cefd9eda4bf5beed98748/doc-2_2.jpg",
    "width": 1095,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
   }
  }
 }

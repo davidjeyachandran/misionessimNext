@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:36.457Z\"},\"slug\":\"donde-esta-el-medio-oriente\",\"title\":\"¿Dónde está el Medio Oriente?\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"Los países de Medio Oriente son:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7GfU0vPl42CgX4HCwE3GcD/4e4b6b29c9ea273afe168c9026eca65a/imagen_2_1.jpg\",\"width\":355,\"height\":180,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/donde-esta-el-medio-oriente\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:36.457Z\"},\"slug\":\"donde-esta-el-medio-oriente\",\"title\":\"¿Dónde está el Medio Oriente?\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"Los países de Medio Oriente son:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7GfU0vPl42CgX4HCwE3GcD/4e4b6b29c9ea273afe168c9026eca65a/imagen_2_1.jpg\",\"width\":355,\"height\":180,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/donde-esta-el-medio-oriente\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:24:36.457Z"
@@ -10,10 +10,6 @@
   "description": "Los países de Medio Oriente son:",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/luz-para-el-medio-oriente",
-   "title": "Luz para el Medio Oriente"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7GfU0vPl42CgX4HCwE3GcD/4e4b6b29c9ea273afe168c9026eca65a/imagen_2_1.jpg",
    "width": 355,
@@ -532,6 +528,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/luz-para-el-medio-oriente",
+   "title": "Luz para el Medio Oriente"
   }
  }
 }

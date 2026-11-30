@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:49.200Z\"},\"slug\":\"un-equipo-unido-enviando-misioneros\",\"title\":\"Un equipo unido enviando misioneros\",\"publishDate\":\"2020-01-28T17:27:06.000Z\",\"description\":\"Toma un equipo, sabiendo sus roles, para asegurar que un misionero sea bien cuidado y supervisado ¿Cuáles son las responsabilidades de LA AGENCIA con las iglesias y los misioneros? ¿Cuáles son las responsabilidades de la IGLESIA con LA AGENCIA y con los misioneros? ¿Cuáles son las responsabilidades del MISIONERO con la iglesia y con LA\",\"categories\":[\"Capacitación\",\"Iglesia\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7aFASd9EMroYUndiSwdg4/a1fc6799cbb5812fe90932c4d727bbff/un-equipo-unido-enviando-misioneros.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:49.200Z\"},\"slug\":\"un-equipo-unido-enviando-misioneros\",\"title\":\"Un equipo unido enviando misioneros\",\"publishDate\":\"2020-01-28T17:27:06.000Z\",\"description\":\"Toma un equipo, sabiendo sus roles, para asegurar que un misionero sea bien cuidado y supervisado ¿Cuáles son las responsabilidades de LA AGENCIA con las iglesias y los misioneros? ¿Cuáles son las responsabilidades de la IGLESIA con LA AGENCIA y con los misioneros? ¿Cuáles son las responsabilidades del MISIONERO con la iglesia y con LA\",\"categories\":[\"Capacitación\",\"Iglesia\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7aFASd9EMroYUndiSwdg4/a1fc6799cbb5812fe90932c4d727bbff/un-equipo-unido-enviando-misioneros.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:19:49.200Z"
@@ -14,6 +14,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7aFASd9EMroYUndiSwdg4/a1fc6799cbb5812fe90932c4d727bbff/un-equipo-unido-enviando-misioneros.jpg",
    "width": 1280,
@@ -550,10 +554,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

@@ -1,6 +1,43 @@
 [
  {
   "sys": {
+   "id": "5GrBFYuCZFXL3Agb7XGJ6X"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las expectativas influyen en cómo interpretamos lo que vivimos. Si alguien espera que la misión sea fácil y rápida, cada obstáculo se siente como fracaso. En cambio, si anticipa retos y aprendizaje lento, las mismas experiencias se ven como parte natural del proceso.\n",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   }
+  },
+  "slug": "expectativas-vs-realidad",
+  "title": "Expectativas vs Realidad",
+  "fecha": "2026-12-01T00:00:00.000Z",
+  "revistaPdf": {
+   "url": "https://assets.ctfassets.net/i46buyptg48q/7uS53roS7AsvB63yGS10yP/f7ed2b6e04fa846f3dfca88b77f53141/ExpectativasRealidadesVAMOSdic26.pdf"
+  },
+  "coverImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7pNHYw33yDAl7ypJkbAvyY/ab07c7ea70ad7af88d939cc5a72e4f3d/ExpectativasRealidades-cover.jpg",
+   "width": 1188,
+   "height": 1690,
+   "description": ""
+  }
+ },
+ {
+  "sys": {
    "id": "1oU4fcJfoJPnX4isTlYKZj"
   },
   "body": {

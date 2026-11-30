@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:02.728Z\"},\"slug\":\"dependiendo-de-dios\",\"title\":\"Dependiendo de Dios\",\"publishDate\":\"2025-03-01T00:15:00.000Z\",\"description\":\"Estar lejos de la cultura, familia e iglesia local genera diversidad de desafíos por enfrentar, por tal razón, sentirse cuidado por el pastor es una de las mane\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4n5JKYhkiUTlKR7inEB0ro/f5b169848656fc73d11b76366a3041d7/doc-15_4.jpg\",\"width\":628,\"height\":348,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:02.728Z\"},\"slug\":\"dependiendo-de-dios\",\"title\":\"Dependiendo de Dios\",\"publishDate\":\"2025-03-01T00:15:00.000Z\",\"description\":\"Estar lejos de la cultura, familia e iglesia local genera diversidad de desafíos por enfrentar, por tal razón, sentirse cuidado por el pastor es una de las mane\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4n5JKYhkiUTlKR7inEB0ro/f5b169848656fc73d11b76366a3041d7/doc-15_4.jpg\",\"width\":628,\"height\":348,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:02.728Z"
@@ -10,10 +10,6 @@
   "description": "Estar lejos de la cultura, familia e iglesia local genera diversidad de desafíos por enfrentar, por tal razón, sentirse cuidado por el pastor es una de las mane",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4n5JKYhkiUTlKR7inEB0ro/f5b169848656fc73d11b76366a3041d7/doc-15_4.jpg",
    "width": 628,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

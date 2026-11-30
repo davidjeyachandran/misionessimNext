@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.443Z\"},\"slug\":\"lo-que-necesitan-mas\",\"title\":\"Lo que necesitan más\",\"publishDate\":\"2013-03-01T00:04:00.000Z\",\"description\":\"Shari había sido tomada de su pueblo cuando tenía siete años de edad. Un día fue a comprar un helado y nunca regresó.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4KwC2DMlNAQ3DJEFbm1UsR/9db06da98214745a991ea0a960dabdb6/doc-4_1.jpg\",\"width\":723,\"height\":574,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.443Z\"},\"slug\":\"lo-que-necesitan-mas\",\"title\":\"Lo que necesitan más\",\"publishDate\":\"2013-03-01T00:04:00.000Z\",\"description\":\"Shari había sido tomada de su pueblo cuando tenía siete años de edad. Un día fue a comprar un helado y nunca regresó.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4KwC2DMlNAQ3DJEFbm1UsR/9db06da98214745a991ea0a960dabdb6/doc-4_1.jpg\",\"width\":723,\"height\":574,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:25.443Z"
@@ -10,10 +10,6 @@
   "description": "Shari había sido tomada de su pueblo cuando tenía siete años de edad. Un día fue a comprar un helado y nunca regresó.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/esperanza-para-las-mujeres-valiosas",
-   "title": "Esperanza para las Mujeres Valiosas"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4KwC2DMlNAQ3DJEFbm1UsR/9db06da98214745a991ea0a960dabdb6/doc-4_1.jpg",
    "width": 723,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
   }
  }
 }

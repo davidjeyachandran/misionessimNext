@@ -1,0 +1,157 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:17.064Z\"},\"slug\":\"no-mi-voluntad-sino-la-suya\",\"title\":\"No mi voluntad, sino la suya\",\"publishDate\":\"2026-12-01T00:13:00.000Z\",\"description\":\"Incluso Jesús tuvo un deseo distinto en Getsemaní, pero eligió someterse a la voluntad del Padre.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/yy5ysKSft2ohdQPJIfDM6/c337f9dd81426bb4fa38b69b72e90d4b/doc-13_3.jpg\",\"width\":440,\"height\":660,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:17.064Z"
+  },
+  "slug": "no-mi-voluntad-sino-la-suya",
+  "title": "No mi voluntad, sino la suya",
+  "publishDate": "2026-12-01T00:13:00.000Z",
+  "description": "Incluso Jesús tuvo un deseo distinto en Getsemaní, pero eligió someterse a la voluntad del Padre.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/yy5ysKSft2ohdQPJIfDM6/c337f9dd81426bb4fa38b69b72e90d4b/doc-13_3.jpg",
+   "width": 440,
+   "height": 660,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Incluso Jesús tuvo un deseo distinto en Getsemaní, pero eligió someterse a la voluntad del Padre. Nosotros también podemos tener una imagen de lo que queremos hacer: el lugar donde servir, el grupo de personas al que sentimos llamado, el ambiente en el que nos sentimos cómodos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "\"Padre, si quieres, pasa de mí esta copa; pero no se haga mi voluntad, sino la tuya.\" (Lucas 22:42)",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pero la Misión nos recuerda que:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• No siempre será en el país o región que imaginamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• No siempre será con la comunidad que soñamos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• No siempre será en las condiciones que nos resultan más seguras o familiares.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• A veces Dios nos lleva a un terreno inesperado, para que aprendamos dependencia y obediencia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• A veces nos coloca en medio de incomodidad, para que descubramos su gracia suficiente.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• A veces nos cambia los planes, para mostrarnos que su propósito es mayor que nuestras expectativas.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "La verdadera preparación misionera no consiste en aferrarnos a nuestra voluntad, sino en rendirla. El gozo y la fuerza vienen cuando aceptamos que su plan es mejor, aunque distinto al nuestro.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

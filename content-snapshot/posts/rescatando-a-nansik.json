@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:06.345Z\"},\"slug\":\"rescatando-a-nansik\",\"title\":\"Rescatando a Nansik\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Mi nombre es Melissa. Mi esposo John y yo vivimos aquí con nuestros hijos, en Jos, Nigeria. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6PouMZxn9oW28heFO2k2IZ/c631613271b2c5e06e6eaa589df90f30/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":905,\"height\":510,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:06.345Z\"},\"slug\":\"rescatando-a-nansik\",\"title\":\"Rescatando a Nansik\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Mi nombre es Melissa. Mi esposo John y yo vivimos aquí con nuestros hijos, en Jos, Nigeria. \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6PouMZxn9oW28heFO2k2IZ/c631613271b2c5e06e6eaa589df90f30/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":905,\"height\":510,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:06.345Z"
@@ -10,10 +10,6 @@
   "description": "Mi nombre es Melissa. Mi esposo John y yo vivimos aquí con nuestros hijos, en Jos, Nigeria. ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6PouMZxn9oW28heFO2k2IZ/c631613271b2c5e06e6eaa589df90f30/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 905,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
   }
  }
 }

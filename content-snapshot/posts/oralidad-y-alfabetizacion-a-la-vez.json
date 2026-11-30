@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.471Z\"},\"slug\":\"oralidad-y-alfabetizacion-a-la-vez\",\"title\":\"Oralidad y alfabetización a la vez\",\"publishDate\":\"2013-09-01T00:08:00.000Z\",\"description\":\"AIDIA, un proyecto de Wycliffe en Abancay, Perú trabaja entre el pueblo quechua del este de Apurímac, entre los cuales sólo el 3% sabe leer y escribir su idioma\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/625BnbBy1KI4cakvYSHJVf/0f73b68cac26fbd9fa2f415a77420224/doc-8_2.jpg\",\"width\":472,\"height\":479,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.471Z\"},\"slug\":\"oralidad-y-alfabetizacion-a-la-vez\",\"title\":\"Oralidad y alfabetización a la vez\",\"publishDate\":\"2013-09-01T00:08:00.000Z\",\"description\":\"AIDIA, un proyecto de Wycliffe en Abancay, Perú trabaja entre el pueblo quechua del este de Apurímac, entre los cuales sólo el 3% sabe leer y escribir su idioma\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/625BnbBy1KI4cakvYSHJVf/0f73b68cac26fbd9fa2f415a77420224/doc-8_2.jpg\",\"width\":472,\"height\":479,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.471Z"
@@ -10,6 +10,10 @@
   "description": "AIDIA, un proyecto de Wycliffe en Abancay, Perú trabaja entre el pueblo quechua del este de Apurímac, entre los cuales sólo el 3% sabe leer y escribir su idioma",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/625BnbBy1KI4cakvYSHJVf/0f73b68cac26fbd9fa2f415a77420224/doc-8_2.jpg",
    "width": 472,
@@ -160,10 +164,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alcanzando-los-aprendices-de-orales",
-   "title": "Alcanzando a los Aprendices de Orales"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:28.633Z\"},\"slug\":\"capacitacion-necesaria\",\"title\":\"Capacitación necesaria\",\"publishDate\":\"2022-12-01T00:35:00.000Z\",\"description\":\"Una observación importante fue el bajo porcentaje general de capacitación que tienen los líderes en la recaudación de fondos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/60if1ASnIX6QLH1znN3Et9/ac99ca285104bc96209aad4ddeee0db6/doc-35_3.png\",\"width\":433,\"height\":321,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:28.633Z\"},\"slug\":\"capacitacion-necesaria\",\"title\":\"Capacitación necesaria\",\"publishDate\":\"2022-12-01T00:35:00.000Z\",\"description\":\"Una observación importante fue el bajo porcentaje general de capacitación que tienen los líderes en la recaudación de fondos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/60if1ASnIX6QLH1znN3Et9/ac99ca285104bc96209aad4ddeee0db6/doc-35_3.png\",\"width\":433,\"height\":321,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:28.633Z"
@@ -10,10 +10,6 @@
   "description": "Una observación importante fue el bajo porcentaje general de capacitación que tienen los líderes en la recaudación de fondos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/60if1ASnIX6QLH1znN3Et9/ac99ca285104bc96209aad4ddeee0db6/doc-35_3.png",
    "width": 433,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

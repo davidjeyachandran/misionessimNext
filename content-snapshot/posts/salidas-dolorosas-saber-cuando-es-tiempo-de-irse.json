@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:16.477Z\"},\"slug\":\"salidas-dolorosas-saber-cuando-es-tiempo-de-irse\",\"title\":\"Evacuados por Amor: La Protección de Dios en Medio del Caos\",\"publishDate\":\"2021-01-05T22:54:43.000Z\",\"description\":\"Como habitantes de un mundo caído, sabemos que la tensión, el conflicto, los disturbios, la violencia y la injusticia realmente no terminarán hasta que Jesús regrese.“ Pero como cristianos sabemos que estamos llamados a buscar la reconciliación, la paz, la justicia, el perdón y la misericordia, incluso cuando nuestros esfuerzos a veces se sientan inútiles”,\",\"categories\":[\"Capacitación\",\"En el campo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GeyZ5LAOKK97qFWT8QESH/3ca4abce450532212a37470e8705cc97/sin_titulo_4.png\",\"width\":1126,\"height\":1067,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-01/salidas-dolorosas-saber-cuando-es-tiempo-de-irse\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:16.477Z\"},\"slug\":\"salidas-dolorosas-saber-cuando-es-tiempo-de-irse\",\"title\":\"Evacuados por Amor: La Protección de Dios en Medio del Caos\",\"publishDate\":\"2021-01-05T22:54:43.000Z\",\"description\":\"Como habitantes de un mundo caído, sabemos que la tensión, el conflicto, los disturbios, la violencia y la injusticia realmente no terminarán hasta que Jesús regrese.“ Pero como cristianos sabemos que estamos llamados a buscar la reconciliación, la paz, la justicia, el perdón y la misericordia, incluso cuando nuestros esfuerzos a veces se sientan inútiles”,\",\"categories\":[\"Capacitación\",\"En el campo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GeyZ5LAOKK97qFWT8QESH/3ca4abce450532212a37470e8705cc97/sin_titulo_4.png\",\"width\":1126,\"height\":1067,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-01/salidas-dolorosas-saber-cuando-es-tiempo-de-irse\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:19:16.477Z"
@@ -13,10 +13,6 @@
    "En el campo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/misiones-en-tiempos-de-crisis",
-   "title": "Misiones en tiempos de crisis"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4GeyZ5LAOKK97qFWT8QESH/3ca4abce450532212a37470e8705cc97/sin_titulo_4.png",
    "width": 1126,
@@ -239,6 +235,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/misiones-en-tiempos-de-crisis",
+   "title": "Misiones en tiempos de crisis"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.203Z\"},\"slug\":\"la-espada-y-su-caballero\",\"title\":\"La espada y su caballero\",\"publishDate\":\"2013-10-01T00:03:00.000Z\",\"description\":\"Todo caballero necesita un arma para la batalla.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iE2yHvMVEUGM7n4NrwzMR/6e23c17aba881e2913e57f8496cc4749/doc-3_4.jpg\",\"width\":281,\"height\":360,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.203Z\"},\"slug\":\"la-espada-y-su-caballero\",\"title\":\"La espada y su caballero\",\"publishDate\":\"2013-10-01T00:03:00.000Z\",\"description\":\"Todo caballero necesita un arma para la batalla.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5iE2yHvMVEUGM7n4NrwzMR/6e23c17aba881e2913e57f8496cc4749/doc-3_4.jpg\",\"width\":281,\"height\":360,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.203Z"
@@ -10,10 +10,6 @@
   "description": "Todo caballero necesita un arma para la batalla.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5iE2yHvMVEUGM7n4NrwzMR/6e23c17aba881e2913e57f8496cc4749/doc-3_4.jpg",
    "width": 281,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

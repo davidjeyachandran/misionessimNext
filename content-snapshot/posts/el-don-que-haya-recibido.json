@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:31.173Z\"},\"slug\":\"el-don-que-haya-recibido\",\"title\":\"El don que haya recibido\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"Todos tenemos algo que hemos recibido de Dios en nuestro ADN.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31TjayQQw57QNTa2CyP6vn/d23369f43198bc883dc4223d951ae460/pexels-kim-stiver-842876.jpg\",\"width\":3292,\"height\":2346,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:31.173Z\"},\"slug\":\"el-don-que-haya-recibido\",\"title\":\"El don que haya recibido\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"Todos tenemos algo que hemos recibido de Dios en nuestro ADN.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31TjayQQw57QNTa2CyP6vn/d23369f43198bc883dc4223d951ae460/pexels-kim-stiver-842876.jpg\",\"width\":3292,\"height\":2346,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:37:31.173Z"
@@ -10,10 +10,6 @@
   "description": "Todos tenemos algo que hemos recibido de Dios en nuestro ADN.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/31TjayQQw57QNTa2CyP6vn/d23369f43198bc883dc4223d951ae460/pexels-kim-stiver-842876.jpg",
    "width": 3292,
@@ -44,6 +40,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
   }
  }
 }

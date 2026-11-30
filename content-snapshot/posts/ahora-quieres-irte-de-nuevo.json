@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:28.944Z\"},\"slug\":\"ahora-quieres-irte-de-nuevo\",\"title\":\"¿Ahora quieres irte de nuevo?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Ahora quieres irte de nuevo?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/320Og7fOmKSqIbkVFU7WH4/cda5cff79a2eb11896c7c0c1c8980514/ahora_quieres_irte.jpg\",\"width\":614,\"height\":411,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ahora-quieres-irte-de-nuevo\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:28.944Z\"},\"slug\":\"ahora-quieres-irte-de-nuevo\",\"title\":\"¿Ahora quieres irte de nuevo?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Ahora quieres irte de nuevo?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/320Og7fOmKSqIbkVFU7WH4/cda5cff79a2eb11896c7c0c1c8980514/ahora_quieres_irte.jpg\",\"width\":614,\"height\":411,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ahora-quieres-irte-de-nuevo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:21:28.944Z"
@@ -10,10 +10,6 @@
   "description": "¿Ahora quieres irte de nuevo?",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/320Og7fOmKSqIbkVFU7WH4/cda5cff79a2eb11896c7c0c1c8980514/ahora_quieres_irte.jpg",
    "width": 614,
@@ -99,6 +95,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
   }
  }
 }

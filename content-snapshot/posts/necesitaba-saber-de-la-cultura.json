@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:23.979Z\"},\"slug\":\"necesitaba-saber-de-la-cultura\",\"title\":\"Necesitaba saber de la cultura\",\"publishDate\":\"2012-12-01T00:07:00.000Z\",\"description\":\"Antes de llegar al campo, Fernanda había estudiado el idioma del país al cual iría como misionera; demoró más de un año en hacerlo (era un idioma proveniente de\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59i5xqgI8218p7CdJ76Z67\"},\"slug\":\"/idioma-y-cultura\",\"title\":\"Idioma y Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0PPTxEND6ISrqOgO7O993/3c76ef5f40506962d91a601fe9e5b6d7/doc-7_2.jpg\",\"width\":502,\"height\":337,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:23.979Z\"},\"slug\":\"necesitaba-saber-de-la-cultura\",\"title\":\"Necesitaba saber de la cultura\",\"publishDate\":\"2012-12-01T00:07:00.000Z\",\"description\":\"Antes de llegar al campo, Fernanda había estudiado el idioma del país al cual iría como misionera; demoró más de un año en hacerlo (era un idioma proveniente de\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0PPTxEND6ISrqOgO7O993/3c76ef5f40506962d91a601fe9e5b6d7/doc-7_2.jpg\",\"width\":502,\"height\":337,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59i5xqgI8218p7CdJ76Z67\"},\"slug\":\"/idioma-y-cultura\",\"title\":\"Idioma y Cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:23.979Z"
@@ -10,6 +10,10 @@
   "description": "Antes de llegar al campo, Fernanda había estudiado el idioma del país al cual iría como misionera; demoró más de un año en hacerlo (era un idioma proveniente de",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura",
+   "title": "Idioma y Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/0PPTxEND6ISrqOgO7O993/3c76ef5f40506962d91a601fe9e5b6d7/doc-7_2.jpg",
    "width": 502,
@@ -148,10 +152,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura",
-   "title": "Idioma y Cultura"
   }
  }
 }

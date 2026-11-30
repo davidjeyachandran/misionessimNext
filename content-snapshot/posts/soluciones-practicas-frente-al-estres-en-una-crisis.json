@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:03.623Z\"},\"slug\":\"soluciones-practicas-frente-al-estres-en-una-crisis\",\"title\":\"Soluciones prácticas frente al estrés en una crisis\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"Soluciones prácticas frente al estrés en una crisis\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11YFIojQIksQqQSdukUS4s/7cafccf541b0bd933055523264f53d4e/sin_titulo_18.png\",\"width\":800,\"height\":533,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/soluciones-practicas-frente-al-estres-en-una-crisis\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:03.623Z\"},\"slug\":\"soluciones-practicas-frente-al-estres-en-una-crisis\",\"title\":\"Soluciones prácticas frente al estrés en una crisis\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"Soluciones prácticas frente al estrés en una crisis\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11YFIojQIksQqQSdukUS4s/7cafccf541b0bd933055523264f53d4e/sin_titulo_18.png\",\"width\":800,\"height\":533,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/soluciones-practicas-frente-al-estres-en-una-crisis\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:39:03.623Z"
@@ -10,6 +10,10 @@
   "description": "Soluciones prácticas frente al estrés en una crisis",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/11YFIojQIksQqQSdukUS4s/7cafccf541b0bd933055523264f53d4e/sin_titulo_18.png",
    "width": 800,
@@ -298,10 +302,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
   }
  }
 }

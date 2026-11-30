@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:40.027Z\"},\"slug\":\"reconociendo-nuestras-fallas\",\"title\":\"Reconociendo nuestras fallas\",\"publishDate\":\"2025-09-01T00:20:00.000Z\",\"description\":\"Como misioneros, es fundamental aceptar que vamos a cometer errores —dentro y fuera del campo—. Estamos en constante proceso de cambio, crecimiento y madurez.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/23sGcGauG5lFR9RLaJ3nUO/69d8e782a506bfa3fd6850d6a3435073/doc-20_4.jpg\",\"width\":595,\"height\":568,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:40.027Z\"},\"slug\":\"reconociendo-nuestras-fallas\",\"title\":\"Reconociendo nuestras fallas\",\"publishDate\":\"2025-09-01T00:20:00.000Z\",\"description\":\"Como misioneros, es fundamental aceptar que vamos a cometer errores —dentro y fuera del campo—. Estamos en constante proceso de cambio, crecimiento y madurez.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/23sGcGauG5lFR9RLaJ3nUO/69d8e782a506bfa3fd6850d6a3435073/doc-20_4.jpg\",\"width\":595,\"height\":568,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:40.027Z"
@@ -10,6 +10,10 @@
   "description": "Como misioneros, es fundamental aceptar que vamos a cometer errores —dentro y fuera del campo—. Estamos en constante proceso de cambio, crecimiento y madurez.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/23sGcGauG5lFR9RLaJ3nUO/69d8e782a506bfa3fd6850d6a3435073/doc-20_4.jpg",
    "width": 595,
@@ -172,10 +176,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
   }
  }
 }

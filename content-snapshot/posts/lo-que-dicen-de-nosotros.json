@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:44.687Z\"},\"slug\":\"lo-que-dicen-de-nosotros\",\"title\":\"Lo que dicen de nosotros\",\"publishDate\":\"2011-07-01T00:06:00.000Z\",\"description\":\"Debbie, misionera taiwanesa que envía misioneros desde noreste de India, nos contó la historia de otra misionera que impactó su vida y la de su equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2R772eW9hpjgYts96Ynn3A/0ce2999d3b2a06aa1ae524caa86a288c/doc-6_5.jpg\",\"width\":374,\"height\":322,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:44.687Z\"},\"slug\":\"lo-que-dicen-de-nosotros\",\"title\":\"Lo que dicen de nosotros\",\"publishDate\":\"2011-07-01T00:06:00.000Z\",\"description\":\"Debbie, misionera taiwanesa que envía misioneros desde noreste de India, nos contó la historia de otra misionera que impactó su vida y la de su equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2R772eW9hpjgYts96Ynn3A/0ce2999d3b2a06aa1ae524caa86a288c/doc-6_5.jpg\",\"width\":374,\"height\":322,\"description\":null},\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:44.687Z"
@@ -10,10 +10,6 @@
   "description": "Debbie, misionera taiwanesa que envía misioneros desde noreste de India, nos contó la historia de otra misionera que impactó su vida y la de su equipo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/equipos-multiculturales",
-   "title": "Equipos Multiculturales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2R772eW9hpjgYts96Ynn3A/0ce2999d3b2a06aa1ae524caa86a288c/doc-6_5.jpg",
    "width": 374,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/equipos-multiculturales",
+   "title": "Equipos Multiculturales"
   }
  }
 }

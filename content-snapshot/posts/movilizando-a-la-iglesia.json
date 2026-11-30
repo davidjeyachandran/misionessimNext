@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:51.469Z\"},\"slug\":\"movilizando-a-la-iglesia\",\"title\":\"Movilizando a la iglesia\",\"publishDate\":\"2011-08-01T00:05:00.000Z\",\"description\":\"La iglesia local debe involucrarse y entender que es parte de su tarea como iglesia (porque es un mandato bíblico), estar moviéndose en la oración por misiones,\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/j3MmenwxPF6rrWXul8Sz9/610a710b3332c8b870c8026f2d5dea96/doc-5_3.jpg\",\"width\":563,\"height\":368,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:51.469Z\"},\"slug\":\"movilizando-a-la-iglesia\",\"title\":\"Movilizando a la iglesia\",\"publishDate\":\"2011-08-01T00:05:00.000Z\",\"description\":\"La iglesia local debe involucrarse y entender que es parte de su tarea como iglesia (porque es un mandato bíblico), estar moviéndose en la oración por misiones,\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/j3MmenwxPF6rrWXul8Sz9/610a710b3332c8b870c8026f2d5dea96/doc-5_3.jpg\",\"width\":563,\"height\":368,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:51.469Z"
@@ -10,6 +10,10 @@
   "description": "La iglesia local debe involucrarse y entender que es parte de su tarea como iglesia (porque es un mandato bíblico), estar moviéndose en la oración por misiones,",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/j3MmenwxPF6rrWXul8Sz9/610a710b3332c8b870c8026f2d5dea96/doc-5_3.jpg",
    "width": 563,
@@ -64,10 +68,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mobilizacion",
-   "title": "Movilizacion"
   }
  }
 }

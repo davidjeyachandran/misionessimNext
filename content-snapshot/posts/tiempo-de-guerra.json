@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:16.082Z\"},\"slug\":\"tiempo-de-guerra\",\"title\":\"Tiempo de guerra\",\"publishDate\":\"2022-12-01T00:13:00.000Z\",\"description\":\"En el Curso Perspectivas (Movimiento Cristiano Mundial) aprendemos que el estilo de vida de un cristiano que desea ver a Dios siendo glorificado en todas las na\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/69J6VWed3ayZ1EGSzljVNs/4e4ce718e549bcc1f74e3ab4b30303a6/doc-13_3.jpg\",\"width\":400,\"height\":300,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:16.082Z\"},\"slug\":\"tiempo-de-guerra\",\"title\":\"Tiempo de guerra\",\"publishDate\":\"2022-12-01T00:13:00.000Z\",\"description\":\"En el Curso Perspectivas (Movimiento Cristiano Mundial) aprendemos que el estilo de vida de un cristiano que desea ver a Dios siendo glorificado en todas las na\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/69J6VWed3ayZ1EGSzljVNs/4e4ce718e549bcc1f74e3ab4b30303a6/doc-13_3.jpg\",\"width\":400,\"height\":300,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:16.082Z"
@@ -10,6 +10,10 @@
   "description": "En el Curso Perspectivas (Movimiento Cristiano Mundial) aprendemos que el estilo de vida de un cristiano que desea ver a Dios siendo glorificado en todas las na",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/69J6VWed3ayZ1EGSzljVNs/4e4ce718e549bcc1f74e3ab4b30303a6/doc-13_3.jpg",
    "width": 400,
@@ -148,10 +152,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:20.203Z\"},\"slug\":\"vayan-pronto\",\"title\":\"Vayan pronto\",\"publishDate\":\"2024-09-01T00:19:00.000Z\",\"description\":\"Jesús dijo “vayan” muchas veces, pero solo una vez dijo “vayan pronto”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/TocyA09eHUB9uhirEdMJx/1a916fbbc224ff494b098fb1364e4ce2/doc-19_4.jpg\",\"width\":423,\"height\":318,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:20.203Z\"},\"slug\":\"vayan-pronto\",\"title\":\"Vayan pronto\",\"publishDate\":\"2024-09-01T00:19:00.000Z\",\"description\":\"Jesús dijo “vayan” muchas veces, pero solo una vez dijo “vayan pronto”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/TocyA09eHUB9uhirEdMJx/1a916fbbc224ff494b098fb1364e4ce2/doc-19_4.jpg\",\"width\":423,\"height\":318,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:20.203Z"
@@ -10,6 +10,10 @@
   "description": "Jesús dijo “vayan” muchas veces, pero solo una vez dijo “vayan pronto”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/TocyA09eHUB9uhirEdMJx/1a916fbbc224ff494b098fb1364e4ce2/doc-19_4.jpg",
    "width": 423,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

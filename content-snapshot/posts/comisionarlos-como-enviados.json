@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:26.509Z\"},\"slug\":\"comisionarlos-como-enviados\",\"title\":\"Comisionarlos como enviados\",\"publishDate\":\"2022-06-02T00:31:00.000Z\",\"description\":\"Considere tener servicios de comisión para laicos, donde la congregación ora y envía a los que están en el lugar de trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36g57pc5Z30lLpZD2pDP2V/f5bf524025ade1308576ff755b5f60ba/doc-31_3.jpg\",\"width\":380,\"height\":344,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:26.509Z\"},\"slug\":\"comisionarlos-como-enviados\",\"title\":\"Comisionarlos como enviados\",\"publishDate\":\"2022-06-02T00:31:00.000Z\",\"description\":\"Considere tener servicios de comisión para laicos, donde la congregación ora y envía a los que están en el lugar de trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36g57pc5Z30lLpZD2pDP2V/f5bf524025ade1308576ff755b5f60ba/doc-31_3.jpg\",\"width\":380,\"height\":344,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:26.509Z"
@@ -10,10 +10,6 @@
   "description": "Considere tener servicios de comisión para laicos, donde la congregación ora y envía a los que están en el lugar de trabajo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/36g57pc5Z30lLpZD2pDP2V/f5bf524025ade1308576ff755b5f60ba/doc-31_3.jpg",
    "width": 380,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
   }
  }
 }

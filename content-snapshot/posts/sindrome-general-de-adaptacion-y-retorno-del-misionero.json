@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:54.205Z\"},\"slug\":\"sindrome-general-de-adaptacion-y-retorno-del-misionero\",\"title\":\"Síndrome general de adaptación y retorno del misionero\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una investigación realizada por la organización Heartstream Resources y denominada “Personalidad, síntomas de estrés y factores estresantes en la vida transcultural” verificaba los niveles de estrés en cada momento de la carrera de un misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7abv7OtxGS3ugBssO8x0M/0b11ad104b7c7ef58c3f3ec4bf67e39b/regresoacasavamosdic23-pdf.png\",\"width\":390,\"height\":478,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:54.205Z\"},\"slug\":\"sindrome-general-de-adaptacion-y-retorno-del-misionero\",\"title\":\"Síndrome general de adaptación y retorno del misionero\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una investigación realizada por la organización Heartstream Resources y denominada “Personalidad, síntomas de estrés y factores estresantes en la vida transcultural” verificaba los niveles de estrés en cada momento de la carrera de un misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7abv7OtxGS3ugBssO8x0M/0b11ad104b7c7ef58c3f3ec4bf67e39b/regresoacasavamosdic23-pdf.png\",\"width\":390,\"height\":478,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:39:54.205Z"
@@ -10,6 +10,10 @@
   "description": "Una investigación realizada por la organización Heartstream Resources y denominada “Personalidad, síntomas de estrés y factores estresantes en la vida transcultural” verificaba los niveles de estrés en cada momento de la carrera de un misionero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7abv7OtxGS3ugBssO8x0M/0b11ad104b7c7ef58c3f3ec4bf67e39b/regresoacasavamosdic23-pdf.png",
    "width": 390,
@@ -140,10 +144,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

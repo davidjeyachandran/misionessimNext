@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:58.402Z\"},\"slug\":\"proposito-y-con-un-proposito\",\"title\":\"A propósito, y con un propósito\",\"publishDate\":\"2020-01-15T00:00:00.000Z\",\"description\":\"Crecí con cuatro hermanos, y junto a mi hermana siempre quisimos jugar con ellos. Nuestro papá les daba extra atención; así que, tratábamos de ser más como ellos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/35vfwki4gBQt8xjpHCW8Xo/e027113dfceb64b8f08f772006b22f14/chris-conti.jpg\",\"width\":1500,\"height\":836,\"description\":\"Hero blog image for <a href=\\\"/blog/proposito-y-con-un-proposito\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:58.402Z\"},\"slug\":\"proposito-y-con-un-proposito\",\"title\":\"A propósito, y con un propósito\",\"publishDate\":\"2020-01-15T00:00:00.000Z\",\"description\":\"Crecí con cuatro hermanos, y junto a mi hermana siempre quisimos jugar con ellos. Nuestro papá les daba extra atención; así que, tratábamos de ser más como ellos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/35vfwki4gBQt8xjpHCW8Xo/e027113dfceb64b8f08f772006b22f14/chris-conti.jpg\",\"width\":1500,\"height\":836,\"description\":\"Hero blog image for <a href=\\\"/blog/proposito-y-con-un-proposito\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:28:58.402Z"
@@ -10,10 +10,6 @@
   "description": "Crecí con cuatro hermanos, y junto a mi hermana siempre quisimos jugar con ellos. Nuestro papá les daba extra atención; así que, tratábamos de ser más como ellos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/35vfwki4gBQt8xjpHCW8Xo/e027113dfceb64b8f08f772006b22f14/chris-conti.jpg",
    "width": 1500,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
   }
  }
 }

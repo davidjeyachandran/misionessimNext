@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:25.840Z\"},\"slug\":\"no-mas-excusas\",\"title\":\"No más excusas\",\"publishDate\":\"2012-12-01T00:11:00.000Z\",\"description\":\"Cuando se habla de aprender un nuevo idioma ¿cuántas veces dices cosas como?: “Soy demasiado viejo”. “No soy bueno con los idiomas”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59i5xqgI8218p7CdJ76Z67\"},\"slug\":\"/idioma-y-cultura\",\"title\":\"Idioma y Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7huH6mzNFx3BrCRS0AupIL/428b4734d3e7b0ca159a4c72a55ea44b/doc-11_2.jpg\",\"width\":425,\"height\":273,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:25.840Z\"},\"slug\":\"no-mas-excusas\",\"title\":\"No más excusas\",\"publishDate\":\"2012-12-01T00:11:00.000Z\",\"description\":\"Cuando se habla de aprender un nuevo idioma ¿cuántas veces dices cosas como?: “Soy demasiado viejo”. “No soy bueno con los idiomas”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7huH6mzNFx3BrCRS0AupIL/428b4734d3e7b0ca159a4c72a55ea44b/doc-11_2.jpg\",\"width\":425,\"height\":273,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59i5xqgI8218p7CdJ76Z67\"},\"slug\":\"/idioma-y-cultura\",\"title\":\"Idioma y Cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:25.840Z"
@@ -10,6 +10,10 @@
   "description": "Cuando se habla de aprender un nuevo idioma ¿cuántas veces dices cosas como?: “Soy demasiado viejo”. “No soy bueno con los idiomas”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura",
+   "title": "Idioma y Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7huH6mzNFx3BrCRS0AupIL/428b4734d3e7b0ca159a4c72a55ea44b/doc-11_2.jpg",
    "width": 425,
@@ -148,10 +152,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura",
-   "title": "Idioma y Cultura"
   }
  }
 }

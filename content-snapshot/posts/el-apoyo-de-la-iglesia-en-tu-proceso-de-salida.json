@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:33.779Z\"},\"slug\":\"el-apoyo-de-la-iglesia-en-tu-proceso-de-salida\",\"title\":\"El apoyo de la iglesia en tu proceso de salida\",\"publishDate\":\"2013-01-01T00:10:00.000Z\",\"description\":\"La iglesia que te envía, cumple un papel muy importante en tu salida al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Antes de Ir: 2013 enero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:33.779Z\"},\"slug\":\"el-apoyo-de-la-iglesia-en-tu-proceso-de-salida\",\"title\":\"El apoyo de la iglesia en tu proceso de salida\",\"publishDate\":\"2013-01-01T00:10:00.000Z\",\"description\":\"La iglesia que te envía, cumple un papel muy importante en tu salida al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Antes de Ir: 2013 enero\"},\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:33.779Z"
@@ -10,6 +10,10 @@
   "description": "La iglesia que te envía, cumple un papel muy importante en tu salida al campo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg",
    "width": 763,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/antes-de-ir",
-   "title": "Antes de Ir"
   }
  }
 }

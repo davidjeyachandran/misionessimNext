@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:05.915Z\"},\"slug\":\"corto-plazo-que-perdura-en-el-tiempo\",\"title\":\"Corto Plazo que Perdura en el Tiempo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"En mi experiencia como creyente y ahora como misionero de SIM he podido ver diferentes tipos de “grupos de corto plazo”\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3kXoQmy3oR2RBt76AdQp3N/225f749d1bc741f359eaf4b404796cde/pexels-gabriela-palai-433142.jpg\",\"width\":4862,\"height\":3246,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:05.915Z\"},\"slug\":\"corto-plazo-que-perdura-en-el-tiempo\",\"title\":\"Corto Plazo que Perdura en el Tiempo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"En mi experiencia como creyente y ahora como misionero de SIM he podido ver diferentes tipos de “grupos de corto plazo”\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3kXoQmy3oR2RBt76AdQp3N/225f749d1bc741f359eaf4b404796cde/pexels-gabriela-palai-433142.jpg\",\"width\":4862,\"height\":3246,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:59:05.915Z"
@@ -10,10 +10,6 @@
   "description": "En mi experiencia como creyente y ahora como misionero de SIM he podido ver diferentes tipos de “grupos de corto plazo”",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3kXoQmy3oR2RBt76AdQp3N/225f749d1bc741f359eaf4b404796cde/pexels-gabriela-palai-433142.jpg",
    "width": 4862,
@@ -570,6 +566,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
   }
  }
 }

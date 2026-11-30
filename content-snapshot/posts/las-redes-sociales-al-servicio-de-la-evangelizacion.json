@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.760Z\"},\"slug\":\"las-redes-sociales-al-servicio-de-la-evangelizacion\",\"title\":\"Las redes sociales al servicio de la evangelización\",\"publishDate\":\"2013-08-01T00:07:00.000Z\",\"description\":\"Especialidades Juveniles Uruguay, es un ministerio enfocado en líderes juveniles que acompaña sus recursos con entrenamientos masivos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6AtBTpyMnafE0zL7obWhIl/4a6bca948e9361129d658022c9a56e3c/doc-7_6.png\",\"width\":267,\"height\":267,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.760Z\"},\"slug\":\"las-redes-sociales-al-servicio-de-la-evangelizacion\",\"title\":\"Las redes sociales al servicio de la evangelización\",\"publishDate\":\"2013-08-01T00:07:00.000Z\",\"description\":\"Especialidades Juveniles Uruguay, es un ministerio enfocado en líderes juveniles que acompaña sus recursos con entrenamientos masivos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6AtBTpyMnafE0zL7obWhIl/4a6bca948e9361129d658022c9a56e3c/doc-7_6.png\",\"width\":267,\"height\":267,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.760Z"
@@ -10,10 +10,6 @@
   "description": "Especialidades Juveniles Uruguay, es un ministerio enfocado en líderes juveniles que acompaña sus recursos con entrenamientos masivos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6AtBTpyMnafE0zL7obWhIl/4a6bca948e9361129d658022c9a56e3c/doc-7_6.png",
    "width": 267,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
   }
  }
 }

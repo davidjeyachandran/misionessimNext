@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:00.220Z\"},\"slug\":\"entrando-creativamente-una-puerta-abierta\",\"title\":\"Entrando creativamente: una puerta abierta\",\"publishDate\":\"2012-08-01T00:09:00.000Z\",\"description\":\"Dios está levantando una fuerza misionera constituida por profesionales y técnicos en diferentes áreas laborales donde ser un misionero abiertamente no es permi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7Ey4AR7WHkKCi9RycF2ewx/8e3bf54c17519fcddff891676d9153d5/doc-9_2.jpg\",\"width\":333,\"height\":188,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:00.220Z\"},\"slug\":\"entrando-creativamente-una-puerta-abierta\",\"title\":\"Entrando creativamente: una puerta abierta\",\"publishDate\":\"2012-08-01T00:09:00.000Z\",\"description\":\"Dios está levantando una fuerza misionera constituida por profesionales y técnicos en diferentes áreas laborales donde ser un misionero abiertamente no es permi\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7Ey4AR7WHkKCi9RycF2ewx/8e3bf54c17519fcddff891676d9153d5/doc-9_2.jpg\",\"width\":333,\"height\":188,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:00.220Z"
@@ -10,10 +10,6 @@
   "description": "Dios está levantando una fuerza misionera constituida por profesionales y técnicos en diferentes áreas laborales donde ser un misionero abiertamente no es permi",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trabajo-en-paises-restringidos",
-   "title": "Trabajo en Países Restringidos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7Ey4AR7WHkKCi9RycF2ewx/8e3bf54c17519fcddff891676d9153d5/doc-9_2.jpg",
    "width": 333,
@@ -44,6 +40,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trabajo-en-paises-restringidos",
+   "title": "Trabajo en Países Restringidos"
   }
  }
 }

@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:11.024Z\"},\"slug\":\"equilibrar-pasion-con-realismo\",\"title\":\"Equilibrar pasión con realismo\",\"publishDate\":\"2026-12-01T00:05:00.000Z\",\"description\":\"Conversar con un joven recién salido de un curso o conferencia misionera suele ser inspirador.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4u335qr7VU4oRKCn4zPDfH/3714c4490441d8ababb693eff8c00922/doc-5_3.jpg\",\"width\":643,\"height\":429,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:11.024Z"
+  },
+  "slug": "equilibrar-pasion-con-realismo",
+  "title": "Equilibrar pasión con realismo",
+  "publishDate": "2026-12-01T00:05:00.000Z",
+  "description": "Conversar con un joven recién salido de un curso o conferencia misionera suele ser inspirador.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4u335qr7VU4oRKCn4zPDfH/3714c4490441d8ababb693eff8c00922/doc-5_3.jpg",
+   "width": 643,
+   "height": 429,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Conversar con un joven recién salido de un curso o conferencia misionera suele ser inspirador. Su entusiasmo es contagioso: quieren ir a las zonas menos alcanzadas del mundo, donde el Evangelio aún no ha sido anunciado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Sin embargo, muchas veces ese deseo no viene acompañado de la preparación necesaria. La pasión es vital, pero también lo son una profesión que abra puertas, habilidades lingüísticas y la capacidad de comprender el contexto de las personas a quienes se quiere servir.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Es maravilloso que como iglesia adoptemos una etnia y nos comprometamos a alcanzarla. Pero debemos reconocer que algunos tienen la expectativa de que, desde el primer día en el país, podrán llegar directamente a ese grupo. La realidad es distinta: esas comunidades son “no alcanzadas” precisamente porque son difíciles de alcanzar. Las barreras son múltiples: geográficas, culturales y comunicacionales.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con frecuencia, para acercarse a ellos será necesario aprender entre uno y tres idiomas, y eso requiere años de esfuerzo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Además, se necesita tiempo para comprender la profundidad de su cosmovisión y desarrollar una estrategia que comunique el Evangelio de manera clara y relevante. No basta con llegar físicamente; es indispensable entrar en su mundo interior y aprender a dialogar con respeto y paciencia. El deseo de sufrir por Cristo o de ir a los lugares más difíciles es admirable. Pero debemos ser honestos: este camino implica sacrificios reales y expectativas que muchas veces no se cumplen. Habrá frustraciones, largos períodos de aprendizaje, ajustes constantes y momentos de soledad. La misión no es una aventura romántica, sino un compromiso de vida que exige perseverancia, humildad y dependencia de Dios. Por eso, preparar a los futuros misioneros significa enseñarles a equilibrar pasión con realismo. La misión requiere tanto corazón como cabeza: amor por las personas y disciplina para adquirir las herramientas necesarias. Solo así podremos ver frutos duraderos entre los pueblos más difíciles de alcanzar, y el entusiasmo inicial se transformará en fidelidad constante al llamado de Dios.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Christina Conti, movilizadora",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Confiaba mucho en mi formación y experiencia, pero Dios me dijo: ‘Quiero que confíes en mí’. A veces no comprendemos cuán vital es la oración. Sin ella, el avance es mínimo y el corazón se endurece. Con ella, los caminos se abren y la obra se transforma.”",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Luz, sirviendo en África",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

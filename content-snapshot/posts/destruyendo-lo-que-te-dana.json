@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:14.247Z\"},\"slug\":\"destruyendo-lo-que-te-dana\",\"title\":\"Destruyendo lo que te daña\",\"publishDate\":\"2012-10-01T00:10:00.000Z\",\"description\":\"Para lograr la destrucción de toda influencia negativa y que no nos domine, podemos tomar el ejemplo de Moisés, cuando el Señor le dio instrucciones específicas\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zWDutGWTkiPa0IxJPXoBm/bb62ebabdcb382db3469911bc4b3192c/doc-10_3.png\",\"width\":259,\"height\":358,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:14.247Z\"},\"slug\":\"destruyendo-lo-que-te-dana\",\"title\":\"Destruyendo lo que te daña\",\"publishDate\":\"2012-10-01T00:10:00.000Z\",\"description\":\"Para lograr la destrucción de toda influencia negativa y que no nos domine, podemos tomar el ejemplo de Moisés, cuando el Señor le dio instrucciones específicas\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/zWDutGWTkiPa0IxJPXoBm/bb62ebabdcb382db3469911bc4b3192c/doc-10_3.png\",\"width\":259,\"height\":358,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:14.247Z"
@@ -10,10 +10,6 @@
   "description": "Para lograr la destrucción de toda influencia negativa y que no nos domine, podemos tomar el ejemplo de Moisés, cuando el Señor le dio instrucciones específicas",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/emocionalmente-libres",
-   "title": "Emocionalmente Libres"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/zWDutGWTkiPa0IxJPXoBm/bb62ebabdcb382db3469911bc4b3192c/doc-10_3.png",
    "width": 259,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/emocionalmente-libres",
+   "title": "Emocionalmente Libres"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:26.671Z\"},\"slug\":\"nadie-me-dijo-cuanto-doleria\",\"title\":\"Nadie me dijo cuánto dolería\",\"publishDate\":\"2022-12-01T00:32:00.000Z\",\"description\":\"Cuando decidí ser misionero, sabía que levantar fondos sería un trabajo duro. No es fácil hacer que la gente se separe de su billetera, para ofrendar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3HatVymNdzLX5zj2EJioX4/0dab2d7ce1286329499b35e39fc689e7/doc-32_3.jpg\",\"width\":326,\"height\":190,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:26.671Z\"},\"slug\":\"nadie-me-dijo-cuanto-doleria\",\"title\":\"Nadie me dijo cuánto dolería\",\"publishDate\":\"2022-12-01T00:32:00.000Z\",\"description\":\"Cuando decidí ser misionero, sabía que levantar fondos sería un trabajo duro. No es fácil hacer que la gente se separe de su billetera, para ofrendar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3HatVymNdzLX5zj2EJioX4/0dab2d7ce1286329499b35e39fc689e7/doc-32_3.jpg\",\"width\":326,\"height\":190,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:26.671Z"
@@ -10,6 +10,10 @@
   "description": "Cuando decidí ser misionero, sabía que levantar fondos sería un trabajo duro. No es fácil hacer que la gente se separe de su billetera, para ofrendar.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3HatVymNdzLX5zj2EJioX4/0dab2d7ce1286329499b35e39fc689e7/doc-32_3.jpg",
    "width": 326,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:09.584Z\"},\"slug\":\"reconocer-el-llamado-de-dios\",\"title\":\"Más allá de una tarea, una invitación a reflejar Su luz entre las naciones\",\"publishDate\":\"2026-06-01T15:16:31.000Z\",\"description\":\"Hablar del llamado de Dios suele generar muchas preguntas. Algunos lo describen como una experiencia extraordinaria; otros, como una convicción profunda que se desarrolla con el tiempo. Existen muchas formas de entenderlo y explicarlo porque Dios obra de maneras distintas en cada persona. Cuando leemos las Escrituras, encontramos que el llamado no sigue una fórmula\",\"categories\":[\"Llamado\"],\"tags\":[\"agencia misionera\",\"Envío misionero\",\"Evangelismo\",\"Iglesia\",\"llamado\",\"llamado de Dios\",\"misiones\",\"naciones\",\"propósito\",\"propósito de Dios\"],\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5MT7L0QgwGYfBfAXm1Z7bu/546492b4cd2d430cea205f1c95a3089b/reconocer-el-llamado-de-dios.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:09.584Z\"},\"slug\":\"reconocer-el-llamado-de-dios\",\"title\":\"Más allá de una tarea, una invitación a reflejar Su luz entre las naciones\",\"publishDate\":\"2026-06-01T15:16:31.000Z\",\"description\":\"Hablar del llamado de Dios suele generar muchas preguntas. Algunos lo describen como una experiencia extraordinaria; otros, como una convicción profunda que se desarrolla con el tiempo. Existen muchas formas de entenderlo y explicarlo porque Dios obra de maneras distintas en cada persona. Cuando leemos las Escrituras, encontramos que el llamado no sigue una fórmula\",\"categories\":[\"Llamado\"],\"tags\":[\"agencia misionera\",\"Envío misionero\",\"Evangelismo\",\"Iglesia\",\"llamado\",\"llamado de Dios\",\"misiones\",\"naciones\",\"propósito\",\"propósito de Dios\"],\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5MT7L0QgwGYfBfAXm1Z7bu/546492b4cd2d430cea205f1c95a3089b/reconocer-el-llamado-de-dios.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:19:09.584Z"
@@ -23,6 +23,10 @@
    "propósito",
    "propósito de Dios"
   ],
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5MT7L0QgwGYfBfAXm1Z7bu/546492b4cd2d430cea205f1c95a3089b/reconocer-el-llamado-de-dios.jpg",
    "width": 1280,
@@ -264,10 +268,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

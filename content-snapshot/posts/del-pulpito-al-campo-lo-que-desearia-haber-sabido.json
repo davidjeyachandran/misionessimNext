@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:24.333Z\"},\"slug\":\"del-pulpito-al-campo-lo-que-desearia-haber-sabido\",\"title\":\"Del púlpito al campo: lo que desearía haber sabido\",\"publishDate\":\"2026-12-01T00:29:00.000Z\",\"description\":\"Ahora que estoy sirviendo como misionero, he pensado muchas veces en lo que hubiera querido comprender mejor cuando era pastor.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7JBWAHF0ekCVFwh5OUIKmc/f7ffcce43a8d54d3713ecbde29f3887e/doc-29_3.jpg\",\"width\":555,\"height\":484,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:24.333Z"
+  },
+  "slug": "del-pulpito-al-campo-lo-que-desearia-haber-sabido",
+  "title": "Del púlpito al campo: lo que desearía haber sabido",
+  "publishDate": "2026-12-01T00:29:00.000Z",
+  "description": "Ahora que estoy sirviendo como misionero, he pensado muchas veces en lo que hubiera querido comprender mejor cuando era pastor.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7JBWAHF0ekCVFwh5OUIKmc/f7ffcce43a8d54d3713ecbde29f3887e/doc-29_3.jpg",
+   "width": 555,
+   "height": 484,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Ahora que estoy sirviendo como misionero, he pensado muchas veces en lo que hubiera querido comprender mejor cuando era pastor. Me doy cuenta de que estaba ciego e ignorante respecto a las misiones y al proceso.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Desearía haber considerado con más cuidado la vida del misionero. Sabía que necesitaban apoyo y entendía la importancia de dar para las misiones. Pero no entendía lo que realmente implicaba su vida, ni me esforcé por interesarme. Fui apático.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nunca me tomé el tiempo de aprender el proceso. No me di cuenta de lo exigente —y, a veces, poco realista— que puede ser para los misioneros y sus familias. Ojalá hubiera mostrado más compasión hacia los misioneros que me contactaban.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Desearía haber tratado a los misioneros como compañeros de labor y predicadores, no simplemente como personas que pedían apoyo a nuestra iglesia. En ocasiones me permití pensar que solo querían usarme para obtener dinero, y ahora reconozco lo injusto que era. Son familias que sirven al Señor y predican el mismo Evangelio. Yo debería haber sido más paciente con ellos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Desearía haber sido más diligente en conocer a los misioneros que nuestra iglesia apoyaba: sus vidas, sus cartas de oración y el trabajo que estaban realizando. Con demasiada frecuencia, una carta de oración era solo otro correo más. Ojalá hubiera buscado animarlos y preguntarles cómo estaban.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Pasé años en institutos bíblicos y aprendí mucho, pero no recuerdo haber recibido enseñanza sobre cómo es realmente la vida misionera. Ojalá me hubiera educado a mí mismo, y luego hubiera ayudado a educar a nuestra gente, más allá de enseñar simplemente sobre dar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Brandon, misionero a los pastores",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

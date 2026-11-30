@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:09.628Z\"},\"slug\":\"evangelismo-y-discipulado-online\",\"title\":\"Evangelismo y discipulado online\",\"publishDate\":\"2013-08-01T00:11:00.000Z\",\"description\":\"Actualmente, la innovación tecnológica requiere de muchos menos recursos que nunca y, sin embargo, su alcance es mayor que nunca.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JFbJ6moY14Nl43UO5ox55/8c699a36beaac2769696cbc01cd9f0f1/doc-11_2.png\",\"width\":961,\"height\":587,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:09.628Z\"},\"slug\":\"evangelismo-y-discipulado-online\",\"title\":\"Evangelismo y discipulado online\",\"publishDate\":\"2013-08-01T00:11:00.000Z\",\"description\":\"Actualmente, la innovación tecnológica requiere de muchos menos recursos que nunca y, sin embargo, su alcance es mayor que nunca.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JFbJ6moY14Nl43UO5ox55/8c699a36beaac2769696cbc01cd9f0f1/doc-11_2.png\",\"width\":961,\"height\":587,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:09.628Z"
@@ -10,6 +10,10 @@
   "description": "Actualmente, la innovación tecnológica requiere de muchos menos recursos que nunca y, sin embargo, su alcance es mayor que nunca.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2JFbJ6moY14Nl43UO5ox55/8c699a36beaac2769696cbc01cd9f0f1/doc-11_2.png",
    "width": 961,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

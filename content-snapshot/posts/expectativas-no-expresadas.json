@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:03.469Z\"},\"slug\":\"expectativas-no-expresadas\",\"title\":\"Expectativas no expresadas\",\"publishDate\":\"2023-12-01T00:02:00.000Z\",\"description\":\"De todos los momentos de ser misionero, quizás el tiempo de regreso es lo que se comprende menos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Fj1zL9DJi1fsmws8XA9Mf/4442fa2260e0cf1f8ccd34cb703e171d/doc-2_7.jpg\",\"width\":331,\"height\":468,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:03.469Z\"},\"slug\":\"expectativas-no-expresadas\",\"title\":\"Expectativas no expresadas\",\"publishDate\":\"2023-12-01T00:02:00.000Z\",\"description\":\"De todos los momentos de ser misionero, quizás el tiempo de regreso es lo que se comprende menos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Fj1zL9DJi1fsmws8XA9Mf/4442fa2260e0cf1f8ccd34cb703e171d/doc-2_7.jpg\",\"width\":331,\"height\":468,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:03.469Z"
@@ -10,6 +10,10 @@
   "description": "De todos los momentos de ser misionero, quizás el tiempo de regreso es lo que se comprende menos",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5Fj1zL9DJi1fsmws8XA9Mf/4442fa2260e0cf1f8ccd34cb703e171d/doc-2_7.jpg",
    "width": 331,
@@ -172,10 +176,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

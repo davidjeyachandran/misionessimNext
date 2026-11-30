@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:18.546Z\"},\"slug\":\"una-profesion-tiene-sus-beneficios\",\"title\":\"Una profesión tiene sus beneficios.\",\"publishDate\":\"2020-01-29T16:36:14.000Z\",\"description\":\"Algunos jóvenes piensan que no necesitan ir al campo con una profesión convencional y que solo basta el seminario, y aunque no parezca, tener una profesión tiene sus beneficios. Una vez en el campo, me di cuenta de aquellas áreas que necesitaba prepararme más si iba a servir a largo plazo, y una de ellas\",\"categories\":[\"Iglesia, pastores y líderes\",\"Llamado\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1R1MztPLKI9XDXJ7Vr1nXL/059c9ad3d227297c5f24037209e6db64/una-profesion-tiene-sus-beneficios.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:18.546Z\"},\"slug\":\"una-profesion-tiene-sus-beneficios\",\"title\":\"Una profesión tiene sus beneficios.\",\"publishDate\":\"2020-01-29T16:36:14.000Z\",\"description\":\"Algunos jóvenes piensan que no necesitan ir al campo con una profesión convencional y que solo basta el seminario, y aunque no parezca, tener una profesión tiene sus beneficios. Una vez en el campo, me di cuenta de aquellas áreas que necesitaba prepararme más si iba a servir a largo plazo, y una de ellas\",\"categories\":[\"Iglesia, pastores y líderes\",\"Llamado\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1R1MztPLKI9XDXJ7Vr1nXL/059c9ad3d227297c5f24037209e6db64/una-profesion-tiene-sus-beneficios.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:20:18.546Z"
@@ -14,10 +14,6 @@
    "Niños, adolescentes y jóvenes"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1R1MztPLKI9XDXJ7Vr1nXL/059c9ad3d227297c5f24037209e6db64/una-profesion-tiene-sus-beneficios.jpg",
    "width": 1280,
@@ -264,6 +260,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
   }
  }
 }

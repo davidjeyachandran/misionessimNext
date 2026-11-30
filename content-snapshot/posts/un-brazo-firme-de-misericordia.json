@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:29.014Z\"},\"slug\":\"un-brazo-firme-de-misericordia\",\"title\":\"Un brazo firme de misericordia\",\"publishDate\":\"2022-06-02T00:36:00.000Z\",\"description\":\"Desde muy chico, Dios puso en su corazón un llamado para servir en África y salir pronto para servir a largo plazo con su familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Zakfdb3FhRu2I4nKmXrcY/e769bbbea516e6a803c2cf13ec2f93f7/doc-36_3.jpg\",\"width\":351,\"height\":207,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:29.014Z\"},\"slug\":\"un-brazo-firme-de-misericordia\",\"title\":\"Un brazo firme de misericordia\",\"publishDate\":\"2022-06-02T00:36:00.000Z\",\"description\":\"Desde muy chico, Dios puso en su corazón un llamado para servir en África y salir pronto para servir a largo plazo con su familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Zakfdb3FhRu2I4nKmXrcY/e769bbbea516e6a803c2cf13ec2f93f7/doc-36_3.jpg\",\"width\":351,\"height\":207,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:29.014Z"
@@ -10,6 +10,10 @@
   "description": "Desde muy chico, Dios puso en su corazón un llamado para servir en África y salir pronto para servir a largo plazo con su familia.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/Zakfdb3FhRu2I4nKmXrcY/e769bbbea516e6a803c2cf13ec2f93f7/doc-36_3.jpg",
    "width": 351,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

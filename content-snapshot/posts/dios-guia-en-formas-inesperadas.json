@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:44.349Z\"},\"slug\":\"dios-guia-en-formas-inesperadas\",\"title\":\"Dios guía en formas inesperadas\",\"publishDate\":\"2026-06-01T00:06:00.000Z\",\"description\":\"Vemos en Hechos 16 a Pablo y a sus compañeros que fueron «impedidos por el Espíritu Santo» de predicar en Asia y Bitinia, a pesar de sus buenas intenciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7vAddOzrJPaeyIrajoz2wC/04dbebd2301da00ed1df2af172f0f974/doc-6_4.jpg\",\"width\":427,\"height\":613,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:44.349Z\"},\"slug\":\"dios-guia-en-formas-inesperadas\",\"title\":\"Dios guía en formas inesperadas\",\"publishDate\":\"2026-06-01T00:06:00.000Z\",\"description\":\"Vemos en Hechos 16 a Pablo y a sus compañeros que fueron «impedidos por el Espíritu Santo» de predicar en Asia y Bitinia, a pesar de sus buenas intenciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7vAddOzrJPaeyIrajoz2wC/04dbebd2301da00ed1df2af172f0f974/doc-6_4.jpg\",\"width\":427,\"height\":613,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:26:44.349Z"
@@ -10,10 +10,6 @@
   "description": "Vemos en Hechos 16 a Pablo y a sus compañeros que fueron «impedidos por el Espíritu Santo» de predicar en Asia y Bitinia, a pesar de sus buenas intenciones.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7vAddOzrJPaeyIrajoz2wC/04dbebd2301da00ed1df2af172f0f974/doc-6_4.jpg",
    "width": 427,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
   }
  }
 }

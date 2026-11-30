@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:48.255Z\"},\"slug\":\"es-ala-el-dios-verdadero\",\"title\":\"¿Es Alá, el Dios verdadero?\",\"publishDate\":\"2015-02-01T00:07:00.000Z\",\"description\":\"Alá tiene 99 nombres como se ve a lo largo del Corán, hay quienes piensan que todas las religiones están enfocados en el mismo Dios pero con distintos nombres, \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/OAeo3JRptJ6YX7sduALer/96882a0c41ca64d88a32e1c1ffefab9d/doc-7_2.png\",\"width\":643,\"height\":423,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:48.255Z\"},\"slug\":\"es-ala-el-dios-verdadero\",\"title\":\"¿Es Alá, el Dios verdadero?\",\"publishDate\":\"2015-02-01T00:07:00.000Z\",\"description\":\"Alá tiene 99 nombres como se ve a lo largo del Corán, hay quienes piensan que todas las religiones están enfocados en el mismo Dios pero con distintos nombres, \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/OAeo3JRptJ6YX7sduALer/96882a0c41ca64d88a32e1c1ffefab9d/doc-7_2.png\",\"width\":643,\"height\":423,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:48.255Z"
@@ -10,10 +10,6 @@
   "description": "Alá tiene 99 nombres como se ve a lo largo del Corán, hay quienes piensan que todas las religiones están enfocados en el mismo Dios pero con distintos nombres, ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/OAeo3JRptJ6YX7sduALer/96882a0c41ca64d88a32e1c1ffefab9d/doc-7_2.png",
    "width": 643,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

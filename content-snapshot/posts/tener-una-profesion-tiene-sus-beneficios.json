@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:45.153Z\"},\"slug\":\"tener-una-profesion-tiene-sus-beneficios\",\"title\":\"Tener una profesión tiene sus beneficios\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Antes, la mayoría de obreros pensaban que no era necesario tener una profesión para ir al campo y que solo bastaba el seminario. Hoy en día, esta mentalidad ha cambiado, y podemos ver que tener una profesión tiene sus beneficios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5G9kZXOzYJYYli87ETQDLN/fa3b4559e01932a611896196cc275021/pexels-rfstudio-3825586.jpg\",\"width\":3214,\"height\":4500,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:45.153Z\"},\"slug\":\"tener-una-profesion-tiene-sus-beneficios\",\"title\":\"Tener una profesión tiene sus beneficios\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Antes, la mayoría de obreros pensaban que no era necesario tener una profesión para ir al campo y que solo bastaba el seminario. Hoy en día, esta mentalidad ha cambiado, y podemos ver que tener una profesión tiene sus beneficios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5G9kZXOzYJYYli87ETQDLN/fa3b4559e01932a611896196cc275021/pexels-rfstudio-3825586.jpg\",\"width\":3214,\"height\":4500,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:02:45.153Z"
@@ -10,6 +10,10 @@
   "description": "Antes, la mayoría de obreros pensaban que no era necesario tener una profesión para ir al campo y que solo bastaba el seminario. Hoy en día, esta mentalidad ha cambiado, y podemos ver que tener una profesión tiene sus beneficios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5G9kZXOzYJYYli87ETQDLN/fa3b4559e01932a611896196cc275021/pexels-rfstudio-3825586.jpg",
    "width": 3214,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

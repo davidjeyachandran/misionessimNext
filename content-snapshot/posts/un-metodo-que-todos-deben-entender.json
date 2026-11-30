@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:13.359Z\"},\"slug\":\"un-metodo-que-todos-deben-entender\",\"title\":\"Un método que todos deben entender\",\"publishDate\":\"2013-09-01T00:02:00.000Z\",\"description\":\"Cuando el misionero salga y busque la manera de comunicar el Evangelio transculturalmente, primero tendrá que cambiar la forma como se viste y como se comporta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZiGMPdBTqfOMPaEWimczM/3f8cccbf664c6b38b7d347c054f64397/doc-2_5.jpg\",\"width\":865,\"height\":351,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:13.359Z\"},\"slug\":\"un-metodo-que-todos-deben-entender\",\"title\":\"Un método que todos deben entender\",\"publishDate\":\"2013-09-01T00:02:00.000Z\",\"description\":\"Cuando el misionero salga y busque la manera de comunicar el Evangelio transculturalmente, primero tendrá que cambiar la forma como se viste y como se comporta.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZiGMPdBTqfOMPaEWimczM/3f8cccbf664c6b38b7d347c054f64397/doc-2_5.jpg\",\"width\":865,\"height\":351,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:13.359Z"
@@ -10,10 +10,6 @@
   "description": "Cuando el misionero salga y busque la manera de comunicar el Evangelio transculturalmente, primero tendrá que cambiar la forma como se viste y como se comporta.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/alcanzando-los-aprendices-de-orales",
-   "title": "Alcanzando a los Aprendices de Orales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5ZiGMPdBTqfOMPaEWimczM/3f8cccbf664c6b38b7d347c054f64397/doc-2_5.jpg",
    "width": 865,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
   }
  }
 }

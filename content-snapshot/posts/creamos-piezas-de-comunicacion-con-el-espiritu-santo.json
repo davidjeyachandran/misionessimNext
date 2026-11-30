@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:08.564Z\"},\"slug\":\"creamos-piezas-de-comunicacion-con-el-espiritu-santo\",\"title\":\"Creamos piezas de comunicación con el Espíritu Santo\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Estamos convencidos del rol esencial de los medios de comunicación para discipular las naciones. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3IZbjbrGgEPiFdUcKqhkyc/9e2bd99003b69e9d9ce18df5a2f7c7ec/pexels-george-milton-6953870.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:08.564Z\"},\"slug\":\"creamos-piezas-de-comunicacion-con-el-espiritu-santo\",\"title\":\"Creamos piezas de comunicación con el Espíritu Santo\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Estamos convencidos del rol esencial de los medios de comunicación para discipular las naciones. \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3IZbjbrGgEPiFdUcKqhkyc/9e2bd99003b69e9d9ce18df5a2f7c7ec/pexels-george-milton-6953870.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:02:08.564Z"
@@ -10,10 +10,6 @@
   "description": "Estamos convencidos del rol esencial de los medios de comunicación para discipular las naciones. ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/los-medios-en-mision",
-   "title": "Los Medios en Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3IZbjbrGgEPiFdUcKqhkyc/9e2bd99003b69e9d9ce18df5a2f7c7ec/pexels-george-milton-6953870.jpg",
    "width": 4000,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
   }
  }
 }

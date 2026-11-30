@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:04.823Z\"},\"slug\":\"no-es-solo-cuestion-de-dinero\",\"title\":\"No es sólo cuestión de dinero\",\"publishDate\":\"2016-02-01T00:12:00.000Z\",\"description\":\"Recibimos una carta de un hermano misionero trabajando con las tribus no alcanzadas, que nos decía: “la iglesia que me envió nunca me ha dejado de apoyar moneta\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aEt914zm4n8qSgVp4DfYQ/6a8ca64de091f694457720eddb3c562b/doc-12_4.png\",\"width\":1650,\"height\":1275,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:04.823Z\"},\"slug\":\"no-es-solo-cuestion-de-dinero\",\"title\":\"No es sólo cuestión de dinero\",\"publishDate\":\"2016-02-01T00:12:00.000Z\",\"description\":\"Recibimos una carta de un hermano misionero trabajando con las tribus no alcanzadas, que nos decía: “la iglesia que me envió nunca me ha dejado de apoyar moneta\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aEt914zm4n8qSgVp4DfYQ/6a8ca64de091f694457720eddb3c562b/doc-12_4.png\",\"width\":1650,\"height\":1275,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:13:04.823Z"
@@ -10,10 +10,6 @@
   "description": "Recibimos una carta de un hermano misionero trabajando con las tribus no alcanzadas, que nos decía: “la iglesia que me envió nunca me ha dejado de apoyar moneta",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1aEt914zm4n8qSgVp4DfYQ/6a8ca64de091f694457720eddb3c562b/doc-12_4.png",
    "width": 1650,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
   }
  }
 }

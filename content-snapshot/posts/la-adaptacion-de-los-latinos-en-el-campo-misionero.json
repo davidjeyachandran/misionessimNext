@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:23.443Z\"},\"slug\":\"la-adaptacion-de-los-latinos-en-el-campo-misionero\",\"title\":\"La adaptación de los latinos en el campo misionero\",\"publishDate\":\"2024-12-01T00:04:00.000Z\",\"description\":\"En general, los latinos han mostrado una capacidad notable para adaptarse al campo misionero debido a varios factores culturales y sociales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5axyrTNsfHKJvd1rKYcSEJ/b0dbe072e04d3439386744fc49696be8/doc-4_4.jpg\",\"width\":449,\"height\":449,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:23.443Z\"},\"slug\":\"la-adaptacion-de-los-latinos-en-el-campo-misionero\",\"title\":\"La adaptación de los latinos en el campo misionero\",\"publishDate\":\"2024-12-01T00:04:00.000Z\",\"description\":\"En general, los latinos han mostrado una capacidad notable para adaptarse al campo misionero debido a varios factores culturales y sociales.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5axyrTNsfHKJvd1rKYcSEJ/b0dbe072e04d3439386744fc49696be8/doc-4_4.jpg\",\"width\":449,\"height\":449,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:23.443Z"
@@ -10,10 +10,6 @@
   "description": "En general, los latinos han mostrado una capacidad notable para adaptarse al campo misionero debido a varios factores culturales y sociales.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5axyrTNsfHKJvd1rKYcSEJ/b0dbe072e04d3439386744fc49696be8/doc-4_4.jpg",
    "width": 449,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

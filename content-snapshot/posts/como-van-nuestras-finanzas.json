@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:21.390Z\"},\"slug\":\"como-van-nuestras-finanzas\",\"title\":\"Cómo van nuestras finanzas\",\"publishDate\":\"2022-12-01T00:24:00.000Z\",\"description\":\"Dios ha obrado por Su iglesia, por Su gente, y por ellos mismos, dijo Evelyn Centeno, sirviendo junto a su esposo Orlando Burgos en Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6z9QbHhtIIgUdpd8dfggbK/487e01bbddbd6e658014633e19cdd136/doc-24_4.jpg\",\"width\":305,\"height\":210,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:21.390Z\"},\"slug\":\"como-van-nuestras-finanzas\",\"title\":\"Cómo van nuestras finanzas\",\"publishDate\":\"2022-12-01T00:24:00.000Z\",\"description\":\"Dios ha obrado por Su iglesia, por Su gente, y por ellos mismos, dijo Evelyn Centeno, sirviendo junto a su esposo Orlando Burgos en Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6z9QbHhtIIgUdpd8dfggbK/487e01bbddbd6e658014633e19cdd136/doc-24_4.jpg\",\"width\":305,\"height\":210,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:21.390Z"
@@ -10,10 +10,6 @@
   "description": "Dios ha obrado por Su iglesia, por Su gente, y por ellos mismos, dijo Evelyn Centeno, sirviendo junto a su esposo Orlando Burgos en Perú.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6z9QbHhtIIgUdpd8dfggbK/487e01bbddbd6e658014633e19cdd136/doc-24_4.jpg",
    "width": 305,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

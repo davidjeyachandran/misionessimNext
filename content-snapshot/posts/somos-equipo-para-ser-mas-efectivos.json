@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:43.741Z\"},\"slug\":\"somos-equipo-para-ser-mas-efectivos\",\"title\":\"Somos equipo para ser más efectivos\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Somos equipo para ser más efectivos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3AKi1SdBoisLebkpstcLkO/b619573b06d9687fc7595b6a7eeb7594/mi27.png\",\"width\":337,\"height\":189,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/somos-equipo-para-ser-mas-efectivos\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:43.741Z\"},\"slug\":\"somos-equipo-para-ser-mas-efectivos\",\"title\":\"Somos equipo para ser más efectivos\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Somos equipo para ser más efectivos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3AKi1SdBoisLebkpstcLkO/b619573b06d9687fc7595b6a7eeb7594/mi27.png\",\"width\":337,\"height\":189,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/somos-equipo-para-ser-mas-efectivos\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:25:43.741Z"
@@ -10,6 +10,10 @@
   "description": "Somos equipo para ser más efectivos",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3AKi1SdBoisLebkpstcLkO/b619573b06d9687fc7595b6a7eeb7594/mi27.png",
    "width": 337,
@@ -64,10 +68,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

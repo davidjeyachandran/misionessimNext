@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:02.045Z\"},\"slug\":\"manos-que-hacen-discipulos\",\"title\":\"Manos que Hacen Discípulos\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"¡Cuán hermosas son las manos de los que llevan las buenas nuevas!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7CM4Zco2UzUJ9JS1xXDE97/84a78ad2add7a4388d39b04ef5c60e0f/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":745,\"height\":531,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:02.045Z\"},\"slug\":\"manos-que-hacen-discipulos\",\"title\":\"Manos que Hacen Discípulos\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"¡Cuán hermosas son las manos de los que llevan las buenas nuevas!\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7CM4Zco2UzUJ9JS1xXDE97/84a78ad2add7a4388d39b04ef5c60e0f/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":745,\"height\":531,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:02.045Z"
@@ -10,10 +10,6 @@
   "description": "¡Cuán hermosas son las manos de los que llevan las buenas nuevas!",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/limitaciones-que-no-limitan",
-   "title": "Limitaciones que No Limitan"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7CM4Zco2UzUJ9JS1xXDE97/84a78ad2add7a4388d39b04ef5c60e0f/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
    "width": 745,
@@ -68,6 +64,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
   }
  }
 }

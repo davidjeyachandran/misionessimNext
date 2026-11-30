@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:09.741Z\"},\"slug\":\"los-ninos-mendigos\",\"title\":\"Los Niños Mendigos\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"La Obligación de NO Darles Dinero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65wfvinozNbslgzaFmnZCg/0a0f483739a94c2755a17580974fca18/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":305,\"height\":496,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:09.741Z\"},\"slug\":\"los-ninos-mendigos\",\"title\":\"Los Niños Mendigos\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"La Obligación de NO Darles Dinero\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65wfvinozNbslgzaFmnZCg/0a0f483739a94c2755a17580974fca18/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":305,\"height\":496,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:43:09.741Z"
@@ -10,6 +10,10 @@
   "description": "La Obligación de NO Darles Dinero",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/65wfvinozNbslgzaFmnZCg/0a0f483739a94c2755a17580974fca18/2014-02-DesarollocomunitarioVAMOS-pdf.png",
    "width": 305,
@@ -148,10 +152,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/desarrollo-comunitario",
-   "title": "Desarrollo Comunitario"
   }
  }
 }

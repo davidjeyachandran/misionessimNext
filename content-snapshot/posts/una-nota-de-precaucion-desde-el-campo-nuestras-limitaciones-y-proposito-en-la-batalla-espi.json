@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:38.831Z\"},\"slug\":\"una-nota-de-precaucion-desde-el-campo-nuestras-limitaciones-y-proposito-en-la-batalla-espi\",\"title\":\"Una nota de precaución desde el campo: nuestras limitaciones y propósito en la batalla espiritual\",\"publishDate\":\"2026-03-01T00:07:00.000Z\",\"description\":\"Como obrero de campo, creo que los creyentes debemos considerar que, al involucrarnos en la batalla espiritual, tenemos limitaciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7uees0roa5n8k8CqNQ9rqk/7882dd9af1363debf079281f9b111299/doc-7_3.jpg\",\"width\":612,\"height\":315,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:38.831Z\"},\"slug\":\"una-nota-de-precaucion-desde-el-campo-nuestras-limitaciones-y-proposito-en-la-batalla-espi\",\"title\":\"Una nota de precaución desde el campo: nuestras limitaciones y propósito en la batalla espiritual\",\"publishDate\":\"2026-03-01T00:07:00.000Z\",\"description\":\"Como obrero de campo, creo que los creyentes debemos considerar que, al involucrarnos en la batalla espiritual, tenemos limitaciones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7uees0roa5n8k8CqNQ9rqk/7882dd9af1363debf079281f9b111299/doc-7_3.jpg\",\"width\":612,\"height\":315,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:38.831Z"
@@ -10,6 +10,10 @@
   "description": "Como obrero de campo, creo que los creyentes debemos considerar que, al involucrarnos en la batalla espiritual, tenemos limitaciones.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7uees0roa5n8k8CqNQ9rqk/7882dd9af1363debf079281f9b111299/doc-7_3.jpg",
    "width": 612,
@@ -172,10 +176,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

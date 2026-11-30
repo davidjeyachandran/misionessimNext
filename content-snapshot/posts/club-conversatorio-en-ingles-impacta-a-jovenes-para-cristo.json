@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:17.047Z\"},\"slug\":\"club-conversatorio-en-ingles-impacta-a-jovenes-para-cristo\",\"title\":\"Club conversatorio en inglés impacta a jóvenes para Cristo\",\"publishDate\":\"2021-06-27T11:44:51.000Z\",\"description\":\"El año pasado ha sido diferente para el ministerio juvenil El Sendero de SIM Ecuador. Muchos de los planes e ideas de los líderes del ministerio tuvieron que cambiar. Los participantes del club conversatorio en inglés de El Sendero llamado “REFF” (es decir: “Reflexión, inglés, Amigos y Diversión” por sus siglas en inglés), han descubierto\",\"categories\":[\"Idiomas\",\"Misión Urbana\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/01d4CjvpZaEMMbg7dxNaOs/1ff326cfd5a09102d4f0ee6f20fde4c3/club-conversatorio-en-ingles-impacta-a-jovenes-para-cristo.jpg\",\"width\":1280,\"height\":855,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:17.047Z\"},\"slug\":\"club-conversatorio-en-ingles-impacta-a-jovenes-para-cristo\",\"title\":\"Club conversatorio en inglés impacta a jóvenes para Cristo\",\"publishDate\":\"2021-06-27T11:44:51.000Z\",\"description\":\"El año pasado ha sido diferente para el ministerio juvenil El Sendero de SIM Ecuador. Muchos de los planes e ideas de los líderes del ministerio tuvieron que cambiar. Los participantes del club conversatorio en inglés de El Sendero llamado “REFF” (es decir: “Reflexión, inglés, Amigos y Diversión” por sus siglas en inglés), han descubierto\",\"categories\":[\"Idiomas\",\"Misión Urbana\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/01d4CjvpZaEMMbg7dxNaOs/1ff326cfd5a09102d4f0ee6f20fde4c3/club-conversatorio-en-ingles-impacta-a-jovenes-para-cristo.jpg\",\"width\":1280,\"height\":855,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:17.047Z"
@@ -14,10 +14,6 @@
    "Niños, adolescentes y jóvenes"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/la-movilizacion-es-discipulado",
-   "title": "La movilización es discipulado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/01d4CjvpZaEMMbg7dxNaOs/1ff326cfd5a09102d4f0ee6f20fde4c3/club-conversatorio-en-ingles-impacta-a-jovenes-para-cristo.jpg",
    "width": 1280,
@@ -260,6 +256,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
   }
  }
 }

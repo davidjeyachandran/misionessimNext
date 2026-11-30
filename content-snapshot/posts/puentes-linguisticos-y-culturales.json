@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:12.933Z\"},\"slug\":\"puentes-linguisticos-y-culturales\",\"title\":\"Puentes lingüísticos y culturales\",\"publishDate\":\"2022-09-01T00:02:00.000Z\",\"description\":\"La relación idioma-cultura es la columna vertebral para profundizar en el aprendizaje y comprender de forma más práctica el transfondo y el porqué del estilo de\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1wlwGfS1QrL6QjmLeGUnBo/5f0bbe8e84f269673f913cdd49c4a101/doc-2_7.jpg\",\"width\":331,\"height\":468,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:12.933Z\"},\"slug\":\"puentes-linguisticos-y-culturales\",\"title\":\"Puentes lingüísticos y culturales\",\"publishDate\":\"2022-09-01T00:02:00.000Z\",\"description\":\"La relación idioma-cultura es la columna vertebral para profundizar en el aprendizaje y comprender de forma más práctica el transfondo y el porqué del estilo de\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1wlwGfS1QrL6QjmLeGUnBo/5f0bbe8e84f269673f913cdd49c4a101/doc-2_7.jpg\",\"width\":331,\"height\":468,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:12.933Z"
@@ -10,10 +10,6 @@
   "description": "La relación idioma-cultura es la columna vertebral para profundizar en el aprendizaje y comprender de forma más práctica el transfondo y el porqué del estilo de",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1wlwGfS1QrL6QjmLeGUnBo/5f0bbe8e84f269673f913cdd49c4a101/doc-2_7.jpg",
    "width": 331,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

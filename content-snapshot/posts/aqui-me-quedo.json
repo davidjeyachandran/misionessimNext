@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:00.783Z\"},\"slug\":\"aqui-me-quedo\",\"title\":\"Aquí me quedo\",\"publishDate\":\"2025-12-01T00:18:00.000Z\",\"description\":\"Doy gracias a Dios por la agencia SIM, y creo que fue Dios quien me llevó a conocerla.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GNHLnyQevZdRWezAhIKYY/60a3fc3ce2558ac91326bb43d5a74526/doc-18_3.jpg\",\"width\":454,\"height\":372,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:00.783Z\"},\"slug\":\"aqui-me-quedo\",\"title\":\"Aquí me quedo\",\"publishDate\":\"2025-12-01T00:18:00.000Z\",\"description\":\"Doy gracias a Dios por la agencia SIM, y creo que fue Dios quien me llevó a conocerla.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GNHLnyQevZdRWezAhIKYY/60a3fc3ce2558ac91326bb43d5a74526/doc-18_3.jpg\",\"width\":454,\"height\":372,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:46:00.783Z"
@@ -10,6 +10,10 @@
   "description": "Doy gracias a Dios por la agencia SIM, y creo que fue Dios quien me llevó a conocerla.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2GNHLnyQevZdRWezAhIKYY/60a3fc3ce2558ac91326bb43d5a74526/doc-18_3.jpg",
    "width": 454,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:34.298Z\"},\"slug\":\"iglesias-que-hacen-la-diferencia\",\"title\":\"Iglesias que hacen la diferencia\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Iglesias que hacen la diferencia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ACrYlVgX0hQuD1nc8voNl/b70477c3cce3dbf3da14a8c1d7b9ef3e/imagen_2_2.jpg\",\"width\":431,\"height\":314,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/iglesias-que-hacen-la-diferencia\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:34.298Z\"},\"slug\":\"iglesias-que-hacen-la-diferencia\",\"title\":\"Iglesias que hacen la diferencia\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Iglesias que hacen la diferencia\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ACrYlVgX0hQuD1nc8voNl/b70477c3cce3dbf3da14a8c1d7b9ef3e/imagen_2_2.jpg\",\"width\":431,\"height\":314,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/iglesias-que-hacen-la-diferencia\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:23:34.298Z"
@@ -10,10 +10,6 @@
   "description": "Iglesias que hacen la diferencia",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/luz-para-el-medio-oriente",
-   "title": "Luz para el Medio Oriente"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/ACrYlVgX0hQuD1nc8voNl/b70477c3cce3dbf3da14a8c1d7b9ef3e/imagen_2_2.jpg",
    "width": 431,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/luz-para-el-medio-oriente",
+   "title": "Luz para el Medio Oriente"
   }
  }
 }

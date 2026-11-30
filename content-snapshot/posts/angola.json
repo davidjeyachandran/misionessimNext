@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:02.680Z\"},\"slug\":\"angola\",\"title\":\"Angola\",\"publishDate\":\"2013-07-01T00:07:00.000Z\",\"description\":\"A fines de la guerra civil de Angola en el 2002, el reto es ayudar a satisfacer la necesidad del discipulado y entrenamiento del liderazgo, así como un alivio d\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2vtMKOM69aZm61vyyHyZSc/7ab3be1786bd2c13561944928a310625/doc-7_7.png\",\"width\":698,\"height\":498,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:02.680Z\"},\"slug\":\"angola\",\"title\":\"Angola\",\"publishDate\":\"2013-07-01T00:07:00.000Z\",\"description\":\"A fines de la guerra civil de Angola en el 2002, el reto es ayudar a satisfacer la necesidad del discipulado y entrenamiento del liderazgo, así como un alivio d\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2vtMKOM69aZm61vyyHyZSc/7ab3be1786bd2c13561944928a310625/doc-7_7.png\",\"width\":698,\"height\":498,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:02.680Z"
@@ -10,10 +10,6 @@
   "description": "A fines de la guerra civil de Angola en el 2002, el reto es ayudar a satisfacer la necesidad del discipulado y entrenamiento del liderazgo, así como un alivio d",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2vtMKOM69aZm61vyyHyZSc/7ab3be1786bd2c13561944928a310625/doc-7_7.png",
    "width": 698,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

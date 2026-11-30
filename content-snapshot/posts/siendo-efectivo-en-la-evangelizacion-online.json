@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.745Z\"},\"slug\":\"siendo-efectivo-en-la-evangelizacion-online\",\"title\":\"Siendo efectivo en la evangelización online\",\"publishDate\":\"2013-08-01T00:07:00.000Z\",\"description\":\"No sólo debemos quedarnos en postear un versículo bíblico o compartir una tarjeta con una frase alentadora o cristiana, sino debemos ir más allá.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1mZ7VtRwOmdZhzRfLhy0oz/44671b08a18a7813f8ad1997ecd4669a/doc-7_2.jpg\",\"width\":237,\"height\":305,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.745Z\"},\"slug\":\"siendo-efectivo-en-la-evangelizacion-online\",\"title\":\"Siendo efectivo en la evangelización online\",\"publishDate\":\"2013-08-01T00:07:00.000Z\",\"description\":\"No sólo debemos quedarnos en postear un versículo bíblico o compartir una tarjeta con una frase alentadora o cristiana, sino debemos ir más allá.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1mZ7VtRwOmdZhzRfLhy0oz/44671b08a18a7813f8ad1997ecd4669a/doc-7_2.jpg\",\"width\":237,\"height\":305,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.745Z"
@@ -10,6 +10,10 @@
   "description": "No sólo debemos quedarnos en postear un versículo bíblico o compartir una tarjeta con una frase alentadora o cristiana, sino debemos ir más allá.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1mZ7VtRwOmdZhzRfLhy0oz/44671b08a18a7813f8ad1997ecd4669a/doc-7_2.jpg",
    "width": 237,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

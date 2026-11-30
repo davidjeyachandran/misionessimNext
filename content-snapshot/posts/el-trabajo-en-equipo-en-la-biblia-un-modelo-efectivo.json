@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:07.472Z\"},\"slug\":\"el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\",\"title\":\"El trabajo en equipo en la Biblia: Un modelo efectivo\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Noé, Moisés, Aarón y Jur: ejemplos bíblicos de trabajo en equipo y lo que enseñan sobre cumplir juntos la misión de Dios. «Mejor dos que uno» (Eclesiastés 4:9).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tPXh9Lj9vRxWA2QInKEXG/5b4e962fcd58d2e94e79b3a52d8ea191/mi5.png\",\"width\":509,\"height\":274,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:07.472Z\"},\"slug\":\"el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\",\"title\":\"El trabajo en equipo en la Biblia: Un modelo efectivo\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Noé, Moisés, Aarón y Jur: ejemplos bíblicos de trabajo en equipo y lo que enseñan sobre cumplir juntos la misión de Dios. «Mejor dos que uno» (Eclesiastés 4:9).\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tPXh9Lj9vRxWA2QInKEXG/5b4e962fcd58d2e94e79b3a52d8ea191/mi5.png\",\"width\":509,\"height\":274,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-trabajo-en-equipo-en-la-biblia-un-modelo-efectivo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-16T03:19:07.472Z"
@@ -10,10 +10,6 @@
   "description": "Noé, Moisés, Aarón y Jur: ejemplos bíblicos de trabajo en equipo y lo que enseñan sobre cumplir juntos la misión de Dios. «Mejor dos que uno» (Eclesiastés 4:9).",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3tPXh9Lj9vRxWA2QInKEXG/5b4e962fcd58d2e94e79b3a52d8ea191/mi5.png",
    "width": 509,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
   }
  }
 }

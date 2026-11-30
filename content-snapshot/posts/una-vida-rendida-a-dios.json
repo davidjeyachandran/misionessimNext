@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:13.412Z\"},\"slug\":\"una-vida-rendida-a-dios\",\"title\":\"Una vida rendida a Dios\",\"publishDate\":\"2024-09-01T00:08:00.000Z\",\"description\":\"Así como Jesús había venido para buscar y salvar lo que se había perdido, nosotros tenemos que hacerlo también dice Pastora Daniela de la Iglesia Castillo del R\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6fuwEyKQbN26UHnk9PR2uC/9d73c63c7e8736e3733b4ce30b0e7935/doc-8_3.jpg\",\"width\":503,\"height\":367,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:13.412Z\"},\"slug\":\"una-vida-rendida-a-dios\",\"title\":\"Una vida rendida a Dios\",\"publishDate\":\"2024-09-01T00:08:00.000Z\",\"description\":\"Así como Jesús había venido para buscar y salvar lo que se había perdido, nosotros tenemos que hacerlo también dice Pastora Daniela de la Iglesia Castillo del R\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6fuwEyKQbN26UHnk9PR2uC/9d73c63c7e8736e3733b4ce30b0e7935/doc-8_3.jpg\",\"width\":503,\"height\":367,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:13.412Z"
@@ -10,6 +10,10 @@
   "description": "Así como Jesús había venido para buscar y salvar lo que se había perdido, nosotros tenemos que hacerlo también dice Pastora Daniela de la Iglesia Castillo del R",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6fuwEyKQbN26UHnk9PR2uC/9d73c63c7e8736e3733b4ce30b0e7935/doc-8_3.jpg",
    "width": 503,
@@ -196,10 +200,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

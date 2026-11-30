@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:24.326Z\"},\"slug\":\"adaptarse-es-renunciar-a-nosotros-mismos\",\"title\":\"Adaptarse es renunciar a nosotros mismos\",\"publishDate\":\"2024-12-01T00:07:00.000Z\",\"description\":\"Adaptarse en el campo significa estar preparados para aprender.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5h4tpbSUdlFjCR1RV56ohV/a8491c2f637edf4d384fa4643194e3c7/doc-7_3.jpg\",\"width\":614,\"height\":295,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:24.326Z\"},\"slug\":\"adaptarse-es-renunciar-a-nosotros-mismos\",\"title\":\"Adaptarse es renunciar a nosotros mismos\",\"publishDate\":\"2024-12-01T00:07:00.000Z\",\"description\":\"Adaptarse en el campo significa estar preparados para aprender.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5h4tpbSUdlFjCR1RV56ohV/a8491c2f637edf4d384fa4643194e3c7/doc-7_3.jpg\",\"width\":614,\"height\":295,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:24.326Z"
@@ -10,10 +10,6 @@
   "description": "Adaptarse en el campo significa estar preparados para aprender.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5h4tpbSUdlFjCR1RV56ohV/a8491c2f637edf4d384fa4643194e3c7/doc-7_3.jpg",
    "width": 614,
@@ -296,6 +292,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

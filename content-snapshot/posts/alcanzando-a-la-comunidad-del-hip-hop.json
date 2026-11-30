@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:45.437Z\"},\"slug\":\"alcanzando-a-la-comunidad-del-hip-hop\",\"title\":\"Alcanzando a la comunidad del hip-hop\",\"publishDate\":\"2022-04-26T09:15:31.000Z\",\"description\":\"El hip-hop comenzó en una fiesta en agosto de 1973. Lo que comenzó como una grabación de un disco de vinilo fue lo que marcó el comienzo de una cultura que abarcaría el mundo entero y cautivaría a personas de todas las edades y etnias. Toda cultura tiene expresiones artísticas. El hip-hop tiene cuatro elementos:\",\"categories\":[\"Arte en misiones\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P7akkTDiaKpZRK52DPq15/011c9121f33f50d0800d5e793ddf05ce/alcanzando-a-la-comunidad-del-hip-hop.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:45.437Z\"},\"slug\":\"alcanzando-a-la-comunidad-del-hip-hop\",\"title\":\"Alcanzando a la comunidad del hip-hop\",\"publishDate\":\"2022-04-26T09:15:31.000Z\",\"description\":\"El hip-hop comenzó en una fiesta en agosto de 1973. Lo que comenzó como una grabación de un disco de vinilo fue lo que marcó el comienzo de una cultura que abarcaría el mundo entero y cautivaría a personas de todas las edades y etnias. Toda cultura tiene expresiones artísticas. El hip-hop tiene cuatro elementos:\",\"categories\":[\"Arte en misiones\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P7akkTDiaKpZRK52DPq15/011c9121f33f50d0800d5e793ddf05ce/alcanzando-a-la-comunidad-del-hip-hop.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:13:45.437Z"
@@ -13,6 +13,10 @@
    "Misión Urbana"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5P7akkTDiaKpZRK52DPq15/011c9121f33f50d0800d5e793ddf05ce/alcanzando-a-la-comunidad-del-hip-hop.jpg",
    "width": 1280,
@@ -192,10 +196,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/arte-en-misiones",
-   "title": "Arte en misiones"
   }
  }
 }

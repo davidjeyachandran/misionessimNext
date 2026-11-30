@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:34.310Z\"},\"slug\":\"lo-que-aun-falta-fortalecer-en-los-misioneros-latinos\",\"title\":\"Lo que aún falta fortalecer en los misioneros latinos\",\"publishDate\":\"2025-09-01T00:06:00.000Z\",\"description\":\"Los líderes de campos misioneros reconocen muchas cualidades valiosas en los obreros latinos: pasión, cercanía cultural y entrega.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5oqUPERE7wUiJK17iiGN4t/156298b8b05236d528818413b7375c3d/doc-6_4.jpg\",\"width\":281,\"height\":407,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:34.310Z\"},\"slug\":\"lo-que-aun-falta-fortalecer-en-los-misioneros-latinos\",\"title\":\"Lo que aún falta fortalecer en los misioneros latinos\",\"publishDate\":\"2025-09-01T00:06:00.000Z\",\"description\":\"Los líderes de campos misioneros reconocen muchas cualidades valiosas en los obreros latinos: pasión, cercanía cultural y entrega.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5oqUPERE7wUiJK17iiGN4t/156298b8b05236d528818413b7375c3d/doc-6_4.jpg\",\"width\":281,\"height\":407,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:34.310Z"
@@ -10,6 +10,10 @@
   "description": "Los líderes de campos misioneros reconocen muchas cualidades valiosas en los obreros latinos: pasión, cercanía cultural y entrega.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5oqUPERE7wUiJK17iiGN4t/156298b8b05236d528818413b7375c3d/doc-6_4.jpg",
    "width": 281,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
   }
  }
 }

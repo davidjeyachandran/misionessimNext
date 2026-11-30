@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:42.162Z\"},\"slug\":\"aborto-forzado-de-jianmei\",\"title\":\"Aborto forzado de Jianmei\",\"publishDate\":\"2013-03-01T00:10:00.000Z\",\"description\":\"Shaanxi, China – Funcionarios del gobierno forzaron a Feng Jianmei, que tenía siete meses de embarazo de su segunda hija, a someterse a un aborto el 2 de Junio \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7e8eD8tvdXnG5vhhVCB7FO/2692ba60eda12cd6480388f0d9a7fd7a/doc-10_2.jpg\",\"width\":543,\"height\":359,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:42.162Z\"},\"slug\":\"aborto-forzado-de-jianmei\",\"title\":\"Aborto forzado de Jianmei\",\"publishDate\":\"2013-03-01T00:10:00.000Z\",\"description\":\"Shaanxi, China – Funcionarios del gobierno forzaron a Feng Jianmei, que tenía siete meses de embarazo de su segunda hija, a someterse a un aborto el 2 de Junio \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7e8eD8tvdXnG5vhhVCB7FO/2692ba60eda12cd6480388f0d9a7fd7a/doc-10_2.jpg\",\"width\":543,\"height\":359,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:42.162Z"
@@ -10,10 +10,6 @@
   "description": "Shaanxi, China – Funcionarios del gobierno forzaron a Feng Jianmei, que tenía siete meses de embarazo de su segunda hija, a someterse a un aborto el 2 de Junio ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/esperanza-para-las-mujeres-valiosas",
-   "title": "Esperanza para las Mujeres Valiosas"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7e8eD8tvdXnG5vhhVCB7FO/2692ba60eda12cd6480388f0d9a7fd7a/doc-10_2.jpg",
    "width": 543,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
   }
  }
 }

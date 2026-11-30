@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:18:42.554Z\"},\"slug\":\"evangelio-en-accion\",\"title\":\"Evangelio en acción\",\"publishDate\":\"2026-09-01T00:02:00.000Z\",\"description\":\"Estoy emocionado de presentar esta edición, llena de testimonios que muestran cómo obreros latinoamericanos están conectando con comunidades no alcanzadas media\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UDklKKYpsjgV96es6EWg2/6da359d0385732db5a108414d2b50cc6/doc-2_4.jpg\",\"width\":331,\"height\":468,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:18:42.554Z\"},\"slug\":\"evangelio-en-accion\",\"title\":\"Evangelio en acción\",\"publishDate\":\"2026-09-01T00:02:00.000Z\",\"description\":\"Estoy emocionado de presentar esta edición, llena de testimonios que muestran cómo obreros latinoamericanos están conectando con comunidades no alcanzadas media\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UDklKKYpsjgV96es6EWg2/6da359d0385732db5a108414d2b50cc6/doc-2_4.jpg\",\"width\":331,\"height\":468,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:18:42.554Z"
@@ -10,10 +10,6 @@
   "description": "Estoy emocionado de presentar esta edición, llena de testimonios que muestran cómo obreros latinoamericanos están conectando con comunidades no alcanzadas media",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1UDklKKYpsjgV96es6EWg2/6da359d0385732db5a108414d2b50cc6/doc-2_4.jpg",
    "width": 331,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
   }
  }
 }

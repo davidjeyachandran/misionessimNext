@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:32.030Z\"},\"slug\":\"3-pasos-especificos-para-compartir-el-evangelio\",\"title\":\"3 pasos específicos para compartir el Evangelio\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Cuando viví en India, Dios me enseñó cómo alcanzar a los no alcanzados en 3 pasos a través de Su Palabra. “En cualquier ciudad donde entren, y los reciban, coman lo que les ofrezcan. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65utj8nD7Wlo8ca8DNRn4V/7cb55f645606dc51225d0efa72f160e4/sin_titulo_46.png\",\"width\":528,\"height\":622,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:32.030Z\"},\"slug\":\"3-pasos-especificos-para-compartir-el-evangelio\",\"title\":\"3 pasos específicos para compartir el Evangelio\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Cuando viví en India, Dios me enseñó cómo alcanzar a los no alcanzados en 3 pasos a través de Su Palabra. “En cualquier ciudad donde entren, y los reciban, coman lo que les ofrezcan. \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65utj8nD7Wlo8ca8DNRn4V/7cb55f645606dc51225d0efa72f160e4/sin_titulo_46.png\",\"width\":528,\"height\":622,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:36:32.030Z"
@@ -10,10 +10,6 @@
   "description": "Cuando viví en India, Dios me enseñó cómo alcanzar a los no alcanzados en 3 pasos a través de Su Palabra. “En cualquier ciudad donde entren, y los reciban, coman lo que les ofrezcan. ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/65utj8nD7Wlo8ca8DNRn4V/7cb55f645606dc51225d0efa72f160e4/sin_titulo_46.png",
    "width": 528,
@@ -190,6 +186,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
   }
  }
 }

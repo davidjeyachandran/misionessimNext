@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:37.700Z\"},\"slug\":\"como-cuidar-quienes-no-lo-entienden\",\"title\":\"Cómo cuidar a quienes no lo entienden\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"No siempre la familia del misionero es creyente, a veces, pueden encontrarse con personas que siguen otras religiones o incluso que no creen en Dios. ¿Qué se puede hacer en ese caso? ¿Debemos hacerlos a un lado?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rwckf7y8woo9vhVMGZiCj/f397586ae7617736626e6f463898f11d/cuidando-padres2.png\",\"width\":1088,\"height\":702,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/como-cuidar-quienes-no-lo-entienden\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:37.700Z\"},\"slug\":\"como-cuidar-quienes-no-lo-entienden\",\"title\":\"Cómo cuidar a quienes no lo entienden\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"No siempre la familia del misionero es creyente, a veces, pueden encontrarse con personas que siguen otras religiones o incluso que no creen en Dios. ¿Qué se puede hacer en ese caso? ¿Debemos hacerlos a un lado?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rwckf7y8woo9vhVMGZiCj/f397586ae7617736626e6f463898f11d/cuidando-padres2.png\",\"width\":1088,\"height\":702,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/como-cuidar-quienes-no-lo-entienden\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:27:37.700Z"
@@ -10,10 +10,6 @@
   "description": "No siempre la familia del misionero es creyente, a veces, pueden encontrarse con personas que siguen otras religiones o incluso que no creen en Dios. ¿Qué se puede hacer en ese caso? ¿Debemos hacerlos a un lado?",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1rwckf7y8woo9vhVMGZiCj/f397586ae7617736626e6f463898f11d/cuidando-padres2.png",
    "width": 1088,
@@ -206,6 +202,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
   }
  }
 }

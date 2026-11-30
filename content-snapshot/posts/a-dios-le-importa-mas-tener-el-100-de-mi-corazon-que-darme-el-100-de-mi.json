@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:03.275Z\"},\"slug\":\"a-dios-le-importa-mas-tener-el-100-de-mi-corazon-que-darme-el-100-de-mi\",\"title\":\"A Dios le importa más tener el 100% de mi corazón que darme el 100% de mi sustento\",\"publishDate\":\"2022-12-12T00:00:00.000Z\",\"description\":\"Cuando decidí servir en el ministerio a tiempo completo, renuncié a mi empleo y sueldo fijo. ¡Mi familia pensó que estaba loca!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1vxUd0ZtFxE3ieTnzWSRK7/4e272d12be95754c095b580a261441eb/pexels-ricardo-esquivel-1654698.jpeg\",\"width\":800,\"height\":534,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:03.275Z\"},\"slug\":\"a-dios-le-importa-mas-tener-el-100-de-mi-corazon-que-darme-el-100-de-mi\",\"title\":\"A Dios le importa más tener el 100% de mi corazón que darme el 100% de mi sustento\",\"publishDate\":\"2022-12-12T00:00:00.000Z\",\"description\":\"Cuando decidí servir en el ministerio a tiempo completo, renuncié a mi empleo y sueldo fijo. ¡Mi familia pensó que estaba loca!\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1vxUd0ZtFxE3ieTnzWSRK7/4e272d12be95754c095b580a261441eb/pexels-ricardo-esquivel-1654698.jpeg\",\"width\":800,\"height\":534,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:09:03.275Z"
@@ -10,10 +10,6 @@
   "description": "Cuando decidí servir en el ministerio a tiempo completo, renuncié a mi empleo y sueldo fijo. ¡Mi familia pensó que estaba loca!",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1vxUd0ZtFxE3ieTnzWSRK7/4e272d12be95754c095b580a261441eb/pexels-ricardo-esquivel-1654698.jpeg",
    "width": 800,
@@ -96,6 +92,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

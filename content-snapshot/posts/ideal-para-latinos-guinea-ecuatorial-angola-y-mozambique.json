@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.945Z\"},\"slug\":\"ideal-para-latinos-guinea-ecuatorial-angola-y-mozambique\",\"title\":\"Ideal para latinos: Guinea Ecuatorial, Angola y Mozambique\",\"publishDate\":\"2013-07-01T00:06:00.000Z\",\"description\":\"Muchos misioneros latinos sufren por no hablar inglés, tienen problemas en obtener visas y para buscar finanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3PftrMFtfmwyD3EnZIhuza/3d0b53e03fe7fbfe87c5275da16bdf70/doc-6_4.png\",\"width\":1408,\"height\":1375,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.945Z\"},\"slug\":\"ideal-para-latinos-guinea-ecuatorial-angola-y-mozambique\",\"title\":\"Ideal para latinos: Guinea Ecuatorial, Angola y Mozambique\",\"publishDate\":\"2013-07-01T00:06:00.000Z\",\"description\":\"Muchos misioneros latinos sufren por no hablar inglés, tienen problemas en obtener visas y para buscar finanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3PftrMFtfmwyD3EnZIhuza/3d0b53e03fe7fbfe87c5275da16bdf70/doc-6_4.png\",\"width\":1408,\"height\":1375,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:25.945Z"
@@ -10,10 +10,6 @@
   "description": "Muchos misioneros latinos sufren por no hablar inglés, tienen problemas en obtener visas y para buscar finanzas.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3PftrMFtfmwyD3EnZIhuza/3d0b53e03fe7fbfe87c5275da16bdf70/doc-6_4.png",
    "width": 1408,
@@ -188,6 +184,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

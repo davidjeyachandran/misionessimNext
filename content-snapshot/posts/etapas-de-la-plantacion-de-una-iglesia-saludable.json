@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:38.360Z\"},\"slug\":\"etapas-de-la-plantacion-de-una-iglesia-saludable\",\"title\":\"Etapas de la plantación de una iglesia saludable\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Al plantar una nueva iglesia se debe tener una ruta que ayude al diseño y ejecución del trabajo para lograr los resultados esperados, para lo cual, existen 3 etapas:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2PFSFQBu3RXojUPo3Viotk/8a090d28369fbfe067592992cf1ab38b/15.jpeg\",\"width\":248,\"height\":231,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:38.360Z\"},\"slug\":\"etapas-de-la-plantacion-de-una-iglesia-saludable\",\"title\":\"Etapas de la plantación de una iglesia saludable\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Al plantar una nueva iglesia se debe tener una ruta que ayude al diseño y ejecución del trabajo para lograr los resultados esperados, para lo cual, existen 3 etapas:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2PFSFQBu3RXojUPo3Viotk/8a090d28369fbfe067592992cf1ab38b/15.jpeg\",\"width\":248,\"height\":231,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:19:38.360Z"
@@ -10,10 +10,6 @@
   "description": "Al plantar una nueva iglesia se debe tener una ruta que ayude al diseño y ejecución del trabajo para lograr los resultados esperados, para lo cual, existen 3 etapas:",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2PFSFQBu3RXojUPo3Viotk/8a090d28369fbfe067592992cf1ab38b/15.jpeg",
    "width": 248,
@@ -253,6 +249,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
   }
  }
 }

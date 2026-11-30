@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.058Z\"},\"slug\":\"varones-conforme-al-corazon-de-dios\",\"title\":\"Varones conforme al corazón de Dios\",\"publishDate\":\"2013-10-01T00:15:00.000Z\",\"description\":\"Hay proyectos que nacen en el corazón de Dios, y que van más allá de las buenas intenciones que tenemos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/o4iHVtwPpIOsh2LWkpF1X/681fa45b1a022d88f6e200bad3d19467/doc-15_2.jpg\",\"width\":400,\"height\":211,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.058Z\"},\"slug\":\"varones-conforme-al-corazon-de-dios\",\"title\":\"Varones conforme al corazón de Dios\",\"publishDate\":\"2013-10-01T00:15:00.000Z\",\"description\":\"Hay proyectos que nacen en el corazón de Dios, y que van más allá de las buenas intenciones que tenemos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/o4iHVtwPpIOsh2LWkpF1X/681fa45b1a022d88f6e200bad3d19467/doc-15_2.jpg\",\"width\":400,\"height\":211,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.058Z"
@@ -10,10 +10,6 @@
   "description": "Hay proyectos que nacen en el corazón de Dios, y que van más allá de las buenas intenciones que tenemos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/o4iHVtwPpIOsh2LWkpF1X/681fa45b1a022d88f6e200bad3d19467/doc-15_2.jpg",
    "width": 400,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

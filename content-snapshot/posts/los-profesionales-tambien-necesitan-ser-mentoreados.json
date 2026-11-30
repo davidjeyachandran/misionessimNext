@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:25.029Z\"},\"slug\":\"los-profesionales-tambien-necesitan-ser-mentoreados\",\"title\":\"Los profesionales también necesitan ser mentoreados\",\"publishDate\":\"2022-06-02T00:28:00.000Z\",\"description\":\"Tristemente las iglesias no aceptan la idea de apoyar a aquellos que se encuentran en campos laborales, compartió Rafael Vázquez, veterinario en México.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/38RxUpGATHP8bGzvijC058/791db1db09ce13acb4eb0b5ac538227e/doc-28_4.jpg\",\"width\":282,\"height\":159,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:25.029Z\"},\"slug\":\"los-profesionales-tambien-necesitan-ser-mentoreados\",\"title\":\"Los profesionales también necesitan ser mentoreados\",\"publishDate\":\"2022-06-02T00:28:00.000Z\",\"description\":\"Tristemente las iglesias no aceptan la idea de apoyar a aquellos que se encuentran en campos laborales, compartió Rafael Vázquez, veterinario en México.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/38RxUpGATHP8bGzvijC058/791db1db09ce13acb4eb0b5ac538227e/doc-28_4.jpg\",\"width\":282,\"height\":159,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:25.029Z"
@@ -10,10 +10,6 @@
   "description": "Tristemente las iglesias no aceptan la idea de apoyar a aquellos que se encuentran en campos laborales, compartió Rafael Vázquez, veterinario en México.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/38RxUpGATHP8bGzvijC058/791db1db09ce13acb4eb0b5ac538227e/doc-28_4.jpg",
    "width": 282,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:18.849Z\"},\"slug\":\"lo-que-la-iglesia-ha-recibido-de-los-judios-0\",\"title\":\"Lo que la Iglesia ha recibido de los judíos\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Son 5 las cosas específicas que la Iglesia ha recibido de los judíos:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UlbNy3bd1oUcdQM8Fle0d/27607f8eba3de66b0f4ef5538a5e773f/judaismo.png\",\"width\":371,\"height\":129,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/lo-que-la-iglesia-ha-recibido-de-los-judios-0\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:18.849Z\"},\"slug\":\"lo-que-la-iglesia-ha-recibido-de-los-judios-0\",\"title\":\"Lo que la Iglesia ha recibido de los judíos\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Son 5 las cosas específicas que la Iglesia ha recibido de los judíos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UlbNy3bd1oUcdQM8Fle0d/27607f8eba3de66b0f4ef5538a5e773f/judaismo.png\",\"width\":371,\"height\":129,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/lo-que-la-iglesia-ha-recibido-de-los-judios-0\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:27:18.849Z"
@@ -10,10 +10,6 @@
   "description": "Son 5 las cosas específicas que la Iglesia ha recibido de los judíos:",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1UlbNy3bd1oUcdQM8Fle0d/27607f8eba3de66b0f4ef5538a5e773f/judaismo.png",
    "width": 371,
@@ -190,6 +186,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
   }
  }
 }

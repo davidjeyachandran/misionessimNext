@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:45.285Z\"},\"slug\":\"formados-en-la-batalla-disciplinas-espirituales-para-ti-en-lucha\",\"title\":\"Formados en la batalla: disciplinas espirituales para ti en lucha\",\"publishDate\":\"2026-03-01T00:18:00.000Z\",\"description\":\"El ministerio se hace de rodillas, abriendo camino y derribando obstáculos espirituales y humanos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vjZ66I79IjqjHiTGPTM1c/6134ce6e51f1718fa83786dcc22f1337/doc-18_4.jpg\",\"width\":1024,\"height\":516,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:45.285Z\"},\"slug\":\"formados-en-la-batalla-disciplinas-espirituales-para-ti-en-lucha\",\"title\":\"Formados en la batalla: disciplinas espirituales para ti en lucha\",\"publishDate\":\"2026-03-01T00:18:00.000Z\",\"description\":\"El ministerio se hace de rodillas, abriendo camino y derribando obstáculos espirituales y humanos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vjZ66I79IjqjHiTGPTM1c/6134ce6e51f1718fa83786dcc22f1337/doc-18_4.jpg\",\"width\":1024,\"height\":516,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:45.285Z"
@@ -10,6 +10,10 @@
   "description": "El ministerio se hace de rodillas, abriendo camino y derribando obstáculos espirituales y humanos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6vjZ66I79IjqjHiTGPTM1c/6134ce6e51f1718fa83786dcc22f1337/doc-18_4.jpg",
    "width": 1024,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

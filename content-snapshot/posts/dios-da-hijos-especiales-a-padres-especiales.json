@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:14.664Z\"},\"slug\":\"dios-da-hijos-especiales-a-padres-especiales\",\"title\":\"¡Dios Da Hijos Especiales, a Padres Especiales!\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"Empezó con un pequeño grupo de participantes y hoy suman 30, los integrantes del ministerio Nuevas Fuerzas, en el Sur de Perú. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2su4P6dZMY865WYhXOeVlx/eff972d78dec58049ab17cd4ba0f7e24/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":778,\"height\":482,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:14.664Z\"},\"slug\":\"dios-da-hijos-especiales-a-padres-especiales\",\"title\":\"¡Dios Da Hijos Especiales, a Padres Especiales!\",\"publishDate\":\"2014-11-01T00:00:00.000Z\",\"description\":\"Empezó con un pequeño grupo de participantes y hoy suman 30, los integrantes del ministerio Nuevas Fuerzas, en el Sur de Perú. \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2su4P6dZMY865WYhXOeVlx/eff972d78dec58049ab17cd4ba0f7e24/2014-11-HabilidadesEspecialesVAMOS-pdf.png\",\"width\":778,\"height\":482,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"275mV2ycG5bnSkAyb9Q2CG\"},\"slug\":\"/limitaciones-que-no-limitan\",\"title\":\"Limitaciones que No Limitan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:14.664Z"
@@ -10,10 +10,6 @@
   "description": "Empezó con un pequeño grupo de participantes y hoy suman 30, los integrantes del ministerio Nuevas Fuerzas, en el Sur de Perú. ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/limitaciones-que-no-limitan",
-   "title": "Limitaciones que No Limitan"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2su4P6dZMY865WYhXOeVlx/eff972d78dec58049ab17cd4ba0f7e24/2014-11-HabilidadesEspecialesVAMOS-pdf.png",
    "width": 778,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/limitaciones-que-no-limitan",
+   "title": "Limitaciones que No Limitan"
   }
  }
 }

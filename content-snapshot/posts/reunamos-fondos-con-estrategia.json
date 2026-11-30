@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:28.145Z\"},\"slug\":\"reunamos-fondos-con-estrategia\",\"title\":\"Reunamos fondos con estrategia\",\"publishDate\":\"2022-12-01T00:34:00.000Z\",\"description\":\"Mauricio Acuña regresó a Costa Rica para platicar directamente con el pastor cuando quería cambiar de proyecto a España.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/78ZjRxeoDiLuehNP2iI1cH/dbfe0c6eb2931e00a1ff3abaf6490b39/doc-34_3.jpg\",\"width\":312,\"height\":393,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:28.145Z\"},\"slug\":\"reunamos-fondos-con-estrategia\",\"title\":\"Reunamos fondos con estrategia\",\"publishDate\":\"2022-12-01T00:34:00.000Z\",\"description\":\"Mauricio Acuña regresó a Costa Rica para platicar directamente con el pastor cuando quería cambiar de proyecto a España.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/78ZjRxeoDiLuehNP2iI1cH/dbfe0c6eb2931e00a1ff3abaf6490b39/doc-34_3.jpg\",\"width\":312,\"height\":393,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:28.145Z"
@@ -10,10 +10,6 @@
   "description": "Mauricio Acuña regresó a Costa Rica para platicar directamente con el pastor cuando quería cambiar de proyecto a España.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/78ZjRxeoDiLuehNP2iI1cH/dbfe0c6eb2931e00a1ff3abaf6490b39/doc-34_3.jpg",
    "width": 312,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

@@ -1,0 +1,85 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:16.437Z\"},\"slug\":\"sofocado-de-tanto-calor-tan-picante-y-tanta-gente\",\"title\":\"Sofocado de tanto calor, tan picante y tanta gente\",\"publishDate\":\"2026-12-01T00:13:00.000Z\",\"description\":\"Nunca pensé estar en un lugar con tanto calor, comida tan picante y con tanta gente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Laixj8Dv3vKSX1zYhAEB2/5dee4bd1b938967e0939cc26545f6165/doc-13_5.jpg\",\"width\":320,\"height\":271,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:16.437Z"
+  },
+  "slug": "sofocado-de-tanto-calor-tan-picante-y-tanta-gente",
+  "title": "Sofocado de tanto calor, tan picante y tanta gente",
+  "publishDate": "2026-12-01T00:13:00.000Z",
+  "description": "Nunca pensé estar en un lugar con tanto calor, comida tan picante y con tanta gente.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/Laixj8Dv3vKSX1zYhAEB2/5dee4bd1b938967e0939cc26545f6165/doc-13_5.jpg",
+   "width": 320,
+   "height": 271,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Nunca pensé estar en un lugar con tanto calor, comida tan picante y con tanta gente. Había días en que me sentía sofocado por la cantidad de personas y por la magnitud de la necesidad. Mi país es pequeño, pero en este nuevo país las distancias eran enormes. No estaba listo para enfrentar un nivel de pobreza tan grande. La pobreza se veía en todas partes, no estaba aislada.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Después de haber aprendido inglés y luego amareña en África, el aprender urdu e hindi me llevó al punto de quebrantamiento. Sentía que no avanzaba, que no podía más. Creí que sería más fácil, pero no fue así. La frustración constante de no entender me penetraba. Solo Dios nos dio la victoria en esto y, luego de un par de años de perseverar en el programa, logré alcanzar un nivel de fluidez inicial en la comunicación. ¡Gracias a Dios!",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No es lo mismo ministrar sin el idioma que con el idioma. El nivel de relación, la comprensión de las realidades de la gente y el amor que se experimenta es distinto.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

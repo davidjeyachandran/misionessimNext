@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:48.932Z\"},\"slug\":\"una-herramienta-poderosa\",\"title\":\"Una herramienta poderosa\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Una herramienta poderosa\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/546zHetByC2W9EodMH85sv/1a0da2e41ae31f0b2e2bbf66c42fe4c4/imagen_1_0.jpg\",\"width\":385,\"height\":324,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-herramienta-poderosa\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:27:48.932Z\"},\"slug\":\"una-herramienta-poderosa\",\"title\":\"Una herramienta poderosa\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Una herramienta poderosa\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/546zHetByC2W9EodMH85sv/1a0da2e41ae31f0b2e2bbf66c42fe4c4/imagen_1_0.jpg\",\"width\":385,\"height\":324,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-herramienta-poderosa\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:27:48.932Z"
@@ -10,6 +10,10 @@
   "description": "Una herramienta poderosa",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/546zHetByC2W9EodMH85sv/1a0da2e41ae31f0b2e2bbf66c42fe4c4/imagen_1_0.jpg",
    "width": 385,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/arte-en-misiones",
-   "title": "Arte en misiones"
   }
  }
 }

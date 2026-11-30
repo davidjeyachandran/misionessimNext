@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.467Z\"},\"slug\":\"como-te-fue\",\"title\":\"\\\"¿Cómo te fue?\\\"\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Comúnicate bien\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ljwTiehB14L3Bim0mpMBy/582c277d47b0dea71293e96b3ebd8107/regresoacasavamosdic23-pdf.png\",\"width\":781,\"height\":489,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.467Z\"},\"slug\":\"como-te-fue\",\"title\":\"\\\"¿Cómo te fue?\\\"\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Comúnicate bien\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ljwTiehB14L3Bim0mpMBy/582c277d47b0dea71293e96b3ebd8107/regresoacasavamosdic23-pdf.png\",\"width\":781,\"height\":489,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-03-15T05:13:57.467Z"
@@ -10,10 +10,6 @@
   "description": "Comúnicate bien",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1ljwTiehB14L3Bim0mpMBy/582c277d47b0dea71293e96b3ebd8107/regresoacasavamosdic23-pdf.png",
    "width": 781,
@@ -492,6 +488,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:07.728Z\"},\"slug\":\"un-testimonio-saludable-de-cuidado\",\"title\":\"Un testimonio saludable de cuidado\",\"publishDate\":\"2025-03-01T00:21:00.000Z\",\"description\":\"Cuando vino la expulsión en el norte de África en el año 2009, salieron como 100 obreros latinos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2AdZEF9uI3xj7ropUG9pqu/21eaf27370ec8e4daeed084d4999594f/doc-21_4.jpg\",\"width\":620,\"height\":409,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:07.728Z\"},\"slug\":\"un-testimonio-saludable-de-cuidado\",\"title\":\"Un testimonio saludable de cuidado\",\"publishDate\":\"2025-03-01T00:21:00.000Z\",\"description\":\"Cuando vino la expulsión en el norte de África en el año 2009, salieron como 100 obreros latinos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2AdZEF9uI3xj7ropUG9pqu/21eaf27370ec8e4daeed084d4999594f/doc-21_4.jpg\",\"width\":620,\"height\":409,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:07.728Z"
@@ -10,10 +10,6 @@
   "description": "Cuando vino la expulsión en el norte de África en el año 2009, salieron como 100 obreros latinos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2AdZEF9uI3xj7ropUG9pqu/21eaf27370ec8e4daeed084d4999594f/doc-21_4.jpg",
    "width": 620,
@@ -236,6 +232,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:19.318Z\"},\"slug\":\"crei-que-bastaba-mi-ingles\",\"title\":\"Creí que bastaba mi inglés\",\"publishDate\":\"2026-12-01T00:17:00.000Z\",\"description\":\"En todo mi tiempo de preparación para salir al campo misionero, siempre escuché que debía prepararme con el inglés.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4TFOxmLMuAUn7q48LqsWmO/c75d8ee763d1f83b4e4125fbd8a128de/doc-17_4.jpg\",\"width\":609,\"height\":609,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:19.318Z"
+  },
+  "slug": "crei-que-bastaba-mi-ingles",
+  "title": "Creí que bastaba mi inglés",
+  "publishDate": "2026-12-01T00:17:00.000Z",
+  "description": "En todo mi tiempo de preparación para salir al campo misionero, siempre escuché que debía prepararme con el inglés.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4TFOxmLMuAUn7q48LqsWmO/c75d8ee763d1f83b4e4125fbd8a128de/doc-17_4.jpg",
+   "width": 609,
+   "height": 609,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "En todo mi tiempo de preparación para salir al campo misionero, siempre escuché que debía prepararme con el inglés. Si quería salir de mi país y de mi continente, debía ser capaz de comunicarme en inglés, tanto con mi equipo en el campo como para aprender otro idioma. Con esos consejos empecé a estudiar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gracias a Dios, pude hacerlo durante tres años en un Instituto en mi país, y buscaba oportunidades para mejorar y practicar. Ya en el campo, aprendí que nunca es suficiente. Viviendo en otra comunidad donde todo el equipo hablaba inglés, veía lo importante que era seguir aprendiendo y preparándome cada día.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No quiero mentir: usar el inglés como mi día a día ha sido un reto enorme. A veces me sentía frustrada, porque, aunque entendía a mi equipo, había términos que no conocía. Eso me frustraba al no poder expresarme con fluidez, quizá por timidez, y mis sentimientos quedaban limitados.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Quiero animarte a no desperdiciar las oportunidades de aprender y practicar inglés. Hay muchas maneras de hacerlo, solo tienes que decidir y empezar. Estas palabras nacen de mi corazón, porque queremos ver latinos en los lugares no alcanzados, preparados para el desafío del idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Juanita, sirviendo en Asia",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

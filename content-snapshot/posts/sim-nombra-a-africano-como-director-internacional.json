@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:03.219Z\"},\"slug\":\"sim-nombra-a-africano-como-director-internacional\",\"title\":\"SIM nombra a africano como director internacional\",\"publishDate\":\"2013-07-01T00:11:00.000Z\",\"description\":\"El mes pasado, el Dr. Joshua Bogunjoko empezó su período de cinco años como director internacional de SIM.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1chH6xeWD7wDr9GSZ6tJmO/9430e23f4a9527e1d43c75e5475fcd71/doc-11_5.jpg\",\"width\":533,\"height\":593,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:03.219Z\"},\"slug\":\"sim-nombra-a-africano-como-director-internacional\",\"title\":\"SIM nombra a africano como director internacional\",\"publishDate\":\"2013-07-01T00:11:00.000Z\",\"description\":\"El mes pasado, el Dr. Joshua Bogunjoko empezó su período de cinco años como director internacional de SIM.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1chH6xeWD7wDr9GSZ6tJmO/9430e23f4a9527e1d43c75e5475fcd71/doc-11_5.jpg\",\"width\":533,\"height\":593,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:03.219Z"
@@ -10,10 +10,6 @@
   "description": "El mes pasado, el Dr. Joshua Bogunjoko empezó su período de cinco años como director internacional de SIM.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1chH6xeWD7wDr9GSZ6tJmO/9430e23f4a9527e1d43c75e5475fcd71/doc-11_5.jpg",
    "width": 533,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

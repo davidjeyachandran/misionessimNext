@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:21.817Z\"},\"slug\":\"el-ingles-es-basico\",\"title\":\"El inglés es básico\",\"publishDate\":\"2022-09-01T00:17:00.000Z\",\"description\":\"Para poder salir como misioneros a cualquier lugar, tienes que aprender a hablar inglés, todos lo debemos hacer.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5BPdTGdNgF9FerYICMo1rm/126aada7fe9c9b8f8d2fa228b5defe30/doc-17_3.jpg\",\"width\":329,\"height\":428,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:21.817Z\"},\"slug\":\"el-ingles-es-basico\",\"title\":\"El inglés es básico\",\"publishDate\":\"2022-09-01T00:17:00.000Z\",\"description\":\"Para poder salir como misioneros a cualquier lugar, tienes que aprender a hablar inglés, todos lo debemos hacer.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5BPdTGdNgF9FerYICMo1rm/126aada7fe9c9b8f8d2fa228b5defe30/doc-17_3.jpg\",\"width\":329,\"height\":428,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:21.817Z"
@@ -10,10 +10,6 @@
   "description": "Para poder salir como misioneros a cualquier lugar, tienes que aprender a hablar inglés, todos lo debemos hacer.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5BPdTGdNgF9FerYICMo1rm/126aada7fe9c9b8f8d2fa228b5defe30/doc-17_3.jpg",
    "width": 329,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

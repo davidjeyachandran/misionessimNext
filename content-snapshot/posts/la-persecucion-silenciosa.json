@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:39.459Z\"},\"slug\":\"la-persecucion-silenciosa\",\"title\":\"La persecución silenciosa\",\"publishDate\":\"2014-05-01T00:10:00.000Z\",\"description\":\"Durante el siglo XX fueron martirizados más cristianos que en todos los siglos anteriores en forma combinada y este ataque ha continuado sin cesar en este siglo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ANE87orwHJQgih8kipInG/d2f86366c3b3411caa5b671aecfdf434/doc-10_3.jpg\",\"width\":342,\"height\":227,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:39.459Z\"},\"slug\":\"la-persecucion-silenciosa\",\"title\":\"La persecución silenciosa\",\"publishDate\":\"2014-05-01T00:10:00.000Z\",\"description\":\"Durante el siglo XX fueron martirizados más cristianos que en todos los siglos anteriores en forma combinada y este ataque ha continuado sin cesar en este siglo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ANE87orwHJQgih8kipInG/d2f86366c3b3411caa5b671aecfdf434/doc-10_3.jpg\",\"width\":342,\"height\":227,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-29T09:08:39.459Z"
@@ -10,6 +10,10 @@
   "description": "Durante el siglo XX fueron martirizados más cristianos que en todos los siglos anteriores en forma combinada y este ataque ha continuado sin cesar en este siglo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1ANE87orwHJQgih8kipInG/d2f86366c3b3411caa5b671aecfdf434/doc-10_3.jpg",
    "width": 342,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
   }
  }
 }

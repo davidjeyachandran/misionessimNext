@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:40.513Z\"},\"slug\":\"zonas-peligrosas-salud-emocional\",\"title\":\"Zonas peligrosas: salud emocional\",\"publishDate\":\"2025-09-01T00:21:00.000Z\",\"description\":\"Todos necesitamos ser corregidos para evitar problemas en nuestra vida diaria y ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31yGJRqlq9df6ryztSe7PC/ee11f5b83d5a9ef2ddb2802e32eefa87/doc-21_5.jpg\",\"width\":458,\"height\":481,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:40.513Z\"},\"slug\":\"zonas-peligrosas-salud-emocional\",\"title\":\"Zonas peligrosas: salud emocional\",\"publishDate\":\"2025-09-01T00:21:00.000Z\",\"description\":\"Todos necesitamos ser corregidos para evitar problemas en nuestra vida diaria y ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31yGJRqlq9df6ryztSe7PC/ee11f5b83d5a9ef2ddb2802e32eefa87/doc-21_5.jpg\",\"width\":458,\"height\":481,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:40.513Z"
@@ -10,6 +10,10 @@
   "description": "Todos necesitamos ser corregidos para evitar problemas en nuestra vida diaria y ministerio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/31yGJRqlq9df6ryztSe7PC/ee11f5b83d5a9ef2ddb2802e32eefa87/doc-21_5.jpg",
    "width": 458,
@@ -160,10 +164,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
   }
  }
 }

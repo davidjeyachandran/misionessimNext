@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:51.026Z\"},\"slug\":\"amor-y-paciencia-es-discipular\",\"title\":\"Amor y paciencia es discipular\",\"publishDate\":\"2025-06-01T00:14:00.000Z\",\"description\":\"Elvis Espinoza con experiencia de tres años trabajando en la plantación de iglesias junto a su familia nos platica que tan importante es el discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7j2PxQC7yhuwJO98d7VP8k/1884142c28523d625d6d6a0740d45015/doc-14_3.jpg\",\"width\":750,\"height\":628,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:51.026Z\"},\"slug\":\"amor-y-paciencia-es-discipular\",\"title\":\"Amor y paciencia es discipular\",\"publishDate\":\"2025-06-01T00:14:00.000Z\",\"description\":\"Elvis Espinoza con experiencia de tres años trabajando en la plantación de iglesias junto a su familia nos platica que tan importante es el discipulado.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7j2PxQC7yhuwJO98d7VP8k/1884142c28523d625d6d6a0740d45015/doc-14_3.jpg\",\"width\":750,\"height\":628,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:51.026Z"
@@ -10,10 +10,6 @@
   "description": "Elvis Espinoza con experiencia de tres años trabajando en la plantación de iglesias junto a su familia nos platica que tan importante es el discipulado.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7j2PxQC7yhuwJO98d7VP8k/1884142c28523d625d6d6a0740d45015/doc-14_3.jpg",
    "width": 750,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
   }
  }
 }

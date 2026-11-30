@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:44.145Z\"},\"slug\":\"liderazgo-sin-caracter-es-una-receta-para-desastre\",\"title\":\"Liderazgo sin carácter es una receta para desastre\",\"publishDate\":\"2025-09-01T00:31:00.000Z\",\"description\":\"Hay una tendencia a complicar demasiado el liderazgo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2KepMoM3xzVbBT1XcAt7Sk/85e050a2c56ce3f37fa25fe7aedb6f4c/doc-31_5.jpg\",\"width\":562,\"height\":375,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:44.145Z\"},\"slug\":\"liderazgo-sin-caracter-es-una-receta-para-desastre\",\"title\":\"Liderazgo sin carácter es una receta para desastre\",\"publishDate\":\"2025-09-01T00:31:00.000Z\",\"description\":\"Hay una tendencia a complicar demasiado el liderazgo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2KepMoM3xzVbBT1XcAt7Sk/85e050a2c56ce3f37fa25fe7aedb6f4c/doc-31_5.jpg\",\"width\":562,\"height\":375,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:44.145Z"
@@ -10,6 +10,10 @@
   "description": "Hay una tendencia a complicar demasiado el liderazgo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2KepMoM3xzVbBT1XcAt7Sk/85e050a2c56ce3f37fa25fe7aedb6f4c/doc-31_5.jpg",
    "width": 562,
@@ -136,10 +140,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
   }
  }
 }

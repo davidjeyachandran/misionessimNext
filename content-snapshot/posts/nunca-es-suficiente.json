@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:23.479Z\"},\"slug\":\"nunca-es-suficiente\",\"title\":\"Nunca es suficiente\",\"publishDate\":\"2022-09-01T00:20:00.000Z\",\"description\":\"En todo mi tiempo de preparación para salir al campo misionero, siempre escuché que debía de prepararme con el inglés, que, si quería salir de mi país y de mi c\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1C2anpIqcJ7noNc3icongy/07bfb565956166165942d9e32a84b944/doc-20_3.jpg\",\"width\":598,\"height\":699,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:23.479Z\"},\"slug\":\"nunca-es-suficiente\",\"title\":\"Nunca es suficiente\",\"publishDate\":\"2022-09-01T00:20:00.000Z\",\"description\":\"En todo mi tiempo de preparación para salir al campo misionero, siempre escuché que debía de prepararme con el inglés, que, si quería salir de mi país y de mi c\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1C2anpIqcJ7noNc3icongy/07bfb565956166165942d9e32a84b944/doc-20_3.jpg\",\"width\":598,\"height\":699,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:23.479Z"
@@ -10,6 +10,10 @@
   "description": "En todo mi tiempo de preparación para salir al campo misionero, siempre escuché que debía de prepararme con el inglés, que, si quería salir de mi país y de mi c",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1C2anpIqcJ7noNc3icongy/07bfb565956166165942d9e32a84b944/doc-20_3.jpg",
    "width": 598,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

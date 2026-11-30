@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:23.106Z\"},\"slug\":\"el-movilizador-es-discipulador\",\"title\":\"El movilizador es discipulador\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"El tiempo invertido, la paciencia y el discernimiento que viene de Dios son necesarios para movilizar a la gente al campo, pero no solo a los candidatos sino a toda la Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4czVsFc1TzNI8B66O0xShg/d88879c4cba87508ddc87c8b054036cf/screenshot_2021-09-17_at_16-34-34_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":475,\"height\":502,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:23.106Z\"},\"slug\":\"el-movilizador-es-discipulador\",\"title\":\"El movilizador es discipulador\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"El tiempo invertido, la paciencia y el discernimiento que viene de Dios son necesarios para movilizar a la gente al campo, pero no solo a los candidatos sino a toda la Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4czVsFc1TzNI8B66O0xShg/d88879c4cba87508ddc87c8b054036cf/screenshot_2021-09-17_at_16-34-34_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":475,\"height\":502,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:30:23.106Z"
@@ -10,10 +10,6 @@
   "description": "El tiempo invertido, la paciencia y el discernimiento que viene de Dios son necesarios para movilizar a la gente al campo, pero no solo a los candidatos sino a toda la Iglesia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-movilizacion-es-discipulado",
-   "title": "La movilización es discipulado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4czVsFc1TzNI8B66O0xShg/d88879c4cba87508ddc87c8b054036cf/screenshot_2021-09-17_at_16-34-34_movilizacionesdiscipuladovamosjago21_pdf.png",
    "width": 475,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
   }
  }
 }

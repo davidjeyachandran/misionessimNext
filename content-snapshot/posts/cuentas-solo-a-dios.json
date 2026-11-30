@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:06.289Z\"},\"slug\":\"cuentas-solo-a-dios\",\"title\":\"Cuentas sólo a Dios\",\"publishDate\":\"2011-11-01T00:07:00.000Z\",\"description\":\"En mayo del 97, Marilyn Valverde, misionera de FEDEMEC se mudó a una comunidad indígena para iniciar un nuevo proyecto de traducción.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ssvSyjzOSDgLoh7gzJaXW/ec54466eca955048cf0fe2ec3e56a8e7/doc-7_5.png\",\"width\":399,\"height\":297,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:06.289Z\"},\"slug\":\"cuentas-solo-a-dios\",\"title\":\"Cuentas sólo a Dios\",\"publishDate\":\"2011-11-01T00:07:00.000Z\",\"description\":\"En mayo del 97, Marilyn Valverde, misionera de FEDEMEC se mudó a una comunidad indígena para iniciar un nuevo proyecto de traducción.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ssvSyjzOSDgLoh7gzJaXW/ec54466eca955048cf0fe2ec3e56a8e7/doc-7_5.png\",\"width\":399,\"height\":297,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6ggxizTKh9Wh5pQzlOM2ig\"},\"slug\":\"/traduccion-de-la-biblia\",\"title\":\"Traducción de la Biblia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:06.289Z"
@@ -10,6 +10,10 @@
   "description": "En mayo del 97, Marilyn Valverde, misionera de FEDEMEC se mudó a una comunidad indígena para iniciar un nuevo proyecto de traducción.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/traduccion-de-la-biblia",
+   "title": "Traducción de la Biblia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ssvSyjzOSDgLoh7gzJaXW/ec54466eca955048cf0fe2ec3e56a8e7/doc-7_5.png",
    "width": 399,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/traduccion-de-la-biblia",
-   "title": "Traducción de la Biblia"
   }
  }
 }

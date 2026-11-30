@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.912Z\"},\"slug\":\"los-africanos-aman-la-comunidad\",\"title\":\"Los africanos aman la comunidad\",\"publishDate\":\"2013-07-01T00:04:00.000Z\",\"description\":\"Las decisiones rara vez se toman de manera aislada, casi siempre en el contexto de la voluntad de la comunidad. Los africanos son gente comunitaria.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54ET9GNJhvyWnhs68DfkuK/3a5b72d6a5afab3e548d43e30cbacdf3/doc-4_2.png\",\"width\":862,\"height\":512,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.912Z\"},\"slug\":\"los-africanos-aman-la-comunidad\",\"title\":\"Los africanos aman la comunidad\",\"publishDate\":\"2013-07-01T00:04:00.000Z\",\"description\":\"Las decisiones rara vez se toman de manera aislada, casi siempre en el contexto de la voluntad de la comunidad. Los africanos son gente comunitaria.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54ET9GNJhvyWnhs68DfkuK/3a5b72d6a5afab3e548d43e30cbacdf3/doc-4_2.png\",\"width\":862,\"height\":512,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:25.912Z"
@@ -10,10 +10,6 @@
   "description": "Las decisiones rara vez se toman de manera aislada, casi siempre en el contexto de la voluntad de la comunidad. Los africanos son gente comunitaria.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/54ET9GNJhvyWnhs68DfkuK/3a5b72d6a5afab3e548d43e30cbacdf3/doc-4_2.png",
    "width": 862,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

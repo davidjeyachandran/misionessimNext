@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:41.364Z\"},\"slug\":\"sabiendo-en-quien-invertir\",\"title\":\"Sabiendo en quien invertir\",\"publishDate\":\"2020-12-16T00:00:00.000Z\",\"description\":\"Hoy, son muchos los interesados en servir transculturalmente, es por eso que, el líder tiene la responsabilidad de saber invertir en quien esté más cerca al perfil para ser enviado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2qtKBZURketIeuXv2OeaLF\"},\"slug\":\"/envio-responsable\",\"title\":\"Envío responsable \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Hq34eoTsV39SDTGPi1Mqy/4ffda8f4be65554d96a2e4a92caed5fe/lideres.png\",\"width\":862,\"height\":799,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-12/sabiendo-en-quien-invertir\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:41.364Z\"},\"slug\":\"sabiendo-en-quien-invertir\",\"title\":\"Sabiendo en quien invertir\",\"publishDate\":\"2020-12-16T00:00:00.000Z\",\"description\":\"Hoy, son muchos los interesados en servir transculturalmente, es por eso que, el líder tiene la responsabilidad de saber invertir en quien esté más cerca al perfil para ser enviado.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Hq34eoTsV39SDTGPi1Mqy/4ffda8f4be65554d96a2e4a92caed5fe/lideres.png\",\"width\":862,\"height\":799,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-12/sabiendo-en-quien-invertir\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"2qtKBZURketIeuXv2OeaLF\"},\"slug\":\"/envio-responsable\",\"title\":\"Envío responsable \"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:56:41.364Z"
@@ -10,10 +10,6 @@
   "description": "Hoy, son muchos los interesados en servir transculturalmente, es por eso que, el líder tiene la responsabilidad de saber invertir en quien esté más cerca al perfil para ser enviado.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/envio-responsable",
-   "title": "Envío responsable "
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2Hq34eoTsV39SDTGPi1Mqy/4ffda8f4be65554d96a2e4a92caed5fe/lideres.png",
    "width": 862,
@@ -120,6 +116,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/envio-responsable",
+   "title": "Envío responsable "
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:50.455Z\"},\"slug\":\"que-son-las-misiones-urbanas-0\",\"title\":\"¿Qué son las misiones urbanas?\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"¿Qué son las misiones urbanas?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5HorHJ9iZhSMnG4CuLsm2x\"},\"slug\":\"/misiones-urbanas\",\"title\":\"Misiones Urbanas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1e3kNHXhbKB0ENsRJnRzxY/dba51fecef176f6f6545ef2ac3d82204/crowdedtoronto.jpg\",\"width\":1024,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/content/que-son-las-misiones-urbanas-0\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:50.455Z\"},\"slug\":\"que-son-las-misiones-urbanas-0\",\"title\":\"¿Qué son las misiones urbanas?\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"¿Qué son las misiones urbanas?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1e3kNHXhbKB0ENsRJnRzxY/dba51fecef176f6f6545ef2ac3d82204/crowdedtoronto.jpg\",\"width\":1024,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/content/que-son-las-misiones-urbanas-0\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5HorHJ9iZhSMnG4CuLsm2x\"},\"slug\":\"/misiones-urbanas\",\"title\":\"Misiones Urbanas\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:28:50.455Z"
@@ -10,6 +10,10 @@
   "description": "¿Qué son las misiones urbanas?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-urbanas",
+   "title": "Misiones Urbanas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1e3kNHXhbKB0ENsRJnRzxY/dba51fecef176f6f6545ef2ac3d82204/crowdedtoronto.jpg",
    "width": 1024,
@@ -72,10 +76,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-urbanas",
-   "title": "Misiones Urbanas"
   }
  }
 }

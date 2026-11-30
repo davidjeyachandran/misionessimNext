@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:37.365Z\"},\"slug\":\"perseguidos-mas-no-desamparados\",\"title\":\"Perseguidos, más no desamparados\",\"publishDate\":\"2014-05-01T00:05:00.000Z\",\"description\":\"Si los hombres aborrecieron y persiguieron a Jesucristo, entonces harán lo mismo con sus seguidores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4B88h4wsGWpoSDfTjYHkUY/f94d951c4fd4540b892d903dd44a3ef5/doc-5_2.jpg\",\"width\":623,\"height\":348,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:37.365Z\"},\"slug\":\"perseguidos-mas-no-desamparados\",\"title\":\"Perseguidos, más no desamparados\",\"publishDate\":\"2014-05-01T00:05:00.000Z\",\"description\":\"Si los hombres aborrecieron y persiguieron a Jesucristo, entonces harán lo mismo con sus seguidores.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4B88h4wsGWpoSDfTjYHkUY/f94d951c4fd4540b892d903dd44a3ef5/doc-5_2.jpg\",\"width\":623,\"height\":348,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-29T09:08:37.365Z"
@@ -10,10 +10,6 @@
   "description": "Si los hombres aborrecieron y persiguieron a Jesucristo, entonces harán lo mismo con sus seguidores.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4B88h4wsGWpoSDfTjYHkUY/f94d951c4fd4540b892d903dd44a3ef5/doc-5_2.jpg",
    "width": 623,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
   }
  }
 }

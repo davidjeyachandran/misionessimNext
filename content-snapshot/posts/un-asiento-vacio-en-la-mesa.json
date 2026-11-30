@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:00.142Z\"},\"slug\":\"un-asiento-vacio-en-la-mesa\",\"title\":\"Un asiento vacio en la mesa\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"El hijo de María salió de casa para servir en un país asiático el mes pasado. Ella lo entiende y está contenta de ver cómo él está sirviendo a Dios, pero eso no hace más fácil su día a día.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ugV1I3qU4jVTcv4Y8fQut/870ab604c82c8e000df2d6898216084a/un_asiento_vacio_en_la_mesa.jpg\",\"width\":748,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/un-asiento-vacio-en-la-mesa\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:00.142Z\"},\"slug\":\"un-asiento-vacio-en-la-mesa\",\"title\":\"Un asiento vacio en la mesa\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"El hijo de María salió de casa para servir en un país asiático el mes pasado. Ella lo entiende y está contenta de ver cómo él está sirviendo a Dios, pero eso no hace más fácil su día a día.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ugV1I3qU4jVTcv4Y8fQut/870ab604c82c8e000df2d6898216084a/un_asiento_vacio_en_la_mesa.jpg\",\"width\":748,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/un-asiento-vacio-en-la-mesa\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:20:00.142Z"
@@ -10,10 +10,6 @@
   "description": "El hijo de María salió de casa para servir en un país asiático el mes pasado. Ella lo entiende y está contenta de ver cómo él está sirviendo a Dios, pero eso no hace más fácil su día a día.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7ugV1I3qU4jVTcv4Y8fQut/870ab604c82c8e000df2d6898216084a/un_asiento_vacio_en_la_mesa.jpg",
    "width": 748,
@@ -158,6 +154,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
   }
  }
 }

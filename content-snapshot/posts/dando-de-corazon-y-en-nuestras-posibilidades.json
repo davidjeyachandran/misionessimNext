@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:38.364Z\"},\"slug\":\"dando-de-corazon-y-en-nuestras-posibilidades\",\"title\":\"Dando de corazón y en nuestras posibilidades\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Por años, en muchas iglesias de Latinoamérica se dice: “Somos pobres, no tenemos dinero para las misiones”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2shHRI419hoXzSRkMg1Ooo/93721773eca1f2bc1a3d3a45511e3a9e/pexels-rdne-stock-project-6115196.jpg\",\"width\":6546,\"height\":4364,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:38.364Z\"},\"slug\":\"dando-de-corazon-y-en-nuestras-posibilidades\",\"title\":\"Dando de corazón y en nuestras posibilidades\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Por años, en muchas iglesias de Latinoamérica se dice: “Somos pobres, no tenemos dinero para las misiones”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2shHRI419hoXzSRkMg1Ooo/93721773eca1f2bc1a3d3a45511e3a9e/pexels-rdne-stock-project-6115196.jpg\",\"width\":6546,\"height\":4364,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:02:38.364Z"
@@ -10,10 +10,6 @@
   "description": "Por años, en muchas iglesias de Latinoamérica se dice: “Somos pobres, no tenemos dinero para las misiones”.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2shHRI419hoXzSRkMg1Ooo/93721773eca1f2bc1a3d3a45511e3a9e/pexels-rdne-stock-project-6115196.jpg",
    "width": 6546,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
   }
  }
 }

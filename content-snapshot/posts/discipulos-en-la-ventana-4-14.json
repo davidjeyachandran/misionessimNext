@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:46.211Z\"},\"slug\":\"discipulos-en-la-ventana-4-14\",\"title\":\"Discípulos en la Ventana 4/14\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"“La ventana 4/14 es la edad que ofrece las oportunidades doradas para transformar el mundo”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cheYVPju9rLfM3Cwad8n2/07aa0e599199f8b2b091a8f766d2941c/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":438,\"height\":366,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:46.211Z\"},\"slug\":\"discipulos-en-la-ventana-4-14\",\"title\":\"Discípulos en la Ventana 4/14\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"“La ventana 4/14 es la edad que ofrece las oportunidades doradas para transformar el mundo”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cheYVPju9rLfM3Cwad8n2/07aa0e599199f8b2b091a8f766d2941c/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":438,\"height\":366,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:42:46.211Z"
@@ -10,10 +10,6 @@
   "description": "“La ventana 4/14 es la edad que ofrece las oportunidades doradas para transformar el mundo”.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/el-discipulado",
-   "title": "El Discipulado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6cheYVPju9rLfM3Cwad8n2/07aa0e599199f8b2b091a8f766d2941c/2014-01-DiscipuladoVAMOS-pdf.png",
    "width": 438,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
   }
  }
 }

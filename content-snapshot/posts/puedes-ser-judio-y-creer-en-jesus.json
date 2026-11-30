@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:58.526Z\"},\"slug\":\"puedes-ser-judio-y-creer-en-jesus\",\"title\":\"¿Puedes ser judío y creer en Jesús?\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Los judíos crecen creyendo que no pueden creer en Jesús y seguir siendo judíos, pero, ¿cómo surgió este tipo de pensamiento?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6YkecndyJWmY0NURio4lvp/72419cd419eae36235a4a843d897242b/iglesia_0.png\",\"width\":242,\"height\":246,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/puedes-ser-judio-y-creer-en-jesus\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:58.526Z\"},\"slug\":\"puedes-ser-judio-y-creer-en-jesus\",\"title\":\"¿Puedes ser judío y creer en Jesús?\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Los judíos crecen creyendo que no pueden creer en Jesús y seguir siendo judíos, pero, ¿cómo surgió este tipo de pensamiento?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6YkecndyJWmY0NURio4lvp/72419cd419eae36235a4a843d897242b/iglesia_0.png\",\"width\":242,\"height\":246,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/puedes-ser-judio-y-creer-en-jesus\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:26:58.526Z"
@@ -10,10 +10,6 @@
   "description": "Los judíos crecen creyendo que no pueden creer en Jesús y seguir siendo judíos, pero, ¿cómo surgió este tipo de pensamiento?",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6YkecndyJWmY0NURio4lvp/72419cd419eae36235a4a843d897242b/iglesia_0.png",
    "width": 242,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
   }
  }
 }

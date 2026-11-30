@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:53:52.966Z\"},\"slug\":\"yo-naci-para-esto\",\"title\":\"“Yo Nací para Esto”\",\"publishDate\":\"2014-09-01T00:00:00.000Z\",\"description\":\"En su segundo año de caminar con el Maestro, Jyoti empezó a servir en su iglesia local en la selva amazónica. Un día llegó a sus manos unos manuales de historias visuales acerca de la obra misionera entre grupos étnicos de creencia hindú, animista y budista.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EwHggbpY098UPNEHa6q0T/55be20c859923d3beeeba09c9c9e702a/pexels-jennifer-wunder-3895283.jpg\",\"width\":3360,\"height\":5040,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:53:52.966Z\"},\"slug\":\"yo-naci-para-esto\",\"title\":\"“Yo Nací para Esto”\",\"publishDate\":\"2014-09-01T00:00:00.000Z\",\"description\":\"En su segundo año de caminar con el Maestro, Jyoti empezó a servir en su iglesia local en la selva amazónica. Un día llegó a sus manos unos manuales de historias visuales acerca de la obra misionera entre grupos étnicos de creencia hindú, animista y budista.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EwHggbpY098UPNEHa6q0T/55be20c859923d3beeeba09c9c9e702a/pexels-jennifer-wunder-3895283.jpg\",\"width\":3360,\"height\":5040,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:53:52.966Z"
@@ -10,6 +10,10 @@
   "description": "En su segundo año de caminar con el Maestro, Jyoti empezó a servir en su iglesia local en la selva amazónica. Un día llegó a sus manos unos manuales de historias visuales acerca de la obra misionera entre grupos étnicos de creencia hindú, animista y budista.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/llamado-y-voluntad-de-dios",
+   "title": "Llamado y Voluntad de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1EwHggbpY098UPNEHa6q0T/55be20c859923d3beeeba09c9c9e702a/pexels-jennifer-wunder-3895283.jpg",
    "width": 3360,
@@ -204,10 +208,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/llamado-y-voluntad-de-dios",
-   "title": "Llamado y Voluntad de Dios"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:47.067Z\"},\"slug\":\"ayudalos-en-el-proceso\",\"title\":\"Ayúdalos en el proceso\",\"publishDate\":\"2013-04-01T00:05:00.000Z\",\"description\":\"Todos los misioneros sufren el choque cultural en la adaptación al campo, y junto a ellos, sus propios hijos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/iEvbdGD5ry1TLIJumRq6o/87dc63ed2ac3287caeb0f93591247a45/doc-5_2.png\",\"width\":231,\"height\":170,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:47.067Z\"},\"slug\":\"ayudalos-en-el-proceso\",\"title\":\"Ayúdalos en el proceso\",\"publishDate\":\"2013-04-01T00:05:00.000Z\",\"description\":\"Todos los misioneros sufren el choque cultural en la adaptación al campo, y junto a ellos, sus propios hijos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/iEvbdGD5ry1TLIJumRq6o/87dc63ed2ac3287caeb0f93591247a45/doc-5_2.png\",\"width\":231,\"height\":170,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:47.067Z"
@@ -10,10 +10,6 @@
   "description": "Todos los misioneros sufren el choque cultural en la adaptación al campo, y junto a ellos, sus propios hijos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/hijos-de-misioneros",
-   "title": "Hijos de Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/iEvbdGD5ry1TLIJumRq6o/87dc63ed2ac3287caeb0f93591247a45/doc-5_2.png",
    "width": 231,
@@ -44,6 +40,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/hijos-de-misioneros",
+   "title": "Hijos de Misioneros"
   }
  }
 }

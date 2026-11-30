@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.136Z\"},\"slug\":\"claves-para-un-ministerio-de-varones-fuerte-en-discipulado\",\"title\":\"Claves para un ministerio de varones fuerte en discipulado\",\"publishDate\":\"2013-10-01T00:11:00.000Z\",\"description\":\"Cinco Grupos Para Alcanzar: En cada iglesia hay cinco grupos de hombres: La masa de hombres sin salvación, La masa de los cristianos culturales, Los hombres que\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4xfRcZfhgiIcoA5vfPMHMW/f231760c4d348452ee3343d4c7d576fb/doc-11_2.jpg\",\"width\":493,\"height\":324,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.136Z\"},\"slug\":\"claves-para-un-ministerio-de-varones-fuerte-en-discipulado\",\"title\":\"Claves para un ministerio de varones fuerte en discipulado\",\"publishDate\":\"2013-10-01T00:11:00.000Z\",\"description\":\"Cinco Grupos Para Alcanzar: En cada iglesia hay cinco grupos de hombres: La masa de hombres sin salvación, La masa de los cristianos culturales, Los hombres que\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4xfRcZfhgiIcoA5vfPMHMW/f231760c4d348452ee3343d4c7d576fb/doc-11_2.jpg\",\"width\":493,\"height\":324,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.136Z"
@@ -10,10 +10,6 @@
   "description": "Cinco Grupos Para Alcanzar: En cada iglesia hay cinco grupos de hombres: La masa de hombres sin salvación, La masa de los cristianos culturales, Los hombres que",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4xfRcZfhgiIcoA5vfPMHMW/f231760c4d348452ee3343d4c7d576fb/doc-11_2.jpg",
    "width": 493,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

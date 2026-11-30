@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:30.363Z\"},\"slug\":\"plenamente-preparado\",\"title\":\"Plenamente preparado\",\"publishDate\":\"2024-12-01T00:20:00.000Z\",\"description\":\"El candidato misionero no debe buscar atajos para llegar al campo, lo cual implica que su pasión es su guía hacia el campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/12BlyZkfzcYI4KcOdIruqW/9be00b985458df0f894eb894886e3e47/doc-20_4.jpg\",\"width\":552,\"height\":379,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:30.363Z\"},\"slug\":\"plenamente-preparado\",\"title\":\"Plenamente preparado\",\"publishDate\":\"2024-12-01T00:20:00.000Z\",\"description\":\"El candidato misionero no debe buscar atajos para llegar al campo, lo cual implica que su pasión es su guía hacia el campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/12BlyZkfzcYI4KcOdIruqW/9be00b985458df0f894eb894886e3e47/doc-20_4.jpg\",\"width\":552,\"height\":379,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:30.363Z"
@@ -10,10 +10,6 @@
   "description": "El candidato misionero no debe buscar atajos para llegar al campo, lo cual implica que su pasión es su guía hacia el campo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/12BlyZkfzcYI4KcOdIruqW/9be00b985458df0f894eb894886e3e47/doc-20_4.jpg",
    "width": 552,
@@ -224,6 +220,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:39.543Z\"},\"slug\":\"dar-y-recibir-criticas\",\"title\":\"Dar y recibir críticas\",\"publishDate\":\"2025-09-01T00:19:00.000Z\",\"description\":\"Como misionero, parte del carácter que necesitas desarrollar —antes y durante tu trabajo en el campo— se evidencia en tu capacidad para recibir críticas de otro\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/25oiA8PW5hnpcT8uGymKxH/fa17f2e73a4d2c0cf425ed8bc036ed42/doc-19_3.jpg\",\"width\":842,\"height\":561,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:39.543Z\"},\"slug\":\"dar-y-recibir-criticas\",\"title\":\"Dar y recibir críticas\",\"publishDate\":\"2025-09-01T00:19:00.000Z\",\"description\":\"Como misionero, parte del carácter que necesitas desarrollar —antes y durante tu trabajo en el campo— se evidencia en tu capacidad para recibir críticas de otro\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/25oiA8PW5hnpcT8uGymKxH/fa17f2e73a4d2c0cf425ed8bc036ed42/doc-19_3.jpg\",\"width\":842,\"height\":561,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:39.543Z"
@@ -10,10 +10,6 @@
   "description": "Como misionero, parte del carácter que necesitas desarrollar —antes y durante tu trabajo en el campo— se evidencia en tu capacidad para recibir críticas de otro",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/25oiA8PW5hnpcT8uGymKxH/fa17f2e73a4d2c0cf425ed8bc036ed42/doc-19_3.jpg",
    "width": 842,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
   }
  }
 }

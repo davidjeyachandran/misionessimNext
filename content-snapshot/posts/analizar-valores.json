@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:33.229Z\"},\"slug\":\"analizar-valores\",\"title\":\"Analizar valores\",\"publishDate\":\"2022-09-01T00:35:00.000Z\",\"description\":\"Existen cuatro maneras de considerar nuestros valores y prácticas para analizar otras culturas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/TQrjxLT9NpU4CogCukrXa/20aa673abc7468c8118bbe55b0c7c27e/doc-35_5.jpg\",\"width\":866,\"height\":879,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:33.229Z\"},\"slug\":\"analizar-valores\",\"title\":\"Analizar valores\",\"publishDate\":\"2022-09-01T00:35:00.000Z\",\"description\":\"Existen cuatro maneras de considerar nuestros valores y prácticas para analizar otras culturas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/TQrjxLT9NpU4CogCukrXa/20aa673abc7468c8118bbe55b0c7c27e/doc-35_5.jpg\",\"width\":866,\"height\":879,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:33.229Z"
@@ -10,10 +10,6 @@
   "description": "Existen cuatro maneras de considerar nuestros valores y prácticas para analizar otras culturas.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/TQrjxLT9NpU4CogCukrXa/20aa673abc7468c8118bbe55b0c7c27e/doc-35_5.jpg",
    "width": 866,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

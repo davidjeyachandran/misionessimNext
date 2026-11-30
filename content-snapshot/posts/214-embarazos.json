@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:14.160Z\"},\"slug\":\"214-embarazos\",\"title\":\"214 embarazos\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La violencia a la mujer en África\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2eyAjPHiPs7gwPv1PSrM51/772b9797321fdb5746bf7c64a25958b7/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":898,\"height\":576,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:14.160Z\"},\"slug\":\"214-embarazos\",\"title\":\"214 embarazos\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La violencia a la mujer en África\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2eyAjPHiPs7gwPv1PSrM51/772b9797321fdb5746bf7c64a25958b7/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":898,\"height\":576,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:14.160Z"
@@ -10,10 +10,6 @@
   "description": "La violencia a la mujer en África",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2eyAjPHiPs7gwPv1PSrM51/772b9797321fdb5746bf7c64a25958b7/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 898,
@@ -96,6 +92,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
   }
  }
 }

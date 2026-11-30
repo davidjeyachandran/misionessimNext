@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:40.935Z\"},\"slug\":\"el-discipulado-por-parte-del-liderazgo\",\"title\":\"El Discipulado por Parte del Liderazgo\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"“Básicamente, la Iglesia tiene muchas responsabilidades, pero una sola misión: la evangelización y discipulado de las naciones.” Daniel W. Bacon, autor y misionero con OMF\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7cd875vVLjM8Is0jdDX8Uf/6109adfd3939a7de53dfd38b3084f4f1/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":683,\"height\":345,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:40.935Z\"},\"slug\":\"el-discipulado-por-parte-del-liderazgo\",\"title\":\"El Discipulado por Parte del Liderazgo\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"“Básicamente, la Iglesia tiene muchas responsabilidades, pero una sola misión: la evangelización y discipulado de las naciones.” Daniel W. Bacon, autor y misionero con OMF\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7cd875vVLjM8Is0jdDX8Uf/6109adfd3939a7de53dfd38b3084f4f1/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":683,\"height\":345,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:42:40.935Z"
@@ -10,6 +10,10 @@
   "description": "“Básicamente, la Iglesia tiene muchas responsabilidades, pero una sola misión: la evangelización y discipulado de las naciones.” Daniel W. Bacon, autor y misionero con OMF",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7cd875vVLjM8Is0jdDX8Uf/6109adfd3939a7de53dfd38b3084f4f1/2014-01-DiscipuladoVAMOS-pdf.png",
    "width": 683,
@@ -222,10 +226,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-discipulado",
-   "title": "El Discipulado"
   }
  }
 }

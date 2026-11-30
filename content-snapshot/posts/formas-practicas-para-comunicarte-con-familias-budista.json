@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:35.197Z\"},\"slug\":\"formas-practicas-para-comunicarte-con-familias-budista\",\"title\":\"Formas practicas para comunicarte con familias budista\",\"publishDate\":\"2020-10-30T03:56:01.000Z\",\"description\":\"Compartiendo tu fe con tu amigo budista Al compartir tu fe con tu amigo budista recuerda que tiene una visión del mundo muy distinta a la tuya, por eso debes evitar términos cristianos como “renacer” o “nacer de nuevo”. Algunas alternativas con las que se identificaría mejor son “interminable libertad del sufrimiento, la culpa, y\",\"categories\":[\"Discipulado\",\"En el campo\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ZvXxSe5kEAJu8F2XMubCi/7d2a9f6a4a6eab0cf059ead42172dfbf/formas-practicas-para-comunicarte-con-familias-budista.jpg\",\"width\":1280,\"height\":960,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:35.197Z\"},\"slug\":\"formas-practicas-para-comunicarte-con-familias-budista\",\"title\":\"Formas practicas para comunicarte con familias budista\",\"publishDate\":\"2020-10-30T03:56:01.000Z\",\"description\":\"Compartiendo tu fe con tu amigo budista Al compartir tu fe con tu amigo budista recuerda que tiene una visión del mundo muy distinta a la tuya, por eso debes evitar términos cristianos como “renacer” o “nacer de nuevo”. Algunas alternativas con las que se identificaría mejor son “interminable libertad del sufrimiento, la culpa, y\",\"categories\":[\"Discipulado\",\"En el campo\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ZvXxSe5kEAJu8F2XMubCi/7d2a9f6a4a6eab0cf059ead42172dfbf/formas-practicas-para-comunicarte-con-familias-budista.jpg\",\"width\":1280,\"height\":960,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:35.197Z"
@@ -14,10 +14,6 @@
    "Religiones del mundo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/el-budismo",
-   "title": "El Budismo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1ZvXxSe5kEAJu8F2XMubCi/7d2a9f6a4a6eab0cf059ead42172dfbf/formas-practicas-para-comunicarte-con-familias-budista.jpg",
    "width": 1280,
@@ -364,6 +360,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
   }
  }
 }

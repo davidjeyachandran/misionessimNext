@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:09.857Z\"},\"slug\":\"los-nomadas-un-pueblo-no-olvidado-por-dios\",\"title\":\"Los Nómadas: un pueblo no olvidado por Dios\",\"publishDate\":\"2026-06-01T00:12:00.000Z\",\"description\":\"Uno de los mayores retos de la obra misionera global es fomentar movimientos de discipulado y plantación de iglesias entre los pueblos nómadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4N8roUw7Q1EAx9v5Qvma3N/b99685fb73418c92d6647e4592667e29/doc-12_4.jpg\",\"width\":549,\"height\":784,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:09.857Z\"},\"slug\":\"los-nomadas-un-pueblo-no-olvidado-por-dios\",\"title\":\"Los Nómadas: un pueblo no olvidado por Dios\",\"publishDate\":\"2026-06-01T00:12:00.000Z\",\"description\":\"Uno de los mayores retos de la obra misionera global es fomentar movimientos de discipulado y plantación de iglesias entre los pueblos nómadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4N8roUw7Q1EAx9v5Qvma3N/b99685fb73418c92d6647e4592667e29/doc-12_4.jpg\",\"width\":549,\"height\":784,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:27:09.857Z"
@@ -10,6 +10,10 @@
   "description": "Uno de los mayores retos de la obra misionera global es fomentar movimientos de discipulado y plantación de iglesias entre los pueblos nómadas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4N8roUw7Q1EAx9v5Qvma3N/b99685fb73418c92d6647e4592667e29/doc-12_4.jpg",
    "width": 549,
@@ -160,10 +164,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

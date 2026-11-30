@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:57.204Z\"},\"slug\":\"te-gustaria-oir-una-historia\",\"title\":\"¿Te gustaría oír una historia?\",\"publishDate\":\"2013-06-01T00:14:00.000Z\",\"description\":\"“¿Eres la Didi (hermana mayor) que nos contó una historia?” preguntó la pequeña.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5KVrObuZ6uXKADD2v7ifHm/dc2a23a0527a0cfb76a74c7afae39fbc/doc-14_2.jpg\",\"width\":640,\"height\":427,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:57.204Z\"},\"slug\":\"te-gustaria-oir-una-historia\",\"title\":\"¿Te gustaría oír una historia?\",\"publishDate\":\"2013-06-01T00:14:00.000Z\",\"description\":\"“¿Eres la Didi (hermana mayor) que nos contó una historia?” preguntó la pequeña.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5KVrObuZ6uXKADD2v7ifHm/dc2a23a0527a0cfb76a74c7afae39fbc/doc-14_2.jpg\",\"width\":640,\"height\":427,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:57.204Z"
@@ -10,10 +10,6 @@
   "description": "“¿Eres la Didi (hermana mayor) que nos contó una historia?” preguntó la pequeña.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5KVrObuZ6uXKADD2v7ifHm/dc2a23a0527a0cfb76a74c7afae39fbc/doc-14_2.jpg",
    "width": 640,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
   }
  }
 }

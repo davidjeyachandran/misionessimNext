@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:25.303Z\"},\"slug\":\"abolicionista-de-la-florida\",\"title\":\"Abolicionista de la Florida\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"En Florida (EE.UU.), miles de chicas son reclutadas y transportadas por allí a diario.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lC1NZez5WLUWDBY70I1Jz/3a5ca4e9e8da2d3fac130af66e30c799/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":641,\"height\":461,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:25.303Z\"},\"slug\":\"abolicionista-de-la-florida\",\"title\":\"Abolicionista de la Florida\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"En Florida (EE.UU.), miles de chicas son reclutadas y transportadas por allí a diario.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lC1NZez5WLUWDBY70I1Jz/3a5ca4e9e8da2d3fac130af66e30c799/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":641,\"height\":461,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:25.303Z"
@@ -10,10 +10,6 @@
   "description": "En Florida (EE.UU.), miles de chicas son reclutadas y transportadas por allí a diario.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7lC1NZez5WLUWDBY70I1Jz/3a5ca4e9e8da2d3fac130af66e30c799/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 641,
@@ -184,6 +180,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
   }
  }
 }

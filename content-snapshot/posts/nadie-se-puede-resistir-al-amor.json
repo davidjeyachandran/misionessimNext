@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:26.671Z\"},\"slug\":\"nadie-se-puede-resistir-al-amor\",\"title\":\"Nadie se puede resistir al amor\",\"publishDate\":\"2024-12-01T00:12:00.000Z\",\"description\":\"La adaptación a la cultura en España ha sido un desafío debido a su complejidad y variabilidad para Osman, quien sirve donde hay siete pueblos que no tienen tes\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/8uixEGrNR06NCNUDMP0if/bfd0b154de87c788d7552303b6782776/doc-12_4.jpg\",\"width\":497,\"height\":422,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:26.671Z\"},\"slug\":\"nadie-se-puede-resistir-al-amor\",\"title\":\"Nadie se puede resistir al amor\",\"publishDate\":\"2024-12-01T00:12:00.000Z\",\"description\":\"La adaptación a la cultura en España ha sido un desafío debido a su complejidad y variabilidad para Osman, quien sirve donde hay siete pueblos que no tienen tes\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/8uixEGrNR06NCNUDMP0if/bfd0b154de87c788d7552303b6782776/doc-12_4.jpg\",\"width\":497,\"height\":422,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:26.671Z"
@@ -10,10 +10,6 @@
   "description": "La adaptación a la cultura en España ha sido un desafío debido a su complejidad y variabilidad para Osman, quien sirve donde hay siete pueblos que no tienen tes",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/8uixEGrNR06NCNUDMP0if/bfd0b154de87c788d7552303b6782776/doc-12_4.jpg",
    "width": 497,
@@ -188,6 +184,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

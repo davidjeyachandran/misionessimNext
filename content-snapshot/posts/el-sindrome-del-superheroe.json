@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:22.945Z\"},\"slug\":\"el-sindrome-del-superheroe\",\"title\":\"El síndrome del superhéroe\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Aunque la Gran Comisión no es una opción sino un mandato de Dios para nosotros, la obediencia total a ésta no se ve reflejada en la Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65ELJ5uf5u3ILYzD62Sl7w/7068143d29a3807fbbe98a78282c029f/el_sindrome_del_superheroe.jpg\",\"width\":637,\"height\":334,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-sindrome-del-superheroe\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:22.945Z\"},\"slug\":\"el-sindrome-del-superheroe\",\"title\":\"El síndrome del superhéroe\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Aunque la Gran Comisión no es una opción sino un mandato de Dios para nosotros, la obediencia total a ésta no se ve reflejada en la Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/65ELJ5uf5u3ILYzD62Sl7w/7068143d29a3807fbbe98a78282c029f/el_sindrome_del_superheroe.jpg\",\"width\":637,\"height\":334,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-sindrome-del-superheroe\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:25:22.945Z"
@@ -10,10 +10,6 @@
   "description": "Aunque la Gran Comisión no es una opción sino un mandato de Dios para nosotros, la obediencia total a ésta no se ve reflejada en la Iglesia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/65ELJ5uf5u3ILYzD62Sl7w/7068143d29a3807fbbe98a78282c029f/el_sindrome_del_superheroe.jpg",
    "width": 637,
@@ -140,6 +136,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
   }
  }
 }

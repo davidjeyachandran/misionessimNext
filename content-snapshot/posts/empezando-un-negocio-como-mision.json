@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:55.206Z\"},\"slug\":\"empezando-un-negocio-como-mision\",\"title\":\"Empezando un Negocio Como Misión\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Empezar una compañía es complicado, consume tiempo y requiere más dinero de que fue previsto. Hacer esto en otros países rara vez es menos complicado, menos consumidor de tiempo ¡y nunca más predecible! Justin Forman, vice president of RightNow\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5GiovGDFOiBrE3fq5UsxCe/294b813ad95dfe947dfa8b427f7bf191/2015-10-BAMVAMOS-pdf.png\",\"width\":800,\"height\":514,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:55.206Z\"},\"slug\":\"empezando-un-negocio-como-mision\",\"title\":\"Empezando un Negocio Como Misión\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"Empezar una compañía es complicado, consume tiempo y requiere más dinero de que fue previsto. Hacer esto en otros países rara vez es menos complicado, menos consumidor de tiempo ¡y nunca más predecible! Justin Forman, vice president of RightNow\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5GiovGDFOiBrE3fq5UsxCe/294b813ad95dfe947dfa8b427f7bf191/2015-10-BAMVAMOS-pdf.png\",\"width\":800,\"height\":514,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:55.206Z"
@@ -10,6 +10,10 @@
   "description": "Empezar una compañía es complicado, consume tiempo y requiere más dinero de que fue previsto. Hacer esto en otros países rara vez es menos complicado, menos consumidor de tiempo ¡y nunca más predecible! Justin Forman, vice president of RightNow",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5GiovGDFOiBrE3fq5UsxCe/294b813ad95dfe947dfa8b427f7bf191/2015-10-BAMVAMOS-pdf.png",
    "width": 800,
@@ -226,10 +230,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
   }
  }
 }

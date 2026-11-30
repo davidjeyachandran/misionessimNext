@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:18.738Z\"},\"slug\":\"el-auto-sostenimiento-de-la-iglesia-si-es-posible\",\"title\":\"El auto sostenimiento de la iglesia sí es posible\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"El dinero y las misiones son un asunto más grande que simplemente qué hacer con la riqueza de los donantes. Si uno se concentra demasiado en qué hacer con la fuente de los fondos, el resultado puede ser que se diseñe una misionología basada en la fuente de los fondos. El resultado será una misionología “impulsada por los donantes”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sZTb0o6qoo0aL3RkSg63K/3f998eab4ef5e0a82564b0e5aa83cc66/2016-02-FondosVAMOS-pdf.png\",\"width\":611,\"height\":440,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:18.738Z\"},\"slug\":\"el-auto-sostenimiento-de-la-iglesia-si-es-posible\",\"title\":\"El auto sostenimiento de la iglesia sí es posible\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"El dinero y las misiones son un asunto más grande que simplemente qué hacer con la riqueza de los donantes. Si uno se concentra demasiado en qué hacer con la fuente de los fondos, el resultado puede ser que se diseñe una misionología basada en la fuente de los fondos. El resultado será una misionología “impulsada por los donantes”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sZTb0o6qoo0aL3RkSg63K/3f998eab4ef5e0a82564b0e5aa83cc66/2016-02-FondosVAMOS-pdf.png\",\"width\":611,\"height\":440,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:58:18.738Z"
@@ -10,10 +10,6 @@
   "description": "El dinero y las misiones son un asunto más grande que simplemente qué hacer con la riqueza de los donantes. Si uno se concentra demasiado en qué hacer con la fuente de los fondos, el resultado puede ser que se diseñe una misionología basada en la fuente de los fondos. El resultado será una misionología “impulsada por los donantes”.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/invirtiendo-en-la-eternidad",
-   "title": "Invirtiendo en la eternidad"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5sZTb0o6qoo0aL3RkSg63K/3f998eab4ef5e0a82564b0e5aa83cc66/2016-02-FondosVAMOS-pdf.png",
    "width": 611,
@@ -156,6 +152,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
   }
  }
 }

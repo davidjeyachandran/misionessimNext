@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:20.721Z\"},\"slug\":\"perfecciona-tu-ingles-para-el-campo-misionero\",\"title\":\"Perfecciona tu inglés para el campo misionero\",\"publishDate\":\"2022-09-01T00:16:00.000Z\",\"description\":\"Los misioneros latinos en el campo nos dicen que debemos animar a los candidatos a trabajar su inglés aún más de lo que ellos crean necesario.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5adzRFrx5UUeqGlBmzKISJ/8f455d0dc3c9716c23026814848de764/doc-16_5.jpg\",\"width\":803,\"height\":547,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:20.721Z\"},\"slug\":\"perfecciona-tu-ingles-para-el-campo-misionero\",\"title\":\"Perfecciona tu inglés para el campo misionero\",\"publishDate\":\"2022-09-01T00:16:00.000Z\",\"description\":\"Los misioneros latinos en el campo nos dicen que debemos animar a los candidatos a trabajar su inglés aún más de lo que ellos crean necesario.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5adzRFrx5UUeqGlBmzKISJ/8f455d0dc3c9716c23026814848de764/doc-16_5.jpg\",\"width\":803,\"height\":547,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:20.721Z"
@@ -10,10 +10,6 @@
   "description": "Los misioneros latinos en el campo nos dicen que debemos animar a los candidatos a trabajar su inglés aún más de lo que ellos crean necesario.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5adzRFrx5UUeqGlBmzKISJ/8f455d0dc3c9716c23026814848de764/doc-16_5.jpg",
    "width": 803,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

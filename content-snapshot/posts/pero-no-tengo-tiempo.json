@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:13.548Z\"},\"slug\":\"pero-no-tengo-tiempo\",\"title\":\"“Pero no tengo tiempo”\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Muchas veces podemos encontrarnos con cristianos que aseguran no tener suficiente tiempo para leer la Palabra.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4yBjcirKBNMhQEYO7Ogl7a/730164002b813e8da5a49f2e4ab11aca/pexels-valentin-antonucci-841286.jpg\",\"width\":5118,\"height\":2879,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:13.548Z\"},\"slug\":\"pero-no-tengo-tiempo\",\"title\":\"“Pero no tengo tiempo”\",\"publishDate\":\"2016-12-01T00:00:00.000Z\",\"description\":\"Muchas veces podemos encontrarnos con cristianos que aseguran no tener suficiente tiempo para leer la Palabra.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4yBjcirKBNMhQEYO7Ogl7a/730164002b813e8da5a49f2e4ab11aca/pexels-valentin-antonucci-841286.jpg\",\"width\":5118,\"height\":2879,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"3j2yA6Bp8NCtgv7bOtB45v\"},\"slug\":\"/mi-vida-espiritual\",\"title\":\"Mi Vida Espiritual \"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:01:13.548Z"
@@ -10,10 +10,6 @@
   "description": "Muchas veces podemos encontrarnos con cristianos que aseguran no tener suficiente tiempo para leer la Palabra.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mi-vida-espiritual",
-   "title": "Mi Vida Espiritual "
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4yBjcirKBNMhQEYO7Ogl7a/730164002b813e8da5a49f2e4ab11aca/pexels-valentin-antonucci-841286.jpg",
    "width": 5118,
@@ -68,6 +64,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mi-vida-espiritual",
+   "title": "Mi Vida Espiritual "
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:22.145Z\"},\"slug\":\"como-aprender-una-nueva-cultura\",\"title\":\"¿Cómo aprender una nueva cultura?\",\"publishDate\":\"2022-09-10T23:42:16.000Z\",\"description\":\"Dios valora las culturas y nosotros debemos hacerlo también. Despreciar a una cultura es despreciar a las personas y Dios quiere que sus hijos se amen entre sí y se valoren. Hay que ver su valor en la manera que las personas hacen sus cosas y viven sus vidas. Hay que recordar que hay una\",\"categories\":[\"Capacitación\",\"Idiomas\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3P171mqgOHt5imgfzp7eyC/7b66891213bec86d572fc23ca488eb1b/como-aprender-una-nueva-cultura.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:22.145Z\"},\"slug\":\"como-aprender-una-nueva-cultura\",\"title\":\"¿Cómo aprender una nueva cultura?\",\"publishDate\":\"2022-09-10T23:42:16.000Z\",\"description\":\"Dios valora las culturas y nosotros debemos hacerlo también. Despreciar a una cultura es despreciar a las personas y Dios quiere que sus hijos se amen entre sí y se valoren. Hay que ver su valor en la manera que las personas hacen sus cosas y viven sus vidas. Hay que recordar que hay una\",\"categories\":[\"Capacitación\",\"Idiomas\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3P171mqgOHt5imgfzp7eyC/7b66891213bec86d572fc23ca488eb1b/como-aprender-una-nueva-cultura.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:14:22.145Z"
@@ -14,10 +14,6 @@
    "Llamado"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3P171mqgOHt5imgfzp7eyC/7b66891213bec86d572fc23ca488eb1b/como-aprender-una-nueva-cultura.jpg",
    "width": 1280,
@@ -564,6 +560,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

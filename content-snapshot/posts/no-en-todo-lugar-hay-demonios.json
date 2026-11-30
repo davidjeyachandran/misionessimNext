@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:46.694Z\"},\"slug\":\"no-en-todo-lugar-hay-demonios\",\"title\":\"No en todo lugar hay demonios\",\"publishDate\":\"2026-03-01T00:21:00.000Z\",\"description\":\"No es correcto pensar que se encuentran demonios en todo lugar; tampoco es así.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/45ihAocwS83KIOYEa6BRlU/2544b1485df59646efbbec0c14bc0e83/doc-21_3.jpg\",\"width\":794,\"height\":534,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:46.694Z\"},\"slug\":\"no-en-todo-lugar-hay-demonios\",\"title\":\"No en todo lugar hay demonios\",\"publishDate\":\"2026-03-01T00:21:00.000Z\",\"description\":\"No es correcto pensar que se encuentran demonios en todo lugar; tampoco es así.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/45ihAocwS83KIOYEa6BRlU/2544b1485df59646efbbec0c14bc0e83/doc-21_3.jpg\",\"width\":794,\"height\":534,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:46.694Z"
@@ -10,10 +10,6 @@
   "description": "No es correcto pensar que se encuentran demonios en todo lugar; tampoco es así.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/45ihAocwS83KIOYEa6BRlU/2544b1485df59646efbbec0c14bc0e83/doc-21_3.jpg",
    "width": 794,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
   }
  }
 }

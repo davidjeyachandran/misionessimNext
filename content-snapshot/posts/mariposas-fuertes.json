@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:56.705Z\"},\"slug\":\"mariposas-fuertes\",\"title\":\"Mariposas fuertes\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una mujer soltera latina regresó del campo misionero y se experimentó un choque grande al regresar con su familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/67eeMdi6BLNzzvEcQkcfZk/4edf031c20c63e90e095c32618ec67eb/pexels-jennifer-murray-1067202.jpg\",\"width\":3648,\"height\":5472,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:56.705Z\"},\"slug\":\"mariposas-fuertes\",\"title\":\"Mariposas fuertes\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una mujer soltera latina regresó del campo misionero y se experimentó un choque grande al regresar con su familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/67eeMdi6BLNzzvEcQkcfZk/4edf031c20c63e90e095c32618ec67eb/pexels-jennifer-murray-1067202.jpg\",\"width\":3648,\"height\":5472,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:39:56.705Z"
@@ -10,10 +10,6 @@
   "description": "Una mujer soltera latina regresó del campo misionero y se experimentó un choque grande al regresar con su familia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/67eeMdi6BLNzzvEcQkcfZk/4edf031c20c63e90e095c32618ec67eb/pexels-jennifer-murray-1067202.jpg",
    "width": 3648,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
   }
  }
 }

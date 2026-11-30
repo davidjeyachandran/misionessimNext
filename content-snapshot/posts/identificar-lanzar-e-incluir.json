@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:59.171Z\"},\"slug\":\"identificar-lanzar-e-incluir\",\"title\":\"Identificar, lanzar e incluir\",\"publishDate\":\"2025-03-01T00:06:00.000Z\",\"description\":\"- La iglesia de Antioquía sabiamente envió (bajo la dirección del Espíritu Santo) a un evangelista (Saulo) y a un reconciliador (Bernabé) cuando llegó el moment\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/E5ck4VJzB5rqM2WG9BqDp/122c9c18409c5672e5e000e43d8470dc/doc-6_3.jpg\",\"width\":205,\"height\":309,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:59.171Z\"},\"slug\":\"identificar-lanzar-e-incluir\",\"title\":\"Identificar, lanzar e incluir\",\"publishDate\":\"2025-03-01T00:06:00.000Z\",\"description\":\"- La iglesia de Antioquía sabiamente envió (bajo la dirección del Espíritu Santo) a un evangelista (Saulo) y a un reconciliador (Bernabé) cuando llegó el moment\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/E5ck4VJzB5rqM2WG9BqDp/122c9c18409c5672e5e000e43d8470dc/doc-6_3.jpg\",\"width\":205,\"height\":309,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:31:59.171Z"
@@ -10,6 +10,10 @@
   "description": "- La iglesia de Antioquía sabiamente envió (bajo la dirección del Espíritu Santo) a un evangelista (Saulo) y a un reconciliador (Bernabé) cuando llegó el moment",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/E5ck4VJzB5rqM2WG9BqDp/122c9c18409c5672e5e000e43d8470dc/doc-6_3.jpg",
    "width": 205,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

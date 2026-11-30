@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:11.390Z\"},\"slug\":\"invirtiendo-en-lo-ultimo-de-la-tierra\",\"title\":\"Invirtiendo en lo último de la tierra\",\"publishDate\":\"2022-12-01T00:05:00.000Z\",\"description\":\"Siempre dejamos lo mínimo para la obra de Dios o a veces creemos que la obra de Dios está solamente dentro de la iglesia local.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pAhJBlWAgC6iXK62drndV/c8fc737433cbe6522cfacc4bd231ab9f/doc-5_6.jpg\",\"width\":332,\"height\":234,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:11.390Z\"},\"slug\":\"invirtiendo-en-lo-ultimo-de-la-tierra\",\"title\":\"Invirtiendo en lo último de la tierra\",\"publishDate\":\"2022-12-01T00:05:00.000Z\",\"description\":\"Siempre dejamos lo mínimo para la obra de Dios o a veces creemos que la obra de Dios está solamente dentro de la iglesia local.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5pAhJBlWAgC6iXK62drndV/c8fc737433cbe6522cfacc4bd231ab9f/doc-5_6.jpg\",\"width\":332,\"height\":234,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:11.390Z"
@@ -10,10 +10,6 @@
   "description": "Siempre dejamos lo mínimo para la obra de Dios o a veces creemos que la obra de Dios está solamente dentro de la iglesia local.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5pAhJBlWAgC6iXK62drndV/c8fc737433cbe6522cfacc4bd231ab9f/doc-5_6.jpg",
    "width": 332,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

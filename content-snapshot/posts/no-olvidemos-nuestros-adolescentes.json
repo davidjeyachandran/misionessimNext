@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:12.765Z\"},\"slug\":\"no-olvidemos-nuestros-adolescentes\",\"title\":\"No olvidemos nuestros adolescentes\",\"publishDate\":\"2024-03-01T00:38:00.000Z\",\"description\":\"Hay que discipular a los adolescentes a desarrollar sus dones y descubrir su rol en el Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ug91Sk98N9tinG2mr0Zuk/5a99d176478feee72bd3d6535d5078f9/doc-38_5.jpg\",\"width\":796,\"height\":555,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:12.765Z\"},\"slug\":\"no-olvidemos-nuestros-adolescentes\",\"title\":\"No olvidemos nuestros adolescentes\",\"publishDate\":\"2024-03-01T00:38:00.000Z\",\"description\":\"Hay que discipular a los adolescentes a desarrollar sus dones y descubrir su rol en el Reino de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ug91Sk98N9tinG2mr0Zuk/5a99d176478feee72bd3d6535d5078f9/doc-38_5.jpg\",\"width\":796,\"height\":555,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:12.765Z"
@@ -10,6 +10,10 @@
   "description": "Hay que discipular a los adolescentes a desarrollar sus dones y descubrir su rol en el Reino de Dios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3ug91Sk98N9tinG2mr0Zuk/5a99d176478feee72bd3d6535d5078f9/doc-38_5.jpg",
    "width": 796,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

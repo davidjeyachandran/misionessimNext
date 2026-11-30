@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:50.147Z\"},\"slug\":\"mas-alla-del-conflicto-discernimiento-espiritual-en-la-mision\",\"title\":\"Más allá del conflicto: discernimiento espiritual en la misión\",\"publishDate\":\"2026-03-01T00:28:00.000Z\",\"description\":\"El avance del Evangelio requiere discernimiento espiritual para distinguir entre obstáculos humanos y oposición demoníaca.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11zdESk84KiJBShPrW8eOq/dce3315c75f3c329ae9cbde4fd7c3e04/doc-28_6.jpg\",\"width\":1012,\"height\":1108,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:50.147Z\"},\"slug\":\"mas-alla-del-conflicto-discernimiento-espiritual-en-la-mision\",\"title\":\"Más allá del conflicto: discernimiento espiritual en la misión\",\"publishDate\":\"2026-03-01T00:28:00.000Z\",\"description\":\"El avance del Evangelio requiere discernimiento espiritual para distinguir entre obstáculos humanos y oposición demoníaca.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11zdESk84KiJBShPrW8eOq/dce3315c75f3c329ae9cbde4fd7c3e04/doc-28_6.jpg\",\"width\":1012,\"height\":1108,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:50.147Z"
@@ -10,6 +10,10 @@
   "description": "El avance del Evangelio requiere discernimiento espiritual para distinguir entre obstáculos humanos y oposición demoníaca.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/11zdESk84KiJBShPrW8eOq/dce3315c75f3c329ae9cbde4fd7c3e04/doc-28_6.jpg",
    "width": 1012,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

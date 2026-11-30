@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:18.641Z\"},\"slug\":\"el-dinero-no-es-el-enfoque\",\"title\":\"El dinero no es el enfoque\",\"publishDate\":\"2022-12-01T00:20:00.000Z\",\"description\":\"Nydia Schmidt ha sido parte del ministerio Wycliffe desde 1999, colaborando en apoyo administrativo y traductores y el área de Recursos Humanos,\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5EIin6MJ3UkCdSJBTDxhDi/0deeea5060a765e0a666547a50f0aa9f/doc-20_3.jpg\",\"width\":376,\"height\":267,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:18.641Z\"},\"slug\":\"el-dinero-no-es-el-enfoque\",\"title\":\"El dinero no es el enfoque\",\"publishDate\":\"2022-12-01T00:20:00.000Z\",\"description\":\"Nydia Schmidt ha sido parte del ministerio Wycliffe desde 1999, colaborando en apoyo administrativo y traductores y el área de Recursos Humanos,\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5EIin6MJ3UkCdSJBTDxhDi/0deeea5060a765e0a666547a50f0aa9f/doc-20_3.jpg\",\"width\":376,\"height\":267,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:18.641Z"
@@ -10,10 +10,6 @@
   "description": "Nydia Schmidt ha sido parte del ministerio Wycliffe desde 1999, colaborando en apoyo administrativo y traductores y el área de Recursos Humanos,",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5EIin6MJ3UkCdSJBTDxhDi/0deeea5060a765e0a666547a50f0aa9f/doc-20_3.jpg",
    "width": 376,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

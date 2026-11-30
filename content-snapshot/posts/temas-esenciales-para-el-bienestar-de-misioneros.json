@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:59.676Z\"},\"slug\":\"temas-esenciales-para-el-bienestar-de-misioneros\",\"title\":\"Temas esenciales para el bienestar de misioneros\",\"publishDate\":\"2025-03-01T00:07:00.000Z\",\"description\":\"El cuidado integral del misionero abarca varios aspectos esenciales para su bienestar y efectividad en el campo. Aquí te menciono algunos temas importantes:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FIrutfCntrmI1Mdem005u/338a07ebe0bc182c9d2471b954ab4194/doc-7_3.jpg\",\"width\":608,\"height\":416,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:31:59.676Z\"},\"slug\":\"temas-esenciales-para-el-bienestar-de-misioneros\",\"title\":\"Temas esenciales para el bienestar de misioneros\",\"publishDate\":\"2025-03-01T00:07:00.000Z\",\"description\":\"El cuidado integral del misionero abarca varios aspectos esenciales para su bienestar y efectividad en el campo. Aquí te menciono algunos temas importantes:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FIrutfCntrmI1Mdem005u/338a07ebe0bc182c9d2471b954ab4194/doc-7_3.jpg\",\"width\":608,\"height\":416,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:31:59.676Z"
@@ -10,10 +10,6 @@
   "description": "El cuidado integral del misionero abarca varios aspectos esenciales para su bienestar y efectividad en el campo. Aquí te menciono algunos temas importantes:",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2FIrutfCntrmI1Mdem005u/338a07ebe0bc182c9d2471b954ab4194/doc-7_3.jpg",
    "width": 608,
@@ -236,6 +232,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

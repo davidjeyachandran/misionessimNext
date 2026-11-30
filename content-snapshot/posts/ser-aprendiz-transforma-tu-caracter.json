@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:37.444Z\"},\"slug\":\"ser-aprendiz-transforma-tu-caracter\",\"title\":\"Ser aprendiz transforma tu carácter\",\"publishDate\":\"2025-09-01T00:14:00.000Z\",\"description\":\"Más que un requisito impuesto por tu agencia o iglesia, la actitud de aprendiz es una decisión personal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5kiKw9dEmFxMFbksLpa1of/1fdc35845bd38355c70f86af3e99baea/doc-14_4.jpg\",\"width\":278,\"height\":393,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:37.444Z\"},\"slug\":\"ser-aprendiz-transforma-tu-caracter\",\"title\":\"Ser aprendiz transforma tu carácter\",\"publishDate\":\"2025-09-01T00:14:00.000Z\",\"description\":\"Más que un requisito impuesto por tu agencia o iglesia, la actitud de aprendiz es una decisión personal.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5kiKw9dEmFxMFbksLpa1of/1fdc35845bd38355c70f86af3e99baea/doc-14_4.jpg\",\"width\":278,\"height\":393,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:37.444Z"
@@ -10,6 +10,10 @@
   "description": "Más que un requisito impuesto por tu agencia o iglesia, la actitud de aprendiz es una decisión personal.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5kiKw9dEmFxMFbksLpa1of/1fdc35845bd38355c70f86af3e99baea/doc-14_4.jpg",
    "width": 278,
@@ -76,10 +80,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
   }
  }
 }

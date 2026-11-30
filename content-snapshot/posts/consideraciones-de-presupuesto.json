@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:23.355Z\"},\"slug\":\"consideraciones-de-presupuesto\",\"title\":\"Consideraciones de presupuesto\",\"publishDate\":\"2022-12-01T00:28:00.000Z\",\"description\":\"Velamos por un fondo previsional de pensiones, de la salud y de un seguro de vida para el misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2NafA4Xk1yaJeONd4yJAZW/ee7c0cc95668287b8d66de3c0d7f3860/doc-28_6.jpg\",\"width\":174,\"height\":240,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:23.355Z\"},\"slug\":\"consideraciones-de-presupuesto\",\"title\":\"Consideraciones de presupuesto\",\"publishDate\":\"2022-12-01T00:28:00.000Z\",\"description\":\"Velamos por un fondo previsional de pensiones, de la salud y de un seguro de vida para el misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2NafA4Xk1yaJeONd4yJAZW/ee7c0cc95668287b8d66de3c0d7f3860/doc-28_6.jpg\",\"width\":174,\"height\":240,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:23.355Z"
@@ -10,10 +10,6 @@
   "description": "Velamos por un fondo previsional de pensiones, de la salud y de un seguro de vida para el misionero.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2NafA4Xk1yaJeONd4yJAZW/ee7c0cc95668287b8d66de3c0d7f3860/doc-28_6.jpg",
    "width": 174,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

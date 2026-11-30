@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:52.409Z\"},\"slug\":\"guiados-por-la-necesidad-no-por-la-preferencia\",\"title\":\"Guiados por la necesidad, no por la preferencia\",\"publishDate\":\"2026-06-01T00:07:00.000Z\",\"description\":\"Lo que puedo comprender es que hoy muchas personas quieren ir adonde desean, pero el llamado macedonio nos recuerda que es el Señor quién, por medio del Espírit\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/AcE6t7Xh2GGMHTYuBVFUV/cce200e023336fa5fe958a1ce3209c2c/doc-7_5.jpg\",\"width\":794,\"height\":719,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:52.409Z\"},\"slug\":\"guiados-por-la-necesidad-no-por-la-preferencia\",\"title\":\"Guiados por la necesidad, no por la preferencia\",\"publishDate\":\"2026-06-01T00:07:00.000Z\",\"description\":\"Lo que puedo comprender es que hoy muchas personas quieren ir adonde desean, pero el llamado macedonio nos recuerda que es el Señor quién, por medio del Espírit\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/AcE6t7Xh2GGMHTYuBVFUV/cce200e023336fa5fe958a1ce3209c2c/doc-7_5.jpg\",\"width\":794,\"height\":719,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:26:52.409Z"
@@ -10,10 +10,6 @@
   "description": "Lo que puedo comprender es que hoy muchas personas quieren ir adonde desean, pero el llamado macedonio nos recuerda que es el Señor quién, por medio del Espírit",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/AcE6t7Xh2GGMHTYuBVFUV/cce200e023336fa5fe958a1ce3209c2c/doc-7_5.jpg",
    "width": 794,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
   }
  }
 }

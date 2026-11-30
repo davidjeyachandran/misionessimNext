@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:27.736Z\"},\"slug\":\"primero-y-solo-jerusalen\",\"title\":\"Primero y solo Jerusalén\",\"publishDate\":\"2012-03-01T00:03:00.000Z\",\"description\":\"Es muy común escuchar a los pastores decir: “¿por qué quieres ir a otro país para evangelizar si acá en nuestro país hay tanta necesidad de Cristo?” Esto sucede\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lepaeMsxfSoe9fT4u0mJF/4c6f4b2448d7187418222287c9895610/doc-3_3.jpg\",\"width\":851,\"height\":623,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:27.736Z\"},\"slug\":\"primero-y-solo-jerusalen\",\"title\":\"Primero y solo Jerusalén\",\"publishDate\":\"2012-03-01T00:03:00.000Z\",\"description\":\"Es muy común escuchar a los pastores decir: “¿por qué quieres ir a otro país para evangelizar si acá en nuestro país hay tanta necesidad de Cristo?” Esto sucede\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lepaeMsxfSoe9fT4u0mJF/4c6f4b2448d7187418222287c9895610/doc-3_3.jpg\",\"width\":851,\"height\":623,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:27.736Z"
@@ -10,10 +10,6 @@
   "description": "Es muy común escuchar a los pastores decir: “¿por qué quieres ir a otro país para evangelizar si acá en nuestro país hay tanta necesidad de Cristo?” Esto sucede",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/de-pastor-pastor",
-   "title": "De Pastor a Pastor"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3lepaeMsxfSoe9fT4u0mJF/4c6f4b2448d7187418222287c9895610/doc-3_3.jpg",
    "width": 851,
@@ -176,6 +172,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
   }
  }
 }

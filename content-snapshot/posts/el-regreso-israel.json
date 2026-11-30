@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:25.828Z\"},\"slug\":\"el-regreso-israel\",\"title\":\"El regreso a Israel\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"El mayor signo profético de los últimos días es, sin duda, el regreso de los judíos a la tierra de Israel. “No hay un solo período de tiempo desde los días de Jesús, donde se hayan cumplido más profecías bíblicas como el que tú y yo estamos viviendo en este momento”, dijo Manfred Nochomowitz, sirviendo con Ministerios EMET.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6SRVO1qsXDZ0kiRaHr0PfS/9261e15d4830fa6caed9c1d1ae5ae930/avioin.png\",\"width\":265,\"height\":254,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-regreso-israel\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:25.828Z\"},\"slug\":\"el-regreso-israel\",\"title\":\"El regreso a Israel\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"El mayor signo profético de los últimos días es, sin duda, el regreso de los judíos a la tierra de Israel. “No hay un solo período de tiempo desde los días de Jesús, donde se hayan cumplido más profecías bíblicas como el que tú y yo estamos viviendo en este momento”, dijo Manfred Nochomowitz, sirviendo con Ministerios EMET.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6SRVO1qsXDZ0kiRaHr0PfS/9261e15d4830fa6caed9c1d1ae5ae930/avioin.png\",\"width\":265,\"height\":254,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-regreso-israel\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:21:25.828Z"
@@ -10,10 +10,6 @@
   "description": "El mayor signo profético de los últimos días es, sin duda, el regreso de los judíos a la tierra de Israel. “No hay un solo período de tiempo desde los días de Jesús, donde se hayan cumplido más profecías bíblicas como el que tú y yo estamos viviendo en este momento”, dijo Manfred Nochomowitz, sirviendo con Ministerios EMET.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6SRVO1qsXDZ0kiRaHr0PfS/9261e15d4830fa6caed9c1d1ae5ae930/avioin.png",
    "width": 265,
@@ -68,6 +64,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
   }
  }
 }

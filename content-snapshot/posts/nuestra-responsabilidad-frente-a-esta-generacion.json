@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.072Z\"},\"slug\":\"nuestra-responsabilidad-frente-a-esta-generacion\",\"title\":\"Nuestra responsabilidad frente a esta generación\",\"publishDate\":\"2013-08-01T00:04:00.000Z\",\"description\":\"Los jóvenes latinoamericanos aprenden a través de los diferentes medios de comunicación (televisión, películas, internet y redes sociales) acerca de qué signifi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2weJoU9f8w5X3f0DTk7E8V/83ea93b587ee607e686c18f32fb537b4/doc-4_3.jpg\",\"width\":362,\"height\":542,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.072Z\"},\"slug\":\"nuestra-responsabilidad-frente-a-esta-generacion\",\"title\":\"Nuestra responsabilidad frente a esta generación\",\"publishDate\":\"2013-08-01T00:04:00.000Z\",\"description\":\"Los jóvenes latinoamericanos aprenden a través de los diferentes medios de comunicación (televisión, películas, internet y redes sociales) acerca de qué signifi\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2weJoU9f8w5X3f0DTk7E8V/83ea93b587ee607e686c18f32fb537b4/doc-4_3.jpg\",\"width\":362,\"height\":542,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:26.072Z"
@@ -10,10 +10,6 @@
   "description": "Los jóvenes latinoamericanos aprenden a través de los diferentes medios de comunicación (televisión, películas, internet y redes sociales) acerca de qué signifi",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2weJoU9f8w5X3f0DTk7E8V/83ea93b587ee607e686c18f32fb537b4/doc-4_3.jpg",
    "width": 362,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
   }
  }
 }

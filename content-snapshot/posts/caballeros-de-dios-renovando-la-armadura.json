@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:20.580Z\"},\"slug\":\"caballeros-de-dios-renovando-la-armadura\",\"title\":\"Caballeros de Dios: renovando la armadura\",\"publishDate\":\"2013-10-01T00:07:00.000Z\",\"description\":\"Vivimos en una época donde el activismo está en todas partes aún en la vida de los hijos de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2WGchiH8k3N5RZsMmWWhwj/615d633b3b4a18fb9e4cdd6d84e20c0c/doc-7_3.jpg\",\"width\":358,\"height\":724,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:20.580Z\"},\"slug\":\"caballeros-de-dios-renovando-la-armadura\",\"title\":\"Caballeros de Dios: renovando la armadura\",\"publishDate\":\"2013-10-01T00:07:00.000Z\",\"description\":\"Vivimos en una época donde el activismo está en todas partes aún en la vida de los hijos de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2WGchiH8k3N5RZsMmWWhwj/615d633b3b4a18fb9e4cdd6d84e20c0c/doc-7_3.jpg\",\"width\":358,\"height\":724,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:20.580Z"
@@ -10,10 +10,6 @@
   "description": "Vivimos en una época donde el activismo está en todas partes aún en la vida de los hijos de Dios.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2WGchiH8k3N5RZsMmWWhwj/615d633b3b4a18fb9e4cdd6d84e20c0c/doc-7_3.jpg",
    "width": 358,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

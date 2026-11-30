@@ -1,0 +1,133 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:23.000Z\"},\"slug\":\"consejos-para-nuevos-misioneros\",\"title\":\"Consejos para nuevos misioneros\",\"publishDate\":\"2026-12-01T00:26:00.000Z\",\"description\":\"Gio, director de SIM Latinoamérica, nos ofrece varios puntos a considerar:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6D9sM7MHcqQkwpP7fo5yfi/ecaf117851a487368c52ad4ce2cd0727/doc-26_4.jpg\",\"width\":1204,\"height\":661,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:23.000Z"
+  },
+  "slug": "consejos-para-nuevos-misioneros",
+  "title": "Consejos para nuevos misioneros",
+  "publishDate": "2026-12-01T00:26:00.000Z",
+  "description": "Gio, director de SIM Latinoamérica, nos ofrece varios puntos a considerar:",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/6D9sM7MHcqQkwpP7fo5yfi/ecaf117851a487368c52ad4ce2cd0727/doc-26_4.jpg",
+   "width": 1204,
+   "height": 661,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamérica, nos ofrece varios puntos a considerar:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Pongan atención a las expectativas que la organización misionera tiene para el arranque de su ministerio, pues son más balanceadas que las de uno que no tiene experiencia de campo. Sigan instrucciones, no crean que ya lo saben todo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Acepten la crítica constructiva. No se cierren a aprender de otros.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Busquen amistades locales reales, así como amistades de extranjeros que sirven como ustedes.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• No trabajen solos. Dios ya ha estado obrando en el lugar mucho antes de que llegaras. Busquen lo que Dios ya está haciendo y únanse.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Encuentren al cuerpo de Cristo en su lugar de servicio y, si tienen necesidad, pidan apoyo. Para eso está el cuerpo de Cristo. No esperen a que les pregunten: pidan ayuda si la necesitan. Participen de la comunión de los creyentes en su área. Vayan a una iglesia local y alégrense en el Señor con los creyentes. Dejen que sus dones los bendigan y bendíganles con los suyos también. Si por la estrategia de trabajo la relación con la iglesia nacional puede verse afectada, busquen una iglesia un poco más lejana en la que puedan participar.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Honren el tiempo del ministerio de aprendizaje de idioma. La experiencia misionera sin el idioma local nunca se va a comparar con la experiencia con dominio del idioma. Será más profunda, más íntima, más real.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "• Evalúen constantemente el bienestar de la familia. Platiquen de todo con su cónyuge. No dejen de hablar, de preguntarse cómo están en la experiencia de vida, qué puede mejorar y si hay necesidad de parar o regresar a reevaluar sin cargos de culpabilidad. Si algo les preocupa o afecta, deben hablar y no caer en la trampa de la vergüenza ni pensar que le están fallando a Dios o que están fracasando. Busquen ayuda si es necesario. Hoy día hay muchas formas de encontrar apoyo del cuerpo de Cristo, local o internacional, especialmente a través de su organización misionera. El precio de no hacerlo constantemente es demasiado grande.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

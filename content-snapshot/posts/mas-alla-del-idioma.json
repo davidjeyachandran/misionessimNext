@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:30.586Z\"},\"slug\":\"mas-alla-del-idioma\",\"title\":\"Más allá del idioma\",\"publishDate\":\"2022-09-01T00:29:00.000Z\",\"description\":\"“Nuestro mundo nunca ha estado más conectado, pero nunca nos hemos entendido tan mal”, dijo Ruth Nolen, directora de programas internaciones de Conexion Trainin\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1J3hI1X2RoGVEnLUg3RasG/9595e5376f892d3f3b3b1afecc98ae57/doc-29_3.jpg\",\"width\":275,\"height\":345,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:30.586Z\"},\"slug\":\"mas-alla-del-idioma\",\"title\":\"Más allá del idioma\",\"publishDate\":\"2022-09-01T00:29:00.000Z\",\"description\":\"“Nuestro mundo nunca ha estado más conectado, pero nunca nos hemos entendido tan mal”, dijo Ruth Nolen, directora de programas internaciones de Conexion Trainin\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1J3hI1X2RoGVEnLUg3RasG/9595e5376f892d3f3b3b1afecc98ae57/doc-29_3.jpg\",\"width\":275,\"height\":345,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:30.586Z"
@@ -10,10 +10,6 @@
   "description": "“Nuestro mundo nunca ha estado más conectado, pero nunca nos hemos entendido tan mal”, dijo Ruth Nolen, directora de programas internaciones de Conexion Trainin",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1J3hI1X2RoGVEnLUg3RasG/9595e5376f892d3f3b3b1afecc98ae57/doc-29_3.jpg",
    "width": 275,
@@ -200,6 +196,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

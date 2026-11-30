@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:39.625Z\"},\"slug\":\"un-riesgo-necesario\",\"title\":\"Un riesgo necesario\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Contextualizar de forma apropiada es uno de los mejores antídotos para el sincretismo. Líderazgo de SIM\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vaaDELq8RnTRKogEDI4ki/d95c2a1f2d270d5f6983a921ee5d17e4/pexels-martin-449609.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:39.625Z\"},\"slug\":\"un-riesgo-necesario\",\"title\":\"Un riesgo necesario\",\"publishDate\":\"2016-10-01T00:00:00.000Z\",\"description\":\"Contextualizar de forma apropiada es uno de los mejores antídotos para el sincretismo. Líderazgo de SIM\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vaaDELq8RnTRKogEDI4ki/d95c2a1f2d270d5f6983a921ee5d17e4/pexels-martin-449609.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1UueeklBbmSrbvAacJXtZN\"},\"slug\":\"/la-contextualizacion\",\"title\":\"La contextualización \"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:00:39.625Z"
@@ -10,10 +10,6 @@
   "description": "Contextualizar de forma apropiada es uno de los mejores antídotos para el sincretismo. Líderazgo de SIM",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-contextualizacion",
-   "title": "La contextualización "
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6vaaDELq8RnTRKogEDI4ki/d95c2a1f2d270d5f6983a921ee5d17e4/pexels-martin-449609.jpg",
    "width": 6000,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-contextualizacion",
+   "title": "La contextualización "
   }
  }
 }

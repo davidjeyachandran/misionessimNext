@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:36.575Z\"},\"slug\":\"gane-un-debate-pero-perdi-mi-corazon\",\"title\":\"Gané un debate, pero perdí mi corazón\",\"publishDate\":\"2021-11-02T21:06:13.000Z\",\"description\":\"Con mucha vergüenza y sinceridad contaré una anécdota que espero sirva para la reflexión. En mis primeros meses cursando algunos estudios en apologética en una organización internacional, fui encontrando un mundo fascinante. Y caí en el uso inadecuado de esta herramienta y afloró en mí en “cristiano superior”. Recuerdo una vez haber ingresado a Facebook,\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QTNDDWi96YkTBSMLY1fN4/f1f4865e9f064e3b0f1d051369f31b09/gane-un-debate-pero-perdi-mi-corazon.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:36.575Z\"},\"slug\":\"gane-un-debate-pero-perdi-mi-corazon\",\"title\":\"Gané un debate, pero perdí mi corazón\",\"publishDate\":\"2021-11-02T21:06:13.000Z\",\"description\":\"Con mucha vergüenza y sinceridad contaré una anécdota que espero sirva para la reflexión. En mis primeros meses cursando algunos estudios en apologética en una organización internacional, fui encontrando un mundo fascinante. Y caí en el uso inadecuado de esta herramienta y afloró en mí en “cristiano superior”. Recuerdo una vez haber ingresado a Facebook,\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QTNDDWi96YkTBSMLY1fN4/f1f4865e9f064e3b0f1d051369f31b09/gane-un-debate-pero-perdi-mi-corazon.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:36.575Z"
@@ -13,6 +13,10 @@
    "Misión Urbana"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5QTNDDWi96YkTBSMLY1fN4/f1f4865e9f064e3b0f1d051369f31b09/gane-un-debate-pero-perdi-mi-corazon.jpg",
    "width": 1280,
@@ -249,10 +253,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

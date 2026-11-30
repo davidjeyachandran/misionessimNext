@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:43.101Z\"},\"slug\":\"cruzando-la-meta-con-fidelidad\",\"title\":\"Cruzando la meta con fidelidad\",\"publishDate\":\"2023-03-01T00:04:00.000Z\",\"description\":\"Acabar la carrera es cruzar la meta satisfactoriamente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6srU0zj4SQUdbRqIEjOFrK/4bb2440a83001c9103385022f8d332de/doc-4_3.jpg\",\"width\":430,\"height\":242,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:43.101Z\"},\"slug\":\"cruzando-la-meta-con-fidelidad\",\"title\":\"Cruzando la meta con fidelidad\",\"publishDate\":\"2023-03-01T00:04:00.000Z\",\"description\":\"Acabar la carrera es cruzar la meta satisfactoriamente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6srU0zj4SQUdbRqIEjOFrK/4bb2440a83001c9103385022f8d332de/doc-4_3.jpg\",\"width\":430,\"height\":242,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:43.101Z"
@@ -10,10 +10,6 @@
   "description": "Acabar la carrera es cruzar la meta satisfactoriamente.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6srU0zj4SQUdbRqIEjOFrK/4bb2440a83001c9103385022f8d332de/doc-4_3.jpg",
    "width": 430,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
   }
  }
 }

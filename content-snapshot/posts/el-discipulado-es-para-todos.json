@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:04.312Z\"},\"slug\":\"el-discipulado-es-para-todos\",\"title\":\"El Discipulado es para Todos\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"Jesús invirtió casi el 85% de Su tiempo de ministerio con Sus discípulos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6eX2smKvcFpjOESTvgSJ5c/3c71c580ec2c1400f9cea574f797dbd7/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":414,\"height\":443,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:04.312Z\"},\"slug\":\"el-discipulado-es-para-todos\",\"title\":\"El Discipulado es para Todos\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"Jesús invirtió casi el 85% de Su tiempo de ministerio con Sus discípulos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6eX2smKvcFpjOESTvgSJ5c/3c71c580ec2c1400f9cea574f797dbd7/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":414,\"height\":443,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:43:04.312Z"
@@ -10,10 +10,6 @@
   "description": "Jesús invirtió casi el 85% de Su tiempo de ministerio con Sus discípulos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/el-discipulado",
-   "title": "El Discipulado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6eX2smKvcFpjOESTvgSJ5c/3c71c580ec2c1400f9cea574f797dbd7/2014-01-DiscipuladoVAMOS-pdf.png",
    "width": 414,
@@ -188,6 +184,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
   }
  }
 }

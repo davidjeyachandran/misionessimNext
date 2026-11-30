@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:42.967Z\"},\"slug\":\"al-judio-primero\",\"title\":\"“Al judío primero…”\",\"publishDate\":\"2020-01-29T16:29:53.000Z\",\"description\":\"Aun cuando existan distintas opiniones sobre la obra misionera entre judíos, las Escrituras dan los fundamentos en Juan 14: 6 y Hechos 4:12, que la salvación es para todas las naciones y se encuentra solo en Cristo. “Para los cristianos saber que Cristo es la única manera de ser salvo y luego no proclamar el\",\"categories\":[\"Llamado\",\"Misiones transculturales\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cJEHITUoh54pRMCcW1Gbx/faaab5ce8faaf210d11df4942bcb6b52/al-judio-primero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:42.967Z\"},\"slug\":\"al-judio-primero\",\"title\":\"“Al judío primero…”\",\"publishDate\":\"2020-01-29T16:29:53.000Z\",\"description\":\"Aun cuando existan distintas opiniones sobre la obra misionera entre judíos, las Escrituras dan los fundamentos en Juan 14: 6 y Hechos 4:12, que la salvación es para todas las naciones y se encuentra solo en Cristo. “Para los cristianos saber que Cristo es la única manera de ser salvo y luego no proclamar el\",\"categories\":[\"Llamado\",\"Misiones transculturales\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cJEHITUoh54pRMCcW1Gbx/faaab5ce8faaf210d11df4942bcb6b52/al-judio-primero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:13:42.967Z"
@@ -14,10 +14,6 @@
    "Religiones del mundo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6cJEHITUoh54pRMCcW1Gbx/faaab5ce8faaf210d11df4942bcb6b52/al-judio-primero.jpg",
    "width": 1280,
@@ -120,6 +116,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
   }
  }
 }

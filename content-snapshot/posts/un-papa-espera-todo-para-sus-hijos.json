@@ -1,0 +1,97 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:17.493Z\"},\"slug\":\"un-papa-espera-todo-para-sus-hijos\",\"title\":\"Un papá espera todo para sus hijos\",\"publishDate\":\"2026-12-01T00:14:00.000Z\",\"description\":\"Durante mis años de universidad conocí a personas del Cuerno de África y a hijos de misioneros que habían vivido allí.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wYVdltJrQi4C56vDJlAwS/08a6c8c2b906506694dd78593175974d/doc-14_4.jpg\",\"width\":400,\"height\":286,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:17.493Z"
+  },
+  "slug": "un-papa-espera-todo-para-sus-hijos",
+  "title": "Un papá espera todo para sus hijos",
+  "publishDate": "2026-12-01T00:14:00.000Z",
+  "description": "Durante mis años de universidad conocí a personas del Cuerno de África y a hijos de misioneros que habían vivido allí.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/3wYVdltJrQi4C56vDJlAwS/08a6c8c2b906506694dd78593175974d/doc-14_4.jpg",
+   "width": 400,
+   "height": 286,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Durante mis años de universidad conocí a personas del Cuerno de África y a hijos de misioneros que habían vivido allí. Sus historias, junto con noticias mundiales y lecturas personales, moldearon mis expectativas iniciales. La realidad que enfrentamos incluía la hambruna en Etiopía, la escasez de productos básicos, problemas de salud y recursos médicos limitados, además de vacunas y medicamentos desconocidos para nosotros en Guatemala.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Mi mayor temor era la salud de nuestra hija Alexandra, que acababa de cumplir tres años. Sentía un cierto nivel de culpabilidad porque la iba a exponer a enfermedades y situaciones de salud no favorables. Aun cuando mi esposa había crecido en el Cuerno de África, no me sentía tranquilo. Esta fue el área de mi vida que no fue fácil entregar al Señor: la salud de mi hija.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Con el tiempo logré soltar ese temor en manos de Dios y todo salió bien. Hoy mi hija tiene 32 años y está muy sana. De los otros tres que nacieron después, ni me preocupé, pues había aprendido a confiar en el Señor en esa área, aun cuando hubo situaciones delicadas que enfrentamos a través de los años.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Los chicos le pertenecen al Señor y yo los tengo prestados solo por un rato. Son de Él.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

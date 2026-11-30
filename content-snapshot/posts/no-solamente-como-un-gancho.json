@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.330Z\"},\"slug\":\"no-solamente-como-un-gancho\",\"title\":\"No solamente como un gancho\",\"publishDate\":\"2026-09-01T00:27:00.000Z\",\"description\":\"En su capacitación básica, Sports Friends busca cambiar la perspectiva de que el ministerio deportivo tiene como única finalidad el evangelismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RrIXWZbvMqtBnwOzFBamJ/41bfcdab356103f1f7eae3371b5b9002/doc-27_3.jpg\",\"width\":718,\"height\":482,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.330Z\"},\"slug\":\"no-solamente-como-un-gancho\",\"title\":\"No solamente como un gancho\",\"publishDate\":\"2026-09-01T00:27:00.000Z\",\"description\":\"En su capacitación básica, Sports Friends busca cambiar la perspectiva de que el ministerio deportivo tiene como única finalidad el evangelismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RrIXWZbvMqtBnwOzFBamJ/41bfcdab356103f1f7eae3371b5b9002/doc-27_3.jpg\",\"width\":718,\"height\":482,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:17:27.330Z"
@@ -10,6 +10,10 @@
   "description": "En su capacitación básica, Sports Friends busca cambiar la perspectiva de que el ministerio deportivo tiene como única finalidad el evangelismo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3RrIXWZbvMqtBnwOzFBamJ/41bfcdab356103f1f7eae3371b5b9002/doc-27_3.jpg",
    "width": 718,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

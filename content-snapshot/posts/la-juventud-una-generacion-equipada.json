@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:08.640Z\"},\"slug\":\"la-juventud-una-generacion-equipada\",\"title\":\"La juventud, una generación equipada\",\"publishDate\":\"2020-01-28T16:45:00.000Z\",\"description\":\"Cada generación tiene sus puntos fuertes. Los jóvenes son adecuados para la misión mundial del tercer milenio por su: Todas estas razones muestran que los jóvenes tienen grandes ventajas para la misión mundial. Dios sabe todos los cambios en la sociedad de las últimas décadas. Él conoce las circunstancias en las que crecieron, y quiere\",\"categories\":[\"Capacitación\",\"Llamado\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53CtbFF8lkTLYRc1vhcwx5/6ad2d65d49dc802c5c6a861f227ae411/la-juventud-una-generacion-equipada.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:08.640Z\"},\"slug\":\"la-juventud-una-generacion-equipada\",\"title\":\"La juventud, una generación equipada\",\"publishDate\":\"2020-01-28T16:45:00.000Z\",\"description\":\"Cada generación tiene sus puntos fuertes. Los jóvenes son adecuados para la misión mundial del tercer milenio por su: Todas estas razones muestran que los jóvenes tienen grandes ventajas para la misión mundial. Dios sabe todos los cambios en la sociedad de las últimas décadas. Él conoce las circunstancias en las que crecieron, y quiere\",\"categories\":[\"Capacitación\",\"Llamado\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53CtbFF8lkTLYRc1vhcwx5/6ad2d65d49dc802c5c6a861f227ae411/la-juventud-una-generacion-equipada.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:08.640Z"
@@ -14,10 +14,6 @@
    "Niños, adolescentes y jóvenes"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/53CtbFF8lkTLYRc1vhcwx5/6ad2d65d49dc802c5c6a861f227ae411/la-juventud-una-generacion-equipada.jpg",
    "width": 1280,
@@ -606,6 +602,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
   }
  }
 }

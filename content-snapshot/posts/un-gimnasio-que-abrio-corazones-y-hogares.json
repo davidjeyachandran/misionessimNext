@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.823Z\"},\"slug\":\"un-gimnasio-que-abrio-corazones-y-hogares\",\"title\":\"Un gimnasio que abrió corazones y hogares\",\"publishDate\":\"2026-09-01T00:11:00.000Z\",\"description\":\"Uno de los emprendimientos de conexión con la comunidad fue la participación en el gimnasio para mujeres musulmanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/218cRBHKqFwa3kyfI4AmAE/9f643782fa42ccd9b03db7c309a76189/doc-11_4.jpg\",\"width\":684,\"height\":440,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.823Z\"},\"slug\":\"un-gimnasio-que-abrio-corazones-y-hogares\",\"title\":\"Un gimnasio que abrió corazones y hogares\",\"publishDate\":\"2026-09-01T00:11:00.000Z\",\"description\":\"Uno de los emprendimientos de conexión con la comunidad fue la participación en el gimnasio para mujeres musulmanas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/218cRBHKqFwa3kyfI4AmAE/9f643782fa42ccd9b03db7c309a76189/doc-11_4.jpg\",\"width\":684,\"height\":440,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-01T00:17:27.823Z"
@@ -10,10 +10,6 @@
   "description": "Uno de los emprendimientos de conexión con la comunidad fue la participación en el gimnasio para mujeres musulmanas.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/218cRBHKqFwa3kyfI4AmAE/9f643782fa42ccd9b03db7c309a76189/doc-11_4.jpg",
    "width": 684,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
   }
  }
 }

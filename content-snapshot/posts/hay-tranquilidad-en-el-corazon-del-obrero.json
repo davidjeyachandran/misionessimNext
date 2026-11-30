@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:44.941Z\"},\"slug\":\"hay-tranquilidad-en-el-corazon-del-obrero\",\"title\":\"Hay tranquilidad en el corazón del obrero\",\"publishDate\":\"2020-01-23T16:02:58.000Z\",\"description\":\"Salir al campo involucra todo un proceso de transformación. Si bien el obrero sabe que es su llamado y confía en que Dios cuidará de él a donde vaya y de la familia que se queda aquí, es inevitable que haya sentimientos encontrados y cierta preocupación por lo que pasará con la familia que de\",\"categories\":[\"Capacitación\",\"Carácter\",\"Familia\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2I3grp8GLDe3Sv2GmUfFvF/8ecc199458386b7bf380ee4c04531682/hay-tranquilidad-en-el-corazon-del-obrero.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:44.941Z\"},\"slug\":\"hay-tranquilidad-en-el-corazon-del-obrero\",\"title\":\"Hay tranquilidad en el corazón del obrero\",\"publishDate\":\"2020-01-23T16:02:58.000Z\",\"description\":\"Salir al campo involucra todo un proceso de transformación. Si bien el obrero sabe que es su llamado y confía en que Dios cuidará de él a donde vaya y de la familia que se queda aquí, es inevitable que haya sentimientos encontrados y cierta preocupación por lo que pasará con la familia que de\",\"categories\":[\"Capacitación\",\"Carácter\",\"Familia\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2I3grp8GLDe3Sv2GmUfFvF/8ecc199458386b7bf380ee4c04531682/hay-tranquilidad-en-el-corazon-del-obrero.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:44.941Z"
@@ -15,10 +15,6 @@
    "Llamado"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2I3grp8GLDe3Sv2GmUfFvF/8ecc199458386b7bf380ee4c04531682/hay-tranquilidad-en-el-corazon-del-obrero.jpg",
    "width": 1279,
@@ -383,6 +379,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
   }
  }
 }

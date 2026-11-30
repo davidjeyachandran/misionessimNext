@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:42.344Z\"},\"slug\":\"altas-demandas-altos-costos\",\"title\":\"Altas demandas, altos costos\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"“Estamos convencidos que una capacitación integral reduce significativamente el problema del retorno prematuro y doloroso de misionero.” Guillermo D. Taylor, misionero y autor\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1jGeBXpVXBUitIiTk09DlO/f9bf9877c36f9a4b73f886b2f8355853/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":786,\"height\":532,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:42.344Z\"},\"slug\":\"altas-demandas-altos-costos\",\"title\":\"Altas demandas, altos costos\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"“Estamos convencidos que una capacitación integral reduce significativamente el problema del retorno prematuro y doloroso de misionero.” Guillermo D. Taylor, misionero y autor\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1jGeBXpVXBUitIiTk09DlO/f9bf9877c36f9a4b73f886b2f8355853/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":786,\"height\":532,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:42.344Z"
@@ -10,10 +10,6 @@
   "description": "“Estamos convencidos que una capacitación integral reduce significativamente el problema del retorno prematuro y doloroso de misionero.” Guillermo D. Taylor, misionero y autor",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-capacitacion-misionera",
-   "title": "La capacitación misionera"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1jGeBXpVXBUitIiTk09DlO/f9bf9877c36f9a4b73f886b2f8355853/2016-06-CapactiacionVAMOS-pdf.png",
    "width": 786,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
   }
  }
 }

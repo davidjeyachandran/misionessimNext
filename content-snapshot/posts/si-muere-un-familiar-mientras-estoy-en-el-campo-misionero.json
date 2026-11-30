@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:06.503Z\"},\"slug\":\"si-muere-un-familiar-mientras-estoy-en-el-campo-misionero\",\"title\":\"Si muere un familiar mientras estoy en el campo misionero\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"“Como en cualquiera de los duelos es importante tomar en cuenta el sentir del obrero, las circunstancias en el campo y en su país de origen para, acompañarlo con paciencia y amor. La posibilidad de un permiso debe estar abierta, pero, se debe considerar como fundamental el acompañamiento y establecer bien este proceso en el convenio de cooperación entre la agencia y la iglesia.”\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OB2gz6xeuBOz5QvCq6fV9/80526b71e32c452f1f9d01acd1ddd9a1/sin_titulo_19.png\",\"width\":685,\"height\":793,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/si-muere-un-familiar-mientras-estoy-en-el-campo-misionero\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:06.503Z\"},\"slug\":\"si-muere-un-familiar-mientras-estoy-en-el-campo-misionero\",\"title\":\"Si muere un familiar mientras estoy en el campo misionero\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"“Como en cualquiera de los duelos es importante tomar en cuenta el sentir del obrero, las circunstancias en el campo y en su país de origen para, acompañarlo con paciencia y amor. La posibilidad de un permiso debe estar abierta, pero, se debe considerar como fundamental el acompañamiento y establecer bien este proceso en el convenio de cooperación entre la agencia y la iglesia.”\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OB2gz6xeuBOz5QvCq6fV9/80526b71e32c452f1f9d01acd1ddd9a1/sin_titulo_19.png\",\"width\":685,\"height\":793,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/si-muere-un-familiar-mientras-estoy-en-el-campo-misionero\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:39:06.503Z"
@@ -10,10 +10,6 @@
   "description": "“Como en cualquiera de los duelos es importante tomar en cuenta el sentir del obrero, las circunstancias en el campo y en su país de origen para, acompañarlo con paciencia y amor. La posibilidad de un permiso debe estar abierta, pero, se debe considerar como fundamental el acompañamiento y establecer bien este proceso en el convenio de cooperación entre la agencia y la iglesia.”",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4OB2gz6xeuBOz5QvCq6fV9/80526b71e32c452f1f9d01acd1ddd9a1/sin_titulo_19.png",
    "width": 685,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:27.613Z\"},\"slug\":\"sacudir-para-poder-trabajarlo\",\"title\":\"Sacudir para poder trabajarlo\",\"publishDate\":\"2024-12-01T00:15:00.000Z\",\"description\":\"La vida de una persona es como un vaso de agua con sedimento en el fondo. En nuestro país y con nuestra familia, el agua parece limpia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WMy2vbfJ02Z3JQKNsjM4K/c68a69a36ce74781e91443928aee26f2/doc-15_3.jpg\",\"width\":622,\"height\":382,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:27.613Z\"},\"slug\":\"sacudir-para-poder-trabajarlo\",\"title\":\"Sacudir para poder trabajarlo\",\"publishDate\":\"2024-12-01T00:15:00.000Z\",\"description\":\"La vida de una persona es como un vaso de agua con sedimento en el fondo. En nuestro país y con nuestra familia, el agua parece limpia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WMy2vbfJ02Z3JQKNsjM4K/c68a69a36ce74781e91443928aee26f2/doc-15_3.jpg\",\"width\":622,\"height\":382,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:27.613Z"
@@ -10,6 +10,10 @@
   "description": "La vida de una persona es como un vaso de agua con sedimento en el fondo. En nuestro país y con nuestra familia, el agua parece limpia.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6WMy2vbfJ02Z3JQKNsjM4K/c68a69a36ce74781e91443928aee26f2/doc-15_3.jpg",
    "width": 622,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

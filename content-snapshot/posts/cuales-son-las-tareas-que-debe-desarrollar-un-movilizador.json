@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:50.480Z\"},\"slug\":\"cuales-son-las-tareas-que-debe-desarrollar-un-movilizador\",\"title\":\"¿Cuáles son las tareas que debe desarrollar un movilizador?\",\"publishDate\":\"2011-08-01T00:03:00.000Z\",\"description\":\"• Compartir información sobre la evangelización mundial (situación de los países no alcanzados y más restringidos al Evangelio).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ZB3yNEFnTiHCoY5tjL7dO/cb4e506505a3678bf0b51f9a2af51632/doc-3_3.jpg\",\"width\":360,\"height\":290,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:50.480Z\"},\"slug\":\"cuales-son-las-tareas-que-debe-desarrollar-un-movilizador\",\"title\":\"¿Cuáles son las tareas que debe desarrollar un movilizador?\",\"publishDate\":\"2011-08-01T00:03:00.000Z\",\"description\":\"• Compartir información sobre la evangelización mundial (situación de los países no alcanzados y más restringidos al Evangelio).\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ZB3yNEFnTiHCoY5tjL7dO/cb4e506505a3678bf0b51f9a2af51632/doc-3_3.jpg\",\"width\":360,\"height\":290,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:50.480Z"
@@ -10,10 +10,6 @@
   "description": "• Compartir información sobre la evangelización mundial (situación de los países no alcanzados y más restringidos al Evangelio).",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mobilizacion",
-   "title": "Movilizacion"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1ZB3yNEFnTiHCoY5tjL7dO/cb4e506505a3678bf0b51f9a2af51632/doc-3_3.jpg",
    "width": 360,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
   }
  }
 }

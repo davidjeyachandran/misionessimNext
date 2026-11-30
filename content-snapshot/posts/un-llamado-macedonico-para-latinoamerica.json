@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:32.275Z\"},\"slug\":\"un-llamado-macedonico-para-latinoamerica\",\"title\":\"Un llamado macedónico para Latinoamérica\",\"publishDate\":\"2026-06-01T00:02:00.000Z\",\"description\":\"En el silencio de la noche todavía se escucha la voz de quien clama por un pueblo sin esperanza.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1PE79MP0GIWSFferHe2gwy/40c1a358ea2b07fffe02598b44d94e22/doc-2_4.jpg\",\"width\":331,\"height\":468,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:32.275Z\"},\"slug\":\"un-llamado-macedonico-para-latinoamerica\",\"title\":\"Un llamado macedónico para Latinoamérica\",\"publishDate\":\"2026-06-01T00:02:00.000Z\",\"description\":\"En el silencio de la noche todavía se escucha la voz de quien clama por un pueblo sin esperanza.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1PE79MP0GIWSFferHe2gwy/40c1a358ea2b07fffe02598b44d94e22/doc-2_4.jpg\",\"width\":331,\"height\":468,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-22T10:26:32.275Z"
@@ -10,10 +10,6 @@
   "description": "En el silencio de la noche todavía se escucha la voz de quien clama por un pueblo sin esperanza.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1PE79MP0GIWSFferHe2gwy/40c1a358ea2b07fffe02598b44d94e22/doc-2_4.jpg",
    "width": 331,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
   }
  }
 }

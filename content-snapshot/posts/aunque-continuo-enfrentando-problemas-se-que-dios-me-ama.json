@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:21.675Z\"},\"slug\":\"aunque-continuo-enfrentando-problemas-se-que-dios-me-ama\",\"title\":\"Aunque continúo enfrentando problemas, sé que Dios me ama\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Encontré el amor de Cristo por mí por medio de mi maestra, quien muy amablemente se ofreció a ser mi tutora.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/21ugcSzGA0B1DWHDUpn4gG/f215cfcd13d60544ff8caf6fa9e79818/sin_titulo_50.png\",\"width\":508,\"height\":496,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:21.675Z\"},\"slug\":\"aunque-continuo-enfrentando-problemas-se-que-dios-me-ama\",\"title\":\"Aunque continúo enfrentando problemas, sé que Dios me ama\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Encontré el amor de Cristo por mí por medio de mi maestra, quien muy amablemente se ofreció a ser mi tutora.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/21ugcSzGA0B1DWHDUpn4gG/f215cfcd13d60544ff8caf6fa9e79818/sin_titulo_50.png\",\"width\":508,\"height\":496,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:36:21.675Z"
@@ -10,10 +10,6 @@
   "description": "Encontré el amor de Cristo por mí por medio de mi maestra, quien muy amablemente se ofreció a ser mi tutora.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/21ugcSzGA0B1DWHDUpn4gG/f215cfcd13d60544ff8caf6fa9e79818/sin_titulo_50.png",
    "width": 508,
@@ -96,6 +92,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
   }
  }
 }

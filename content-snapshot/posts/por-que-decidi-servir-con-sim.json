@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:58.856Z\"},\"slug\":\"por-que-decidi-servir-con-sim\",\"title\":\"¿Por qué decidí servir con SIM?\",\"publishDate\":\"2025-12-01T00:15:00.000Z\",\"description\":\"En mi búsqueda de dirección y claridad en el llamado de Dios, Él me conectó intencionalmente con obreras que ya servían con SIM.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/66kbVtkR265eU9DLUBpunT/e5adacc9acf14c83942cbd7739aaebaa/doc-15_11.jpg\",\"width\":711,\"height\":498,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:58.856Z\"},\"slug\":\"por-que-decidi-servir-con-sim\",\"title\":\"¿Por qué decidí servir con SIM?\",\"publishDate\":\"2025-12-01T00:15:00.000Z\",\"description\":\"En mi búsqueda de dirección y claridad en el llamado de Dios, Él me conectó intencionalmente con obreras que ya servían con SIM.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/66kbVtkR265eU9DLUBpunT/e5adacc9acf14c83942cbd7739aaebaa/doc-15_11.jpg\",\"width\":711,\"height\":498,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:58.856Z"
@@ -10,6 +10,10 @@
   "description": "En mi búsqueda de dirección y claridad en el llamado de Dios, Él me conectó intencionalmente con obreras que ya servían con SIM.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/66kbVtkR265eU9DLUBpunT/e5adacc9acf14c83942cbd7739aaebaa/doc-15_11.jpg",
    "width": 711,
@@ -112,10 +116,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:41.831Z\"},\"slug\":\"compartiendo-a-cristo-en-el-camino\",\"title\":\"Compartiendo a Cristo en el camino\",\"publishDate\":\"2014-05-01T00:17:00.000Z\",\"description\":\"Nuestro amigo Musa es un nuevo creyente que ha sido fiel siguiendo a Jesús, a pesar de la persecución constante de estos cuatro años desde que se convirtió.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3VsPXyftDnM5wNB8lakAWe/f70367ff06f86fef55cfab34283c5fac/doc-17_2.jpg\",\"width\":366,\"height\":274,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:41.831Z\"},\"slug\":\"compartiendo-a-cristo-en-el-camino\",\"title\":\"Compartiendo a Cristo en el camino\",\"publishDate\":\"2014-05-01T00:17:00.000Z\",\"description\":\"Nuestro amigo Musa es un nuevo creyente que ha sido fiel siguiendo a Jesús, a pesar de la persecución constante de estos cuatro años desde que se convirtió.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3VsPXyftDnM5wNB8lakAWe/f70367ff06f86fef55cfab34283c5fac/doc-17_2.jpg\",\"width\":366,\"height\":274,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:41.831Z"
@@ -10,6 +10,10 @@
   "description": "Nuestro amigo Musa es un nuevo creyente que ha sido fiel siguiendo a Jesús, a pesar de la persecución constante de estos cuatro años desde que se convirtió.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3VsPXyftDnM5wNB8lakAWe/f70367ff06f86fef55cfab34283c5fac/doc-17_2.jpg",
    "width": 366,
@@ -76,10 +80,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:58.270Z\"},\"slug\":\"los-peligros-en-zonas-restringidas-al-evangelio\",\"title\":\"Los peligros en zonas restringidas al Evangelio\",\"publishDate\":\"2012-08-01T00:05:00.000Z\",\"description\":\"Es tan delicado y complicado el tema de la seguridad personal en los campos restringidos, que necesitarás esconder tu verdadera identidad a todos aquellos con l\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63uhSf5ookTKLZjQTRwImy/85230cdc034e75ae076a86fb126f045b/portadapaisrestringuido_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Trabajo en Países Restringidos: 2012 agosto\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:58.270Z\"},\"slug\":\"los-peligros-en-zonas-restringidas-al-evangelio\",\"title\":\"Los peligros en zonas restringidas al Evangelio\",\"publishDate\":\"2012-08-01T00:05:00.000Z\",\"description\":\"Es tan delicado y complicado el tema de la seguridad personal en los campos restringidos, que necesitarás esconder tu verdadera identidad a todos aquellos con l\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63uhSf5ookTKLZjQTRwImy/85230cdc034e75ae076a86fb126f045b/portadapaisrestringuido_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Trabajo en Países Restringidos: 2012 agosto\"},\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:58.270Z"
@@ -10,6 +10,10 @@
   "description": "Es tan delicado y complicado el tema de la seguridad personal en los campos restringidos, que necesitarás esconder tu verdadera identidad a todos aquellos con l",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-paises-restringidos",
+   "title": "Trabajo en Países Restringidos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/63uhSf5ookTKLZjQTRwImy/85230cdc034e75ae076a86fb126f045b/portadapaisrestringuido_large.jpg",
    "width": 763,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-paises-restringidos",
-   "title": "Trabajo en Países Restringidos"
   }
  }
 }

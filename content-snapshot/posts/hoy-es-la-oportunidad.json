@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:48.502Z\"},\"slug\":\"hoy-es-la-oportunidad\",\"title\":\"Hoy es la oportunidad\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Cuando un autobús llegó de la frontera austríaca, 60 pasajeros salieron. Cuando se alinearon para un breve examen médico, me apreté en la línea de bienvenida para saludar personalmente a los recién llegados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ZlcvnIkWtcQwRmSymmBHm/77e18063d6953b15a1eb482a3ef7c922/2017-02-MigracionyRefugiadosVAMOS-pdf.png\",\"width\":507,\"height\":486,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:48.502Z\"},\"slug\":\"hoy-es-la-oportunidad\",\"title\":\"Hoy es la oportunidad\",\"publishDate\":\"2017-02-01T00:00:00.000Z\",\"description\":\"Cuando un autobús llegó de la frontera austríaca, 60 pasajeros salieron. Cuando se alinearon para un breve examen médico, me apreté en la línea de bienvenida para saludar personalmente a los recién llegados.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ZlcvnIkWtcQwRmSymmBHm/77e18063d6953b15a1eb482a3ef7c922/2017-02-MigracionyRefugiadosVAMOS-pdf.png\",\"width\":507,\"height\":486,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1of2ZHPGSipszk3GsZuleV\"},\"slug\":\"/recibiendo-las-naciones-0\",\"title\":\"Recibiendo a las naciones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:01:48.502Z"
@@ -10,10 +10,6 @@
   "description": "Cuando un autobús llegó de la frontera austríaca, 60 pasajeros salieron. Cuando se alinearon para un breve examen médico, me apreté en la línea de bienvenida para saludar personalmente a los recién llegados.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/recibiendo-las-naciones-0",
-   "title": "Recibiendo a las naciones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/ZlcvnIkWtcQwRmSymmBHm/77e18063d6953b15a1eb482a3ef7c922/2017-02-MigracionyRefugiadosVAMOS-pdf.png",
    "width": 507,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/recibiendo-las-naciones-0",
+   "title": "Recibiendo a las naciones"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:12.387Z\"},\"slug\":\"buenas-nuevas-para-el-mundo-desde-cuba\",\"title\":\"Buenas nuevas para el mundo desde Cuba\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Es bien sabido que, por mucho tiempo, nuestro hermano país de Cuba, ha estado bajo un régimen que hacía muy difícil la propagación del evangelio; más aún el ingreso de misioneros era limitado casi nulo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RQ6QznM7y9Q0Dk3BRGdCw/866ca9fceac2249182217992761cbe9c/2017-08-MediosenMisionVAMOS.png\",\"width\":719,\"height\":408,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:12.387Z\"},\"slug\":\"buenas-nuevas-para-el-mundo-desde-cuba\",\"title\":\"Buenas nuevas para el mundo desde Cuba\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Es bien sabido que, por mucho tiempo, nuestro hermano país de Cuba, ha estado bajo un régimen que hacía muy difícil la propagación del evangelio; más aún el ingreso de misioneros era limitado casi nulo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RQ6QznM7y9Q0Dk3BRGdCw/866ca9fceac2249182217992761cbe9c/2017-08-MediosenMisionVAMOS.png\",\"width\":719,\"height\":408,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:02:12.387Z"
@@ -10,10 +10,6 @@
   "description": "Es bien sabido que, por mucho tiempo, nuestro hermano país de Cuba, ha estado bajo un régimen que hacía muy difícil la propagación del evangelio; más aún el ingreso de misioneros era limitado casi nulo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/los-medios-en-mision",
-   "title": "Los Medios en Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/RQ6QznM7y9Q0Dk3BRGdCw/866ca9fceac2249182217992761cbe9c/2017-08-MediosenMisionVAMOS.png",
    "width": 719,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
   }
  }
 }

@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:13.578Z\"},\"slug\":\"que-puedes-hacer-en-solo-un-ano\",\"title\":\"¿Qué puedes hacer en solo un año?\",\"publishDate\":\"2026-12-01T00:08:00.000Z\",\"description\":\"Esta es la realidad en muchos países no alcanzados. La visa no se renueva, te mudas a otro país cercano y solo te dan un año.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7uIn0nnQSUqH21euvfVbvc/4ab52040f18bc527897a25a93967507b/doc-8_3.jpg\",\"width\":520,\"height\":397,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:13.578Z"
+  },
+  "slug": "que-puedes-hacer-en-solo-un-ano",
+  "title": "¿Qué puedes hacer en solo un año?",
+  "publishDate": "2026-12-01T00:08:00.000Z",
+  "description": "Esta es la realidad en muchos países no alcanzados. La visa no se renueva, te mudas a otro país cercano y solo te dan un año.",
+  "categories": null,
+  "tags": null,
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  },
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/7uIn0nnQSUqH21euvfVbvc/4ab52040f18bc527897a25a93967507b/doc-8_3.jpg",
+   "width": 520,
+   "height": 397,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esta es la realidad en muchos países no alcanzados. La visa no se renueva, te mudas a otro país cercano y solo te dan un año.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No es para asustar, es la verdad. Tu mentalidad tiene que cambiar: visa, expectativas, preparación. Los que van a estas zonas hoy deben conocer este proceso y aceptar el desafío.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Hace unos días, en un país de Asia, unos oficiales se llevaron a una familia latina. Antes de iniciar la investigación, su propio abogado les aconsejó salir ese mismo día. Otro obrero comentó que esta familia tenía su contacto en el celular, y era mejor que saliera antes de entregar documentos y contactos que serían requeridos. Sin opción de despedirse, sin avisar al dueño de la casa, sin tiempo para mudarse… ¿estás preparado para esto? ¿Estás dispuesto a salir hacia otro lugar?",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No estamos movilizando hacia la luna. Tenemos que movilizar de manera realista, concreta y responsable frente a esta realidad.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Su visa expira y parece que su tiempo puede ser que se cierre, pero Roshni dijo:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "“Antes de que gane la frustración, hay que tomar una buena actitud, diciendo: ‘bueno, me queda un mes más, Señor ayúdame, guíame, ayúdame a trabajar con la iglesia y pastores locales. La gloria de Dios cada día es un regalo, hasta donde Dios te permita hacerlo, tener la actitud correcta de que ya sea un mes, dos meses o un año estarás allí y debes ser flexible de que Dios abra otra puerta u otro campo”.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  }
+ }
+}

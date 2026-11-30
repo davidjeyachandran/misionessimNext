@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:50.601Z\"},\"slug\":\"esenciales-para-vencer-en-las-batallas-espirituales\",\"title\":\"Esenciales para vencer en las batallas espirituales\",\"publishDate\":\"2026-03-01T00:29:00.000Z\",\"description\":\"Como seguidores de Cristo, tenemos todo lo que necesitamos para vencer las batallas espirituales diarias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/33YxKFiE6Xj1kpRxf7LA8u/3b6ddb86cc58651a8447f75f1c560641/doc-29_3.jpg\",\"width\":575,\"height\":715,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:50.601Z\"},\"slug\":\"esenciales-para-vencer-en-las-batallas-espirituales\",\"title\":\"Esenciales para vencer en las batallas espirituales\",\"publishDate\":\"2026-03-01T00:29:00.000Z\",\"description\":\"Como seguidores de Cristo, tenemos todo lo que necesitamos para vencer las batallas espirituales diarias.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/33YxKFiE6Xj1kpRxf7LA8u/3b6ddb86cc58651a8447f75f1c560641/doc-29_3.jpg\",\"width\":575,\"height\":715,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:50.601Z"
@@ -10,10 +10,6 @@
   "description": "Como seguidores de Cristo, tenemos todo lo que necesitamos para vencer las batallas espirituales diarias.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/33YxKFiE6Xj1kpRxf7LA8u/3b6ddb86cc58651a8447f75f1c560641/doc-29_3.jpg",
    "width": 575,
@@ -212,6 +208,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
   }
  }
 }

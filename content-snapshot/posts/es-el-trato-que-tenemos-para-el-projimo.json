@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:06.349Z\"},\"slug\":\"es-el-trato-que-tenemos-para-el-projimo\",\"title\":\"Es el trato que tenemos para el prójimo\",\"publishDate\":\"2024-03-01T00:13:00.000Z\",\"description\":\"“El impacto es llegar al corazón de las personas a través de las enseñanzas bíblicas y seculares”, dijo Enma Palacios, guatemalteca, misionera sirviendo en San \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EovFWCfpae51ZjhrjNoTI/0fdb841c26ddedea27af136eebb146d7/doc-13_3.jpg\",\"width\":728,\"height\":623,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:06.349Z\"},\"slug\":\"es-el-trato-que-tenemos-para-el-projimo\",\"title\":\"Es el trato que tenemos para el prójimo\",\"publishDate\":\"2024-03-01T00:13:00.000Z\",\"description\":\"“El impacto es llegar al corazón de las personas a través de las enseñanzas bíblicas y seculares”, dijo Enma Palacios, guatemalteca, misionera sirviendo en San \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EovFWCfpae51ZjhrjNoTI/0fdb841c26ddedea27af136eebb146d7/doc-13_3.jpg\",\"width\":728,\"height\":623,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:06.349Z"
@@ -10,6 +10,10 @@
   "description": "“El impacto es llegar al corazón de las personas a través de las enseñanzas bíblicas y seculares”, dijo Enma Palacios, guatemalteca, misionera sirviendo en San ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1EovFWCfpae51ZjhrjNoTI/0fdb841c26ddedea27af136eebb146d7/doc-13_3.jpg",
    "width": 728,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

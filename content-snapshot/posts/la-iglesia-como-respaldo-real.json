@@ -1,0 +1,109 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:24.760Z\"},\"slug\":\"la-iglesia-como-respaldo-real\",\"title\":\"La Iglesia como respaldo real\",\"publishDate\":\"2026-12-01T00:30:00.000Z\",\"description\":\"Gio, director de SIM Latinoamérica, deja algunos consejos a la Iglesia Latinoamericana.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1ov8Hoh0bB9lPQiGRcXUOJ/a5b0f3fe2fb47e3731457254d9d2d2c5/doc-30_4.jpg\",\"width\":475,\"height\":647,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:24.760Z"
+  },
+  "slug": "la-iglesia-como-respaldo-real",
+  "title": "La Iglesia como respaldo real",
+  "publishDate": "2026-12-01T00:30:00.000Z",
+  "description": "Gio, director de SIM Latinoamérica, deja algunos consejos a la Iglesia Latinoamericana.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1ov8Hoh0bB9lPQiGRcXUOJ/a5b0f3fe2fb47e3731457254d9d2d2c5/doc-30_4.jpg",
+   "width": 475,
+   "height": 647,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamérica, deja algunos consejos a la Iglesia Latinoamericana.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuidado con las preguntas típicas: “¿cuántos convertidos tienes?” “¿cuándo inicia la iglesia?” Son como un golpe bajo al obrero que está luchando con el aprendizaje de idioma, la supervivencia, la cultura, etc. En los primeros dos años, pregunten sobre el aprendizaje de idioma, sobre la cultura, sobre amistades, sobre la comida, sobre pasos básicos de pre evangelismo en el idioma.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El trabajo entre los menos alcanzados del mundo no es rápido. La expectativa de la iglesia en el apoyo a los misioneros debe ser de largo plazo. Las metas de nuevos creyentes, discipulado y plantación de iglesias llegarán, primero Dios, después del año cinco o diez. Hay casos en que los misioneros sirvieron toda una vida sin ver a nadie llegar a Cristo, y ese puede ser el caso de algunos de nuestros obreros hoy. Pero esa entrega es lo que luego deja ver resultados y fruto en otros que llegan a cosechar lo que no sembraron. Todos somos parte de lo que Dios está haciendo.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "No tengan la expectativa de sufrimiento constante. El obrero debe sentir libertad de refrescarse y refrescar a su familia en el campo. Poder invertir un poco de finanzas en cuidarse y disfrutar de un refrigerio rutinario ayuda a mantener bien su mente y corazón, y también a compartir con otros obreros que no tienen los recursos para cubrir gastos personales de descanso. Necesitamos que el obrero dure, y que su fruto dure también.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Oren por sus misioneros : puntos específicos de necesidades reales que ellos les cuentan. Llámenles, pero no en la noche del obrero. ¡Dejen que duerman! El trabajo de campo es desgastante y si uno está desvelado es peor. Escríbanles, y si es posible al estilo antiguo, por correo, con estampilla y saliva para cerrar el sobre. Los textos son buenos, pero no se imaginan la emoción — especialmente cuando hay niños en la familia misionera— de recibir una carta, una tarjeta de cumpleaños o una cajita de regalos.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Confíen en la organización misionera y comuníquense con ella también, para entender mejor la manera más adecuada de apoyar al obrero.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

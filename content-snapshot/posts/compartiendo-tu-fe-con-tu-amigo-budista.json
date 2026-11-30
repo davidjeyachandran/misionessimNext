@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:12.563Z\"},\"slug\":\"compartiendo-tu-fe-con-tu-amigo-budista\",\"title\":\"Compartiendo tu fe con tu amigo budista\",\"publishDate\":\"2020-10-29T00:00:00.000Z\",\"description\":\"Al compartir tu fe con tu amigo budista recuerda que tiene una visión del mundo muy distinta a la tuya, por eso debes evitar términos cristianos como “renacer” o “nacer de nuevo”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Oq2RouaibentinE4ThtiB/be5b7c7246de76ad7b5be4c17b54903c/areas.jpg\",\"width\":1283,\"height\":725,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/compartiendo-tu-fe-con-tu-amigo-budista\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:12.563Z\"},\"slug\":\"compartiendo-tu-fe-con-tu-amigo-budista\",\"title\":\"Compartiendo tu fe con tu amigo budista\",\"publishDate\":\"2020-10-29T00:00:00.000Z\",\"description\":\"Al compartir tu fe con tu amigo budista recuerda que tiene una visión del mundo muy distinta a la tuya, por eso debes evitar términos cristianos como “renacer” o “nacer de nuevo”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Oq2RouaibentinE4ThtiB/be5b7c7246de76ad7b5be4c17b54903c/areas.jpg\",\"width\":1283,\"height\":725,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/compartiendo-tu-fe-con-tu-amigo-budista\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:56:12.563Z"
@@ -10,10 +10,6 @@
   "description": "Al compartir tu fe con tu amigo budista recuerda que tiene una visión del mundo muy distinta a la tuya, por eso debes evitar términos cristianos como “renacer” o “nacer de nuevo”.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/el-budismo",
-   "title": "El Budismo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2Oq2RouaibentinE4ThtiB/be5b7c7246de76ad7b5be4c17b54903c/areas.jpg",
    "width": 1283,
@@ -216,6 +212,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
   }
  }
 }

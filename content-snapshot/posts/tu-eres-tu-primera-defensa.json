@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:26.330Z\"},\"slug\":\"tu-eres-tu-primera-defensa\",\"title\":\"Tú eres tu primera defensa\",\"publishDate\":\"2011-03-01T00:03:00.000Z\",\"description\":\"Tú, eres el principal guardián de tu propia vida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"510YlBAown9qQ3QVl6AJ6i\"},\"slug\":\"/cuidado-pastoral\",\"title\":\"Cuidado Pastoral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1Z38mJlj0VT9heDYwpTP75/47f53282da16189832be08e24bd3ad42/doc-3_3.jpg\",\"width\":125,\"height\":173,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:26.330Z\"},\"slug\":\"tu-eres-tu-primera-defensa\",\"title\":\"Tú eres tu primera defensa\",\"publishDate\":\"2011-03-01T00:03:00.000Z\",\"description\":\"Tú, eres el principal guardián de tu propia vida.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1Z38mJlj0VT9heDYwpTP75/47f53282da16189832be08e24bd3ad42/doc-3_3.jpg\",\"width\":125,\"height\":173,\"description\":null},\"revista\":{\"sys\":{\"id\":\"510YlBAown9qQ3QVl6AJ6i\"},\"slug\":\"/cuidado-pastoral\",\"title\":\"Cuidado Pastoral\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:09:26.330Z"
@@ -10,10 +10,6 @@
   "description": "Tú, eres el principal guardián de tu propia vida.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/cuidado-pastoral",
-   "title": "Cuidado Pastoral"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1Z38mJlj0VT9heDYwpTP75/47f53282da16189832be08e24bd3ad42/doc-3_3.jpg",
    "width": 125,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/cuidado-pastoral",
+   "title": "Cuidado Pastoral"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:02.084Z\"},\"slug\":\"la-era-de-la-colaboracion-o-del-individualismo\",\"title\":\"¿La era de la colaboración o del individualismo?\",\"publishDate\":\"2020-01-21T18:17:09.000Z\",\"description\":\"Estamos en una era donde pensar y movernos de manera colectiva nos lleva a lograr grandes resultados. La globalización, el crecimiento del poder de las redes sociales, como también la desigualdad e injusticias alrededor del mundo nos permite ser partícipes de un gran mundo global que al caminar en equipo llegamos más lejos; sin embargo,\",\"categories\":[\"En el campo\",\"Misiones transculturales\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/72jSnKXsK8QcYBPsw4uwy3/cc7cf31419dc50cdc003d502998833ce/la-era-de-la-colaboracion-o-del-individualismo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:02.084Z\"},\"slug\":\"la-era-de-la-colaboracion-o-del-individualismo\",\"title\":\"¿La era de la colaboración o del individualismo?\",\"publishDate\":\"2020-01-21T18:17:09.000Z\",\"description\":\"Estamos en una era donde pensar y movernos de manera colectiva nos lleva a lograr grandes resultados. La globalización, el crecimiento del poder de las redes sociales, como también la desigualdad e injusticias alrededor del mundo nos permite ser partícipes de un gran mundo global que al caminar en equipo llegamos más lejos; sin embargo,\",\"categories\":[\"En el campo\",\"Misiones transculturales\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/72jSnKXsK8QcYBPsw4uwy3/cc7cf31419dc50cdc003d502998833ce/la-era-de-la-colaboracion-o-del-individualismo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:02.084Z"
@@ -14,10 +14,6 @@
    "Trabajo en equipo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/72jSnKXsK8QcYBPsw4uwy3/cc7cf31419dc50cdc003d502998833ce/la-era-de-la-colaboracion-o-del-individualismo.jpg",
    "width": 1280,
@@ -204,6 +200,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
   }
  }
 }

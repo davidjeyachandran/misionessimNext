@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:15.929Z\"},\"slug\":\"una-lucha-contra-las-expectativas\",\"title\":\"Una lucha contra las expectativas\",\"publishDate\":\"2020-01-16T17:55:23.000Z\",\"description\":\"En la cultura latina, es común que las hijas solteras no salgan de casa hasta que se casen. Entonces, mientras están solteras, se asume que uno de sus principales roles es cuidar de sus padres. Estos estereotipos han encasillado a las mujeres latinas desde los tiempos antiguos, y se repite tanto con las hijas únicas\",\"categories\":[\"Capacitación\",\"En el campo\",\"Mujeres en misiones\",\"Soltería\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/435VMdKvs4DYMT7sSqA7dG/29a75007cd1bf1db56ba19e2fc3d8835/pexels-karolina-grabowska-7681092.jpg\",\"width\":6720,\"height\":4480,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:15.929Z\"},\"slug\":\"una-lucha-contra-las-expectativas\",\"title\":\"Una lucha contra las expectativas\",\"publishDate\":\"2020-01-16T17:55:23.000Z\",\"description\":\"En la cultura latina, es común que las hijas solteras no salgan de casa hasta que se casen. Entonces, mientras están solteras, se asume que uno de sus principales roles es cuidar de sus padres. Estos estereotipos han encasillado a las mujeres latinas desde los tiempos antiguos, y se repite tanto con las hijas únicas\",\"categories\":[\"Capacitación\",\"En el campo\",\"Mujeres en misiones\",\"Soltería\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/435VMdKvs4DYMT7sSqA7dG/29a75007cd1bf1db56ba19e2fc3d8835/pexels-karolina-grabowska-7681092.jpg\",\"width\":6720,\"height\":4480,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:20:15.929Z"
@@ -16,10 +16,6 @@
    "Trabajo en equipo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/435VMdKvs4DYMT7sSqA7dG/29a75007cd1bf1db56ba19e2fc3d8835/pexels-karolina-grabowska-7681092.jpg",
    "width": 6720,
@@ -354,6 +350,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
   }
  }
 }

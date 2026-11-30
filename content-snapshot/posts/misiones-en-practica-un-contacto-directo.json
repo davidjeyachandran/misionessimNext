@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:55.101Z\"},\"slug\":\"misiones-en-practica-un-contacto-directo\",\"title\":\"Misiones en práctica: Un contacto directo\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"José Antonio Pacheco, pastor en Oruro, Bolivia nos cuenta su experiencia en misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1sVO60f6D7SAvEL5Aj2eYP/6a5c8943d3764aa2bf15a295ed163264/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":704,\"height\":527,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:55.101Z\"},\"slug\":\"misiones-en-practica-un-contacto-directo\",\"title\":\"Misiones en práctica: Un contacto directo\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"José Antonio Pacheco, pastor en Oruro, Bolivia nos cuenta su experiencia en misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1sVO60f6D7SAvEL5Aj2eYP/6a5c8943d3764aa2bf15a295ed163264/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":704,\"height\":527,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:55:55.101Z"
@@ -10,10 +10,6 @@
   "description": "José Antonio Pacheco, pastor en Oruro, Bolivia nos cuenta su experiencia en misiones.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/el-pastor-es-clave",
-   "title": "El Pastor es Clave"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1sVO60f6D7SAvEL5Aj2eYP/6a5c8943d3764aa2bf15a295ed163264/2015-06-PastoresclaveVAMOS-pdf.png",
    "width": 704,
@@ -170,6 +166,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
   }
  }
 }

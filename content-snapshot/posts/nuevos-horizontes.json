@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:13.326Z\"},\"slug\":\"nuevos-horizontes\",\"title\":\"Nuevos Horizontes\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"El Instituto Misionero Transcultural de Nuevos Horizontes te equipa con las herramientas que necesitas. Capacitación especializada para el evangelismo y plantación de iglesias entre gente tribal sin acceso al Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1BvGUCRkVuvGQHT9Flx697/138b6585ff597650140d64a01c293899/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":825,\"height\":394,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:13.326Z\"},\"slug\":\"nuevos-horizontes\",\"title\":\"Nuevos Horizontes\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"El Instituto Misionero Transcultural de Nuevos Horizontes te equipa con las herramientas que necesitas. Capacitación especializada para el evangelismo y plantación de iglesias entre gente tribal sin acceso al Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1BvGUCRkVuvGQHT9Flx697/138b6585ff597650140d64a01c293899/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":825,\"height\":394,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:59:13.326Z"
@@ -10,10 +10,6 @@
   "description": "El Instituto Misionero Transcultural de Nuevos Horizontes te equipa con las herramientas que necesitas. Capacitación especializada para el evangelismo y plantación de iglesias entre gente tribal sin acceso al Evangelio.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-capacitacion-misionera",
-   "title": "La capacitación misionera"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1BvGUCRkVuvGQHT9Flx697/138b6585ff597650140d64a01c293899/2016-06-CapactiacionVAMOS-pdf.png",
    "width": 825,
@@ -100,6 +96,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
   }
  }
 }

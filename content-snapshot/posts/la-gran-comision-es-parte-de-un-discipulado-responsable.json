@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:25.786Z\"},\"slug\":\"la-gran-comision-es-parte-de-un-discipulado-responsable\",\"title\":\"La Gran Comisión es parte de un discipulado responsable\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"La base del discipulado es el acompañamiento personal junto con la Sagrada Escritura a ese discípulo, guardando así todo lo que nuestro Dios nos enseña, queda claro con esto que la importancia es volver y hacer volver cada vez a la fuente doctrinal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/23SB5f6FSEWbttkjAEJMml/eefa77161f81be31c31cabf839cdc362/screenshot_2021-09-17_at_15-40-07_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":575,\"height\":192,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:25.786Z\"},\"slug\":\"la-gran-comision-es-parte-de-un-discipulado-responsable\",\"title\":\"La Gran Comisión es parte de un discipulado responsable\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"La base del discipulado es el acompañamiento personal junto con la Sagrada Escritura a ese discípulo, guardando así todo lo que nuestro Dios nos enseña, queda claro con esto que la importancia es volver y hacer volver cada vez a la fuente doctrinal.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/23SB5f6FSEWbttkjAEJMml/eefa77161f81be31c31cabf839cdc362/screenshot_2021-09-17_at_15-40-07_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":575,\"height\":192,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:30:25.786Z"
@@ -10,10 +10,6 @@
   "description": "La base del discipulado es el acompañamiento personal junto con la Sagrada Escritura a ese discípulo, guardando así todo lo que nuestro Dios nos enseña, queda claro con esto que la importancia es volver y hacer volver cada vez a la fuente doctrinal.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-movilizacion-es-discipulado",
-   "title": "La movilización es discipulado"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/23SB5f6FSEWbttkjAEJMml/eefa77161f81be31c31cabf839cdc362/screenshot_2021-09-17_at_15-40-07_movilizacionesdiscipuladovamosjago21_pdf.png",
    "width": 575,
@@ -238,6 +234,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
   }
  }
 }

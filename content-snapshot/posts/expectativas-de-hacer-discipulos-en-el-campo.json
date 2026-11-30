@@ -1,0 +1,73 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:15.013Z\"},\"slug\":\"expectativas-de-hacer-discipulos-en-el-campo\",\"title\":\"Expectativas de hacer discípulos en el campo\",\"publishDate\":\"2026-12-01T00:10:00.000Z\",\"description\":\"Cuanta emoción y deseo hay de llegar al campo y hacer discípulos de Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1h1yKpSQyHyOn6lJBrvao4/c17397c5507dd7c36b2771b345756a73/doc-10_4.jpg\",\"width\":516,\"height\":520,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:15.013Z"
+  },
+  "slug": "expectativas-de-hacer-discipulos-en-el-campo",
+  "title": "Expectativas de hacer discípulos en el campo",
+  "publishDate": "2026-12-01T00:10:00.000Z",
+  "description": "Cuanta emoción y deseo hay de llegar al campo y hacer discípulos de Jesús.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1h1yKpSQyHyOn6lJBrvao4/c17397c5507dd7c36b2771b345756a73/doc-10_4.jpg",
+   "width": 516,
+   "height": 520,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Cuanta emoción y deseo hay de llegar al campo y hacer discípulos de Jesús. La expectativa debe estar allí, pero podemos tener contentamiento de discipular fielmente a unos pocos al igual que si tenemos la oportunidad de discipular a cientos de personas. Pensemos en la maestra de escuela dominical que feliz es de simplemente servir a Cristo y fielmente preparar su escuela dominical para el grupito de niños de su pequeña iglesia. Ella nunca se imaginó que uno de esos niños era Luis Palao o Billy Graham. Algunos obreros serán participes de una gran cosecha y otros de un gran trabajo de sembrar sin ver fruto inmediato. Dios es quien da el crecimiento y multiplica.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "El trabajo de discipulado del misionero no solo tiene que ver con el grupo de enfoque no alcanzado. El modelo de discipulado de Jesús me mostró que en el campo puede haber diferentes esfuerzos de discipulado siempre apuntando a alcanzar al perdido del grupo enfoque. El obrero puede discipular no-creyentes del grupo enfoque hasta que lleguen a conocer a Cristo y al mismo tiempo discipular creyentes del mismo grupo enfoque que ya están en Cristo, movilizándoles a los no alcanzados de su misma gente. Mas aún, también puede haber discipulado a la Iglesia nacional para movilizarla a los no alcanzados en su mismo país o fuera de él. A esto se añade con el tiempo y experiencia el poder discipular obreros extranjeros nuevos al campo, animándolos a mantener su enfoque a los no alcanzados en lo difícil del arranque.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Gio, director de SIM Latinoamérica",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

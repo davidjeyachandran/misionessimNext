@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:15.282Z\"},\"slug\":\"entendiendo-el-por-que-detras-de-las-preguntas\",\"title\":\"Entendiendo el por qué detrás de las preguntas\",\"publishDate\":\"2021-10-28T20:32:51.000Z\",\"description\":\"Asegúrate de entender el por qué detrás de las preguntas. ¿Qué motivos hay? ¿Qué miedos existen? “ Si la persona parece estar confundida sobre cómo debe ser su relación con su iglesia local, ten cuidado porque tal vez no sea un verdadero creyente, o quizás no será recomendado por sus líderes,” dijo Pedro Hocking, sirviendo\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5rhktPQ4JuSUo7y2h6MiHo/cff14a34c164eb84790ba767801760df/entendiendo-el-por-que-detras-de-las-preguntas.jpg\",\"width\":1280,\"height\":936,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:15.282Z\"},\"slug\":\"entendiendo-el-por-que-detras-de-las-preguntas\",\"title\":\"Entendiendo el por qué detrás de las preguntas\",\"publishDate\":\"2021-10-28T20:32:51.000Z\",\"description\":\"Asegúrate de entender el por qué detrás de las preguntas. ¿Qué motivos hay? ¿Qué miedos existen? “ Si la persona parece estar confundida sobre cómo debe ser su relación con su iglesia local, ten cuidado porque tal vez no sea un verdadero creyente, o quizás no será recomendado por sus líderes,” dijo Pedro Hocking, sirviendo\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5rhktPQ4JuSUo7y2h6MiHo/cff14a34c164eb84790ba767801760df/entendiendo-el-por-que-detras-de-las-preguntas.jpg\",\"width\":1280,\"height\":936,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:15.282Z"
@@ -14,10 +14,6 @@
    "Misión Urbana"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5rhktPQ4JuSUo7y2h6MiHo/cff14a34c164eb84790ba767801760df/entendiendo-el-por-que-detras-de-las-preguntas.jpg",
    "width": 1280,
@@ -156,6 +152,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
   }
  }
 }

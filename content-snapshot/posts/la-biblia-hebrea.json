@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:37.054Z\"},\"slug\":\"la-biblia-hebrea\",\"title\":\"La Biblia hebrea\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Aunque no existe un cuerpo único que sistematice y fije el contenido dogmático del judaísmo, su práctica se basa en las enseñanzas contenidas en la Torá, también llamado Pentateuco. En su sentido más amplio, el término Torá que implica todos los libros de la Biblia hebrea, los israelitas suelen denominarla \\\"Tanaj\\\", que es un acrónimo para designar a los 24 libros de la Biblia hebrea.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FVGP8XDWPrmBDG7NNGpuH/fa3d1b9021514ac5209aff4eb2aa0b8e/bibliahebrea.png\",\"width\":271,\"height\":265,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-biblia-hebrea\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:23:37.054Z\"},\"slug\":\"la-biblia-hebrea\",\"title\":\"La Biblia hebrea\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Aunque no existe un cuerpo único que sistematice y fije el contenido dogmático del judaísmo, su práctica se basa en las enseñanzas contenidas en la Torá, también llamado Pentateuco. En su sentido más amplio, el término Torá que implica todos los libros de la Biblia hebrea, los israelitas suelen denominarla \\\"Tanaj\\\", que es un acrónimo para designar a los 24 libros de la Biblia hebrea.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FVGP8XDWPrmBDG7NNGpuH/fa3d1b9021514ac5209aff4eb2aa0b8e/bibliahebrea.png\",\"width\":271,\"height\":265,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-biblia-hebrea\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:23:37.054Z"
@@ -10,10 +10,6 @@
   "description": "Aunque no existe un cuerpo único que sistematice y fije el contenido dogmático del judaísmo, su práctica se basa en las enseñanzas contenidas en la Torá, también llamado Pentateuco. En su sentido más amplio, el término Torá que implica todos los libros de la Biblia hebrea, los israelitas suelen denominarla \"Tanaj\", que es un acrónimo para designar a los 24 libros de la Biblia hebrea.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4FVGP8XDWPrmBDG7NNGpuH/fa3d1b9021514ac5209aff4eb2aa0b8e/bibliahebrea.png",
    "width": 271,
@@ -132,6 +128,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
   }
  }
 }

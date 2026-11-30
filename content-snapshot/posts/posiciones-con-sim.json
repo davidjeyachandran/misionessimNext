@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:32.631Z\"},\"slug\":\"posiciones-con-sim\",\"title\":\"Posiciones con SIM\",\"publishDate\":\"2022-06-02T00:41:00.000Z\",\"description\":\"SIM espera colocar más profesionales en el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7knMBzQcLv9n5xYFsygzWx/14a8afacdb47b854010a49489f64b440/doc-41_9.jpg\",\"width\":121,\"height\":171,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:32.631Z\"},\"slug\":\"posiciones-con-sim\",\"title\":\"Posiciones con SIM\",\"publishDate\":\"2022-06-02T00:41:00.000Z\",\"description\":\"SIM espera colocar más profesionales en el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7knMBzQcLv9n5xYFsygzWx/14a8afacdb47b854010a49489f64b440/doc-41_9.jpg\",\"width\":121,\"height\":171,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:32.631Z"
@@ -10,10 +10,6 @@
   "description": "SIM espera colocar más profesionales en el campo misionero.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7knMBzQcLv9n5xYFsygzWx/14a8afacdb47b854010a49489f64b440/doc-41_9.jpg",
    "width": 121,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
   }
  }
 }

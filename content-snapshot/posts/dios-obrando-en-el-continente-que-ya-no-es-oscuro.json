@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:59.608Z\"},\"slug\":\"dios-obrando-en-el-continente-que-ya-no-es-oscuro\",\"title\":\"Dios obrando en el continente que ya no es oscuro\",\"publishDate\":\"2013-07-01T00:02:00.000Z\",\"description\":\"Hace 100 años, África era conocida por los cristianos como el Continente Oscuro porque no había presencia cristiana y no les resplandecía la luz del Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/l1dxeoYKMphVcCP04t3H3/df4240d4422b4009bedc57b132294ca6/doc-2_2.jpg\",\"width\":686,\"height\":560,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:59.608Z\"},\"slug\":\"dios-obrando-en-el-continente-que-ya-no-es-oscuro\",\"title\":\"Dios obrando en el continente que ya no es oscuro\",\"publishDate\":\"2013-07-01T00:02:00.000Z\",\"description\":\"Hace 100 años, África era conocida por los cristianos como el Continente Oscuro porque no había presencia cristiana y no les resplandecía la luz del Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/l1dxeoYKMphVcCP04t3H3/df4240d4422b4009bedc57b132294ca6/doc-2_2.jpg\",\"width\":686,\"height\":560,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:59.608Z"
@@ -10,10 +10,6 @@
   "description": "Hace 100 años, África era conocida por los cristianos como el Continente Oscuro porque no había presencia cristiana y no les resplandecía la luz del Evangelio.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/l1dxeoYKMphVcCP04t3H3/df4240d4422b4009bedc57b132294ca6/doc-2_2.jpg",
    "width": 686,
@@ -188,6 +184,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
   }
  }
 }

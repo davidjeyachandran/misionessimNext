@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:28.256Z\"},\"slug\":\"cuando-el-pastor-no-esta-motivado-por-misiones\",\"title\":\"Cuando el pastor no está motivado por misiones\",\"publishDate\":\"2012-03-01T00:04:00.000Z\",\"description\":\"Es común encontrar en muchas iglesias latinas, que nuestros pastores no están motivados por misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/quDGBMg7xD7eQh2ej5Qfj/019ca8b0792c67fc85c5da10a9650c21/doc-4_3.jpg\",\"width\":230,\"height\":290,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:28.256Z\"},\"slug\":\"cuando-el-pastor-no-esta-motivado-por-misiones\",\"title\":\"Cuando el pastor no está motivado por misiones\",\"publishDate\":\"2012-03-01T00:04:00.000Z\",\"description\":\"Es común encontrar en muchas iglesias latinas, que nuestros pastores no están motivados por misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/quDGBMg7xD7eQh2ej5Qfj/019ca8b0792c67fc85c5da10a9650c21/doc-4_3.jpg\",\"width\":230,\"height\":290,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:28.256Z"
@@ -10,10 +10,6 @@
   "description": "Es común encontrar en muchas iglesias latinas, que nuestros pastores no están motivados por misiones.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/de-pastor-pastor",
-   "title": "De Pastor a Pastor"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/quDGBMg7xD7eQh2ej5Qfj/019ca8b0792c67fc85c5da10a9650c21/doc-4_3.jpg",
    "width": 230,
@@ -164,6 +160,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
   }
  }
 }

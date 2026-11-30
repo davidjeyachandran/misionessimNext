@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:18.564Z\"},\"slug\":\"inicia-en-tu-propio-pais\",\"title\":\"Inicia en tu propio país\",\"publishDate\":\"2022-09-01T00:12:00.000Z\",\"description\":\"Actualmente, existen muchas herramientas que nos facilitan las cosas y una de ellas es el aprendizaje desde nuestro entorno, pero no es del todo ventajoso, sobr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1FpocyAi0UwotSu23Oul6a/5678c0073be0365820f7cc902b5a907e/doc-12_3.jpg\",\"width\":287,\"height\":374,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:18.564Z\"},\"slug\":\"inicia-en-tu-propio-pais\",\"title\":\"Inicia en tu propio país\",\"publishDate\":\"2022-09-01T00:12:00.000Z\",\"description\":\"Actualmente, existen muchas herramientas que nos facilitan las cosas y una de ellas es el aprendizaje desde nuestro entorno, pero no es del todo ventajoso, sobr\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1FpocyAi0UwotSu23Oul6a/5678c0073be0365820f7cc902b5a907e/doc-12_3.jpg\",\"width\":287,\"height\":374,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:18.564Z"
@@ -10,6 +10,10 @@
   "description": "Actualmente, existen muchas herramientas que nos facilitan las cosas y una de ellas es el aprendizaje desde nuestro entorno, pero no es del todo ventajoso, sobr",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1FpocyAi0UwotSu23Oul6a/5678c0073be0365820f7cc902b5a907e/doc-12_3.jpg",
    "width": 287,
@@ -160,10 +164,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

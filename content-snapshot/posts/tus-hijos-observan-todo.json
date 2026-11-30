@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:14.647Z\"},\"slug\":\"tus-hijos-observan-todo\",\"title\":\"Tus hijos observan todo\",\"publishDate\":\"2023-12-01T00:36:00.000Z\",\"description\":\"Muchos HTC desarrollan una idea errónea de obtener apoyo. A través de la observación pueden pensar que: ▪ Si gustamos a los simpatizantes, nos apoyarán.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg\",\"width\":768,\"height\":1086,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:14.647Z\"},\"slug\":\"tus-hijos-observan-todo\",\"title\":\"Tus hijos observan todo\",\"publishDate\":\"2023-12-01T00:36:00.000Z\",\"description\":\"Muchos HTC desarrollan una idea errónea de obtener apoyo. A través de la observación pueden pensar que: ▪ Si gustamos a los simpatizantes, nos apoyarán.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg\",\"width\":768,\"height\":1086,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-22T11:10:14.647Z"
@@ -10,10 +10,6 @@
   "description": "Muchos HTC desarrollan una idea errónea de obtener apoyo. A través de la observación pueden pensar que: ▪ Si gustamos a los simpatizantes, nos apoyarán.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/bmCKLOnFWhaJwqvsw8N5d/5f7bdb92b616a2ec1686cf8af2abcb63/RegresoaCasaVAMOSportada__Medium_.jpg",
    "width": 768,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
   }
  }
 }

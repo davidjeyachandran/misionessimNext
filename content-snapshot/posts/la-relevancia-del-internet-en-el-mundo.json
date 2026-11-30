@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:08.736Z\"},\"slug\":\"la-relevancia-del-internet-en-el-mundo\",\"title\":\"La relevancia del internet en el mundo\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"La relevancia del internet en el mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4vvqEFZ41l1Nuwdh46DB4U/28e750fb42f5b41e22b4c73af13b59e5/sin_titulo_10.png\",\"width\":630,\"height\":650,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/la-relevancia-del-internet-en-el-mundo\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:08.736Z\"},\"slug\":\"la-relevancia-del-internet-en-el-mundo\",\"title\":\"La relevancia del internet en el mundo\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"La relevancia del internet en el mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4vvqEFZ41l1Nuwdh46DB4U/28e750fb42f5b41e22b4c73af13b59e5/sin_titulo_10.png\",\"width\":630,\"height\":650,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/la-relevancia-del-internet-en-el-mundo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:57:08.736Z"
@@ -10,6 +10,10 @@
   "description": "La relevancia del internet en el mundo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4vvqEFZ41l1Nuwdh46DB4U/28e750fb42f5b41e22b4c73af13b59e5/sin_titulo_10.png",
    "width": 630,
@@ -64,10 +68,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
   }
  }
 }

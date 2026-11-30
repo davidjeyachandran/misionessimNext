@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:12.695Z\"},\"slug\":\"discipulado-en-el-desierto-como-dios-esta-obrando-en-el-norte-de-africa\",\"title\":\"Discipulado en el Desierto: Cómo Dios Está Obrando en el Norte de África\",\"publishDate\":\"2025-06-05T00:06:10.000Z\",\"description\":\"“¡Es el mejor momento del año!” No, no es Navidad ni un cumpleaños. Es el programa de discipulado para los creyentes locales en el Norte de África. Cuatro veces al año, los creyentes locales se reúnen para un tiempo de discipulado y formación en la Palabra. Para ellos, esto es un momento especial, ya que\",\"categories\":[\"Discipulado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3vGmbIAICnQEszijYcSvzl/311aaf27d09caa1336c75f7695edf862/discipulado-en-el-desierto-como-dios-esta-obrando-en-el-norte-de-africa.jpg\",\"width\":1500,\"height\":844,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:12.695Z\"},\"slug\":\"discipulado-en-el-desierto-como-dios-esta-obrando-en-el-norte-de-africa\",\"title\":\"Discipulado en el Desierto: Cómo Dios Está Obrando en el Norte de África\",\"publishDate\":\"2025-06-05T00:06:10.000Z\",\"description\":\"“¡Es el mejor momento del año!” No, no es Navidad ni un cumpleaños. Es el programa de discipulado para los creyentes locales en el Norte de África. Cuatro veces al año, los creyentes locales se reúnen para un tiempo de discipulado y formación en la Palabra. Para ellos, esto es un momento especial, ya que\",\"categories\":[\"Discipulado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3vGmbIAICnQEszijYcSvzl/311aaf27d09caa1336c75f7695edf862/discipulado-en-el-desierto-como-dios-esta-obrando-en-el-norte-de-africa.jpg\",\"width\":1500,\"height\":844,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:15:12.695Z"
@@ -12,6 +12,10 @@
    "Discipulado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3vGmbIAICnQEszijYcSvzl/311aaf27d09caa1336c75f7695edf862/discipulado-en-el-desierto-como-dios-esta-obrando-en-el-norte-de-africa.jpg",
    "width": 1500,
@@ -186,10 +190,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
   }
  }
 }

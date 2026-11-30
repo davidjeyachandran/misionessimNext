@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:47.030Z\"},\"slug\":\"el-esta-en-control\",\"title\":\"Él está en control\",\"publishDate\":\"2012-06-01T00:07:00.000Z\",\"description\":\"“Cuando el cáncer atacó a mi padre, me di cuenta que él no era Superman, que el hecho de que dedicara su vida a servir a Dios no garantizaba que no pueda pasar \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xh1SCndzfio90ajodqCbh/24212e01e545da38227c5ccb60d21476/portadasaludf_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Salud Física: 2012 junio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:47.030Z\"},\"slug\":\"el-esta-en-control\",\"title\":\"Él está en control\",\"publishDate\":\"2012-06-01T00:07:00.000Z\",\"description\":\"“Cuando el cáncer atacó a mi padre, me di cuenta que él no era Superman, que el hecho de que dedicara su vida a servir a Dios no garantizaba que no pueda pasar \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xh1SCndzfio90ajodqCbh/24212e01e545da38227c5ccb60d21476/portadasaludf_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Salud Física: 2012 junio\"},\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:47.030Z"
@@ -10,6 +10,10 @@
   "description": "“Cuando el cáncer atacó a mi padre, me di cuenta que él no era Superman, que el hecho de que dedicara su vida a servir a Dios no garantizaba que no pueda pasar ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1xh1SCndzfio90ajodqCbh/24212e01e545da38227c5ccb60d21476/portadasaludf_large.jpg",
    "width": 763,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
   }
  }
 }

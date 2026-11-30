@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:54.534Z\"},\"slug\":\"una-historia-de-obediencia\",\"title\":\"Una historia de obediencia\",\"publishDate\":\"2025-12-01T00:04:00.000Z\",\"description\":\"En 1893, Rowland Bingham, Walter Gowans y Thomas Kent partieron hacia Lagos, Nigeria, con la audaz visión de alcanzar a los 60 millones de personas menos evange\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UrfMOhm2L5cLBO2WVFoyS/ff76de6d3f9fd31f3561a79486ba1236/doc-4_5.jpg\",\"width\":768,\"height\":606,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:54.534Z\"},\"slug\":\"una-historia-de-obediencia\",\"title\":\"Una historia de obediencia\",\"publishDate\":\"2025-12-01T00:04:00.000Z\",\"description\":\"En 1893, Rowland Bingham, Walter Gowans y Thomas Kent partieron hacia Lagos, Nigeria, con la audaz visión de alcanzar a los 60 millones de personas menos evange\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UrfMOhm2L5cLBO2WVFoyS/ff76de6d3f9fd31f3561a79486ba1236/doc-4_5.jpg\",\"width\":768,\"height\":606,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:54.534Z"
@@ -10,6 +10,10 @@
   "description": "En 1893, Rowland Bingham, Walter Gowans y Thomas Kent partieron hacia Lagos, Nigeria, con la audaz visión de alcanzar a los 60 millones de personas menos evange",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3UrfMOhm2L5cLBO2WVFoyS/ff76de6d3f9fd31f3561a79486ba1236/doc-4_5.jpg",
    "width": 768,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

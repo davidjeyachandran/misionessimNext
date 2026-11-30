@@ -1,0 +1,145 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:22.525Z\"},\"slug\":\"lecciones-de-flexibilidad-y-perseverancia\",\"title\":\"Lecciones de flexibilidad y perseverancia\",\"publishDate\":\"2026-12-01T00:24:00.000Z\",\"description\":\"Respondiendo a nuestras preguntas está Roshni, una obrera latina con más de una década sirviendo en Asia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FArKo5q52pMMLH1CHLRGt/671df8a5b5e97b989fba1fc0be390f29/doc-24_3.jpg\",\"width\":368,\"height\":301,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:22.525Z"
+  },
+  "slug": "lecciones-de-flexibilidad-y-perseverancia",
+  "title": "Lecciones de flexibilidad y perseverancia",
+  "publishDate": "2026-12-01T00:24:00.000Z",
+  "description": "Respondiendo a nuestras preguntas está Roshni, una obrera latina con más de una década sirviendo en Asia.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/4FArKo5q52pMMLH1CHLRGt/671df8a5b5e97b989fba1fc0be390f29/doc-24_3.jpg",
+   "width": 368,
+   "height": 301,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Respondiendo a nuestras preguntas está Roshni, una obrera latina con más de una década sirviendo en Asia.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "1. Expectativas que resultaron mejor de lo que pensaste",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Llegué al campo con la expectativa de trabajar entre budistas tibetanos, pero los primeros cuatro años fueron en medio de hindús. Después el Señor me llevó a servir entre musulmanes por seis años, y hace dos años y medio me trasladé con mi esposo a trabajar entre hindús y grupos tribales, comenzando de cero en este nuevo campo. Amo a los No Alcanzados del Sur de Asia sin importar su trasfondo, porque su necesidad espiritual es la misma. Aunque hasta hoy no he trabajado entre tibetanos, agradezco a Dios por moverme de un campo a otro; resultó mejor de lo que imaginaba.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "2. Expectativas que resultaron más difíciles de lo que pensabas",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Esperaba unirme a un equipo de obreros extranjeros, y así fue al inicio. Sin embargo, con el tiempo me tocó formar un equipo local y aprender a trabajar con ellos. Esto fue más difícil de lo que había imaginado.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "3. Consejos para aspirantes misioneros",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Vengan con expectativas realistas. Si al final logran más de lo esperado, eso será muy motivador y evitará frustraciones. También vengan con una actitud flexible y una mente preparada para moverse de repente a otro campo o país, o incluso regresar al suyo por razones de visa, persecución, enfermedad, falta de acceso, ausencia de equipo, desastres naturales o restricciones gubernamentales. Estar dispuestos a empezar de cero en un nuevo lugar es parte de la preparación.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "4. Mensaje a las iglesias sobre las expectativas de sus obreros",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Animo a las iglesias a tener expectativas reales de sus obreros. Esto implica informarse bien del lugar donde servirán, escuchar a quienes ya están allí y considerar aspectos como la visa adecuada. También las animo a mantener buena comunicación con sus misioneros, caminar junto a ellos y recordar que sirven en un contexto muy diferente, donde los frutos no se ven tan rápido como en el contexto latino. En lugar de esperar reportes con números impresionantes, pueden brindar cuidado integral a sus obreros. Ese acompañamiento anima y ayuda mucho a continuar un día más en el campo transcultural.",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

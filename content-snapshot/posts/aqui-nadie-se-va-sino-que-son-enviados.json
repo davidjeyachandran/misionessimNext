@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:53.188Z\"},\"slug\":\"aqui-nadie-se-va-sino-que-son-enviados\",\"title\":\"Aquí nadie se va, sino que son enviados\",\"publishDate\":\"2025-12-01T00:03:00.000Z\",\"description\":\"Esas fueron las palabras de uno de los pastores de mi iglesia cuando tenía 17 años. Ya había recibido una beca para estudiar en el extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3huh4GmxrtqBqgfwnY7s6R/3b11da3e7ff6455c6a73814884a6e015/doc-3_4.jpg\",\"width\":487,\"height\":517,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:53.188Z\"},\"slug\":\"aqui-nadie-se-va-sino-que-son-enviados\",\"title\":\"Aquí nadie se va, sino que son enviados\",\"publishDate\":\"2025-12-01T00:03:00.000Z\",\"description\":\"Esas fueron las palabras de uno de los pastores de mi iglesia cuando tenía 17 años. Ya había recibido una beca para estudiar en el extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3huh4GmxrtqBqgfwnY7s6R/3b11da3e7ff6455c6a73814884a6e015/doc-3_4.jpg\",\"width\":487,\"height\":517,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:53.188Z"
@@ -10,10 +10,6 @@
   "description": "Esas fueron las palabras de uno de los pastores de mi iglesia cuando tenía 17 años. Ya había recibido una beca para estudiar en el extranjero.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3huh4GmxrtqBqgfwnY7s6R/3b11da3e7ff6455c6a73814884a6e015/doc-3_4.jpg",
    "width": 487,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
   }
  }
 }

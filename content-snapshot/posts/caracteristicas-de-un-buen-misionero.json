@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:11.234Z\"},\"slug\":\"caracteristicas-de-un-buen-misionero\",\"title\":\"Características de un buen misionero\",\"publishDate\":\"2024-12-01T00:18:00.000Z\",\"description\":\"Dependencia de Dios, fiabilidad, persistencia, celo evangelizador y adaptabilidad: las características que comparten los misioneros que ven frutos duraderos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7mTU6AWOADLonuzaRfSEHh/73c0a376c32359394f5d285d63398176/doc-18_3.jpg\",\"width\":500,\"height\":320,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:11.234Z\"},\"slug\":\"caracteristicas-de-un-buen-misionero\",\"title\":\"Características de un buen misionero\",\"publishDate\":\"2024-12-01T00:18:00.000Z\",\"description\":\"Dependencia de Dios, fiabilidad, persistencia, celo evangelizador y adaptabilidad: las características que comparten los misioneros que ven frutos duraderos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7mTU6AWOADLonuzaRfSEHh/73c0a376c32359394f5d285d63398176/doc-18_3.jpg\",\"width\":500,\"height\":320,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-16T03:19:11.234Z"
@@ -10,6 +10,10 @@
   "description": "Dependencia de Dios, fiabilidad, persistencia, celo evangelizador y adaptabilidad: las características que comparten los misioneros que ven frutos duraderos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7mTU6AWOADLonuzaRfSEHh/73c0a376c32359394f5d285d63398176/doc-18_3.jpg",
    "width": 500,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

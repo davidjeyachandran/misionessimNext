@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:53.133Z\"},\"slug\":\"primera-vez-que-oyen-las-buenas-nuevas\",\"title\":\"Primera vez que oyen las Buenas Nuevas\",\"publishDate\":\"2013-06-01T00:04:00.000Z\",\"description\":\"Dios me llamó para trabajar en la India 11 años antes de que viniera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/56CBZC4z0o3uBORPkPPeev/725651565d3e96001c02bff6640798b9/doc-4_2.jpg\",\"width\":769,\"height\":577,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:53.133Z\"},\"slug\":\"primera-vez-que-oyen-las-buenas-nuevas\",\"title\":\"Primera vez que oyen las Buenas Nuevas\",\"publishDate\":\"2013-06-01T00:04:00.000Z\",\"description\":\"Dios me llamó para trabajar en la India 11 años antes de que viniera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/56CBZC4z0o3uBORPkPPeev/725651565d3e96001c02bff6640798b9/doc-4_2.jpg\",\"width\":769,\"height\":577,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:53.133Z"
@@ -10,10 +10,6 @@
   "description": "Dios me llamó para trabajar en la India 11 años antes de que viniera.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/56CBZC4z0o3uBORPkPPeev/725651565d3e96001c02bff6640798b9/doc-4_2.jpg",
    "width": 769,
@@ -188,6 +184,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
   }
  }
 }

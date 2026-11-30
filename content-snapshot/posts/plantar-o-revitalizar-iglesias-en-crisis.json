@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:44.424Z\"},\"slug\":\"plantar-o-revitalizar-iglesias-en-crisis\",\"title\":\"¿Plantar o revitalizar iglesias en crisis?\",\"publishDate\":\"2020-01-30T16:32:10.000Z\",\"description\":\"La iglesia es comparable con una gran familia, si las circunstancias determinan la llegada de un nuevo integrante es algo muy emocionante, y si hubiera que asistir a algún integrante adulto de una enfermedad muy grave también representaría un desafío para la familia, aunque estaríamos frente a dos situaciones totalmente distintas, pero ambas son parte\",\"categories\":[\"Iglesia, pastores y líderes\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EHAnM97icUB7odvuSONJj/e623c558504a74514de2c43a5c65a52a/photo-of-opened-bible-book-on-brown-table-1682559.jpg\",\"width\":5472,\"height\":3648,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/plantar-o-revitalizar-iglesias-en-crisis\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:44.424Z\"},\"slug\":\"plantar-o-revitalizar-iglesias-en-crisis\",\"title\":\"¿Plantar o revitalizar iglesias en crisis?\",\"publishDate\":\"2020-01-30T16:32:10.000Z\",\"description\":\"La iglesia es comparable con una gran familia, si las circunstancias determinan la llegada de un nuevo integrante es algo muy emocionante, y si hubiera que asistir a algún integrante adulto de una enfermedad muy grave también representaría un desafío para la familia, aunque estaríamos frente a dos situaciones totalmente distintas, pero ambas son parte\",\"categories\":[\"Iglesia, pastores y líderes\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1EHAnM97icUB7odvuSONJj/e623c558504a74514de2c43a5c65a52a/photo-of-opened-bible-book-on-brown-table-1682559.jpg\",\"width\":5472,\"height\":3648,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/plantar-o-revitalizar-iglesias-en-crisis\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:18:44.424Z"
@@ -13,10 +13,6 @@
    "Plantación de iglesias"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1EHAnM97icUB7odvuSONJj/e623c558504a74514de2c43a5c65a52a/photo-of-opened-bible-book-on-brown-table-1682559.jpg",
    "width": 5472,
@@ -183,6 +179,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:01.258Z\"},\"slug\":\"del-campo-sin-agencia-a-servir-acompanada\",\"title\":\"Del campo sin agencia a servir acompañada\",\"publishDate\":\"2025-12-01T00:18:00.000Z\",\"description\":\"Cuando llegué al campo misionero en India por el año 2003, lo hice de manera individual sin ninguna agencia misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Zn8J6X1REWjQ09qd7Slxc/6fdc7f4e2beb82689458f3c1864350d6/doc-18_6.jpg\",\"width\":666,\"height\":603,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:01.258Z\"},\"slug\":\"del-campo-sin-agencia-a-servir-acompanada\",\"title\":\"Del campo sin agencia a servir acompañada\",\"publishDate\":\"2025-12-01T00:18:00.000Z\",\"description\":\"Cuando llegué al campo misionero en India por el año 2003, lo hice de manera individual sin ninguna agencia misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Zn8J6X1REWjQ09qd7Slxc/6fdc7f4e2beb82689458f3c1864350d6/doc-18_6.jpg\",\"width\":666,\"height\":603,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:46:01.258Z"
@@ -10,10 +10,6 @@
   "description": "Cuando llegué al campo misionero en India por el año 2003, lo hice de manera individual sin ninguna agencia misionera.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6Zn8J6X1REWjQ09qd7Slxc/6fdc7f4e2beb82689458f3c1864350d6/doc-18_6.jpg",
    "width": 666,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
   }
  }
 }

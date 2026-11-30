@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:52.310Z\"},\"slug\":\"no-es-una-plataforma-rapida\",\"title\":\"No es una plataforma rápida\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"No queremos desalentarte, sino ayudarte a conocer el costo de esta plataforma y la importancia de la misma. Entonces, ¿cómo y cuándo empezar misiones a través de esta plataforma?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2vQuHlc8EokRMd4aSaYuok/6cad4db44462e6101abbb32d96998ecb/2015-10-BAMVAMOS-pdf.png\",\"width\":1106,\"height\":428,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:52.310Z\"},\"slug\":\"no-es-una-plataforma-rapida\",\"title\":\"No es una plataforma rápida\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"No queremos desalentarte, sino ayudarte a conocer el costo de esta plataforma y la importancia de la misma. Entonces, ¿cómo y cuándo empezar misiones a través de esta plataforma?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2vQuHlc8EokRMd4aSaYuok/6cad4db44462e6101abbb32d96998ecb/2015-10-BAMVAMOS-pdf.png\",\"width\":1106,\"height\":428,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:56:52.310Z"
@@ -10,10 +10,6 @@
   "description": "No queremos desalentarte, sino ayudarte a conocer el costo de esta plataforma y la importancia de la misma. Entonces, ¿cómo y cuándo empezar misiones a través de esta plataforma?",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2vQuHlc8EokRMd4aSaYuok/6cad4db44462e6101abbb32d96998ecb/2015-10-BAMVAMOS-pdf.png",
    "width": 1106,
@@ -156,6 +152,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
   }
  }
 }

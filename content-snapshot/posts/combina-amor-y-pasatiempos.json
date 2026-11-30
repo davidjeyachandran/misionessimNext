@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:04.820Z\"},\"slug\":\"combina-amor-y-pasatiempos\",\"title\":\"Combina amor y pasatiempos\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Llevamos alrededor de 1 año y medio haciendo evangelismo creativo, nos dedicamos a evangelizar por medio de videos de comedia en internet y también con salidas en nuestra ciudad, repartiendo alimento, abrazos\\ngratis, obras, dando cartas de Dios para ti, nuestro deseo es que la gente conozca a Dios como nosotros lo conocimos: con amor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fAkLF0mpMXst0XDLbmbYn/7ff8b1cb5d4d44dd73c6e45cf03c5ce1/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":902,\"height\":478,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:00:04.820Z\"},\"slug\":\"combina-amor-y-pasatiempos\",\"title\":\"Combina amor y pasatiempos\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Llevamos alrededor de 1 año y medio haciendo evangelismo creativo, nos dedicamos a evangelizar por medio de videos de comedia en internet y también con salidas en nuestra ciudad, repartiendo alimento, abrazos\\ngratis, obras, dando cartas de Dios para ti, nuestro deseo es que la gente conozca a Dios como nosotros lo conocimos: con amor.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fAkLF0mpMXst0XDLbmbYn/7ff8b1cb5d4d44dd73c6e45cf03c5ce1/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":902,\"height\":478,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T01:00:04.820Z"
@@ -10,10 +10,6 @@
   "description": "Llevamos alrededor de 1 año y medio haciendo evangelismo creativo, nos dedicamos a evangelizar por medio de videos de comedia en internet y también con salidas en nuestra ciudad, repartiendo alimento, abrazos\ngratis, obras, dando cartas de Dios para ti, nuestro deseo es que la gente conozca a Dios como nosotros lo conocimos: con amor.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/evangelismo-eficaz",
-   "title": "Evangelismo eficaz"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1fAkLF0mpMXst0XDLbmbYn/7ff8b1cb5d4d44dd73c6e45cf03c5ce1/2016-08-EvangelismoVAMOS-pdf.png",
    "width": 902,
@@ -96,6 +92,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
   }
  }
 }

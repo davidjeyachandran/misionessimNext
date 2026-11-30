@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:19.344Z\"},\"slug\":\"deben-vivir-por-fe\",\"title\":\"Deben “vivir por fe”\",\"publishDate\":\"2022-12-01T00:21:00.000Z\",\"description\":\"Vivir por fe es confiar en que Dios proveerá, pero existen ideas distintas de cómo se expresa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tr8e4kJT2ZrxhPUrfHDVA/5da3fcc6f1a4b9e8dca973674fc1f9a3/doc-21_3.jpg\",\"width\":307,\"height\":215,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:19.344Z\"},\"slug\":\"deben-vivir-por-fe\",\"title\":\"Deben “vivir por fe”\",\"publishDate\":\"2022-12-01T00:21:00.000Z\",\"description\":\"Vivir por fe es confiar en que Dios proveerá, pero existen ideas distintas de cómo se expresa.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5tr8e4kJT2ZrxhPUrfHDVA/5da3fcc6f1a4b9e8dca973674fc1f9a3/doc-21_3.jpg\",\"width\":307,\"height\":215,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:19.344Z"
@@ -10,10 +10,6 @@
   "description": "Vivir por fe es confiar en que Dios proveerá, pero existen ideas distintas de cómo se expresa.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5tr8e4kJT2ZrxhPUrfHDVA/5da3fcc6f1a4b9e8dca973674fc1f9a3/doc-21_3.jpg",
    "width": 307,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

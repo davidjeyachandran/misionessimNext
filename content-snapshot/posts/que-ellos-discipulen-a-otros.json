@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:58.276Z\"},\"slug\":\"que-ellos-discipulen-a-otros\",\"title\":\"Que ellos discipulen a otros\",\"publishDate\":\"2025-06-01T00:29:00.000Z\",\"description\":\"En el discipulado de creyentes de trasfondo musulmán tenemos que ejercitar mucha confianza en que Dios está transformando sus vidas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7czFfxOpQn6imbUiUKWePP/87880ec2cc8947e8721eea8b24d74c00/doc-29_5.jpg\",\"width\":696,\"height\":342,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:58.276Z\"},\"slug\":\"que-ellos-discipulen-a-otros\",\"title\":\"Que ellos discipulen a otros\",\"publishDate\":\"2025-06-01T00:29:00.000Z\",\"description\":\"En el discipulado de creyentes de trasfondo musulmán tenemos que ejercitar mucha confianza en que Dios está transformando sus vidas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7czFfxOpQn6imbUiUKWePP/87880ec2cc8947e8721eea8b24d74c00/doc-29_5.jpg\",\"width\":696,\"height\":342,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-26T11:38:58.276Z"
@@ -10,10 +10,6 @@
   "description": "En el discipulado de creyentes de trasfondo musulmán tenemos que ejercitar mucha confianza en que Dios está transformando sus vidas.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7czFfxOpQn6imbUiUKWePP/87880ec2cc8947e8721eea8b24d74c00/doc-29_5.jpg",
    "width": 696,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
   }
  }
 }

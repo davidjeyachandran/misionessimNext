@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:19.766Z\"},\"slug\":\"el-noviazgo-en-cristo\",\"title\":\"El noviazgo en Cristo\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"El noviazgo en Cristo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/u8xBiCg0ENmpO0LnguL2S/beb051a2403f832ea5c547b75dddd2e9/imagenamor.jpeg\",\"width\":261,\"height\":163,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:19.766Z\"},\"slug\":\"el-noviazgo-en-cristo\",\"title\":\"El noviazgo en Cristo\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"El noviazgo en Cristo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/u8xBiCg0ENmpO0LnguL2S/beb051a2403f832ea5c547b75dddd2e9/imagenamor.jpeg\",\"width\":261,\"height\":163,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:21:19.766Z"
@@ -10,10 +10,6 @@
   "description": "El noviazgo en Cristo",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/u8xBiCg0ENmpO0LnguL2S/beb051a2403f832ea5c547b75dddd2e9/imagenamor.jpeg",
    "width": 261,
@@ -126,6 +122,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
   }
  }
 }

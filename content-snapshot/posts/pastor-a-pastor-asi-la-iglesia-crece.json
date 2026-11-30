@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:14.068Z\"},\"slug\":\"pastor-a-pastor-asi-la-iglesia-crece\",\"title\":\"Pastor a pastor: así la iglesia crece\",\"publishDate\":\"2022-12-01T00:09:00.000Z\",\"description\":\"Nosotros debemos entender que somos la fuerza local.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Tu6wbBYYWTn0ayKvSBcFw/687c56c7ec29a3f150661929780438ac/doc-9_5.jpg\",\"width\":136,\"height\":181,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:14.068Z\"},\"slug\":\"pastor-a-pastor-asi-la-iglesia-crece\",\"title\":\"Pastor a pastor: así la iglesia crece\",\"publishDate\":\"2022-12-01T00:09:00.000Z\",\"description\":\"Nosotros debemos entender que somos la fuerza local.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Tu6wbBYYWTn0ayKvSBcFw/687c56c7ec29a3f150661929780438ac/doc-9_5.jpg\",\"width\":136,\"height\":181,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:14.068Z"
@@ -10,6 +10,10 @@
   "description": "Nosotros debemos entender que somos la fuerza local.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3Tu6wbBYYWTn0ayKvSBcFw/687c56c7ec29a3f150661929780438ac/doc-9_5.jpg",
    "width": 136,
@@ -40,10 +44,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

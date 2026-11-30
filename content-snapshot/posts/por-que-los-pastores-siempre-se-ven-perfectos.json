@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:22.793Z\"},\"slug\":\"por-que-los-pastores-siempre-se-ven-perfectos\",\"title\":\"¿Por qué los pastores siempre se ven perfectos?\",\"publishDate\":\"2013-10-01T00:16:00.000Z\",\"description\":\"Siempre se espera que los pastores y sus familias se muestren “perfectos” en todo lugar y con disposición para los demás.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XU0CuZLd5kmkz5caTMIBB/e4df95f1b19c310ae622005fa4561d59/doc-16_8.jpg\",\"width\":369,\"height\":280,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:22.793Z\"},\"slug\":\"por-que-los-pastores-siempre-se-ven-perfectos\",\"title\":\"¿Por qué los pastores siempre se ven perfectos?\",\"publishDate\":\"2013-10-01T00:16:00.000Z\",\"description\":\"Siempre se espera que los pastores y sus familias se muestren “perfectos” en todo lugar y con disposición para los demás.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XU0CuZLd5kmkz5caTMIBB/e4df95f1b19c310ae622005fa4561d59/doc-16_8.jpg\",\"width\":369,\"height\":280,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:22.793Z"
@@ -10,10 +10,6 @@
   "description": "Siempre se espera que los pastores y sus familias se muestren “perfectos” en todo lugar y con disposición para los demás.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2XU0CuZLd5kmkz5caTMIBB/e4df95f1b19c310ae622005fa4561d59/doc-16_8.jpg",
    "width": 369,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
   }
  }
 }

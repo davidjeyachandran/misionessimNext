@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:03.188Z\"},\"slug\":\"lo-malo-y-feo-de-los-viajes-a-corto-plazo\",\"title\":\"Lo Malo y Feo de los Viajes a Corto Plazo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"omado de la Monografía del Módulo: Misiología Contermporánea” - CEMAA Autor: Odd Magnus Venas\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Z2q7EWBeDjBXk11GZwgMn/8f80eaaf8a988f0c0871ee3e3f010ea0/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":627,\"height\":524,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:03.188Z\"},\"slug\":\"lo-malo-y-feo-de-los-viajes-a-corto-plazo\",\"title\":\"Lo Malo y Feo de los Viajes a Corto Plazo\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"omado de la Monografía del Módulo: Misiología Contermporánea” - CEMAA Autor: Odd Magnus Venas\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Z2q7EWBeDjBXk11GZwgMn/8f80eaaf8a988f0c0871ee3e3f010ea0/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":627,\"height\":524,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:59:03.188Z"
@@ -10,10 +10,6 @@
   "description": "omado de la Monografía del Módulo: Misiología Contermporánea” - CEMAA Autor: Odd Magnus Venas",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/Z2q7EWBeDjBXk11GZwgMn/8f80eaaf8a988f0c0871ee3e3f010ea0/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
    "width": 627,
@@ -212,6 +208,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
   }
  }
 }

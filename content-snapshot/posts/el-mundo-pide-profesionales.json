@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:53.625Z\"},\"slug\":\"el-mundo-pide-profesionales\",\"title\":\"El mundo pide profesionales\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Las agencias misioneras tienen posiciones para profesionales, el mundo está pidiendo expertos. Los misioneros pueden usar sus habilidades profesionales en todo aspecto del ministerio y usar su profesión para ingresar a un país y servir a otros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53fbRhmRIpx5By6mIvupFC/905ee54df65896cdb8eb77b49ef26e01/pexels-fauxels-3182750.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:53.625Z\"},\"slug\":\"el-mundo-pide-profesionales\",\"title\":\"El mundo pide profesionales\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Las agencias misioneras tienen posiciones para profesionales, el mundo está pidiendo expertos. Los misioneros pueden usar sus habilidades profesionales en todo aspecto del ministerio y usar su profesión para ingresar a un país y servir a otros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/53fbRhmRIpx5By6mIvupFC/905ee54df65896cdb8eb77b49ef26e01/pexels-fauxels-3182750.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:53.625Z"
@@ -10,10 +10,6 @@
   "description": "Las agencias misioneras tienen posiciones para profesionales, el mundo está pidiendo expertos. Los misioneros pueden usar sus habilidades profesionales en todo aspecto del ministerio y usar su profesión para ingresar a un país y servir a otros.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/53fbRhmRIpx5By6mIvupFC/905ee54df65896cdb8eb77b49ef26e01/pexels-fauxels-3182750.jpg",
    "width": 4000,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:49.341Z\"},\"slug\":\"factor-pastor-en-las-misiones\",\"title\":\"Factor “pastor” en las misiones\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"“Tenemos una congregación consciente de que una sola vida nueva para el Señor es fruto de la misión.” José Antonio Pacheco, pastor de IESUM en Bolivia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h9fvBem6zgGauAW8053dy/646c2d365a998a04ee62d5933fae0ed3/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":738,\"height\":539,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:49.341Z\"},\"slug\":\"factor-pastor-en-las-misiones\",\"title\":\"Factor “pastor” en las misiones\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"“Tenemos una congregación consciente de que una sola vida nueva para el Señor es fruto de la misión.” José Antonio Pacheco, pastor de IESUM en Bolivia\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h9fvBem6zgGauAW8053dy/646c2d365a998a04ee62d5933fae0ed3/2015-06-PastoresclaveVAMOS-pdf.png\",\"width\":738,\"height\":539,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:55:49.341Z"
@@ -10,6 +10,10 @@
   "description": "“Tenemos una congregación consciente de que una sola vida nueva para el Señor es fruto de la misión.” José Antonio Pacheco, pastor de IESUM en Bolivia",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6h9fvBem6zgGauAW8053dy/646c2d365a998a04ee62d5933fae0ed3/2015-06-PastoresclaveVAMOS-pdf.png",
    "width": 738,
@@ -148,10 +152,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-pastor-es-clave",
-   "title": "El Pastor es Clave"
   }
  }
 }

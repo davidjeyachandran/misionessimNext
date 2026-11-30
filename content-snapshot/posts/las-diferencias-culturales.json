@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:20.318Z\"},\"slug\":\"las-diferencias-culturales\",\"title\":\"Las diferencias culturales\",\"publishDate\":\"2020-01-28T17:12:07.000Z\",\"description\":\"Son frecuentemente reveladas en: ¿Qué tipo de asuntos afectarán? ¿Qué puedes hacer? El que habla por su propia cuenta, busca su propia gloria; pero el que busca la gloria del que lo envió, éste es verdadero, y en él no hay injusticia”. Juan 7:18 De un equipo a una familia Jaime, fue el único latino\",\"categories\":[\"Familia\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hsvky3tq7mMu81rwvGKB0/eb10a1a0464cc07f40ef5d3013c0e086/las-diferencias-culturales.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:20.318Z\"},\"slug\":\"las-diferencias-culturales\",\"title\":\"Las diferencias culturales\",\"publishDate\":\"2020-01-28T17:12:07.000Z\",\"description\":\"Son frecuentemente reveladas en: ¿Qué tipo de asuntos afectarán? ¿Qué puedes hacer? El que habla por su propia cuenta, busca su propia gloria; pero el que busca la gloria del que lo envió, éste es verdadero, y en él no hay injusticia”. Juan 7:18 De un equipo a una familia Jaime, fue el único latino\",\"categories\":[\"Familia\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hsvky3tq7mMu81rwvGKB0/eb10a1a0464cc07f40ef5d3013c0e086/las-diferencias-culturales.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:17:20.318Z"
@@ -13,6 +13,10 @@
    "Misiones transculturales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3hsvky3tq7mMu81rwvGKB0/eb10a1a0464cc07f40ef5d3013c0e086/las-diferencias-culturales.jpg",
    "width": 1280,
@@ -529,10 +533,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

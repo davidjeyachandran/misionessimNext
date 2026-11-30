@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:24.625Z\"},\"slug\":\"gente-inalcanzada-en-el-mundo-de-la-tecnologia\",\"title\":\"Gente inalcanzada  en el mundo de la  tecnología\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Faithtech busca enseñar a los profesionales de la tecnología cómo ser misioneros y a la iglesia por qué la tecnología es tan importante.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4U4uwJpBCkaBpXVTRt6gbK/ab2e6bfb58eaa4fd51fc2883470af1f6/sin_titulo_26.png\",\"width\":635,\"height\":586,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/gente-inalcanzada-en-el-mundo-de-la-tecnologia\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:24.625Z\"},\"slug\":\"gente-inalcanzada-en-el-mundo-de-la-tecnologia\",\"title\":\"Gente inalcanzada  en el mundo de la  tecnología\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"Faithtech busca enseñar a los profesionales de la tecnología cómo ser misioneros y a la iglesia por qué la tecnología es tan importante.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4U4uwJpBCkaBpXVTRt6gbK/ab2e6bfb58eaa4fd51fc2883470af1f6/sin_titulo_26.png\",\"width\":635,\"height\":586,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/gente-inalcanzada-en-el-mundo-de-la-tecnologia\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-04-20T10:57:24.625Z"
@@ -10,6 +10,10 @@
   "description": "Faithtech busca enseñar a los profesionales de la tecnología cómo ser misioneros y a la iglesia por qué la tecnología es tan importante.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4U4uwJpBCkaBpXVTRt6gbK/ab2e6bfb58eaa4fd51fc2883470af1f6/sin_titulo_26.png",
    "width": 635,
@@ -88,10 +92,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
   }
  }
 }

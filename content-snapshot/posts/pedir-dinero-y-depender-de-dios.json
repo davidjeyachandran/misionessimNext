@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:19.862Z\"},\"slug\":\"pedir-dinero-y-depender-de-dios\",\"title\":\"Pedir dinero y depender de Dios\",\"publishDate\":\"2022-12-01T00:22:00.000Z\",\"description\":\"Levantar finanzas para mí siempre ha sido un reto, y al mismo tiempo un privilegio al dar oportunidad a otros para que sean parte de la obra misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lxseFZOkoSN9BL1hHJefa/ecdd0f9e64e4eb6b39e0aaf1d12db11f/doc-22_3.jpg\",\"width\":282,\"height\":253,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:19.862Z\"},\"slug\":\"pedir-dinero-y-depender-de-dios\",\"title\":\"Pedir dinero y depender de Dios\",\"publishDate\":\"2022-12-01T00:22:00.000Z\",\"description\":\"Levantar finanzas para mí siempre ha sido un reto, y al mismo tiempo un privilegio al dar oportunidad a otros para que sean parte de la obra misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lxseFZOkoSN9BL1hHJefa/ecdd0f9e64e4eb6b39e0aaf1d12db11f/doc-22_3.jpg\",\"width\":282,\"height\":253,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-13T11:15:19.862Z"
@@ -10,10 +10,6 @@
   "description": "Levantar finanzas para mí siempre ha sido un reto, y al mismo tiempo un privilegio al dar oportunidad a otros para que sean parte de la obra misionera.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/lxseFZOkoSN9BL1hHJefa/ecdd0f9e64e4eb6b39e0aaf1d12db11f/doc-22_3.jpg",
    "width": 282,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
   }
  }
 }

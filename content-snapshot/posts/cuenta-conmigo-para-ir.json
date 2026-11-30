@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:47.715Z\"},\"slug\":\"cuenta-conmigo-para-ir\",\"title\":\"\\\"Cuenta conmigo para ir\\\"\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Si eres joven estudiante, tú que eres profesional, a ustedes que están orando por un ministerio, o eres uno de aquellos que están preguntándose cuál es su llamado, a los que están fielmente congregándose y siendo miembros activos en sus iglesias, a los líderes que cada día se comprometen más con el Señor, si eres un(a) pastor(a) que busca el rostro del Señor cada día en oración y desea junto a su congregación obedecer a Dios y cumplir Su voluntad, y anhelan que Cristo regrese por nosotros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hjX7n4UazS5Qc680Z49zQ/632051d92202c3051adc46c157823a78/artigo-membro-discipulo.jpg\",\"width\":3307,\"height\":1181,\"description\":\"Hero blog image for <a href=\\\"/content/cuenta-conmigo-para-ir\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:47.715Z\"},\"slug\":\"cuenta-conmigo-para-ir\",\"title\":\"\\\"Cuenta conmigo para ir\\\"\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Si eres joven estudiante, tú que eres profesional, a ustedes que están orando por un ministerio, o eres uno de aquellos que están preguntándose cuál es su llamado, a los que están fielmente congregándose y siendo miembros activos en sus iglesias, a los líderes que cada día se comprometen más con el Señor, si eres un(a) pastor(a) que busca el rostro del Señor cada día en oración y desea junto a su congregación obedecer a Dios y cumplir Su voluntad, y anhelan que Cristo regrese por nosotros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hjX7n4UazS5Qc680Z49zQ/632051d92202c3051adc46c157823a78/artigo-membro-discipulo.jpg\",\"width\":3307,\"height\":1181,\"description\":\"Hero blog image for <a href=\\\"/content/cuenta-conmigo-para-ir\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:28:47.715Z"
@@ -10,10 +10,6 @@
   "description": "Si eres joven estudiante, tú que eres profesional, a ustedes que están orando por un ministerio, o eres uno de aquellos que están preguntándose cuál es su llamado, a los que están fielmente congregándose y siendo miembros activos en sus iglesias, a los líderes que cada día se comprometen más con el Señor, si eres un(a) pastor(a) que busca el rostro del Señor cada día en oración y desea junto a su congregación obedecer a Dios y cumplir Su voluntad, y anhelan que Cristo regrese por nosotros.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3hjX7n4UazS5Qc680Z49zQ/632051d92202c3051adc46c157823a78/artigo-membro-discipulo.jpg",
    "width": 3307,
@@ -100,6 +96,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
   }
  }
 }

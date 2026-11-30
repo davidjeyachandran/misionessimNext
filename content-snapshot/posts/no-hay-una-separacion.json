@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:25.521Z\"},\"slug\":\"no-hay-una-separacion\",\"title\":\"No hay una separación\",\"publishDate\":\"2022-06-02T00:29:00.000Z\",\"description\":\"Durante años he visto que no hay una separación entre lo que hacemos, quiero decir profesionalmente y la fe que profesamos, de tal manera que eso es una constan\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BEW9t1BvLrm3BhRMLCOj3/2309b02af8245570339edb230057bad4/doc-29_4.jpg\",\"width\":280,\"height\":409,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:25.521Z\"},\"slug\":\"no-hay-una-separacion\",\"title\":\"No hay una separación\",\"publishDate\":\"2022-06-02T00:29:00.000Z\",\"description\":\"Durante años he visto que no hay una separación entre lo que hacemos, quiero decir profesionalmente y la fe que profesamos, de tal manera que eso es una constan\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BEW9t1BvLrm3BhRMLCOj3/2309b02af8245570339edb230057bad4/doc-29_4.jpg\",\"width\":280,\"height\":409,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-03T02:32:25.521Z"
@@ -10,10 +10,6 @@
   "description": "Durante años he visto que no hay una separación entre lo que hacemos, quiero decir profesionalmente y la fe que profesamos, de tal manera que eso es una constan",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7BEW9t1BvLrm3BhRMLCOj3/2309b02af8245570339edb230057bad4/doc-29_4.jpg",
    "width": 280,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
   }
  }
 }

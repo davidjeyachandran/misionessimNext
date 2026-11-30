@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:30.072Z\"},\"slug\":\"barreras-para-el-aprendizaje-de-un-idioma\",\"title\":\"Barreras para el aprendizaje de un idioma\",\"publishDate\":\"2022-09-01T00:29:00.000Z\",\"description\":\"Ser estudiante de un idioma lo pone a uno en una posición de riesgo. A todos nos agrada entender las cosas y sentir que tenemos el control de cada situación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tJdN6X0nevTQ6fyxYdRKj/07577388c602a673c2f95f0dbb5dab53/doc-29_4.jpg\",\"width\":666,\"height\":499,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:30.072Z\"},\"slug\":\"barreras-para-el-aprendizaje-de-un-idioma\",\"title\":\"Barreras para el aprendizaje de un idioma\",\"publishDate\":\"2022-09-01T00:29:00.000Z\",\"description\":\"Ser estudiante de un idioma lo pone a uno en una posición de riesgo. A todos nos agrada entender las cosas y sentir que tenemos el control de cada situación.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tJdN6X0nevTQ6fyxYdRKj/07577388c602a673c2f95f0dbb5dab53/doc-29_4.jpg\",\"width\":666,\"height\":499,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:30.072Z"
@@ -10,10 +10,6 @@
   "description": "Ser estudiante de un idioma lo pone a uno en una posición de riesgo. A todos nos agrada entender las cosas y sentir que tenemos el control de cada situación.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3tJdN6X0nevTQ6fyxYdRKj/07577388c602a673c2f95f0dbb5dab53/doc-29_4.jpg",
    "width": 666,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

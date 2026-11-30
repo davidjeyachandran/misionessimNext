@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:02.731Z\"},\"slug\":\"guiar-con-cuidado-no-desanimar\",\"title\":\"Guiar con cuidado, no desanimar\",\"publishDate\":\"2025-12-01T00:21:00.000Z\",\"description\":\"Acompañar a quienes están discerniendo su llamado misionero es una tarea delicada y profundamente espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/39xTNcIVI6Wc2ncX81R5c9/1f6d544ce086652d784b03fa078234ef/doc-21_3.jpg\",\"width\":269,\"height\":356,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:02.731Z\"},\"slug\":\"guiar-con-cuidado-no-desanimar\",\"title\":\"Guiar con cuidado, no desanimar\",\"publishDate\":\"2025-12-01T00:21:00.000Z\",\"description\":\"Acompañar a quienes están discerniendo su llamado misionero es una tarea delicada y profundamente espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/39xTNcIVI6Wc2ncX81R5c9/1f6d544ce086652d784b03fa078234ef/doc-21_3.jpg\",\"width\":269,\"height\":356,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:46:02.731Z"
@@ -10,6 +10,10 @@
   "description": "Acompañar a quienes están discerniendo su llamado misionero es una tarea delicada y profundamente espiritual.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/39xTNcIVI6Wc2ncX81R5c9/1f6d544ce086652d784b03fa078234ef/doc-21_3.jpg",
    "width": 269,
@@ -100,10 +104,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

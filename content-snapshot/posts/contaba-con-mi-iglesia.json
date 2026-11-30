@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:31.710Z\"},\"slug\":\"contaba-con-mi-iglesia\",\"title\":\"Contaba con mi iglesia\",\"publishDate\":\"2024-12-01T00:23:00.000Z\",\"description\":\"En uno de mis viajes, tuve un accidente. Algo que traía seguridad en ese momento, fue recordarme que Dios estaba conmigo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1vlOHJZRMnsZbgwb58QFWu/1502708625314f5c69ad438b1760ffdd/doc-23_4.jpg\",\"width\":535,\"height\":328,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:31.710Z\"},\"slug\":\"contaba-con-mi-iglesia\",\"title\":\"Contaba con mi iglesia\",\"publishDate\":\"2024-12-01T00:23:00.000Z\",\"description\":\"En uno de mis viajes, tuve un accidente. Algo que traía seguridad en ese momento, fue recordarme que Dios estaba conmigo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1vlOHJZRMnsZbgwb58QFWu/1502708625314f5c69ad438b1760ffdd/doc-23_4.jpg\",\"width\":535,\"height\":328,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:31.710Z"
@@ -10,6 +10,10 @@
   "description": "En uno de mis viajes, tuve un accidente. Algo que traía seguridad en ese momento, fue recordarme que Dios estaba conmigo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1vlOHJZRMnsZbgwb58QFWu/1502708625314f5c69ad438b1760ffdd/doc-23_4.jpg",
    "width": 535,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:31.741Z\"},\"slug\":\"como-en-casa\",\"title\":\"Como en casa\",\"publishDate\":\"2013-01-01T00:08:00.000Z\",\"description\":\"La adaptación al campo es un proceso largo, por eso es bueno que lleves contigo algunas cosas que te hagan sentir en casa, que aunque estés a miles de kilómetro\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SDPbNo6udYyFd21ozJVml/6f830fcebd379abd017b6b72eac9ceea/doc-8_3.jpg\",\"width\":530,\"height\":361,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:31.741Z\"},\"slug\":\"como-en-casa\",\"title\":\"Como en casa\",\"publishDate\":\"2013-01-01T00:08:00.000Z\",\"description\":\"La adaptación al campo es un proceso largo, por eso es bueno que lleves contigo algunas cosas que te hagan sentir en casa, que aunque estés a miles de kilómetro\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SDPbNo6udYyFd21ozJVml/6f830fcebd379abd017b6b72eac9ceea/doc-8_3.jpg\",\"width\":530,\"height\":361,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:31.741Z"
@@ -10,10 +10,6 @@
   "description": "La adaptación al campo es un proceso largo, por eso es bueno que lleves contigo algunas cosas que te hagan sentir en casa, que aunque estés a miles de kilómetro",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/antes-de-ir",
-   "title": "Antes de Ir"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1SDPbNo6udYyFd21ozJVml/6f830fcebd379abd017b6b72eac9ceea/doc-8_3.jpg",
    "width": 530,
@@ -188,6 +184,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
   }
  }
 }

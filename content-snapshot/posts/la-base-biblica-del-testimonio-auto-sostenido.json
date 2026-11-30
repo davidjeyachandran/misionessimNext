@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:51.399Z\"},\"slug\":\"la-base-biblica-del-testimonio-auto-sostenido\",\"title\":\"La base bíblica del testimonio auto-sostenido\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"En 1 Corintios 9, tenemos la justificación del apóstol Pablo para este tipo de servicio. Él había sido acusado de no ser un apóstol de buena fe porque era auto-sostenido.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5hX6q5dLHTPnjLJcgSHBYP/ff6deda9f92d378653ff813f84de7072/pexels-trace-constant-768234.jpg\",\"width\":3840,\"height\":5760,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:51.399Z\"},\"slug\":\"la-base-biblica-del-testimonio-auto-sostenido\",\"title\":\"La base bíblica del testimonio auto-sostenido\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"En 1 Corintios 9, tenemos la justificación del apóstol Pablo para este tipo de servicio. Él había sido acusado de no ser un apóstol de buena fe porque era auto-sostenido.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5hX6q5dLHTPnjLJcgSHBYP/ff6deda9f92d378653ff813f84de7072/pexels-trace-constant-768234.jpg\",\"width\":3840,\"height\":5760,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-09T00:54:51.399Z"
@@ -10,10 +10,6 @@
   "description": "En 1 Corintios 9, tenemos la justificación del apóstol Pablo para este tipo de servicio. Él había sido acusado de no ser un apóstol de buena fe porque era auto-sostenido.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5hX6q5dLHTPnjLJcgSHBYP/ff6deda9f92d378653ff813f84de7072/pexels-trace-constant-768234.jpg",
    "width": 3840,
@@ -132,6 +128,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

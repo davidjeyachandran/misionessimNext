@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:47.836Z\"},\"slug\":\"no-todos-los-musulmanes-son-iguales\",\"title\":\"No todos los musulmanes son iguales\",\"publishDate\":\"2015-02-01T00:05:00.000Z\",\"description\":\"Tenemos que entender que los musulmanes son diferentes. Por ejemplo:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lzTWIEqpGnLr1ZRf38LE8/cfa45ff60f52b840344b27f7a7fbc9ae/doc-5_3.png\",\"width\":414,\"height\":319,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:47.836Z\"},\"slug\":\"no-todos-los-musulmanes-son-iguales\",\"title\":\"No todos los musulmanes son iguales\",\"publishDate\":\"2015-02-01T00:05:00.000Z\",\"description\":\"Tenemos que entender que los musulmanes son diferentes. Por ejemplo:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7lzTWIEqpGnLr1ZRf38LE8/cfa45ff60f52b840344b27f7a7fbc9ae/doc-5_3.png\",\"width\":414,\"height\":319,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:47.836Z"
@@ -10,6 +10,10 @@
   "description": "Tenemos que entender que los musulmanes son diferentes. Por ejemplo:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7lzTWIEqpGnLr1ZRf38LE8/cfa45ff60f52b840344b27f7a7fbc9ae/doc-5_3.png",
    "width": 414,
@@ -124,10 +128,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

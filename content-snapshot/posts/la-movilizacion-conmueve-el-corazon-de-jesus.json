@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:55.945Z\"},\"slug\":\"la-movilizacion-conmueve-el-corazon-de-jesus\",\"title\":\"La Movilización Conmueve el Corazón de Jesús\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"Más del 50% de los misioneros fueron llamados en su niñez, por lo tanto Dios puede obrar de la misma forma hoy con nuestros niños.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6YvuJlrhEKZDdyuM7Wb3dT/6b564800235c512f3f4861d1e6c2da59/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":338,\"height\":448,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:55.945Z\"},\"slug\":\"la-movilizacion-conmueve-el-corazon-de-jesus\",\"title\":\"La Movilización Conmueve el Corazón de Jesús\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"Más del 50% de los misioneros fueron llamados en su niñez, por lo tanto Dios puede obrar de la misma forma hoy con nuestros niños.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6YvuJlrhEKZDdyuM7Wb3dT/6b564800235c512f3f4861d1e6c2da59/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":338,\"height\":448,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:59:55.945Z"
@@ -10,10 +10,6 @@
   "description": "Más del 50% de los misioneros fueron llamados en su niñez, por lo tanto Dios puede obrar de la misma forma hoy con nuestros niños.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/movilizando-la-juventud",
-   "title": "Movilizando a la Juventud"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6YvuJlrhEKZDdyuM7Wb3dT/6b564800235c512f3f4861d1e6c2da59/2014-04-MovilJuventudVAMOS-pdf.png",
    "width": 338,
@@ -92,6 +88,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
   }
  }
 }

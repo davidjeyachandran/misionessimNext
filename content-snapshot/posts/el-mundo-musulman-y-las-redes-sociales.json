@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:09.181Z\"},\"slug\":\"el-mundo-musulman-y-las-redes-sociales\",\"title\":\"El mundo musulmán y las redes sociales\",\"publishDate\":\"2013-08-01T00:08:00.000Z\",\"description\":\"Mientras en Latinoamérica muchas veces no entendemos la importancia de las redes sociales y su efecto viral, los musulmanes nos llevan ventaja considerable.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5cE5zndbKySv5VNYmCdEHA/85c0f4dc452ecc21704214704a7e1f64/doc-8_2.png\",\"width\":639,\"height\":466,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:09.181Z\"},\"slug\":\"el-mundo-musulman-y-las-redes-sociales\",\"title\":\"El mundo musulmán y las redes sociales\",\"publishDate\":\"2013-08-01T00:08:00.000Z\",\"description\":\"Mientras en Latinoamérica muchas veces no entendemos la importancia de las redes sociales y su efecto viral, los musulmanes nos llevan ventaja considerable.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5cE5zndbKySv5VNYmCdEHA/85c0f4dc452ecc21704214704a7e1f64/doc-8_2.png\",\"width\":639,\"height\":466,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:12:09.181Z"
@@ -10,10 +10,6 @@
   "description": "Mientras en Latinoamérica muchas veces no entendemos la importancia de las redes sociales y su efecto viral, los musulmanes nos llevan ventaja considerable.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5cE5zndbKySv5VNYmCdEHA/85c0f4dc452ecc21704214704a7e1f64/doc-8_2.png",
    "width": 639,
@@ -128,6 +124,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
   }
  }
 }

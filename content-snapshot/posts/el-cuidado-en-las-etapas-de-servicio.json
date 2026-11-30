@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:01.174Z\"},\"slug\":\"el-cuidado-en-las-etapas-de-servicio\",\"title\":\"El cuidado en las etapas de servicio\",\"publishDate\":\"2025-03-01T00:13:00.000Z\",\"description\":\"El cuidado integral del misionero se puede dividir en tres etapas principales: antes, durante y después de su servicio en el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6fe1dIbSSyCiUAtntUND5t/8c91da471f8bb2b422eba8922152af8d/doc-13_4.jpg\",\"width\":535,\"height\":329,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:01.174Z\"},\"slug\":\"el-cuidado-en-las-etapas-de-servicio\",\"title\":\"El cuidado en las etapas de servicio\",\"publishDate\":\"2025-03-01T00:13:00.000Z\",\"description\":\"El cuidado integral del misionero se puede dividir en tres etapas principales: antes, durante y después de su servicio en el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6fe1dIbSSyCiUAtntUND5t/8c91da471f8bb2b422eba8922152af8d/doc-13_4.jpg\",\"width\":535,\"height\":329,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-10-06T07:32:01.174Z"
@@ -10,6 +10,10 @@
   "description": "El cuidado integral del misionero se puede dividir en tres etapas principales: antes, durante y después de su servicio en el campo misionero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6fe1dIbSSyCiUAtntUND5t/8c91da471f8bb2b422eba8922152af8d/doc-13_4.jpg",
    "width": 535,
@@ -220,10 +224,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

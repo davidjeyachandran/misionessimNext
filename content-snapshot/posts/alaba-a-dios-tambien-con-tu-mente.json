@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:44.259Z\"},\"slug\":\"alaba-a-dios-tambien-con-tu-mente\",\"title\":\"¡Alaba a Dios también con tu mente!\",\"publishDate\":\"2021-11-02T20:36:58.000Z\",\"description\":\"A lo largo de la Biblia podemos ver que a Dios le importa que seamos personas que ejerciten su mente y que por sobretodo que también lo alaben con ésta. Así también es innegable la necesidad de más cristianos maduros que sean intencionales en ejercitar su mente para ser esos brazos llenos de conocimiento sirviendo\",\"categories\":[\"Contextualización\",\"Evangelismo, movilización y discipulado\",\"Iglesia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/57nR7S2HibffwwaYKBUcCY/0ccc9ea8a4a5f1dce0a2ef41de88f8b7/alaba-a-dios-tambien-con-tu-mente.jpg\",\"width\":1280,\"height\":855,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:44.259Z\"},\"slug\":\"alaba-a-dios-tambien-con-tu-mente\",\"title\":\"¡Alaba a Dios también con tu mente!\",\"publishDate\":\"2021-11-02T20:36:58.000Z\",\"description\":\"A lo largo de la Biblia podemos ver que a Dios le importa que seamos personas que ejerciten su mente y que por sobretodo que también lo alaben con ésta. Así también es innegable la necesidad de más cristianos maduros que sean intencionales en ejercitar su mente para ser esos brazos llenos de conocimiento sirviendo\",\"categories\":[\"Contextualización\",\"Evangelismo, movilización y discipulado\",\"Iglesia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/57nR7S2HibffwwaYKBUcCY/0ccc9ea8a4a5f1dce0a2ef41de88f8b7/alaba-a-dios-tambien-con-tu-mente.jpg\",\"width\":1280,\"height\":855,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:13:44.259Z"
@@ -14,10 +14,6 @@
    "Iglesia"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/57nR7S2HibffwwaYKBUcCY/0ccc9ea8a4a5f1dce0a2ef41de88f8b7/alaba-a-dios-tambien-con-tu-mente.jpg",
    "width": 1280,
@@ -378,6 +374,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
   }
  }
 }

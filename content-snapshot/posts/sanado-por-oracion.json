@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:47.211Z\"},\"slug\":\"sanado-por-oracion\",\"title\":\"Sanado por oración\",\"publishDate\":\"2026-03-01T00:22:00.000Z\",\"description\":\"Había un muchacho que se acercó en muchas ocasiones pidiendo medicina para malaria y otras enfermedades, porque tenía fiebre, no podía dormir, tenía dolores en \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5eooovbQGiOsqjdbyjza3z/9554af6f6d0ca12de1d6cbfe99a0e9ec/doc-22_3.jpg\",\"width\":265,\"height\":350,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:47.211Z\"},\"slug\":\"sanado-por-oracion\",\"title\":\"Sanado por oración\",\"publishDate\":\"2026-03-01T00:22:00.000Z\",\"description\":\"Había un muchacho que se acercó en muchas ocasiones pidiendo medicina para malaria y otras enfermedades, porque tenía fiebre, no podía dormir, tenía dolores en \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5eooovbQGiOsqjdbyjza3z/9554af6f6d0ca12de1d6cbfe99a0e9ec/doc-22_3.jpg\",\"width\":265,\"height\":350,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-17T09:45:47.211Z"
@@ -10,6 +10,10 @@
   "description": "Había un muchacho que se acercó en muchas ocasiones pidiendo medicina para malaria y otras enfermedades, porque tenía fiebre, no podía dormir, tenía dolores en ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5eooovbQGiOsqjdbyjza3z/9554af6f6d0ca12de1d6cbfe99a0e9ec/doc-22_3.jpg",
    "width": 265,
@@ -76,10 +80,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

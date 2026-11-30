@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:27.593Z\"},\"slug\":\"hazlo-una-prioridad\",\"title\":\"Hazlo una prioridad\",\"publishDate\":\"2022-09-01T00:26:00.000Z\",\"description\":\"Cuando vine a Sudáfrica hace 7 años, mi inglés estaba en un nivel intermedio podría decir, pero a mí me parecía que era básico.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1GqjqdQhZiUe7qkRrbc9hX/d424ffc28c72db1aff320c803ee2622c/doc-26_3.jpg\",\"width\":513,\"height\":359,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:27.593Z\"},\"slug\":\"hazlo-una-prioridad\",\"title\":\"Hazlo una prioridad\",\"publishDate\":\"2022-09-01T00:26:00.000Z\",\"description\":\"Cuando vine a Sudáfrica hace 7 años, mi inglés estaba en un nivel intermedio podría decir, pero a mí me parecía que era básico.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1GqjqdQhZiUe7qkRrbc9hX/d424ffc28c72db1aff320c803ee2622c/doc-26_3.jpg\",\"width\":513,\"height\":359,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:27.593Z"
@@ -10,10 +10,6 @@
   "description": "Cuando vine a Sudáfrica hace 7 años, mi inglés estaba en un nivel intermedio podría decir, pero a mí me parecía que era básico.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1GqjqdQhZiUe7qkRrbc9hX/d424ffc28c72db1aff320c803ee2622c/doc-26_3.jpg",
    "width": 513,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

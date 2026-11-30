@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:03.324Z\"},\"slug\":\"el-recurso-apologetico-mas-grande-que-existe-la-biblia\",\"title\":\"El recurso apologético más grande que existe: La Biblia\",\"publishDate\":\"2021-11-02T21:22:05.000Z\",\"description\":\"Doy muchas gracias a Dios por los apologistas como CS Lewis, William Lane Craig y muchos otros como ellos. Dios los da a la iglesia para “destruir los argumentos y toda opinión elevada contra el conocimiento de Dios” ( 2 Corintios 10: 5 ) y los usa para animar y establecer a los cristianos en\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/WalEmz06Du2lThNffzS4B/c2649976b2fcfeda30b9072f3b5c0254/el-recurso-apologetico-mas-grande-que-existe-la-biblia.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:03.324Z\"},\"slug\":\"el-recurso-apologetico-mas-grande-que-existe-la-biblia\",\"title\":\"El recurso apologético más grande que existe: La Biblia\",\"publishDate\":\"2021-11-02T21:22:05.000Z\",\"description\":\"Doy muchas gracias a Dios por los apologistas como CS Lewis, William Lane Craig y muchos otros como ellos. Dios los da a la iglesia para “destruir los argumentos y toda opinión elevada contra el conocimiento de Dios” ( 2 Corintios 10: 5 ) y los usa para animar y establecer a los cristianos en\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/WalEmz06Du2lThNffzS4B/c2649976b2fcfeda30b9072f3b5c0254/el-recurso-apologetico-mas-grande-que-existe-la-biblia.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:03.324Z"
@@ -14,10 +14,6 @@
    "Religiones del mundo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/WalEmz06Du2lThNffzS4B/c2649976b2fcfeda30b9072f3b5c0254/el-recurso-apologetico-mas-grande-que-existe-la-biblia.jpg",
    "width": 1280,
@@ -405,6 +401,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
   }
  }
 }

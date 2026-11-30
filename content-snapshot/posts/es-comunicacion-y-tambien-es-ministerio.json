@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:26.431Z\"},\"slug\":\"es-comunicacion-y-tambien-es-ministerio\",\"title\":\"Es comunicación y también es ministerio\",\"publishDate\":\"2022-09-01T00:24:00.000Z\",\"description\":\"Al misionero antropólogo Charles H. Kraft se le preguntó: “Si uno va a trabajar como misionero por dos meses, ¿cuánto tiempo debe dedicar al aprendizaje del idi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2EFbeP6lhCr28rio9yJne0/4cec03f127697fc5a2452d5cc4dc8231/doc-24_3.jpg\",\"width\":700,\"height\":526,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:26.431Z\"},\"slug\":\"es-comunicacion-y-tambien-es-ministerio\",\"title\":\"Es comunicación y también es ministerio\",\"publishDate\":\"2022-09-01T00:24:00.000Z\",\"description\":\"Al misionero antropólogo Charles H. Kraft se le preguntó: “Si uno va a trabajar como misionero por dos meses, ¿cuánto tiempo debe dedicar al aprendizaje del idi\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2EFbeP6lhCr28rio9yJne0/4cec03f127697fc5a2452d5cc4dc8231/doc-24_3.jpg\",\"width\":700,\"height\":526,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-05T21:17:26.431Z"
@@ -10,10 +10,6 @@
   "description": "Al misionero antropólogo Charles H. Kraft se le preguntó: “Si uno va a trabajar como misionero por dos meses, ¿cuánto tiempo debe dedicar al aprendizaje del idi",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2EFbeP6lhCr28rio9yJne0/4cec03f127697fc5a2452d5cc4dc8231/doc-24_3.jpg",
    "width": 700,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
   }
  }
 }

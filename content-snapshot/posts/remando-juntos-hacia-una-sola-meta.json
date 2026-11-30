@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:33.792Z\"},\"slug\":\"remando-juntos-hacia-una-sola-meta\",\"title\":\"Remando juntos hacia una sola meta\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Confianza, cooperación, respeto uno por otro, son algunas de las características de equipos saludables, pero ¿por qué es tan importante trabajar en equipo?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/297OLNrTiovDxBe8u33YiW/8468b5d26d44a4b51fa6f694d4026dbd/m1_0.png\",\"width\":469,\"height\":368,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/remando-juntos-hacia-una-sola-meta\\\">vista</a>\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:33.792Z\"},\"slug\":\"remando-juntos-hacia-una-sola-meta\",\"title\":\"Remando juntos hacia una sola meta\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"Confianza, cooperación, respeto uno por otro, son algunas de las características de equipos saludables, pero ¿por qué es tan importante trabajar en equipo?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/297OLNrTiovDxBe8u33YiW/8468b5d26d44a4b51fa6f694d4026dbd/m1_0.png\",\"width\":469,\"height\":368,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/remando-juntos-hacia-una-sola-meta\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"3jwZDnQv1dfOOc8C1GDVEi\"},\"slug\":\"/arte-en-misiones\",\"title\":\"Arte en misiones\"}}",
  "post": {
   "sys": {
    "publishedAt": "2025-08-08T23:37:33.792Z"
@@ -10,6 +10,10 @@
   "description": "Confianza, cooperación, respeto uno por otro, son algunas de las características de equipos saludables, pero ¿por qué es tan importante trabajar en equipo?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/arte-en-misiones",
+   "title": "Arte en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/297OLNrTiovDxBe8u33YiW/8468b5d26d44a4b51fa6f694d4026dbd/m1_0.png",
    "width": 469,
@@ -76,10 +80,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/arte-en-misiones",
-   "title": "Arte en misiones"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.454Z\"},\"slug\":\"la-estrategia-sirve-para-muchos-aspectos-de-ministerio\",\"title\":\"La estrategia sirve para muchos aspectos de ministerio\",\"publishDate\":\"2013-09-01T00:09:00.000Z\",\"description\":\"Evangelismo: Campañas, arenas al aire libre, encuentros personales de los que todos se pueden beneficiar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EUFVkyDwPmO1XmhuhtjsC/4b6c00e7f3a24db8129d2e531babf21a/doc-9_2.jpg\",\"width\":337,\"height\":296,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.454Z\"},\"slug\":\"la-estrategia-sirve-para-muchos-aspectos-de-ministerio\",\"title\":\"La estrategia sirve para muchos aspectos de ministerio\",\"publishDate\":\"2013-09-01T00:09:00.000Z\",\"description\":\"Evangelismo: Campañas, arenas al aire libre, encuentros personales de los que todos se pueden beneficiar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EUFVkyDwPmO1XmhuhtjsC/4b6c00e7f3a24db8129d2e531babf21a/doc-9_2.jpg\",\"width\":337,\"height\":296,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:59:46.454Z"
@@ -10,10 +10,6 @@
   "description": "Evangelismo: Campañas, arenas al aire libre, encuentros personales de los que todos se pueden beneficiar.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/alcanzando-los-aprendices-de-orales",
-   "title": "Alcanzando a los Aprendices de Orales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4EUFVkyDwPmO1XmhuhtjsC/4b6c00e7f3a24db8129d2e531babf21a/doc-9_2.jpg",
    "width": 337,
@@ -80,6 +76,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
   }
  }
 }

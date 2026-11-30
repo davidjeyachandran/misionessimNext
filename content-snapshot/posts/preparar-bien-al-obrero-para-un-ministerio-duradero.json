@@ -1,0 +1,121 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:25.649Z\"},\"slug\":\"preparar-bien-al-obrero-para-un-ministerio-duradero\",\"title\":\"Preparar bien al obrero para un ministerio duradero\",\"publishDate\":\"2026-12-01T00:32:00.000Z\",\"description\":\"Las iglesias deben comprender que se requiere una preparación considerable para que un obrero tenga éxito a largo plazo en lugares difíciles de alcanzar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/17SGBTcgHK62mTSrkKdJFh/9c018f48767d743bb1127075fdd10125/preparar-bien-al-obrero-para-un-ministerio-duradero.jpg\",\"width\":2000,\"height\":1333,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-vs-realidad\",\"title\":\"Expectativas vs Realidad\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2026-11-30T00:13:25.649Z"
+  },
+  "slug": "preparar-bien-al-obrero-para-un-ministerio-duradero",
+  "title": "Preparar bien al obrero para un ministerio duradero",
+  "publishDate": "2026-12-01T00:32:00.000Z",
+  "description": "Las iglesias deben comprender que se requiere una preparación considerable para que un obrero tenga éxito a largo plazo en lugares difíciles de alcanzar.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/17SGBTcgHK62mTSrkKdJFh/9c018f48767d743bb1127075fdd10125/preparar-bien-al-obrero-para-un-ministerio-duradero.jpg",
+   "width": 2000,
+   "height": 1333,
+   "description": null
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Las iglesias deben comprender que se requiere una preparación considerable para que un obrero tenga éxito a largo plazo en lugares difíciles de alcanzar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "En muchos casos, necesitarán capacitación adicional en seguridad para proteger sus vidas y las de otros, así como formación en métodos de evangelismo contextualizado. Al llegar al campo, el obrero necesita tiempo para aclimatarse.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Aprender un idioma y adaptarse a una nueva cultura puede tomar de uno a tres años, o más si debe aprender varios. Por la cultura y religión del contexto, no se deben esperar conversiones rápidas; en algunos lugares los frutos visibles tardan meses o años.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Penetrar las tinieblas espirituales suele ser un proceso lento y arduo. Esperar que el obrero viva con recursos mínimos en un país desconocido no es justo ni sostenible. Climas extremos, diferencias culturales, alimentación distinta y el estrés ministerial afectan seriamente su bienestar.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Además, muchos países no alcanzados requieren presupuestos más altos que el país de origen. Las iglesias deben aceptar estos factores e invertir lo necesario para sostener tanto la obra como al obrero.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "También deben respetar las políticas preventivas de las agencias misioneras — seguros médicos, descanso ministerial y jubilación— diseñadas para asegurar calidad de vida y un ministerio sostenible.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Cynthia Sundman, movilizadora con SIM Latinoamérica",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "expectativas-vs-realidad",
+   "title": "Expectativas vs Realidad"
+  }
+ }
+}

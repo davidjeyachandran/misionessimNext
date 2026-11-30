@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:08.717Z\"},\"slug\":\"10-maneras-de-conversar-con-tu-amigo-musulman\",\"title\":\"10 maneras de conversar con tu amigo musulmán\",\"publishDate\":\"2022-04-15T02:08:07.000Z\",\"description\":\"No se trata de ganar debates, sino de amistad. 10 consejos prácticos para hablar de tu fe con un amigo musulmán con amor, respeto y paciencia.\",\"categories\":[\"Islam\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2TNZTB2D7B7BgQ2rXaQFYI/f56e9c351a87abd1a0cb661c132c0f8c/10-maneras-de-conversar-con-tu-amigo-musulman.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:08.717Z\"},\"slug\":\"10-maneras-de-conversar-con-tu-amigo-musulman\",\"title\":\"10 maneras de conversar con tu amigo musulmán\",\"publishDate\":\"2022-04-15T02:08:07.000Z\",\"description\":\"No se trata de ganar debates, sino de amistad. 10 consejos prácticos para hablar de tu fe con un amigo musulmán con amor, respeto y paciencia.\",\"categories\":[\"Islam\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2TNZTB2D7B7BgQ2rXaQFYI/f56e9c351a87abd1a0cb661c132c0f8c/10-maneras-de-conversar-con-tu-amigo-musulman.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-16T03:19:08.717Z"
@@ -13,6 +13,10 @@
    "No alcanzados"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2TNZTB2D7B7BgQ2rXaQFYI/f56e9c351a87abd1a0cb661c132c0f8c/10-maneras-de-conversar-con-tu-amigo-musulman.jpg",
    "width": 1280,
@@ -333,10 +337,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

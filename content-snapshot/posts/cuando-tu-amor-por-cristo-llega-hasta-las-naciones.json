@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:22.040Z\"},\"slug\":\"cuando-tu-amor-por-cristo-llega-hasta-las-naciones\",\"title\":\"Cuando tu amor por Cristo llega hasta las naciones\",\"publishDate\":\"2012-02-01T00:02:00.000Z\",\"description\":\"Es viernes por la noche, es el último día y el templo está lleno.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79EZ2WBP7IundSdVrpfDFp\"},\"slug\":\"/conferencia-misionera\",\"title\":\"Conferencia Misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1qAeCcNbJxwLkvCDGzsWgu/3e61d1c7d887d7d64e53890297d36ac0/doc-2_6.jpg\",\"width\":861,\"height\":417,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:22.040Z\"},\"slug\":\"cuando-tu-amor-por-cristo-llega-hasta-las-naciones\",\"title\":\"Cuando tu amor por Cristo llega hasta las naciones\",\"publishDate\":\"2012-02-01T00:02:00.000Z\",\"description\":\"Es viernes por la noche, es el último día y el templo está lleno.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1qAeCcNbJxwLkvCDGzsWgu/3e61d1c7d887d7d64e53890297d36ac0/doc-2_6.jpg\",\"width\":861,\"height\":417,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79EZ2WBP7IundSdVrpfDFp\"},\"slug\":\"/conferencia-misionera\",\"title\":\"Conferencia Misionera\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:10:22.040Z"
@@ -10,10 +10,6 @@
   "description": "Es viernes por la noche, es el último día y el templo está lleno.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/conferencia-misionera",
-   "title": "Conferencia Misionera"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1qAeCcNbJxwLkvCDGzsWgu/3e61d1c7d887d7d64e53890297d36ac0/doc-2_6.jpg",
    "width": 861,
@@ -152,6 +148,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/conferencia-misionera",
+   "title": "Conferencia Misionera"
   }
  }
 }

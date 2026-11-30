@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:52.265Z\"},\"slug\":\"la-biblia-y-la-salud-mental\",\"title\":\"La Biblia y la salud mental\",\"publishDate\":\"2021-02-18T23:21:07.000Z\",\"description\":\"La Biblia no habla explícitamente sobre el tema de la salud mental; sin embargo, tiene mucho que decir sobre el corazón y la mente, el quebrantamiento espiritual y la condición del alma. La salud mental es importante, ya que afecta a todo el ser (Prov. 4:23) y, al igual que el cuerpo, la mente puede\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"En el campo\",\"Familia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tkK3A4dAoOoypo7Y66g1K/78e3ce52b4e539a287402e86d576d5e1/pexels-suzy-hazelwood-3656855.jpg\",\"width\":5172,\"height\":3108,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:52.265Z\"},\"slug\":\"la-biblia-y-la-salud-mental\",\"title\":\"La Biblia y la salud mental\",\"publishDate\":\"2021-02-18T23:21:07.000Z\",\"description\":\"La Biblia no habla explícitamente sobre el tema de la salud mental; sin embargo, tiene mucho que decir sobre el corazón y la mente, el quebrantamiento espiritual y la condición del alma. La salud mental es importante, ya que afecta a todo el ser (Prov. 4:23) y, al igual que el cuerpo, la mente puede\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"En el campo\",\"Familia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3tkK3A4dAoOoypo7Y66g1K/78e3ce52b4e539a287402e86d576d5e1/pexels-suzy-hazelwood-3656855.jpg\",\"width\":5172,\"height\":3108,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-08-15T07:16:52.265Z"
@@ -15,10 +15,6 @@
    "Familia"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3tkK3A4dAoOoypo7Y66g1K/78e3ce52b4e539a287402e86d576d5e1/pexels-suzy-hazelwood-3656855.jpg",
    "width": 5172,
@@ -283,6 +279,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
   }
  }
 }

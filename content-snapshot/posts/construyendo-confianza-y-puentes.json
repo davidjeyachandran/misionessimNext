@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:56.758Z\"},\"slug\":\"construyendo-confianza-y-puentes\",\"title\":\"Construyendo confianza y puentes\",\"publishDate\":\"2013-06-01T00:13:00.000Z\",\"description\":\"Escondido en nuestra sala está un grupo de estudiantes universitarios hablando acerca de la vida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0y1PkeSnFPeJNBiQMfbnd/13072a9bcb5ce2e56752ef7ffca9b995/doc-13_3.jpg\",\"width\":505,\"height\":531,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:56.758Z\"},\"slug\":\"construyendo-confianza-y-puentes\",\"title\":\"Construyendo confianza y puentes\",\"publishDate\":\"2013-06-01T00:13:00.000Z\",\"description\":\"Escondido en nuestra sala está un grupo de estudiantes universitarios hablando acerca de la vida.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0y1PkeSnFPeJNBiQMfbnd/13072a9bcb5ce2e56752ef7ffca9b995/doc-13_3.jpg\",\"width\":505,\"height\":531,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-09T10:11:56.758Z"
@@ -10,10 +10,6 @@
   "description": "Escondido en nuestra sala está un grupo de estudiantes universitarios hablando acerca de la vida.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/0y1PkeSnFPeJNBiQMfbnd/13072a9bcb5ce2e56752ef7ffca9b995/doc-13_3.jpg",
    "width": 505,
@@ -116,6 +112,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
   }
  }
 }

@@ -1,0 +1,159 @@
+{
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:54:57.007Z\"},\"slug\":\"jesucristo-fue-un-movilizador\",\"title\":\"Jesucristo fue un movilizador\",\"publishDate\":\"2020-09-27T00:00:00.000Z\",\"description\":\"Su enfoque fue movilizar a otros que seguirían después que Él. Mientras que definitivamente necesitamos tener gente que esté “en las líneas frontales”, debemos también tener un enfoque en reproducir nuestras vidas y visión a otros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1r25E7P7JkH1L6m5BzrlGc/9bbcfb150051b84a041484d32bc06f79/jesus_0.jpg\",\"width\":715,\"height\":422,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesucristo-fue-un-movilizador\\\">vista</a>\"}}",
+ "post": {
+  "sys": {
+   "publishedAt": "2025-04-20T10:54:57.007Z"
+  },
+  "slug": "jesucristo-fue-un-movilizador",
+  "title": "Jesucristo fue un movilizador",
+  "publishDate": "2020-09-27T00:00:00.000Z",
+  "description": "Su enfoque fue movilizar a otros que seguirían después que Él. Mientras que definitivamente necesitamos tener gente que esté “en las líneas frontales”, debemos también tener un enfoque en reproducir nuestras vidas y visión a otros.",
+  "categories": null,
+  "tags": null,
+  "heroImage": {
+   "url": "https://images.ctfassets.net/i46buyptg48q/1r25E7P7JkH1L6m5BzrlGc/9bbcfb150051b84a041484d32bc06f79/jesus_0.jpg",
+   "width": 715,
+   "height": 422,
+   "description": "Hero blog image for <a href=\"/blog/2020-09/jesucristo-fue-un-movilizador\">vista</a>"
+  },
+  "body": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Los movilizadores desean una relación a largo plazo con las iglesias para alentar a cada cristiano a vivir su fe en casa, en el trabajo, en la comunidad y hasta los extremos de la tierra",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [
+         {
+          "type": "bold"
+         }
+        ],
+        "value": "Tres áreas de movilización",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Muestra a los creyentes la Palabra de Dios",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Muéstrales el mundo que Él ama",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [],
+            "value": "Muéstrales la obra que Él hace Al centrarse en estas tres áreas, la Palabra de Dios, el mundo de Dios, y la obra de Dios, un movilizador puede ayudar a los creyentes a conectarse con la Gran Comisión en las formas que más les apasionan.",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       },
+       {
+        "data": {},
+        "content": [
+         {
+          "data": {},
+          "content": [
+           {
+            "data": {},
+            "marks": [
+             {
+              "type": "bold"
+             }
+            ],
+            "value": "“Un movilizador, en misiones, es un cristiano que no solamente desea involucrarse personalmente en evangelismo y misiones, sino que desea involucrar a otros también.”",
+            "nodeType": "text"
+           }
+          ],
+          "nodeType": "paragraph"
+         }
+        ],
+        "nodeType": "list-item"
+       }
+      ],
+      "nodeType": "unordered-list"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "links": {
+    "assets": {
+     "block": []
+    }
+   }
+  },
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:32.683Z\"},\"slug\":\"ser-flexible-e-invertir\",\"title\":\"Ser flexible e invertir\",\"publishDate\":\"2024-12-01T00:25:00.000Z\",\"description\":\"Mi primer año en Colombia fue muy bueno pues la cultura allá es muy similar a la de México, aunque si me tuve que enfrentar con algunos desafíos con la comunida\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/WlX1jWJDXEoAN2SbhHEn4/4a15707ca86c6a1b791257107a5321f1/doc-25_4.jpg\",\"width\":532,\"height\":374,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:32.683Z\"},\"slug\":\"ser-flexible-e-invertir\",\"title\":\"Ser flexible e invertir\",\"publishDate\":\"2024-12-01T00:25:00.000Z\",\"description\":\"Mi primer año en Colombia fue muy bueno pues la cultura allá es muy similar a la de México, aunque si me tuve que enfrentar con algunos desafíos con la comunida\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/WlX1jWJDXEoAN2SbhHEn4/4a15707ca86c6a1b791257107a5321f1/doc-25_4.jpg\",\"width\":532,\"height\":374,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-09-09T11:15:32.683Z"
@@ -10,6 +10,10 @@
   "description": "Mi primer año en Colombia fue muy bueno pues la cultura allá es muy similar a la de México, aunque si me tuve que enfrentar con algunos desafíos con la comunida",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/WlX1jWJDXEoAN2SbhHEn4/4a15707ca86c6a1b791257107a5321f1/doc-25_4.jpg",
    "width": 532,
@@ -76,10 +80,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

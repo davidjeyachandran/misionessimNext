@@ -1,5 +1,5 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.045Z\"},\"slug\":\"las-etnias-no-alcanzadas-a-la-distancia-de-un-clic\",\"title\":\"Las etnias no alcanzadas, a la distancia de un clic\",\"publishDate\":\"2013-08-01T00:03:00.000Z\",\"description\":\"María forma parte del ministerio Impacto Mundial, una agencia misionera que moviliza a la iglesia ecuatoriana.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2DVJFH9Z95iOAs1fl3GAG/3cadb3826dbdac05ee6195c3d2f1b1af/doc-3_6.png\",\"width\":439,\"height\":617,\"description\":null}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.045Z\"},\"slug\":\"las-etnias-no-alcanzadas-a-la-distancia-de-un-clic\",\"title\":\"Las etnias no alcanzadas, a la distancia de un clic\",\"publishDate\":\"2013-08-01T00:03:00.000Z\",\"description\":\"María forma parte del ministerio Impacto Mundial, una agencia misionera que moviliza a la iglesia ecuatoriana.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2DVJFH9Z95iOAs1fl3GAG/3cadb3826dbdac05ee6195c3d2f1b1af/doc-3_6.png\",\"width\":439,\"height\":617,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
  "post": {
   "sys": {
    "publishedAt": "2026-11-21T07:52:26.045Z"
@@ -10,10 +10,6 @@
   "description": "María forma parte del ministerio Impacto Mundial, una agencia misionera que moviliza a la iglesia ecuatoriana.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2DVJFH9Z95iOAs1fl3GAG/3cadb3826dbdac05ee6195c3d2f1b1af/doc-3_6.png",
    "width": 439,
@@ -104,6 +100,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
   }
  }
 }
