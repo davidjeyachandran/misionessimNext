@@ -8,7 +8,7 @@
 
 import {
   getAllBlogPostSlugs,
-  getAllRevistas,
+  getReleasedRevistas,
   getBlogPostBySlug,
   publishDateToSegment,
   type ContentfulImage,
@@ -83,7 +83,7 @@ export async function collectSimDocs(options: { limit?: number } = {}): Promise<
   // Editions are indexed by their own text only (title + intro), never the
   // article list: a search should land on the article, not on the edition
   // that lists it.
-  const revistas = await getAllRevistas();
+  const revistas = await getReleasedRevistas();
   for (const r of revistas.slice(0, options.limit ?? revistas.length)) {
     const sections = richTextToSections(r.body as RichNode | null | undefined);
     const url = absolute(`/revistavamos/${r.slug}`);

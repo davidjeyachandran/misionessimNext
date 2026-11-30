@@ -8,6 +8,7 @@ import {
 } from "./content/edition-navigation";
 import {
   buildRevistaCatalogue,
+  isRevistaReleased,
   normalizeRevistaSlug as normalizeStoredRevistaSlug,
 } from "./content/revista-catalogue";
 import { type ContentfulClient, createContentfulClient } from "./contentful/client";
@@ -366,6 +367,16 @@ export const getAllRevistas = buildMemo(async (): Promise<RevistaCard[]> => {
   );
 });
 
+// Editions whose Fecha has arrived — what every listing shows (/revistavamos/,
+// sitemap, search, prev/next). An edition published ahead of its month is
+// still in getAllRevistas, so its own page builds and is reachable by direct
+// URL. Filtering after the catalogue is built keeps every slug unchanged when
+// the edition is released.
+export async function getReleasedRevistas(): Promise<RevistaCard[]> {
+  const now = new Date();
+  return (await getAllRevistas()).filter((r) => isRevistaReleased(r.fecha, now));
+}
+
 export interface RevistaNeighbours {
   /** The edition published before this one (older). */
   previous: RevistaCard | null;
@@ -375,11 +386,16 @@ export interface RevistaNeighbours {
 
 // The editions either side of this one in the catalogue's own order (newest
 // first), so stepping through matches the /revistavamos/ listing exactly.
+// An upcoming edition never appears as a neighbour, but its own page still
+// steps back to the released editions before it.
 export async function getRevistaNeighbours(slug: string): Promise<RevistaNeighbours> {
   const all = await getAllRevistas();
-  const i = all.findIndex((r) => r.slug === slug);
+  const now = new Date();
+  const listed = (r: RevistaCard) => r.slug === slug || isRevistaReleased(r.fecha, now);
+  const visible = all.filter(listed);
+  const i = visible.findIndex((r) => r.slug === slug);
   if (i === -1) return { previous: null, next: null };
-  return { previous: all[i + 1] ?? null, next: all[i - 1] ?? null };
+  return { previous: visible[i + 1] ?? null, next: visible[i - 1] ?? null };
 }
 
 // ---------------------------------------------------------------------------

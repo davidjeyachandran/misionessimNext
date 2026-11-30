@@ -4,7 +4,7 @@ import { PER_PAGE as REVISTA_PER_PAGE } from "./revistavamos/_lib/config";
 import {
   getAllBlogPostSlugs,
   getAllCategories,
-  getAllRevistas,
+  getReleasedRevistas,
   getAllTags,
   getBlogPostsByCategory,
   publishDateToSegment,
@@ -33,7 +33,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getAllBlogPostSlugs(),
     getAllCategories(),
     getAllTags(),
-    getAllRevistas(),
+    getReleasedRevistas(),
   ]);
 
   const staticEntries: MetadataRoute.Sitemap = [

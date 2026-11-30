@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
-import { getAllRevistas } from "@/lib/contentful";
+import { getReleasedRevistas } from "@/lib/contentful";
 import { fechaToEdicion } from "@/lib/dates";
 import { PageHero } from "@/app/_components/PageHero";
 import { PER_PAGE } from "@/app/revistavamos/_lib/config";
@@ -70,13 +70,13 @@ const PREFETCH = false;
 const COVER_QUALITY = 60;
 
 export async function revistaTotalPages(): Promise<number> {
-  const revistas = await getAllRevistas();
+  const revistas = await getReleasedRevistas();
   return Math.max(1, Math.ceil(Math.max(0, revistas.length - 1) / PER_PAGE));
 }
 
 /** Shared body for `/revistavamos/` and `/revistavamos/page/N/`. */
 export async function RevistaIndexView({ page }: { page: number }) {
-  const revistas = await getAllRevistas();
+  const revistas = await getReleasedRevistas();
   const newest = revistas[0];
   const rest = revistas.slice(1);
   const totalPages = Math.max(1, Math.ceil(rest.length / PER_PAGE));
