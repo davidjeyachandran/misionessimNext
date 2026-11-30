@@ -59,7 +59,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${raleway.variable} ${workSans.variable}`}>
+    <html lang="es" data-scroll-behavior="smooth" className={`${raleway.variable} ${workSans.variable}`}>
       <body className="min-h-screen">
         {/* Organization + WebSite, referenced by @id from the per-page graphs. */}
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdProps(siteGraph())} />

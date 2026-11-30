@@ -53,6 +53,15 @@
 }
 
 @layer base {
+  /* In-page jumps (e.g. «Leer los N artículos» → #articulos) glide rather
+     than snap. `data-scroll-behavior="smooth"` on <html> tells Next to keep
+     route changes instant; reduced-motion users keep the instant jump. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
   body {
     background: var(--background);
     color: var(--color-muted);
