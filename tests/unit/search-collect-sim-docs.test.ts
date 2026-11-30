@@ -1,6 +1,6 @@
 // Runs against the committed content-snapshot/, the same data builds use.
 import { beforeAll, describe, expect, it } from "vitest";
-import { getAllRevistas, getRevistaBySlug } from "../../lib/contentful";
+import { getReleasedRevistas, getRevistaBySlug } from "../../lib/contentful";
 import { duplicatePosts } from "../../lib/content/duplicate-posts";
 import { DEFAULT_IMAGE, collectSimDocs, thumbnail } from "../../scripts/search/collect-sim-docs";
 import type { SourceDoc } from "../../scripts/search/publish-index";
@@ -37,7 +37,7 @@ describe("collectSimDocs", () => {
   });
 
   it("indexes an edition by its own text, not its article list", async () => {
-    const withPosts = (await getAllRevistas())[0];
+    const withPosts = (await getReleasedRevistas())[0];
     const full = await getRevistaBySlug(withPosts.slug);
     const doc = docs.find((d) => d.key === `revista/${withPosts.slug}`)!;
     const text = doc.sections.flatMap((s) => s.paragraphs).join(" ");
