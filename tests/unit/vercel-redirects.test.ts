@@ -361,3 +361,32 @@ describe("WordPress feed URLs", () => {
     expect(resolve("/blog/author/juan/feed/")).toBe("/blog/");
   });
 });
+
+describe("relocated posts", () => {
+  // Old post URLs whose article came back under its VAMOS edition's date
+  // (data/legacy-page-map.json `relocatedPosts`).
+  const pageMap = JSON.parse(
+    readFileSync(path.join(process.cwd(), "data", "legacy-page-map.json"), "utf8"),
+  ) as { relocatedPosts: Record<string, string> };
+  const relocated = Object.entries(pageMap.relocatedPosts).filter(
+    ([source]) => !source.startsWith("_"),
+  );
+  const sources = new Set(config.redirects.map((r) => r.source));
+
+  it("emits exactly one permanent rule per entry, to its mapped post", () => {
+    expect(relocated.length).toBeGreaterThan(0);
+    for (const [source, destination] of relocated) {
+      const rules = config.redirects.filter((r) => r.source === source);
+      expect(rules, source).toHaveLength(1);
+      expect(rules[0].destination).toBe(destination);
+      expect(rules[0].permanent).toBe(true);
+    }
+  });
+
+  it("lands on a post URL in one hop", () => {
+    for (const [source, destination] of relocated) {
+      expect(destination, source).toMatch(/^\/blog\/\d{4}-\d{2}\/[a-z0-9-]+\/$/);
+      expect(sources.has(destination), `${destination} is itself redirected`).toBe(false);
+    }
+  });
+});

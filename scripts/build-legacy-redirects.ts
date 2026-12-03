@@ -95,6 +95,7 @@ interface Legacy404 {
 interface LegacyPageMap {
   revistaSlugAliases: Record<string, string>;
   exact: Record<string, string>;
+  relocatedPosts: Record<string, string>;
   wildcards: { source: string; destination: string }[];
 }
 
@@ -424,6 +425,16 @@ async function main() {
     pushLegacy(source, destination);
   }
 
+  // Old post URLs whose article came back under its VAMOS edition's date.
+  // `/blog/` is not a prefix this script owns, so these sources are claimed
+  // by name below, or a re-run would keep the previous copy as hand-written.
+  const relocatedSources = new Set<string>();
+  for (const [source, destination] of Object.entries(pageMap.relocatedPosts)) {
+    if (source.startsWith("_")) continue;
+    pushLegacy(source, destination);
+    relocatedSources.add(source);
+  }
+
   const legacy = JSON.parse(await readFile(LEGACY_404S, "utf8")) as {
     entries: Legacy404[];
   };
@@ -496,7 +507,7 @@ async function main() {
   }
 
   const keptRedirects = (config.redirects ?? []).filter(
-    (r) => !ownsRedirect(r.source),
+    (r) => !ownsRedirect(r.source) && !relocatedSources.has(r.source),
   );
   const keptRewrites = (config.rewrites ?? []).filter(
     (r) => !ownsRewrite(r.source),

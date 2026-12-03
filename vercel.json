@@ -2297,6 +2297,91 @@
       "permanent": true
     },
     {
+      "source": "/blog/2025-01/el-mundo-musulman-y-las-redes-sociales/",
+      "destination": "/blog/2013-08/el-mundo-musulman-y-las-redes-sociales/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/facebook-es-un-exito-en-latinoamerica/",
+      "destination": "/blog/2013-08/facebook-es-un-exito-en-latinoamerica/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/la-clave-del-exito-en-social-media-esta-en-la-interaccion/",
+      "destination": "/blog/2013-08/la-clave-del-exito-en-social-media-esta-en-la-interaccion/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/por-su-facebook-los-conocereis/",
+      "destination": "/blog/2013-08/por-su-facebook-los-conocereis/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/vidas-transformadas/",
+      "destination": "/blog/2013-08/vidas-transformadas/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/cambio-mi-forma-de-pensar/",
+      "destination": "/blog/2013-09/cambio-mi-forma-de-pensar/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/los-africanos-aman-la-comunidad/",
+      "destination": "/blog/2013-07/los-africanos-aman-la-comunidad/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/dios-obrando-en-el-continente-que-ya-no-es-oscuro/",
+      "destination": "/blog/2013-07/dios-obrando-en-el-continente-que-ya-no-es-oscuro/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/sobreviviendo-en-el-campo/",
+      "destination": "/blog/2013-02/sobreviviendo-en-el-campo/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/por-su-nombre/",
+      "destination": "/blog/2013-02/por-su-nombre/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/viaje-seguro/",
+      "destination": "/blog/2013-02/viaje-seguro/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/considera-durante-el-vuelo/",
+      "destination": "/blog/2013-01/considera-durante-el-vuelo/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/el-apoyo-de-la-iglesia-en-tu-proceso-de-salida/",
+      "destination": "/blog/2013-01/el-apoyo-de-la-iglesia-en-tu-proceso-de-salida/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-05/latinos-buscan-formar-comunidad/",
+      "destination": "/blog/2023-06/latinos-buscan-formar-comunidad/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-05/liderar-bien/",
+      "destination": "/blog/2024-05/a-liderar-bien/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-08/lo-unico-que-tu-necesitas/",
+      "destination": "/blog/2016-08/lo-unico-que-tu-necesitas/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2022-05/las-migraciones-la-nueva-ola-de-las-misiones/",
+      "destination": "/blog/2017-07/las-migraciones-la-nueva-ola-de-las-misiones/",
+      "permanent": true
+    },
+    {
       "source": "/images/Acceso_limit_adjuntos/El_budismo.pdf",
       "destination": "/recursos/el_budismo.pdf",
       "permanent": true
@@ -2964,6 +3049,91 @@
     {
       "source": "/la-revista/aniversario-de-/feed/",
       "destination": "/revistavamos/aniversario-de-sim/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/el-mundo-musulman-y-las-redes-sociales/feed/",
+      "destination": "/blog/2013-08/el-mundo-musulman-y-las-redes-sociales/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/facebook-es-un-exito-en-latinoamerica/feed/",
+      "destination": "/blog/2013-08/facebook-es-un-exito-en-latinoamerica/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/la-clave-del-exito-en-social-media-esta-en-la-interaccion/feed/",
+      "destination": "/blog/2013-08/la-clave-del-exito-en-social-media-esta-en-la-interaccion/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/por-su-facebook-los-conocereis/feed/",
+      "destination": "/blog/2013-08/por-su-facebook-los-conocereis/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/vidas-transformadas/feed/",
+      "destination": "/blog/2013-08/vidas-transformadas/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/cambio-mi-forma-de-pensar/feed/",
+      "destination": "/blog/2013-09/cambio-mi-forma-de-pensar/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/los-africanos-aman-la-comunidad/feed/",
+      "destination": "/blog/2013-07/los-africanos-aman-la-comunidad/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-01/dios-obrando-en-el-continente-que-ya-no-es-oscuro/feed/",
+      "destination": "/blog/2013-07/dios-obrando-en-el-continente-que-ya-no-es-oscuro/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/sobreviviendo-en-el-campo/feed/",
+      "destination": "/blog/2013-02/sobreviviendo-en-el-campo/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/por-su-nombre/feed/",
+      "destination": "/blog/2013-02/por-su-nombre/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/viaje-seguro/feed/",
+      "destination": "/blog/2013-02/viaje-seguro/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/considera-durante-el-vuelo/feed/",
+      "destination": "/blog/2013-01/considera-durante-el-vuelo/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2025-02/el-apoyo-de-la-iglesia-en-tu-proceso-de-salida/feed/",
+      "destination": "/blog/2013-01/el-apoyo-de-la-iglesia-en-tu-proceso-de-salida/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-05/latinos-buscan-formar-comunidad/feed/",
+      "destination": "/blog/2023-06/latinos-buscan-formar-comunidad/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-05/liderar-bien/feed/",
+      "destination": "/blog/2024-05/a-liderar-bien/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2024-08/lo-unico-que-tu-necesitas/feed/",
+      "destination": "/blog/2016-08/lo-unico-que-tu-necesitas/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2022-05/las-migraciones-la-nueva-ola-de-las-misiones/feed/",
+      "destination": "/blog/2017-07/las-migraciones-la-nueva-ola-de-las-misiones/",
       "permanent": true
     },
     {

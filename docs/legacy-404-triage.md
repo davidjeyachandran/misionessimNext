@@ -214,3 +214,7 @@ theme printed no date and the page carried no article metadata, so only the
 month survives in the legacy URL. It is pinned to 2024-05-01 to hold the
 `/blog/2024-05/` segment; the day is a placeholder, and correcting it in
 Contentful would not move the URL.
+
+## Addendum 2026-12-03 — 17 of the "never migrated" posts came back
+
+The November VAMOS backfill re-imported VAMOS articles under each edition's original date. Seventeen of the post URLs above now have an exact copy on the site: most of the 2025-01 and 2025-02 clusters, plus `liderar-bien` (now `a-liderar-bien`), `latinos-buscan-formar-comunidad`, `lo-unico-que-tu-necesitas` and `las-migraciones-la-nueva-ola-de-las-misiones`. Each now gets a 301 through `relocatedPosts` in `data/legacy-page-map.json`. The rest of the clusters (singleness in 2024-09, most of 2024-08, Africa and digital in 2025-01) still have no copy and stay 404.

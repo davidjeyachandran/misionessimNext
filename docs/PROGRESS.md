@@ -1957,3 +1957,13 @@ David published the edition in Contentful (`expectativas-vs-realidad`, `5GrBFYuC
   - **p30:** «los menos alcanzados el mundo» is a print typo; the Word file has «del mundo».
   Left as printed: «pre evangelismo» (p30), and the editorial changes listed above. The Word drafts also have material the magazine cut: an extra row in «Misiones vs. realidad», three more items in p11, «Expectativas que evitar» in p28, and three more points in p20. None of it was imported.
 - `import.mjs --refresh` used to check slugs against every `blogPost`, not only this edition's. It tried the published 2022 «Nadie me dijo cuánto dolería» and skipped it only because that post is published. Fixed the same day: refresh now touches only entries already linked to the issue's own edition.
+
+### 2026-12-03 — Legacy 404s: 17 posts redirected to their re-imported copies
+
+I checked a fresh Search Console "Not found (404)" export (about 140 URLs) live, one request at a time. About 34 already resolve to a 200; Search Console hasn't recrawled them yet. About 105 still 404. Most of those are correct as they are: posts WordPress never held, junk hrefs, old pagination, and lost Drupal files (see `docs/legacy-404-triage.md`).
+
+17 of them had become fixable. The August triage listed them as "never migrated", but the November VAMOS backfill re-imported those articles under their edition's original date (for example `/blog/2025-02/viaje-seguro/` → `/blog/2013-02/viaje-seguro/`). They are now the `relocatedPosts` map in `data/legacy-page-map.json`, emitted by `yarn build:legacy-redirects`, with feed twins added automatically. The script claims those `/blog/` sources by name so a re-run stays idempotent. Guarded by the "relocated posts" block in `tests/unit/vercel-redirects.test.ts`.
+
+To regenerate, run `yarn build:legacy-redirects` and then `yarn build:duplicate-redirects`. Run them in that order or the duplicate-post rules get reordered. Don't pipe either one into `head`: the pipe closes early and `vercel.json` is left half-written.
+
+After a future VAMOS import, re-check the remaining 404 posts in `data/legacy-404s.json` against `out/blog/*/<slug>/`, since more may have come back the same way.

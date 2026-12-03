@@ -39,6 +39,26 @@
     "/la-revista/la-solteria/5/": "/revistavamos/la-solteria/",
     "/la-revista/aniversario-de-/": "/revistavamos/aniversario-de-sim/"
   },
+  "relocatedPosts": {
+    "_comment": "Old post URLs (Drupal dates, from data/legacy-404s.json and the 2026-12-03 Search Console 404 export) whose article was later re-imported from its VAMOS edition under the edition's original date, so it now has a true equivalent. The 2026-08 triage listed them as never migrated; the Nov 2026 backfill brought them back. Only exact counterparts belong here, never a same-topic post.",
+    "/blog/2025-01/el-mundo-musulman-y-las-redes-sociales/": "/blog/2013-08/el-mundo-musulman-y-las-redes-sociales/",
+    "/blog/2025-01/facebook-es-un-exito-en-latinoamerica/": "/blog/2013-08/facebook-es-un-exito-en-latinoamerica/",
+    "/blog/2025-01/la-clave-del-exito-en-social-media-esta-en-la-interaccion/": "/blog/2013-08/la-clave-del-exito-en-social-media-esta-en-la-interaccion/",
+    "/blog/2025-01/por-su-facebook-los-conocereis/": "/blog/2013-08/por-su-facebook-los-conocereis/",
+    "/blog/2025-01/vidas-transformadas/": "/blog/2013-08/vidas-transformadas/",
+    "/blog/2025-01/cambio-mi-forma-de-pensar/": "/blog/2013-09/cambio-mi-forma-de-pensar/",
+    "/blog/2025-01/los-africanos-aman-la-comunidad/": "/blog/2013-07/los-africanos-aman-la-comunidad/",
+    "/blog/2025-01/dios-obrando-en-el-continente-que-ya-no-es-oscuro/": "/blog/2013-07/dios-obrando-en-el-continente-que-ya-no-es-oscuro/",
+    "/blog/2025-02/sobreviviendo-en-el-campo/": "/blog/2013-02/sobreviviendo-en-el-campo/",
+    "/blog/2025-02/por-su-nombre/": "/blog/2013-02/por-su-nombre/",
+    "/blog/2025-02/viaje-seguro/": "/blog/2013-02/viaje-seguro/",
+    "/blog/2025-02/considera-durante-el-vuelo/": "/blog/2013-01/considera-durante-el-vuelo/",
+    "/blog/2025-02/el-apoyo-de-la-iglesia-en-tu-proceso-de-salida/": "/blog/2013-01/el-apoyo-de-la-iglesia-en-tu-proceso-de-salida/",
+    "/blog/2024-05/latinos-buscan-formar-comunidad/": "/blog/2023-06/latinos-buscan-formar-comunidad/",
+    "/blog/2024-05/liderar-bien/": "/blog/2024-05/a-liderar-bien/",
+    "/blog/2024-08/lo-unico-que-tu-necesitas/": "/blog/2016-08/lo-unico-que-tu-necesitas/",
+    "/blog/2022-05/las-migraciones-la-nueva-ola-de-las-misiones/": "/blog/2017-07/las-migraciones-la-nueva-ola-de-las-misiones/"
+  },
   "wildcards": [
     {
       "_comment": "/content/<slug> was Drupal's alias for a magazine edition — the same slug space /la-revista/ later used, so it gets the same passthrough rule. Emitted after the exact rules above so the aliases win.",
