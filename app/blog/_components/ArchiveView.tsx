@@ -8,6 +8,7 @@ import {
 } from "@/lib/contentful";
 import { PER_PAGE } from "@/app/blog/_lib/config";
 import { PostGrid } from "@/app/blog/_components/PostGrid";
+import { EditorHeader } from "@/app/_components/EditorHeader";
 
 export type ArchiveKind = "tag" | "category";
 
@@ -70,6 +71,7 @@ export async function ArchiveView({
 
   return (
     <main className="page-offset mx-auto max-w-6xl px-4 py-12">
+      <EditorHeader />
       <nav className="mb-4 text-sm text-muted">
         <Link href="/blog/" className="hover:text-ink transition-colors">Blog</Link>
         {" / "}

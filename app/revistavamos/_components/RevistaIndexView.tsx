@@ -7,6 +7,7 @@ import { PageHero } from "@/app/_components/PageHero";
 import { PER_PAGE } from "@/app/revistavamos/_lib/config";
 import { Pagination } from "@/app/revistavamos/_components/Pagination";
 import { TestimoniosSlider } from "@/app/revistavamos/_components/TestimoniosSlider";
+import { EditorHeader } from "@/app/_components/EditorHeader";
 import {
   SpotifyEpisodes,
   type SpotifyEpisode,
@@ -84,6 +85,7 @@ export async function RevistaIndexView({ page }: { page: number }) {
 
   return (
     <main className="page-offset">
+      <EditorHeader />
       <PageHero
         title="Revista con pasión por las misiones."
         intro="Queremos reflejar la voz de los obreros que se encuentran en el campo y la realidad de la iglesia latina. Tenemos más de 100 ediciones publicadas en formato digital y gratis."

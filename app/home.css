@@ -26,6 +26,12 @@ body { overflow-x: hidden; }
 /* Pushes non-home page content clear of the fixed header. */
 .page-offset { padding-top: var(--header-h); }
 
+/* Editor toolbar (app/_components/EditorToolbar.tsx): fixed under the site
+   header, shown only with ?edit, so it pushes the page down while it's on. */
+.editor-toolbar { top: var(--header-h); height: var(--editor-bar-h); }
+:root { --editor-bar-h: 48px; }
+.editor-mode .page-offset { padding-top: calc(var(--header-h) + var(--editor-bar-h)); }
+
 /* ---------- Homepage base (scoped) ---------- */
 .sim-home {
   font-family: var(--font-body-home);

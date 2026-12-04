@@ -9,6 +9,7 @@ import { fechaToEdicion } from "../../../lib/dates";
 import { PostCard } from "../../blog/_components/PostCard";
 import { EditionNav } from "../_components/EditionNav";
 import { RevistaTracking } from "../_components/RevistaTracking";
+import { EditorHeader } from "../../_components/EditorHeader";
 
 function DownloadIcon() {
   return (
@@ -85,6 +86,7 @@ export default async function RevistaPage({ params }: Props) {
 
   return (
     <main className="page-offset mx-auto max-w-6xl px-4 py-12" data-contentful-entry={revista.id}>
+      <EditorHeader entryId={revista.id} />
       <nav className="mb-6 text-sm text-muted">
         <Link href="/" prefetch={PREFETCH} className="transition-colors hover:text-ink">Inicio</Link>
         {" / "}

@@ -2,6 +2,7 @@ import { getBlogPosts, getAllCategories } from "@/lib/contentful";
 import { PER_PAGE } from "@/app/blog/_lib/config";
 import { PostGrid } from "@/app/blog/_components/PostGrid";
 import { PageHero } from "@/app/_components/PageHero";
+import { EditorHeader } from "@/app/_components/EditorHeader";
 
 /** Total number of paginated blog-index pages (>= 1). */
 export async function blogTotalPages(): Promise<number> {
@@ -19,6 +20,7 @@ export async function BlogIndexView({ page }: { page: number }) {
 
   return (
     <main className="page-offset">
+      <EditorHeader />
       <PageHero
         title="Reflexiones y experiencias desde el campo"
         image={{ src: "/heroes/blog.webp" }}
