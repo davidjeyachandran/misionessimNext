@@ -1958,6 +1958,24 @@ David published the edition in Contentful (`expectativas-vs-realidad`, `5GrBFYuC
   Left as printed: «pre evangelismo» (p30), and the editorial changes listed above. The Word drafts also have material the magazine cut: an extra row in «Misiones vs. realidad», three more items in p11, «Expectativas que evitar» in p28, and three more points in p20. None of it was imported.
 - `import.mjs --refresh` used to check slugs against every `blogPost`, not only this edition's. It tried the published 2022 «Nadie me dijo cuánto dolería» and skipped it only because that post is published. Fixed the same day: refresh now touches only entries already linked to the issue's own edition.
 
+### 2026-12-03 — Search strategy refresh (Search Console + GA4)
+
+Fresh Search Console and GA4 pulls. The full write-up is `.notes/gsc/strategy-2026-12.md` (git-ignored, like the October one). New scripts: `.notes/gsc-refresh.py` (per-day data since 2026-06-19) and `.notes/ga-refresh.py`. Run both with `/opt/homebrew/bin/python3.14`.
+
+- **Traffic:** about 210 clicks and 15k impressions a week since the week of 16 Nov, up from ~150 and ~6.4k in October. The rise is spread across the blog, not limited to the changed pages.
+- **The 11 meta rewrites are live** (merged 2026-11-15). After two weeks, those pages get 9 → 26 clicks a week against ×1.4 for the rest of the blog. Re-check on ~2026-12-14.
+- **Second movilicemos.org batch:** no visible search lift yet. It is, however, the largest real referral source in GA (249 sessions in 28 days, 67% engaged).
+- **GA:** about 935 of the 1,988 "direct" sessions are a bot (Singapore/China, Windows Chrome, 1280×1200, 0% engagement, peak 16–19 Nov). No GA key events are configured. Search visitors rarely reach /sirve-con-sim/ or /ora/.
+- **/hermosos-pies/ is indexed and in the sitemap.** Plan D5 said noindex until the content is complete. Confirm that's intended.
+
+### 2026-12-03 — SEO meta rewrites, batch 2: published in Contentful
+
+`data/seo-meta-rewrites.json` has 7 new rows from the December refresh: es-ala-el-dios-verdadero, que-es-y-que-no-es-una-iglesia, los-influenciadores-en-la-biblia, tipos-de-judaismo, la-navidad-hindu, los-10-paises-con-mayor-poblacion-hindu and como-seria-el-mundo-sin-la-influencia-de-mordecai-ham. Each gets a new title and description. `yarn seo:meta --live` published all 7 cleanly; a follow-up dry run shows 18 done.
+
+The changes are **not on the site until the next manual deploy**. Measure them about 4 weeks after the deploy against the 28 days to 2026-11-30 (`.notes/gsc/2026-12-03/pages.csv`). Two were left out on purpose:
+- requisitos-y-pasos: it belongs to the Pillar A hub.
+- conociendo-como-los-pueblos-alaban-dios: its only search, "pueblo religion", doesn't match the post.
+
 ### 2026-12-03 — Legacy 404s: 17 posts redirected to their re-imported copies
 
 I checked a fresh Search Console "Not found (404)" export (about 140 URLs) live, one request at a time. About 34 already resolve to a 200; Search Console hasn't recrawled them yet. About 105 still 404. Most of those are correct as they are: posts WordPress never held, junk hrefs, old pagination, and lost Drupal files (see `docs/legacy-404-triage.md`).
