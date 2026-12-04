@@ -8,7 +8,7 @@ import { useEffect } from "react";
  * `page_view` whose only distinguishing mark is the title, so broken inbound
  * links can't be listed or traced to the page that sends people to them.
  *
- * Static export serves out/404.html at whatever URL was asked for, so
+ * The 404 page is served at whatever URL was asked for, so
  * `location.pathname` is the missing path. gtag.js loads lazily after the
  * window load event (see Analytics.tsx), so this waits for `gtag` to exist
  * rather than firing on mount, when it would be lost. Nothing is sent where

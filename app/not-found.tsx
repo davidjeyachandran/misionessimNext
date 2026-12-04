@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 };
 
 /**
- * Static export emits this as out/404.html, which Vercel serves with a real
- * 404 status for any unmatched path. Many hits are old WordPress URLs, so the
+ * Prerendered at build and served with a real 404 status for any unmatched
+ * path. Many hits are old WordPress URLs, so the
  * page points people back into the content rather than just apologising.
  * Search is a plain GET form to /buscar/?q=, so it needs no client JS here.
  */
