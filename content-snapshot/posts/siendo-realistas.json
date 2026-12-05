@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:13.214Z\"},\"slug\":\"siendo-realistas\",\"title\":\"Siendo realistas\",\"publishDate\":\"2012-10-01T00:08:00.000Z\",\"description\":\"El nivel de expectativas es clave en la salud emocional.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4McwSloIQRZUkJegivzdWL/0f33eb8bbaaf556f71c8f0d7c6923d9c/doc-8_3.png\",\"width\":127,\"height\":82,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:13.214Z\"},\"slug\":\"siendo-realistas\",\"title\":\"Siendo realistas\",\"publishDate\":\"2012-10-01T00:08:00.000Z\",\"description\":\"El nivel de expectativas es clave en la salud emocional.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4McwSloIQRZUkJegivzdWL/0f33eb8bbaaf556f71c8f0d7c6923d9c/doc-8_3.png\",\"width\":127,\"height\":82,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6s0i91ZxWmAh5WaI2XYxoQ",
    "publishedAt": "2026-11-09T10:11:13.214Z"
   },
   "slug": "siendo-realistas",

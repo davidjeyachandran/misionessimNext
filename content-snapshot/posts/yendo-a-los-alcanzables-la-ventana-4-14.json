@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:53.100Z\"},\"slug\":\"yendo-a-los-alcanzables-la-ventana-4-14\",\"title\":\"Yendo a los alcanzables: la Ventana 4/14\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"Mientras que la Ventana 10/40 hace referencia a un marco geográfico; la Ventana 4/14 describe un marco demográfico, un período de vida que involucra 10 años entre las edades de los niños desde los 4 hasta los 14 años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4g4P4xCGEg4yAHvz7GK6WN/dcc0eb14b83deb340c57a9919ae8ed66/pexels-jo_o-jesus-921294.jpg\",\"width\":4926,\"height\":3284,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7ij76vuTqmWhaGaPtK7BeT",
    "publishedAt": "2025-08-08T23:59:53.100Z"
   },
   "slug": "yendo-a-los-alcanzables-la-ventana-4-14",
@@ -10,6 +11,10 @@
   "description": "Mientras que la Ventana 10/40 hace referencia a un marco geográfico; la Ventana 4/14 describe un marco demográfico, un período de vida que involucra 10 años entre las edades de los niños desde los 4 hasta los 14 años.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4g4P4xCGEg4yAHvz7GK6WN/dcc0eb14b83deb340c57a9919ae8ed66/pexels-jo_o-jesus-921294.jpg",
    "width": 4926,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/movilizando-la-juventud",
-   "title": "Movilizando a la Juventud"
   }
  }
 }

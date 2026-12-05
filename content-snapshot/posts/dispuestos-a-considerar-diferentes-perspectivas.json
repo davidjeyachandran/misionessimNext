@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:09.575Z\"},\"slug\":\"dispuestos-a-considerar-diferentes-perspectivas\",\"title\":\"Dispuestos a considerar diferentes perspectivas\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"Los latinos tienen varias habilidades naturales, que pueden ser beneficiosas en equipos multiculturales, incluyendo la flexibilidad y adaptabilidad, las habilidades interpersonales, el respeto por la diversidad, la creatividad e innovación, y la pasión y energía, dijo Johannes Bleeker sudafricano, quien sirve en Paraguay desde 2005.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3b0BFmuf7bStpZ8F8XtHk3/bb66bca4a9699a4317be18e68c6df1ca/pexels-iiii-iiii-69213.jpg\",\"width\":3826,\"height\":5545,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6UXifSWtkino6jZzqIkRU5",
    "publishedAt": "2025-08-08T23:42:09.575Z"
   },
   "slug": "dispuestos-a-considerar-diferentes-perspectivas",
@@ -10,6 +11,10 @@
   "description": "Los latinos tienen varias habilidades naturales, que pueden ser beneficiosas en equipos multiculturales, incluyendo la flexibilidad y adaptabilidad, las habilidades interpersonales, el respeto por la diversidad, la creatividad e innovación, y la pasión y energía, dijo Johannes Bleeker sudafricano, quien sirve en Paraguay desde 2005.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3b0BFmuf7bStpZ8F8XtHk3/bb66bca4a9699a4317be18e68c6df1ca/pexels-iiii-iiii-69213.jpg",
    "width": 3826,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

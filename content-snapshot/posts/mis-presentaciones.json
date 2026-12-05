@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:13.691Z\"},\"slug\":\"mis-presentaciones\",\"title\":\"Mis Presentaciones\",\"publishDate\":\"2023-12-01T00:34:00.000Z\",\"description\":\"Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5xjoHl8eQhM03CffScCyMQ/982452ab8b139405c8ebcf2d89bb0087/doc-34_3.jpg\",\"width\":824,\"height\":554,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:13.691Z\"},\"slug\":\"mis-presentaciones\",\"title\":\"Mis Presentaciones\",\"publishDate\":\"2023-12-01T00:34:00.000Z\",\"description\":\"Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5xjoHl8eQhM03CffScCyMQ/982452ab8b139405c8ebcf2d89bb0087/doc-34_3.jpg\",\"width\":824,\"height\":554,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "777Lhuzqfem7w33bTk3G2y",
    "publishedAt": "2026-09-22T11:10:13.691Z"
   },
   "slug": "mis-presentaciones",
@@ -10,6 +11,10 @@
   "description": "Escribe un bosquejo para una charla de 30 minutos y una presentación PPT que tus amigos, familia e iglesia local te podrían pedir.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5xjoHl8eQhM03CffScCyMQ/982452ab8b139405c8ebcf2d89bb0087/doc-34_3.jpg",
    "width": 824,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

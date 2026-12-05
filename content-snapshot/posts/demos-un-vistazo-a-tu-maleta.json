@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:36.306Z\"},\"slug\":\"demos-un-vistazo-a-tu-maleta\",\"title\":\"Demos un vistazo a tu maleta\",\"publishDate\":\"2010-05-01T00:01:00.000Z\",\"description\":\"Imagina… vienes pre-empacado y el contenido de tu maleta determina el viaje que vas a hacer: Habilidades para los idiomas, facilidad de adaptarte a otras cultur\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2crk278OGCwPsOTp81dveP/72f004dbe9d2776293e7909afb9c0467/doc-1_3.jpg\",\"width\":203,\"height\":196,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:36.306Z\"},\"slug\":\"demos-un-vistazo-a-tu-maleta\",\"title\":\"Demos un vistazo a tu maleta\",\"publishDate\":\"2010-05-01T00:01:00.000Z\",\"description\":\"Imagina… vienes pre-empacado y el contenido de tu maleta determina el viaje que vas a hacer: Habilidades para los idiomas, facilidad de adaptarte a otras cultur\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2crk278OGCwPsOTp81dveP/72f004dbe9d2776293e7909afb9c0467/doc-1_3.jpg\",\"width\":203,\"height\":196,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2MKDJQNMghYetrQwhkTvgN",
    "publishedAt": "2026-11-09T10:08:36.306Z"
   },
   "slug": "demos-un-vistazo-a-tu-maleta",

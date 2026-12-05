@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:48.022Z\"},\"slug\":\"cuando-dios-redirige-la-mision\",\"title\":\"Cuando Dios redirige la misión\",\"publishDate\":\"2026-06-01T00:07:00.000Z\",\"description\":\"Pienso que hoy el llamado macedonio se refiere a un modelo bíblico específico de redirección divina y visión misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3zN0hxo3f9eOTJGxpxOv5X/8f0949469fe62f55cc57e1d700853e10/doc-7_3.jpg\",\"width\":591,\"height\":536,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:48.022Z\"},\"slug\":\"cuando-dios-redirige-la-mision\",\"title\":\"Cuando Dios redirige la misión\",\"publishDate\":\"2026-06-01T00:07:00.000Z\",\"description\":\"Pienso que hoy el llamado macedonio se refiere a un modelo bíblico específico de redirección divina y visión misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3zN0hxo3f9eOTJGxpxOv5X/8f0949469fe62f55cc57e1d700853e10/doc-7_3.jpg\",\"width\":591,\"height\":536,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4XkbUBZE0F17dW6UVsbmZJ",
    "publishedAt": "2026-08-22T10:26:48.022Z"
   },
   "slug": "cuando-dios-redirige-la-mision",
@@ -10,6 +11,10 @@
   "description": "Pienso que hoy el llamado macedonio se refiere a un modelo bíblico específico de redirección divina y visión misionera.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3zN0hxo3f9eOTJGxpxOv5X/8f0949469fe62f55cc57e1d700853e10/doc-7_3.jpg",
    "width": 591,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

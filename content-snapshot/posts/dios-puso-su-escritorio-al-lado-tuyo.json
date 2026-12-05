@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:17.353Z\"},\"slug\":\"dios-puso-su-escritorio-al-lado-tuyo\",\"title\":\"Dios puso su escritorio al lado tuyo\",\"publishDate\":\"2022-06-02T00:16:00.000Z\",\"description\":\"Carla no conoce a Dios. Quizás no se siente cómoda en una iglesia. Quizás hasta tiene ciertos conflictos. Quizás no ha tenido la oportunidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4k1O0c7Rcv2frs4xmMvepZ/7926922b05f50792f90d2eac78834c5a/doc-16_5.jpg\",\"width\":388,\"height\":259,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:17.353Z\"},\"slug\":\"dios-puso-su-escritorio-al-lado-tuyo\",\"title\":\"Dios puso su escritorio al lado tuyo\",\"publishDate\":\"2022-06-02T00:16:00.000Z\",\"description\":\"Carla no conoce a Dios. Quizás no se siente cómoda en una iglesia. Quizás hasta tiene ciertos conflictos. Quizás no ha tenido la oportunidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4k1O0c7Rcv2frs4xmMvepZ/7926922b05f50792f90d2eac78834c5a/doc-16_5.jpg\",\"width\":388,\"height\":259,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1AGwHFQYCKetohzxGTNwDW",
    "publishedAt": "2026-09-03T02:32:17.353Z"
   },
   "slug": "dios-puso-su-escritorio-al-lado-tuyo",
@@ -10,6 +11,10 @@
   "description": "Carla no conoce a Dios. Quizás no se siente cómoda en una iglesia. Quizás hasta tiene ciertos conflictos. Quizás no ha tenido la oportunidad.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4k1O0c7Rcv2frs4xmMvepZ/7926922b05f50792f90d2eac78834c5a/doc-16_5.jpg",
    "width": 388,
@@ -172,10 +177,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:30.386Z\"},\"slug\":\"no-dejes-tu-profesion-sino-dale-tu-profesion\",\"title\":\"NO dejes tu profesión, sino DALE tu profesión\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Hay que enseñar en contra de la dicotomía entre lo SACRO y lo SECULAR, dice Dr. Rudy Giron, rector del Instituto Iberoamericano de Estudios Transculturales, www.iibet.org.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1cc5p9PHhjjFrxNbebuWE0/242158d72a5700a8e50ed314db04d350/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":1106,\"height\":299,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "192BJQarkQCwxCjZgqvvvV",
    "publishedAt": "2025-08-09T00:55:30.386Z"
   },
   "slug": "no-dejes-tu-profesion-sino-dale-tu-profesion",
@@ -10,6 +11,10 @@
   "description": "Hay que enseñar en contra de la dicotomía entre lo SACRO y lo SECULAR, dice Dr. Rudy Giron, rector del Instituto Iberoamericano de Estudios Transculturales, www.iibet.org.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1cc5p9PHhjjFrxNbebuWE0/242158d72a5700a8e50ed314db04d350/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
    "width": 1106,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

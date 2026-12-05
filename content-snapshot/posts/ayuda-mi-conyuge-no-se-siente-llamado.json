@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:07.213Z\"},\"slug\":\"ayuda-mi-conyuge-no-se-siente-llamado\",\"title\":\"¡Ayuda! Mi cónyuge no se siente llamado\",\"publishDate\":\"2020-10-27T01:06:08.000Z\",\"description\":\"¿Qué hago cuando mi cónyuge no tiene el mismo llamado que yo? Aquí hay 4 preguntas importantes que te debes hacer mientras descubres por qué hay una diferencia en el llamado y qué hacer al respecto Preparando a las parejas para el estrés actual El estrés cultural puede romper un matrimonio. Tal vez no te\",\"categories\":[\"Capacitación\",\"Familia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6kFXUTI0Cd3IFPoXZkFQwc/2cb329fc23b69248ac71a172df204629/ayuda-mi-conyuge-no-se-siente-llamado.jpg\",\"width\":1280,\"height\":849,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:07.213Z\"},\"slug\":\"ayuda-mi-conyuge-no-se-siente-llamado\",\"title\":\"¡Ayuda! Mi cónyuge no se siente llamado\",\"publishDate\":\"2020-10-27T01:06:08.000Z\",\"description\":\"¿Qué hago cuando mi cónyuge no tiene el mismo llamado que yo? Aquí hay 4 preguntas importantes que te debes hacer mientras descubres por qué hay una diferencia en el llamado y qué hacer al respecto Preparando a las parejas para el estrés actual El estrés cultural puede romper un matrimonio. Tal vez no te\",\"categories\":[\"Capacitación\",\"Familia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6kFXUTI0Cd3IFPoXZkFQwc/2cb329fc23b69248ac71a172df204629/ayuda-mi-conyuge-no-se-siente-llamado.jpg\",\"width\":1280,\"height\":849,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "gkZR8nSxRdMuT52nMlzBD",
    "publishedAt": "2026-08-15T07:14:07.213Z"
   },
   "slug": "ayuda-mi-conyuge-no-se-siente-llamado",
@@ -13,6 +14,10 @@
    "Familia"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6kFXUTI0Cd3IFPoXZkFQwc/2cb329fc23b69248ac71a172df204629/ayuda-mi-conyuge-no-se-siente-llamado.jpg",
    "width": 1280,
@@ -293,10 +298,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/matrimonio-misionero",
-   "title": "Matrimonio misionero"
   }
  }
 }

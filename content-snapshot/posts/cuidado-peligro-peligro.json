@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:01.209Z\"},\"slug\":\"cuidado-peligro-peligro\",\"title\":\"Cuidado: peligro, peligro\",\"publishDate\":\"2012-08-01T00:11:00.000Z\",\"description\":\"Un misionero en un campo restringido necesita tener muchísimo cuidado en sus comunicaciones, sobre todo en la forma cómo se comunica a través de la web.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3NgkuPGioh0mfeXEazmbhi\"},\"slug\":\"/trabajo-en-paises-restringidos\",\"title\":\"Trabajo en Países Restringidos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/sWjI1PKultIlTKge5RboO/82fed9eb377f5a6191b5629b6c5d94b5/doc-11_7.jpg\",\"width\":466,\"height\":303,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "UYaw38vrcYmdney5NVRZg",
    "publishedAt": "2026-11-09T10:11:01.209Z"
   },
   "slug": "cuidado-peligro-peligro",
@@ -10,6 +11,10 @@
   "description": "Un misionero en un campo restringido necesita tener muchísimo cuidado en sus comunicaciones, sobre todo en la forma cómo se comunica a través de la web.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-paises-restringidos",
+   "title": "Trabajo en Países Restringidos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/sWjI1PKultIlTKge5RboO/82fed9eb377f5a6191b5629b6c5d94b5/doc-11_7.jpg",
    "width": 466,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-paises-restringidos",
-   "title": "Trabajo en Países Restringidos"
   }
  }
 }

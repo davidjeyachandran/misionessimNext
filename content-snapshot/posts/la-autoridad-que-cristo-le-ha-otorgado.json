@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:40.401Z\"},\"slug\":\"la-autoridad-que-cristo-le-ha-otorgado\",\"title\":\"La autoridad que Cristo le ha otorgado\",\"publishDate\":\"2026-03-01T00:10:00.000Z\",\"description\":\"\\\"¿Qué significa para nosotros atar y desatar? Atar es prohibir. Desatar es permitir.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/UCvOxMocXb4vQXiKVcYDl/c0503210811327a2dae1240d487e5514/doc-10_5.jpg\",\"width\":406,\"height\":566,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:40.401Z\"},\"slug\":\"la-autoridad-que-cristo-le-ha-otorgado\",\"title\":\"La autoridad que Cristo le ha otorgado\",\"publishDate\":\"2026-03-01T00:10:00.000Z\",\"description\":\"\\\"¿Qué significa para nosotros atar y desatar? Atar es prohibir. Desatar es permitir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/UCvOxMocXb4vQXiKVcYDl/c0503210811327a2dae1240d487e5514/doc-10_5.jpg\",\"width\":406,\"height\":566,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2YktazXK1HVXDniF858aoP",
    "publishedAt": "2026-09-17T09:45:40.401Z"
   },
   "slug": "la-autoridad-que-cristo-le-ha-otorgado",
@@ -10,6 +11,10 @@
   "description": "\"¿Qué significa para nosotros atar y desatar? Atar es prohibir. Desatar es permitir.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/UCvOxMocXb4vQXiKVcYDl/c0503210811327a2dae1240d487e5514/doc-10_5.jpg",
    "width": 406,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

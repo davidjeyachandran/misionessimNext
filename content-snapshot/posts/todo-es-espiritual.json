@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:37.829Z\"},\"slug\":\"todo-es-espiritual\",\"title\":\"Todo es espiritual\",\"publishDate\":\"2026-03-01T00:05:00.000Z\",\"description\":\"La Palabra de Dios nos recuerda que todo es espiritual, incluso cuando parece natural o netamente material o físico.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fPC0VPs3ngpl0MlM555jF/3c2b3e015f1bc2b48ee8b0d6c5805a07/doc-5_3.jpg\",\"width\":1024,\"height\":1024,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:37.829Z\"},\"slug\":\"todo-es-espiritual\",\"title\":\"Todo es espiritual\",\"publishDate\":\"2026-03-01T00:05:00.000Z\",\"description\":\"La Palabra de Dios nos recuerda que todo es espiritual, incluso cuando parece natural o netamente material o físico.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1fPC0VPs3ngpl0MlM555jF/3c2b3e015f1bc2b48ee8b0d6c5805a07/doc-5_3.jpg\",\"width\":1024,\"height\":1024,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "kFZgENQJmLP9sF4lZpTQp",
    "publishedAt": "2026-09-17T09:45:37.829Z"
   },
   "slug": "todo-es-espiritual",

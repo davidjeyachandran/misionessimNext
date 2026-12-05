@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:39:00.926Z\"},\"slug\":\"cuando-celebramos-el-efecto-del-movimiento-misionero-latino\",\"title\":\"¿Cuándo celebramos el efecto del movimiento misionero latino?\",\"publishDate\":\"2025-06-01T00:34:00.000Z\",\"description\":\"A veces creemos que el gran triunfo es cuando un misionero sale al campo, la iglesia celebra y dice, ya lo logramos, pero ese sólo es el principio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31POyxqRChRz0OJ0qsJE9r/92776855b62510bd3ccf836b6fdd271b/doc-34_3.jpg\",\"width\":770,\"height\":856,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:39:00.926Z\"},\"slug\":\"cuando-celebramos-el-efecto-del-movimiento-misionero-latino\",\"title\":\"¿Cuándo celebramos el efecto del movimiento misionero latino?\",\"publishDate\":\"2025-06-01T00:34:00.000Z\",\"description\":\"A veces creemos que el gran triunfo es cuando un misionero sale al campo, la iglesia celebra y dice, ya lo logramos, pero ese sólo es el principio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31POyxqRChRz0OJ0qsJE9r/92776855b62510bd3ccf836b6fdd271b/doc-34_3.jpg\",\"width\":770,\"height\":856,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "d0KLsygtIDDrb3zBioqdk",
    "publishedAt": "2026-09-26T11:39:00.926Z"
   },
   "slug": "cuando-celebramos-el-efecto-del-movimiento-misionero-latino",
@@ -10,10 +11,6 @@
   "description": "A veces creemos que el gran triunfo es cuando un misionero sale al campo, la iglesia celebra y dice, ya lo logramos, pero ese sólo es el principio.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/31POyxqRChRz0OJ0qsJE9r/92776855b62510bd3ccf836b6fdd271b/doc-34_3.jpg",
    "width": 770,
@@ -128,6 +125,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
   }
  }
 }

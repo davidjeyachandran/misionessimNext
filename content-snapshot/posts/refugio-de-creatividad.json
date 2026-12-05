@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:16.925Z\"},\"slug\":\"refugio-de-creatividad\",\"title\":\"Refugio de creatividad\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"La India es un destino principal para el tráfico sexual humano.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5w3IFLuYhvJf8ylu4pibq4/c674e4b91deb5005c91ae9c1a04fa688/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":759,\"height\":545,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3FKz8iYJI8ZIqnwZyvlIB4",
    "publishedAt": "2025-08-09T00:56:16.925Z"
   },
   "slug": "refugio-de-creatividad",
@@ -10,6 +11,10 @@
   "description": "La India es un destino principal para el tráfico sexual humano.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5w3IFLuYhvJf8ylu4pibq4/c674e4b91deb5005c91ae9c1a04fa688/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 759,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
   }
  }
 }

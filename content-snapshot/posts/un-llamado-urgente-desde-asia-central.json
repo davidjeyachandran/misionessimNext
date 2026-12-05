@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:21.427Z\"},\"slug\":\"un-llamado-urgente-desde-asia-central\",\"title\":\"Un llamado urgente desde Asia Central\",\"publishDate\":\"2026-06-01T00:15:00.000Z\",\"description\":\"La desintegración de la Unión Soviética abrió nuevas oportunidades para el ministerio en Asia Central.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/48VhjPsumRVhBnRuTlXLl5/83bf4f92f7e8d93a5781d7b9bd3a1c94/doc-15_3.jpg\",\"width\":765,\"height\":690,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "Cpy16XzG6HFK1T1w8x33C",
    "publishedAt": "2026-08-22T10:27:21.427Z"
   },
   "slug": "un-llamado-urgente-desde-asia-central",
@@ -10,6 +11,10 @@
   "description": "La desintegración de la Unión Soviética abrió nuevas oportunidades para el ministerio en Asia Central.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/48VhjPsumRVhBnRuTlXLl5/83bf4f92f7e8d93a5781d7b9bd3a1c94/doc-15_3.jpg",
    "width": 765,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

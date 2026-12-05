@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:28.011Z\"},\"slug\":\"mujer-lider-en-el-campo-misionero\",\"title\":\"Mujer líder en el campo misionero\",\"publishDate\":\"2013-11-01T00:08:00.000Z\",\"description\":\"Carmen Ziefle de Alemania, directora de SIM Chile y además trabaja en la agencia misionera chilena ProVisión en el área de personal.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/70KBjVwGdBJkQLv0EYHWZ3/fd89e4924479cf6ab00694d49ef33591/doc-8_2.jpg\",\"width\":224,\"height\":326,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:28.011Z\"},\"slug\":\"mujer-lider-en-el-campo-misionero\",\"title\":\"Mujer líder en el campo misionero\",\"publishDate\":\"2013-11-01T00:08:00.000Z\",\"description\":\"Carmen Ziefle de Alemania, directora de SIM Chile y además trabaja en la agencia misionera chilena ProVisión en el área de personal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/70KBjVwGdBJkQLv0EYHWZ3/fd89e4924479cf6ab00694d49ef33591/doc-8_2.jpg\",\"width\":224,\"height\":326,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6o0flMl5azUjyMNpuCfaH0",
    "publishedAt": "2026-11-09T10:12:28.011Z"
   },
   "slug": "mujer-lider-en-el-campo-misionero",
@@ -10,6 +11,10 @@
   "description": "Carmen Ziefle de Alemania, directora de SIM Chile y además trabaja en la agencia misionera chilena ProVisión en el área de personal.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/70KBjVwGdBJkQLv0EYHWZ3/fd89e4924479cf6ab00694d49ef33591/doc-8_2.jpg",
    "width": 224,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/liderazgo-y-capacitacion-de-lideres",
-   "title": "Liderazgo Y Capacitación De Líderes"
   }
  }
 }

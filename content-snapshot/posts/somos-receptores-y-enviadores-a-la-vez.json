@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:31.723Z\"},\"slug\":\"somos-receptores-y-enviadores-a-la-vez\",\"title\":\"Somos receptores y enviadores a la vez\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Es muy significativo que, en toda esta labor de envío, la iglesia puede\\nencontrar “amigos de batalla” que tienen la misma mirada de glorificar a Dios a través de la proclamación del evangelio y que colaboran con el esfuerzo de la iglesia local en el envío de los obreros al campo.\\nFernando del Campo, pastor\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7GM7qRYpoSnk63zXvKk41C/ff96dbdaeec4a9627b44610c9aa44393/Latinosal100-pdf.png\",\"width\":557,\"height\":390,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:31.723Z\"},\"slug\":\"somos-receptores-y-enviadores-a-la-vez\",\"title\":\"Somos receptores y enviadores a la vez\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"Es muy significativo que, en toda esta labor de envío, la iglesia puede\\nencontrar “amigos de batalla” que tienen la misma mirada de glorificar a Dios a través de la proclamación del evangelio y que colaboran con el esfuerzo de la iglesia local en el envío de los obreros al campo.\\nFernando del Campo, pastor\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7GM7qRYpoSnk63zXvKk41C/ff96dbdaeec4a9627b44610c9aa44393/Latinosal100-pdf.png\",\"width\":557,\"height\":390,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "64x07S9Svc9uq7c96CypIb",
    "publishedAt": "2025-08-09T01:02:31.723Z"
   },
   "slug": "somos-receptores-y-enviadores-a-la-vez",
@@ -10,6 +11,10 @@
   "description": "Es muy significativo que, en toda esta labor de envío, la iglesia puede\nencontrar “amigos de batalla” que tienen la misma mirada de glorificar a Dios a través de la proclamación del evangelio y que colaboran con el esfuerzo de la iglesia local en el envío de los obreros al campo.\nFernando del Campo, pastor",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7GM7qRYpoSnk63zXvKk41C/ff96dbdaeec4a9627b44610c9aa44393/Latinosal100-pdf.png",
    "width": 557,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

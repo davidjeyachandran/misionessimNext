@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:33.852Z\"},\"slug\":\"formas-en-que-la-iglesia-puede-fortalecer-a-los-obreros\",\"title\":\"Formas en que la iglesia puede fortalecer a los obreros\",\"publishDate\":\"2024-07-23T17:57:49.000Z\",\"description\":\"Los misioneros con mentores enfrentaron mejor sus heridas emocionales.\",\"categories\":[\"Cuidado integral\",\"Iglesia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1YC953A4gcGz04RDBhlzQS/9892be92ffeac0114cd9c6449e423171/formas-en-que-la-iglesia-puede-fortalecer-a-los-obreros.jpg\",\"width\":2000,\"height\":1335,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "107hdPUIZGUB9T7QLZ5POT",
    "publishedAt": "2026-08-15T07:16:33.852Z"
   },
   "slug": "formas-en-que-la-iglesia-puede-fortalecer-a-los-obreros",
@@ -13,6 +14,10 @@
    "Iglesia"
   ],
   "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1YC953A4gcGz04RDBhlzQS/9892be92ffeac0114cd9c6449e423171/formas-en-que-la-iglesia-puede-fortalecer-a-los-obreros.jpg",
    "width": 2000,
@@ -212,10 +217,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

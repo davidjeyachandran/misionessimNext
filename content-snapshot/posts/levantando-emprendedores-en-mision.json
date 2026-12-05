@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:15.923Z\"},\"slug\":\"levantando-emprendedores-en-mision\",\"title\":\"Levantando emprendedores en misión\",\"publishDate\":\"2022-06-02T00:14:00.000Z\",\"description\":\"Los profesionales pueden ser un nexo para llegar a otros con el mensaje más poderoso del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Otuymy24r10pcZs3818TN/7eefdcb489de7b9c11b8e6a9ea0e9901/doc-14_5.jpg\",\"width\":288,\"height\":181,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:15.923Z\"},\"slug\":\"levantando-emprendedores-en-mision\",\"title\":\"Levantando emprendedores en misión\",\"publishDate\":\"2022-06-02T00:14:00.000Z\",\"description\":\"Los profesionales pueden ser un nexo para llegar a otros con el mensaje más poderoso del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Otuymy24r10pcZs3818TN/7eefdcb489de7b9c11b8e6a9ea0e9901/doc-14_5.jpg\",\"width\":288,\"height\":181,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1bJlivlw69GcrzBRt4rH97",
    "publishedAt": "2026-09-03T02:32:15.923Z"
   },
   "slug": "levantando-emprendedores-en-mision",

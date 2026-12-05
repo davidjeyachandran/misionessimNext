@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:30.541Z\"},\"slug\":\"han-creido-las-mentiras-de-satanas\",\"title\":\"Han creído las mentiras de Satanás\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Han creído las mentiras de Satanás\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3bg7otwA9feWqgQfwPRGf8/c07d463ac9dc8668d551fcd0cd3756fb/pexels-ron-lach-8072076.jpg\",\"width\":4303,\"height\":6455,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5QGLZLFtaBoqrAjGQdpO5y",
    "publishedAt": "2025-08-09T00:56:30.541Z"
   },
   "slug": "han-creido-las-mentiras-de-satanas",
@@ -10,6 +11,10 @@
   "description": "Han creído las mentiras de Satanás",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3bg7otwA9feWqgQfwPRGf8/c07d463ac9dc8668d551fcd0cd3756fb/pexels-ron-lach-8072076.jpg",
    "width": 4303,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
   }
  }
 }

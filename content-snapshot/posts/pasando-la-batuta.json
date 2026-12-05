@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:42.523Z\"},\"slug\":\"pasando-la-batuta\",\"title\":\"Pasando la batuta\",\"publishDate\":\"2023-03-01T00:02:00.000Z\",\"description\":\"No se enseña tanto sobre ello en los seminarios, tampoco se habla mucho de ello en las escuelas de misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2f7BdZ6IjTlRiOP5lokQcC/a3aed8b0594dc6a8232dcaa56906c575/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:42.523Z\"},\"slug\":\"pasando-la-batuta\",\"title\":\"Pasando la batuta\",\"publishDate\":\"2023-03-01T00:02:00.000Z\",\"description\":\"No se enseña tanto sobre ello en los seminarios, tampoco se habla mucho de ello en las escuelas de misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2f7BdZ6IjTlRiOP5lokQcC/a3aed8b0594dc6a8232dcaa56906c575/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6S9hvqTKvm1StswSPDxeJr",
    "publishedAt": "2026-09-13T11:15:42.523Z"
   },
   "slug": "pasando-la-batuta",
@@ -10,6 +11,10 @@
   "description": "No se enseña tanto sobre ello en los seminarios, tampoco se habla mucho de ello en las escuelas de misiones.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2f7BdZ6IjTlRiOP5lokQcC/a3aed8b0594dc6a8232dcaa56906c575/doc-2_7.jpg",
    "width": 166,
@@ -172,10 +177,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

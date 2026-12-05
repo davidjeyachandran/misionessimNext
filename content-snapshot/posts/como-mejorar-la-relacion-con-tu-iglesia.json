@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:24.564Z\"},\"slug\":\"como-mejorar-la-relacion-con-tu-iglesia\",\"title\":\"¿Cómo mejorar la relación con tu Iglesia?\",\"publishDate\":\"2022-06-02T00:27:00.000Z\",\"description\":\"Es una bendición para las Iglesias contar entre la grey con una pluralidad de profesionales, aunque se hace compleja la realidad cuando la congregación crece y \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MYBKhWrK3WZXkFaueALXi/473a2e1985c3ba2546a359b642f41800/doc-27_4.jpg\",\"width\":428,\"height\":364,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:24.564Z\"},\"slug\":\"como-mejorar-la-relacion-con-tu-iglesia\",\"title\":\"¿Cómo mejorar la relación con tu Iglesia?\",\"publishDate\":\"2022-06-02T00:27:00.000Z\",\"description\":\"Es una bendición para las Iglesias contar entre la grey con una pluralidad de profesionales, aunque se hace compleja la realidad cuando la congregación crece y \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MYBKhWrK3WZXkFaueALXi/473a2e1985c3ba2546a359b642f41800/doc-27_4.jpg\",\"width\":428,\"height\":364,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2o0bm18x0cfQr0l4cGoNqE",
    "publishedAt": "2026-09-03T02:32:24.564Z"
   },
   "slug": "como-mejorar-la-relacion-con-tu-iglesia",
@@ -10,6 +11,10 @@
   "description": "Es una bendición para las Iglesias contar entre la grey con una pluralidad de profesionales, aunque se hace compleja la realidad cuando la congregación crece y ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4MYBKhWrK3WZXkFaueALXi/473a2e1985c3ba2546a359b642f41800/doc-27_4.jpg",
    "width": 428,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

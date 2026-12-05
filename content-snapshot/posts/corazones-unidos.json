@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:23.165Z\"},\"slug\":\"corazones-unidos\",\"title\":\"Corazones Unidos\",\"publishDate\":\"2024-09-01T00:24:00.000Z\",\"description\":\"Esta labor es principalmente evangelística y misionera de las iglesias a las personas con condición de discapacidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2j57Ujn6pe2VAs2JGWIciG/e6c365a4c9010a4b9df01d2a93fc7f78/doc-24_3.jpg\",\"width\":431,\"height\":562,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:23.165Z\"},\"slug\":\"corazones-unidos\",\"title\":\"Corazones Unidos\",\"publishDate\":\"2024-09-01T00:24:00.000Z\",\"description\":\"Esta labor es principalmente evangelística y misionera de las iglesias a las personas con condición de discapacidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2j57Ujn6pe2VAs2JGWIciG/e6c365a4c9010a4b9df01d2a93fc7f78/doc-24_3.jpg\",\"width\":431,\"height\":562,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2lTj38ALnlDjYCdBcf6SY9",
    "publishedAt": "2026-10-06T07:32:23.165Z"
   },
   "slug": "corazones-unidos",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:08.300Z\"},\"slug\":\"la-perseverancia-que-da-frutos\",\"title\":\"La perseverancia que da frutos\",\"publishDate\":\"2012-09-01T00:10:00.000Z\",\"description\":\"Pasaron ocho años para que Karen Carlson llegara al campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sjXZ6oqARB1G6wmToPxLc/0f3a06367a9adf48ed4686662f98a66f/doc-10_3.jpg\",\"width\":380,\"height\":200,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:08.300Z\"},\"slug\":\"la-perseverancia-que-da-frutos\",\"title\":\"La perseverancia que da frutos\",\"publishDate\":\"2012-09-01T00:10:00.000Z\",\"description\":\"Pasaron ocho años para que Karen Carlson llegara al campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sjXZ6oqARB1G6wmToPxLc/0f3a06367a9adf48ed4686662f98a66f/doc-10_3.jpg\",\"width\":380,\"height\":200,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3GyGKsvPspyh5RJUrOtWFM",
    "publishedAt": "2026-11-09T10:11:08.300Z"
   },
   "slug": "la-perseverancia-que-da-frutos",
@@ -10,6 +11,10 @@
   "description": "Pasaron ocho años para que Karen Carlson llegara al campo misionero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3sjXZ6oqARB1G6wmToPxLc/0f3a06367a9adf48ed4686662f98a66f/doc-10_3.jpg",
    "width": 380,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/obstaculos-y-perseverancia",
-   "title": "Obstáculos y Perseverancia"
   }
  }
 }

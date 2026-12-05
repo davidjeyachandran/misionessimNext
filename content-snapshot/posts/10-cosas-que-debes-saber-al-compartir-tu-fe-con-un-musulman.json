@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:10.752Z\"},\"slug\":\"10-cosas-que-debes-saber-al-compartir-tu-fe-con-un-musulman\",\"title\":\"10 cosas que debes saber al compartir tu fe con un musulmán\",\"publishDate\":\"2022-10-24T16:36:25.000Z\",\"description\":\"Usa la Palabra de Dios: Los musulmanes respetan la Biblia como Escritura revelada por Dios. Aprende a citar la Biblia cuando hables con musulmanes y muestra versículos que hablan específicamente del tema que estén tocando. Anima a tu amigo musulmán a leer el Nuevo Testamento.    Sé constante en oración: Es el Espíritu Santo quien\",\"categories\":[\"Contextualización\",\"Islam\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2mJnmGzrc1AlKQErJPYcsk/c50c8ccde2f774efacc829a9966aba54/10-cosas-que-debes-saber-al-compartir-tu-fe-con-un-musulman.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:10.752Z\"},\"slug\":\"10-cosas-que-debes-saber-al-compartir-tu-fe-con-un-musulman\",\"title\":\"10 cosas que debes saber al compartir tu fe con un musulmán\",\"publishDate\":\"2022-10-24T16:36:25.000Z\",\"description\":\"Usa la Palabra de Dios: Los musulmanes respetan la Biblia como Escritura revelada por Dios. Aprende a citar la Biblia cuando hables con musulmanes y muestra versículos que hablan específicamente del tema que estén tocando. Anima a tu amigo musulmán a leer el Nuevo Testamento.    Sé constante en oración: Es el Espíritu Santo quien\",\"categories\":[\"Contextualización\",\"Islam\",\"No alcanzados\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2mJnmGzrc1AlKQErJPYcsk/c50c8ccde2f774efacc829a9966aba54/10-cosas-que-debes-saber-al-compartir-tu-fe-con-un-musulman.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "42IMvLb3mxrlWTBStc3QOQ",
    "publishedAt": "2026-08-15T07:13:10.752Z"
   },
   "slug": "10-cosas-que-debes-saber-al-compartir-tu-fe-con-un-musulman",
@@ -14,6 +15,10 @@
    "No alcanzados"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2mJnmGzrc1AlKQErJPYcsk/c50c8ccde2f774efacc829a9966aba54/10-cosas-que-debes-saber-al-compartir-tu-fe-con-un-musulman.jpg",
    "width": 1280,
@@ -168,10 +173,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:38.929Z\"},\"slug\":\"trabajadores-del-reino\",\"title\":\"Cuando tu trabajo se vuelve misión: historias de trabajadores del Reino\",\"publishDate\":\"2022-06-10T23:13:22.000Z\",\"description\":\"Las misiones bivocacionales nacen del ejemplo del apóstol Pablo, quien trabajaba para ganar su propio sustento y no ser una carga para la iglesia al tener que sostenerlo. Dentro de este tipo de misiones, también conocidas como biocupacionales o hacedores de tiendas, están los negocios como misión. Se trata de usar el trabajo o una\",\"categories\":[\"Finanzas\",\"Llamado\",\"Trabajo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1pfFVwY0Pp9UaGxLoGmTUe/4a5a0c91df46f9742778f5f7132259b6/pexels-yan-krukov-8867237.jpg\",\"width\":6000,\"height\":4000,\"description\":\"Hero blog image for <a href=\\\"/blog/2022-06/trabajadores-del-reino\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:38.929Z\"},\"slug\":\"trabajadores-del-reino\",\"title\":\"Cuando tu trabajo se vuelve misión: historias de trabajadores del Reino\",\"publishDate\":\"2022-06-10T23:13:22.000Z\",\"description\":\"Las misiones bivocacionales nacen del ejemplo del apóstol Pablo, quien trabajaba para ganar su propio sustento y no ser una carga para la iglesia al tener que sostenerlo. Dentro de este tipo de misiones, también conocidas como biocupacionales o hacedores de tiendas, están los negocios como misión. Se trata de usar el trabajo o una\",\"categories\":[\"Finanzas\",\"Llamado\",\"Trabajo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1pfFVwY0Pp9UaGxLoGmTUe/4a5a0c91df46f9742778f5f7132259b6/pexels-yan-krukov-8867237.jpg\",\"width\":6000,\"height\":4000,\"description\":\"Hero blog image for <a href=\\\"/blog/2022-06/trabajadores-del-reino\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "15vZatX9BwztjFBcIRkljp",
    "publishedAt": "2026-08-15T07:19:38.929Z"
   },
   "slug": "trabajadores-del-reino",
@@ -14,6 +15,10 @@
    "Trabajo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1pfFVwY0Pp9UaGxLoGmTUe/4a5a0c91df46f9742778f5f7132259b6/pexels-yan-krukov-8867237.jpg",
    "width": 6000,
@@ -132,10 +137,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

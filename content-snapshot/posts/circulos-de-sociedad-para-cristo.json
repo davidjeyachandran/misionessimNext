@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:27.991Z\"},\"slug\":\"circulos-de-sociedad-para-cristo\",\"title\":\"Círculos de sociedad para Cristo\",\"publishDate\":\"2022-06-02T00:33:00.000Z\",\"description\":\"Eunice Rodiles fue misionera tradicional y levantó fondos por cinco años, y también ve el lado bueno de esta forma de servir.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6GV1msyKjvBsuqKJ0y3Cg4/be658149396a0f7bad27257f29da64b6/doc-33_4.jpg\",\"width\":277,\"height\":362,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:27.991Z\"},\"slug\":\"circulos-de-sociedad-para-cristo\",\"title\":\"Círculos de sociedad para Cristo\",\"publishDate\":\"2022-06-02T00:33:00.000Z\",\"description\":\"Eunice Rodiles fue misionera tradicional y levantó fondos por cinco años, y también ve el lado bueno de esta forma de servir.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6GV1msyKjvBsuqKJ0y3Cg4/be658149396a0f7bad27257f29da64b6/doc-33_4.jpg\",\"width\":277,\"height\":362,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7sGWiD8AnJTcKdTPtR8Vct",
    "publishedAt": "2026-09-03T02:32:27.991Z"
   },
   "slug": "circulos-de-sociedad-para-cristo",
@@ -10,6 +11,10 @@
   "description": "Eunice Rodiles fue misionera tradicional y levantó fondos por cinco años, y también ve el lado bueno de esta forma de servir.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6GV1msyKjvBsuqKJ0y3Cg4/be658149396a0f7bad27257f29da64b6/doc-33_4.jpg",
    "width": 277,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

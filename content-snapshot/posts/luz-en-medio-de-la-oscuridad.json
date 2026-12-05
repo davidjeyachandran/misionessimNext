@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:43.357Z\"},\"slug\":\"luz-en-medio-de-la-oscuridad\",\"title\":\"Luz en medio de la oscuridad: batalla espiritual en el campo misionero\",\"publishDate\":\"2026-03-23T07:24:46.000Z\",\"description\":\"Servir en el campo misionero no solo implica compartir el Evangelio, sino también ser consciente de la realidad espiritual que rodea cada contexto.Desde que comencé a colaborar en diferentes ministerios, he tenido el privilegio de compartir el mensaje de Jesús de manera intencional y relacional junto a nuestro equipo. Sin embargo, desde mi primer periodo\",\"categories\":[\"Batalla Espiritual\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ynTHQua5LseOIiVDDL8cR/e824ebb7daa906d0b58972dfb65bee9c/luz-en-medio-de-la-oscuridad.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:43.357Z\"},\"slug\":\"luz-en-medio-de-la-oscuridad\",\"title\":\"Luz en medio de la oscuridad: batalla espiritual en el campo misionero\",\"publishDate\":\"2026-03-23T07:24:46.000Z\",\"description\":\"Servir en el campo misionero no solo implica compartir el Evangelio, sino también ser consciente de la realidad espiritual que rodea cada contexto.Desde que comencé a colaborar en diferentes ministerios, he tenido el privilegio de compartir el mensaje de Jesús de manera intencional y relacional junto a nuestro equipo. Sin embargo, desde mi primer periodo\",\"categories\":[\"Batalla Espiritual\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ynTHQua5LseOIiVDDL8cR/e824ebb7daa906d0b58972dfb65bee9c/luz-en-medio-de-la-oscuridad.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3AvWIZoXz23KKLfoC1Um0X",
    "publishedAt": "2026-08-15T07:17:43.357Z"
   },
   "slug": "luz-en-medio-de-la-oscuridad",
@@ -13,6 +14,10 @@
    "Misiones transculturales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4ynTHQua5LseOIiVDDL8cR/e824ebb7daa906d0b58972dfb65bee9c/luz-en-medio-de-la-oscuridad.jpg",
    "width": 1280,
@@ -331,10 +336,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

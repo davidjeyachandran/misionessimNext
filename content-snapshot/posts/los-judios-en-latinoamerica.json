@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:37.071Z\"},\"slug\":\"los-judios-en-latinoamerica\",\"title\":\"Los judíos en Latinoamérica\",\"publishDate\":\"2020-01-29T17:09:17.000Z\",\"description\":\"Las estimaciones aceptadas del porcentaje de la población judía mundial producen una imagen de una comunidad mundial pequeña y dispersa de unos 14,4 millones. “Este es el resultado de varios factores: la destrucción de comunidades judías durante el Holocausto cuando un tercio del total de la población judía fue aniquilada, una tasa de natalidad decreciente\",\"categories\":[\"Misiones transculturales\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1RvagtiQwstrnYZGHnb1hM/be9d49e36b46a3577afa2f5fc2727242/los-judios-en-latinoamerica.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:37.071Z\"},\"slug\":\"los-judios-en-latinoamerica\",\"title\":\"Los judíos en Latinoamérica\",\"publishDate\":\"2020-01-29T17:09:17.000Z\",\"description\":\"Las estimaciones aceptadas del porcentaje de la población judía mundial producen una imagen de una comunidad mundial pequeña y dispersa de unos 14,4 millones. “Este es el resultado de varios factores: la destrucción de comunidades judías durante el Holocausto cuando un tercio del total de la población judía fue aniquilada, una tasa de natalidad decreciente\",\"categories\":[\"Misiones transculturales\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1RvagtiQwstrnYZGHnb1hM/be9d49e36b46a3577afa2f5fc2727242/los-judios-en-latinoamerica.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5BRaoK2Ur3cRCp6HpHHutP",
    "publishedAt": "2026-08-15T07:17:37.071Z"
   },
   "slug": "los-judios-en-latinoamerica",
@@ -14,10 +15,6 @@
    "Religiones del mundo"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1RvagtiQwstrnYZGHnb1hM/be9d49e36b46a3577afa2f5fc2727242/los-judios-en-latinoamerica.jpg",
    "width": 1280,
@@ -148,6 +145,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
   }
  }
 }

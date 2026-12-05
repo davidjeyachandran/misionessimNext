@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:19.460Z\"},\"slug\":\"un-equipo-con-proposito\",\"title\":\"Un equipo con propósito\",\"publishDate\":\"2011-02-01T00:01:00.000Z\",\"description\":\"Sofía llegó temprano de la universidad para preparar sus cosas, es tanta su emoción que no puede esperar a mañana, está contando las horas para ir al aeropuerto\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ADJxK4x6QQ1jpc6l7b2Tw/926b697ce691423beae56825b1914527/doc-1_2.jpg\",\"width\":585,\"height\":379,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:19.460Z\"},\"slug\":\"un-equipo-con-proposito\",\"title\":\"Un equipo con propósito\",\"publishDate\":\"2011-02-01T00:01:00.000Z\",\"description\":\"Sofía llegó temprano de la universidad para preparar sus cosas, es tanta su emoción que no puede esperar a mañana, está contando las horas para ir al aeropuerto\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ADJxK4x6QQ1jpc6l7b2Tw/926b697ce691423beae56825b1914527/doc-1_2.jpg\",\"width\":585,\"height\":379,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "71MWl8ZRqacJOhNekiqtKs",
    "publishedAt": "2026-11-09T10:09:19.460Z"
   },
   "slug": "un-equipo-con-proposito",
@@ -10,6 +11,10 @@
   "description": "Sofía llegó temprano de la universidad para preparar sus cosas, es tanta su emoción que no puede esperar a mañana, está contando las horas para ir al aeropuerto",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ADJxK4x6QQ1jpc6l7b2Tw/926b697ce691423beae56825b1914527/doc-1_2.jpg",
    "width": 585,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-de-corto-plazo",
-   "title": "Misiones de corto plazo"
   }
  }
 }

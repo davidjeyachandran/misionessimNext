@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:40.756Z\"},\"slug\":\"los-leprosos-del-siglo-xxi\",\"title\":\"Los leprosos del siglo XXI\",\"publishDate\":\"2013-03-01T00:05:00.000Z\",\"description\":\"Quizás la gente miserable en este planeta es aquella que sufre de fístulas obstétricas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13EOHIGgSdEN316UG6nw5V/2bb81b6ac6f9a824114f56ddb13bc9e6/doc-5_3.jpg\",\"width\":508,\"height\":667,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:40.756Z\"},\"slug\":\"los-leprosos-del-siglo-xxi\",\"title\":\"Los leprosos del siglo XXI\",\"publishDate\":\"2013-03-01T00:05:00.000Z\",\"description\":\"Quizás la gente miserable en este planeta es aquella que sufre de fístulas obstétricas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13EOHIGgSdEN316UG6nw5V/2bb81b6ac6f9a824114f56ddb13bc9e6/doc-5_3.jpg\",\"width\":508,\"height\":667,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1MZEVgUbjxLVE12Qppi19T",
    "publishedAt": "2026-11-09T10:11:40.756Z"
   },
   "slug": "los-leprosos-del-siglo-xxi",

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:47.670Z\"},\"slug\":\"la-falta-del-idioma-obstaculiza\",\"title\":\"La falta del idioma obstaculiza\",\"publishDate\":\"2023-06-01T00:13:00.000Z\",\"description\":\"Si el misionero no está dispuesto a aprender o a esforzarse por comunicarse con todos, esto puede generar malestar y frustración entre algunos miembros del equi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/34UBipGwEtIoYJ6jxpau1N/e199aa2b8f503c6b5d12fb375d330e1a/doc-13_5.jpg\",\"width\":802,\"height\":624,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5gksdVzMfmaYHWYJwEVZ5g",
    "publishedAt": "2026-09-09T11:14:47.670Z"
   },
   "slug": "la-falta-del-idioma-obstaculiza",
@@ -10,6 +11,10 @@
   "description": "Si el misionero no está dispuesto a aprender o a esforzarse por comunicarse con todos, esto puede generar malestar y frustración entre algunos miembros del equi",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/34UBipGwEtIoYJ6jxpau1N/e199aa2b8f503c6b5d12fb375d330e1a/doc-13_5.jpg",
    "width": 802,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:07.848Z\"},\"slug\":\"todo-ayuda-para-bien\",\"title\":\"Todo ayuda para bien\",\"publishDate\":\"2012-09-01T00:09:00.000Z\",\"description\":\"Mientras trabaja y estudia en Nueva Zelanda, con el fin de aprender inglés como segunda lengua, Carolina está muy confiada en que los pasos que toma, son de obe\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3AP0UC8DpFkIp0Nn64eXGt/ffc160d5bcca9c15d1d05c068630d145/doc-9_4.jpg\",\"width\":390,\"height\":271,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:07.848Z\"},\"slug\":\"todo-ayuda-para-bien\",\"title\":\"Todo ayuda para bien\",\"publishDate\":\"2012-09-01T00:09:00.000Z\",\"description\":\"Mientras trabaja y estudia en Nueva Zelanda, con el fin de aprender inglés como segunda lengua, Carolina está muy confiada en que los pasos que toma, son de obe\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3AP0UC8DpFkIp0Nn64eXGt/ffc160d5bcca9c15d1d05c068630d145/doc-9_4.jpg\",\"width\":390,\"height\":271,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "W3qfOeBitCLeowE2KJdQV",
    "publishedAt": "2026-11-09T10:11:07.848Z"
   },
   "slug": "todo-ayuda-para-bien",
@@ -10,10 +11,6 @@
   "description": "Mientras trabaja y estudia en Nueva Zelanda, con el fin de aprender inglés como segunda lengua, Carolina está muy confiada en que los pasos que toma, son de obe",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/obstaculos-y-perseverancia",
-   "title": "Obstáculos y Perseverancia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3AP0UC8DpFkIp0Nn64eXGt/ffc160d5bcca9c15d1d05c068630d145/doc-9_4.jpg",
    "width": 390,
@@ -200,6 +197,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
   }
  }
 }

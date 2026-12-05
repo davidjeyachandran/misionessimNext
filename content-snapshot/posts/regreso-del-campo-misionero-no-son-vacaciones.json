@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:32.856Z\"},\"slug\":\"regreso-del-campo-misionero-no-son-vacaciones\",\"title\":\"Regreso del campo misionero: No son vacaciones\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"El reingreso saludable es una responsabilidad compartida entre los misioneros, la agencia misionera y la iglesia local. Cada uno tiene un papel único que desempeñar en el restablecimiento de los misioneros retornados.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2cyZdArmwUoIxivPddw5w0/c0c7b3a294c0e68732148edbbc593441/regresoacasavamosdic23-pdf.png\",\"width\":1341,\"height\":458,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:32.856Z\"},\"slug\":\"regreso-del-campo-misionero-no-son-vacaciones\",\"title\":\"Regreso del campo misionero: No son vacaciones\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"El reingreso saludable es una responsabilidad compartida entre los misioneros, la agencia misionera y la iglesia local. Cada uno tiene un papel único que desempeñar en el restablecimiento de los misioneros retornados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2cyZdArmwUoIxivPddw5w0/c0c7b3a294c0e68732148edbbc593441/regresoacasavamosdic23-pdf.png\",\"width\":1341,\"height\":458,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5GEEvpB4HKfzKolAxm81Jy",
    "publishedAt": "2025-08-08T23:40:32.856Z"
   },
   "slug": "regreso-del-campo-misionero-no-son-vacaciones",
@@ -10,6 +11,10 @@
   "description": "El reingreso saludable es una responsabilidad compartida entre los misioneros, la agencia misionera y la iglesia local. Cada uno tiene un papel único que desempeñar en el restablecimiento de los misioneros retornados.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2cyZdArmwUoIxivPddw5w0/c0c7b3a294c0e68732148edbbc593441/regresoacasavamosdic23-pdf.png",
    "width": 1341,
@@ -208,10 +213,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:07.080Z\"},\"slug\":\"un-buen-equipo-y-una-buena-agencia\",\"title\":\"Un buen equipo y una buena agencia\",\"publishDate\":\"2010-11-01T00:04:00.000Z\",\"description\":\"Tenía 19 años cuando escuché el llamado de Dios para servirle en misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bnxzgCUMhW91m0chlp7Hz/08d56a93b1769a3ec2a6772d2ce6a30e/doc-4_7.jpg\",\"width\":202,\"height\":276,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:07.080Z\"},\"slug\":\"un-buen-equipo-y-una-buena-agencia\",\"title\":\"Un buen equipo y una buena agencia\",\"publishDate\":\"2010-11-01T00:04:00.000Z\",\"description\":\"Tenía 19 años cuando escuché el llamado de Dios para servirle en misiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1bnxzgCUMhW91m0chlp7Hz/08d56a93b1769a3ec2a6772d2ce6a30e/doc-4_7.jpg\",\"width\":202,\"height\":276,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6y3Ks2FNkXocLSAXdOmzE7",
    "publishedAt": "2026-11-09T10:09:07.080Z"
   },
   "slug": "un-buen-equipo-y-una-buena-agencia",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:20.488Z\"},\"slug\":\"no-todo-es-de-color-de-rosa\",\"title\":\"No todo es de color de rosa\",\"publishDate\":\"2011-02-01T00:03:00.000Z\",\"description\":\"Meredith McAllister, misionera de Texas USA, que trabaja con la misión ReachGlobal (EFCA/ADIEL), y ella lleva diez años en Perú, y dice que aunque hay muchas ve\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/gcR39SZahSx9nPA00ukOJ/330f9563135127528fa35149fe573354/doc-3_2.jpg\",\"width\":322,\"height\":245,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:20.488Z\"},\"slug\":\"no-todo-es-de-color-de-rosa\",\"title\":\"No todo es de color de rosa\",\"publishDate\":\"2011-02-01T00:03:00.000Z\",\"description\":\"Meredith McAllister, misionera de Texas USA, que trabaja con la misión ReachGlobal (EFCA/ADIEL), y ella lleva diez años en Perú, y dice que aunque hay muchas ve\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/gcR39SZahSx9nPA00ukOJ/330f9563135127528fa35149fe573354/doc-3_2.jpg\",\"width\":322,\"height\":245,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "yBJxqB1FmzZHWeY8eEaev",
    "publishedAt": "2026-11-09T10:09:20.488Z"
   },
   "slug": "no-todo-es-de-color-de-rosa",

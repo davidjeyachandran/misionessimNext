@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:19.491Z\"},\"slug\":\"escoge-tus-batallas\",\"title\":\"Escoge tus batallas\",\"publishDate\":\"2012-01-01T00:09:00.000Z\",\"description\":\"¿Son todos los problemas dignos de nuestra atención o algunas veces estamos ahogándonos en un vaso de agua?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5uiKGOlVapRsvPDgjZssOE/0912d3e83c28e77dda09cbfe67b392bd/doc-9_7.png\",\"width\":398,\"height\":283,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7kLAPI0AR9b4boDBcZ2dzu",
    "publishedAt": "2026-11-09T10:10:19.491Z"
   },
   "slug": "escoge-tus-batallas",
@@ -10,6 +11,10 @@
   "description": "¿Son todos los problemas dignos de nuestra atención o algunas veces estamos ahogándonos en un vaso de agua?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5uiKGOlVapRsvPDgjZssOE/0912d3e83c28e77dda09cbfe67b392bd/doc-9_7.png",
    "width": 398,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/resolucion-de-conflictos",
-   "title": "Resolución de Conflictos"
   }
  }
 }

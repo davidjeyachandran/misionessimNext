@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.740Z\"},\"slug\":\"anos-de-servicio-silencioso-hoy-una-iglesia-viva\",\"title\":\"Años de servicio silencioso, hoy una iglesia viva\",\"publishDate\":\"2026-09-01T00:15:00.000Z\",\"description\":\"En 1998 en un lugar remoto del valle Ommo, en el Cuerno de África, un equipo médico y de traducción de SIM llevaba más de diez años sirviendo a una tribu nómada\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3A3OvGeHQOCCKl96GrfBne/3f301a5f144f6c43aa169ebabea1201e/doc-15_3.jpg\",\"width\":509,\"height\":597,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3mbY9xv0OBDdiJ0xd082Cw",
    "publishedAt": "2026-09-01T00:17:27.740Z"
   },
   "slug": "anos-de-servicio-silencioso-hoy-una-iglesia-viva",
@@ -10,6 +11,10 @@
   "description": "En 1998 en un lugar remoto del valle Ommo, en el Cuerno de África, un equipo médico y de traducción de SIM llevaba más de diez años sirviendo a una tribu nómada",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3A3OvGeHQOCCKl96GrfBne/3f301a5f144f6c43aa169ebabea1201e/doc-15_3.jpg",
    "width": 509,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

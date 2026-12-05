@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:31.084Z\"},\"slug\":\"pablo-ejemplo-de-liderazgo\",\"title\":\"Pablo: ejemplo de liderazgo\",\"publishDate\":\"2013-11-01T00:12:00.000Z\",\"description\":\"En Hechos capítulo 27, Pablo comienza un largo viaje en barco de Cesárea a Roma, donde estaría enjuiciado en la corte del César.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7y7dkSZfjmnrkJnefNmAen/bcb73edb1bd87fcc9c2f56fcf0ea187f/doc-12_3.jpg\",\"width\":347,\"height\":204,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:31.084Z\"},\"slug\":\"pablo-ejemplo-de-liderazgo\",\"title\":\"Pablo: ejemplo de liderazgo\",\"publishDate\":\"2013-11-01T00:12:00.000Z\",\"description\":\"En Hechos capítulo 27, Pablo comienza un largo viaje en barco de Cesárea a Roma, donde estaría enjuiciado en la corte del César.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7y7dkSZfjmnrkJnefNmAen/bcb73edb1bd87fcc9c2f56fcf0ea187f/doc-12_3.jpg\",\"width\":347,\"height\":204,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4WjPEjf6wPKaiZf7ipk8ju",
    "publishedAt": "2026-11-09T10:12:31.084Z"
   },
   "slug": "pablo-ejemplo-de-liderazgo",

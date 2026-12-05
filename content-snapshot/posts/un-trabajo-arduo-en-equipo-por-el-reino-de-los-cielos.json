@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:06.708Z\"},\"slug\":\"un-trabajo-arduo-en-equipo-por-el-reino-de-los-cielos\",\"title\":\"Un trabajo arduo en equipo por el Reino de los cielos\",\"publishDate\":\"2023-06-25T05:19:12.000Z\",\"description\":\"Cada cultura tiene su propia cosmovisión, tiene cualidades, pero también tiene debilidades. Cuando un misionero se ha desarrollado y trabajado con miembros de su propia cultura, su perspectiva está limitada a la cosmovisión en la cual ha crecido, esto genera grandes problemas al momento de enfrentarse a las culturas con cosmovisiones diferentes.  En el momento\",\"categories\":[\"Llamado\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/10aklqjmKIBKArXnc06KDb/225a5ea5b94224509ea6c465b081ab3b/un-trabajo-arduo-en-equipo-por-el-reino-de-los-cielos.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4uN6YmoEBd1lXMse9CUCrL",
    "publishedAt": "2026-08-15T07:20:06.708Z"
   },
   "slug": "un-trabajo-arduo-en-equipo-por-el-reino-de-los-cielos",
@@ -13,6 +14,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/10aklqjmKIBKArXnc06KDb/225a5ea5b94224509ea6c465b081ab3b/un-trabajo-arduo-en-equipo-por-el-reino-de-los-cielos.jpg",
    "width": 1280,
@@ -203,10 +208,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

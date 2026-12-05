@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.284Z\"},\"slug\":\"haz-tu-propia-investigacion\",\"title\":\"Haz tu propia investigación\",\"publishDate\":\"2012-06-01T00:09:00.000Z\",\"description\":\"Los misioneros recomiendan que antes de salir consideres lo siguiente:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1IXYP2NUMczpQJCptllfjq/616c0baf0c654f43c97a576072684415/doc-9_3.jpg\",\"width\":424,\"height\":283,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4npMKOJyt7t6kN9pffV3PM",
    "publishedAt": "2026-11-21T07:52:25.284Z"
   },
   "slug": "haz-tu-propia-investigacion",
@@ -10,6 +11,10 @@
   "description": "Los misioneros recomiendan que antes de salir consideres lo siguiente:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1IXYP2NUMczpQJCptllfjq/616c0baf0c654f43c97a576072684415/doc-9_3.jpg",
    "width": 424,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
   }
  }
 }

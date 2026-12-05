@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:52.189Z\"},\"slug\":\"que-dice-latinoamerica\",\"title\":\"¿Qué dice Latinoamérica?\",\"publishDate\":\"2015-06-01T00:00:00.000Z\",\"description\":\"Se realizó una encuesta a pastores y líderes en las iglesias de Latinoamérica para tener ahora un panorama más claro de lo que está sucediendo en nuestra región. A continuación, un compendio de las opiniones/respuestas:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yZ9tqVUhTlXISW2My87hV/de706a78379ad2fb50d50a4ada9b9751/pexels-pixabay-40996.jpg\",\"width\":3600,\"height\":5000,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "49rxHmRSEpHhkhh0jmUDWf",
    "publishedAt": "2025-08-09T00:55:52.189Z"
   },
   "slug": "que-dice-latinoamerica",
@@ -10,6 +11,10 @@
   "description": "Se realizó una encuesta a pastores y líderes en las iglesias de Latinoamérica para tener ahora un panorama más claro de lo que está sucediendo en nuestra región. A continuación, un compendio de las opiniones/respuestas:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2yZ9tqVUhTlXISW2My87hV/de706a78379ad2fb50d50a4ada9b9751/pexels-pixabay-40996.jpg",
    "width": 3600,
@@ -456,10 +461,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-pastor-es-clave",
-   "title": "El Pastor es Clave"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:57.770Z\"},\"slug\":\"centro-juvenil-makelele\",\"title\":\"Centro Juvenil Makelele\",\"publishDate\":\"2010-09-01T00:04:00.000Z\",\"description\":\"La misión SIM en África ofrece esperanza a los jóvenes y oportunidades para que aprendan de forma práctica, desarrollen y fortalezcan sus habilidades en un ambi\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0JNxaYUojjlDdyhU7PFJj/4815599c5c948ed14655c400f9eab33f/doc-4_6.jpg\",\"width\":268,\"height\":120,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:57.770Z\"},\"slug\":\"centro-juvenil-makelele\",\"title\":\"Centro Juvenil Makelele\",\"publishDate\":\"2010-09-01T00:04:00.000Z\",\"description\":\"La misión SIM en África ofrece esperanza a los jóvenes y oportunidades para que aprendan de forma práctica, desarrollen y fortalezcan sus habilidades en un ambi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0JNxaYUojjlDdyhU7PFJj/4815599c5c948ed14655c400f9eab33f/doc-4_6.jpg\",\"width\":268,\"height\":120,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7Ho34eADApY38oJFKgU4GW",
    "publishedAt": "2026-11-09T10:08:57.770Z"
   },
   "slug": "centro-juvenil-makelele",
@@ -10,6 +11,10 @@
   "description": "La misión SIM en África ofrece esperanza a los jóvenes y oportunidades para que aprendan de forma práctica, desarrollen y fortalezcan sus habilidades en un ambi",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-y-misiones",
+   "title": "Mision Integral"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/0JNxaYUojjlDdyhU7PFJj/4815599c5c948ed14655c400f9eab33f/doc-4_6.jpg",
    "width": 268,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-y-misiones",
-   "title": "Mision Integral"
   }
  }
 }

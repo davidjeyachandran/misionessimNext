@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:38.313Z\"},\"slug\":\"no-es-guerra-nuestro-lado-ya-gano\",\"title\":\"No es guerra, nuestro lado ya ganó\",\"publishDate\":\"2026-03-01T00:06:00.000Z\",\"description\":\"El Pastor Alejandro Taboada del Perú prefiere hablar de batallas espirituales, escaramuzas, pleitos y peleas, pero no una guerra.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3m5oRG5EDdv3SHtWOfU6Ok/0d2f8f17d63c234f11ea438800cb1d04/doc-6_3.jpg\",\"width\":800,\"height\":600,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:38.313Z\"},\"slug\":\"no-es-guerra-nuestro-lado-ya-gano\",\"title\":\"No es guerra, nuestro lado ya ganó\",\"publishDate\":\"2026-03-01T00:06:00.000Z\",\"description\":\"El Pastor Alejandro Taboada del Perú prefiere hablar de batallas espirituales, escaramuzas, pleitos y peleas, pero no una guerra.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3m5oRG5EDdv3SHtWOfU6Ok/0d2f8f17d63c234f11ea438800cb1d04/doc-6_3.jpg\",\"width\":800,\"height\":600,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6ZmjDwvG6HFg1aBm6cZB40",
    "publishedAt": "2026-09-17T09:45:38.313Z"
   },
   "slug": "no-es-guerra-nuestro-lado-ya-gano",
@@ -10,6 +11,10 @@
   "description": "El Pastor Alejandro Taboada del Perú prefiere hablar de batallas espirituales, escaramuzas, pleitos y peleas, pero no una guerra.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3m5oRG5EDdv3SHtWOfU6Ok/0d2f8f17d63c234f11ea438800cb1d04/doc-6_3.jpg",
    "width": 800,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

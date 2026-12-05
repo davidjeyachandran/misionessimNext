@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:57.169Z\"},\"slug\":\"amor-en-el-campo-misionero\",\"title\":\"Amor en el campo misionero\",\"publishDate\":\"2020-01-21T18:00:23.000Z\",\"description\":\"El enamoramiento o noviazgo en el contexto misionero a veces llega a ser como una serie de televisión, con todos mirando y comentando sobre lo que debería ser. Hay momentos cuando el obrero transcultural es más vulnerable que lo usual. Es mejor esperar a tomar decisiones importantes hasta que bajes de la montaña rusa emocional,\",\"categories\":[\"Capacitación\",\"Carácter\",\"Familia\",\"Soltería\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1O3pJlnDYD9XCb4ImupJyB/c99fa69f802d645ea602a1da03126838/amor-en-el-campo-misionero.jpg\",\"width\":1280,\"height\":851,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:57.169Z\"},\"slug\":\"amor-en-el-campo-misionero\",\"title\":\"Amor en el campo misionero\",\"publishDate\":\"2020-01-21T18:00:23.000Z\",\"description\":\"El enamoramiento o noviazgo en el contexto misionero a veces llega a ser como una serie de televisión, con todos mirando y comentando sobre lo que debería ser. Hay momentos cuando el obrero transcultural es más vulnerable que lo usual. Es mejor esperar a tomar decisiones importantes hasta que bajes de la montaña rusa emocional,\",\"categories\":[\"Capacitación\",\"Carácter\",\"Familia\",\"Soltería\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1O3pJlnDYD9XCb4ImupJyB/c99fa69f802d645ea602a1da03126838/amor-en-el-campo-misionero.jpg\",\"width\":1280,\"height\":851,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "15F6NxO8vgB6HMzcMaEzss",
    "publishedAt": "2026-08-15T07:13:57.169Z"
   },
   "slug": "amor-en-el-campo-misionero",
@@ -15,6 +16,10 @@
    "Soltería"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1O3pJlnDYD9XCb4ImupJyB/c99fa69f802d645ea602a1da03126838/amor-en-el-campo-misionero.jpg",
    "width": 1280,
@@ -213,10 +218,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
   }
  }
 }

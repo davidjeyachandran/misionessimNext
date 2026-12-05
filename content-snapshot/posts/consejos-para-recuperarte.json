@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:54.238Z\"},\"slug\":\"consejos-para-recuperarte\",\"title\":\"Consejos para recuperarte\",\"publishDate\":\"2012-07-01T00:11:00.000Z\",\"description\":\"Los entrenadores saben que el proceso para hacer que los músculos sean más fuertes consiste en romper las fibras, para que al descansar y reconstruirse, se haga\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Enk12Y7sFb9WAnhzKDesD/9581cae91aa98ef86b2e50f8483e1b93/doc-11_8.jpg\",\"width\":134,\"height\":175,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5LV6QJnlZ377V99Jg1Nau1",
    "publishedAt": "2026-11-09T10:10:54.238Z"
   },
   "slug": "consejos-para-recuperarte",
@@ -10,6 +11,10 @@
   "description": "Los entrenadores saben que el proceso para hacer que los músculos sean más fuertes consiste en romper las fibras, para que al descansar y reconstruirse, se haga",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5Enk12Y7sFb9WAnhzKDesD/9581cae91aa98ef86b2e50f8483e1b93/doc-11_8.jpg",
    "width": 134,
@@ -208,10 +213,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/agotamiento",
-   "title": "Agotamiento"
   }
  }
 }

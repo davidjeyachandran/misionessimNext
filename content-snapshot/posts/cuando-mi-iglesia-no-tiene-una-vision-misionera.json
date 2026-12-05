@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:06.701Z\"},\"slug\":\"cuando-mi-iglesia-no-tiene-una-vision-misionera\",\"title\":\"Cuando mi iglesia no tiene una visión misionera\",\"publishDate\":\"2016-02-01T00:22:00.000Z\",\"description\":\"Muchas veces, somos llamados a ir al campo misionero, en medio de una congregación con poca o nula visión misionera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ryKhpU9lGA9lxYwsRp57F/6ea7bacc17dc215b7d8dd4d6a1d09f5a/doc-22_5.png\",\"width\":837,\"height\":886,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "GHBAJC32slz5rBoJJSRbo",
    "publishedAt": "2026-11-09T10:13:06.701Z"
   },
   "slug": "cuando-mi-iglesia-no-tiene-una-vision-misionera",
@@ -10,6 +11,10 @@
   "description": "Muchas veces, somos llamados a ir al campo misionero, en medio de una congregación con poca o nula visión misionera.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/ryKhpU9lGA9lxYwsRp57F/6ea7bacc17dc215b7d8dd4d6a1d09f5a/doc-22_5.png",
    "width": 837,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros",
-   "title": "Fondos Misioneros"
   }
  }
 }

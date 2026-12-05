@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:19.420Z\"},\"slug\":\"identificando-a-los-llamados\",\"title\":\"Identificando a los llamados\",\"publishDate\":\"2012-11-01T00:06:00.000Z\",\"description\":\"Sabemos que el llamado de hacer misiones es un llamado para todo hijo de Dios, porque ser testigos de Cristo, es tarea de todos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hfFbJG9MtAZnkiIYO1ms3/7871b1eb6341c9b329afa1510641b58c/doc-6_3.jpg\",\"width\":539,\"height\":406,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:19.420Z\"},\"slug\":\"identificando-a-los-llamados\",\"title\":\"Identificando a los llamados\",\"publishDate\":\"2012-11-01T00:06:00.000Z\",\"description\":\"Sabemos que el llamado de hacer misiones es un llamado para todo hijo de Dios, porque ser testigos de Cristo, es tarea de todos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3hfFbJG9MtAZnkiIYO1ms3/7871b1eb6341c9b329afa1510641b58c/doc-6_3.jpg\",\"width\":539,\"height\":406,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3sUDEiPRiqqBPV30gaea2a",
    "publishedAt": "2026-11-09T10:11:19.420Z"
   },
   "slug": "identificando-a-los-llamados",
@@ -10,10 +11,6 @@
   "description": "Sabemos que el llamado de hacer misiones es un llamado para todo hijo de Dios, porque ser testigos de Cristo, es tarea de todos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/involucrar-tu-iglesia",
-   "title": "Involucrar a tu iglesia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3hfFbJG9MtAZnkiIYO1ms3/7871b1eb6341c9b329afa1510641b58c/doc-6_3.jpg",
    "width": 539,
@@ -140,6 +137,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/involucrar-tu-iglesia",
+   "title": "Involucrar a tu iglesia"
   }
  }
 }

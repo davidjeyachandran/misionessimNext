@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:13.401Z\"},\"slug\":\"cambios-significativos-que-estamos-viviendo\",\"title\":\"Cambios significativos que estamos viviendo\",\"publishDate\":\"2024-05-15T22:18:06.000Z\",\"description\":\"De lo presencial a lo virtual. Nos guste o no, hay que decirle adiós a las megas iglesias, las conferencias en masas. Hoy las misiones se puede hacer desde casa. Ser estratégico en el envío de los obreros transculturales, de la misma manera debemos enfocarnos en el perfil de los que van y los grupos\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Llamado\",\"Misión Urbana\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/YI9khyuSbt8Pyr7OjkWeo/ed9dd14b12633a8185bc528f6b1b87a1/pexels-harshit-tiwari-273769.jpg\",\"width\":2368,\"height\":4208,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:13.401Z\"},\"slug\":\"cambios-significativos-que-estamos-viviendo\",\"title\":\"Cambios significativos que estamos viviendo\",\"publishDate\":\"2024-05-15T22:18:06.000Z\",\"description\":\"De lo presencial a lo virtual. Nos guste o no, hay que decirle adiós a las megas iglesias, las conferencias en masas. Hoy las misiones se puede hacer desde casa. Ser estratégico en el envío de los obreros transculturales, de la misma manera debemos enfocarnos en el perfil de los que van y los grupos\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Llamado\",\"Misión Urbana\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/YI9khyuSbt8Pyr7OjkWeo/ed9dd14b12633a8185bc528f6b1b87a1/pexels-harshit-tiwari-273769.jpg\",\"width\":2368,\"height\":4208,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "y7LnF0HGwKSnHo1Ry0sd4",
    "publishedAt": "2026-08-15T07:14:13.401Z"
   },
   "slug": "cambios-significativos-que-estamos-viviendo",
@@ -15,10 +16,6 @@
    "Misiones transculturales"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/YI9khyuSbt8Pyr7OjkWeo/ed9dd14b12633a8185bc528f6b1b87a1/pexels-harshit-tiwari-273769.jpg",
    "width": 2368,
@@ -239,6 +236,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
   }
  }
 }

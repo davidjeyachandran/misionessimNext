@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:01.293Z\"},\"slug\":\"el-boliviano-para-misiones\",\"title\":\"El “boliviano” para misiones\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"En base al video: “el puñado de arroz”, se nos ocurrió hacer un proyecto, que se parezca.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3FTa1Lrz0pMTyTBZS6OBGB/0bd7e0bcf5847a3a0dc4b996b398e86a/screenshot_2021-09-17_at_17-44-51_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":228,\"height\":176,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5E5otkEzxbiLQhuRb5f9Yr",
    "publishedAt": "2025-08-08T23:30:01.293Z"
   },
   "slug": "el-boliviano-para-misiones",
@@ -10,6 +11,10 @@
   "description": "En base al video: “el puñado de arroz”, se nos ocurrió hacer un proyecto, que se parezca.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3FTa1Lrz0pMTyTBZS6OBGB/0bd7e0bcf5847a3a0dc4b996b398e86a/screenshot_2021-09-17_at_17-44-51_movilizacionesdiscipuladovamosjago21_pdf.png",
    "width": 228,
@@ -80,10 +85,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-movilizacion-es-discipulado",
-   "title": "La movilización es discipulado"
   }
  }
 }

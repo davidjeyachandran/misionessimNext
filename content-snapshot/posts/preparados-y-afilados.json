@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:05.970Z\"},\"slug\":\"preparados-y-afilados\",\"title\":\"Preparados y afilados\",\"publishDate\":\"2012-09-01T00:05:00.000Z\",\"description\":\"Estar bien preparado es como tener tu cuchillo bien afilado. “Un cuchillo bien filudo corta mejor”, dijo Tim Kunkel, misionero de la misión IMB en Paraguay.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0eHnssccjXYX44kLnwwOs/ac8f1b48ff6afc8da7928c695a2287da/doc-5_4.jpg\",\"width\":668,\"height\":447,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3M0ZeGP8OgtfKGB4xjodJa",
    "publishedAt": "2026-11-09T10:11:05.970Z"
   },
   "slug": "preparados-y-afilados",
@@ -10,6 +11,10 @@
   "description": "Estar bien preparado es como tener tu cuchillo bien afilado. “Un cuchillo bien filudo corta mejor”, dijo Tim Kunkel, misionero de la misión IMB en Paraguay.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/0eHnssccjXYX44kLnwwOs/ac8f1b48ff6afc8da7928c695a2287da/doc-5_4.jpg",
    "width": 668,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/obstaculos-y-perseverancia",
-   "title": "Obstáculos y Perseverancia"
   }
  }
 }

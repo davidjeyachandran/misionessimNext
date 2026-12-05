@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:21.757Z\"},\"slug\":\"los-hizo-perfectamente-sordos\",\"title\":\"Los hizo perfectamente sordos\",\"publishDate\":\"2024-09-01T00:21:00.000Z\",\"description\":\"Hemos conversado con Telma Pineda, guatemalteca, que por muchos años ha servido a la comunidad de sordos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7tZVpmbnfbtLsJwmwycm3S/2dd83b42ee681e1177f9f001f75bd145/doc-21_4.jpg\",\"width\":589,\"height\":334,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:21.757Z\"},\"slug\":\"los-hizo-perfectamente-sordos\",\"title\":\"Los hizo perfectamente sordos\",\"publishDate\":\"2024-09-01T00:21:00.000Z\",\"description\":\"Hemos conversado con Telma Pineda, guatemalteca, que por muchos años ha servido a la comunidad de sordos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7tZVpmbnfbtLsJwmwycm3S/2dd83b42ee681e1177f9f001f75bd145/doc-21_4.jpg\",\"width\":589,\"height\":334,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2njzY9Z30dfbDVyih01DC9",
    "publishedAt": "2026-10-06T07:32:21.757Z"
   },
   "slug": "los-hizo-perfectamente-sordos",
@@ -10,6 +11,10 @@
   "description": "Hemos conversado con Telma Pineda, guatemalteca, que por muchos años ha servido a la comunidad de sordos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7tZVpmbnfbtLsJwmwycm3S/2dd83b42ee681e1177f9f001f75bd145/doc-21_4.jpg",
    "width": 589,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:19.351Z\"},\"slug\":\"dando-un-servicio-de-excelencia-a-dios\",\"title\":\"Dando un servicio de excelencia a Dios\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"Decidí enseñar cursos de capacitación porque necesitaba compartir y traspasar la formación académica y la experiencia que me ha dado el Señor, con las nuevas generaciones de misioneros. Entendí que tenía un don para la enseñanza con adultos, y como todo don dado por Dios, debía compartirlo con mis hermanos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7cQL7J0T1Fb8DiLqmTbWWZ/eaea0ce7d6ed8456dab99111c8b2e5cd/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":416,\"height\":392,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6DG6zs1SRAt5QGqZDUJay7",
    "publishedAt": "2025-08-09T00:59:19.351Z"
   },
   "slug": "dando-un-servicio-de-excelencia-a-dios",
@@ -10,6 +11,10 @@
   "description": "Decidí enseñar cursos de capacitación porque necesitaba compartir y traspasar la formación académica y la experiencia que me ha dado el Señor, con las nuevas generaciones de misioneros. Entendí que tenía un don para la enseñanza con adultos, y como todo don dado por Dios, debía compartirlo con mis hermanos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7cQL7J0T1Fb8DiLqmTbWWZ/eaea0ce7d6ed8456dab99111c8b2e5cd/2016-06-CapactiacionVAMOS-pdf.png",
    "width": 416,
@@ -116,10 +121,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-capacitacion-misionera",
-   "title": "La capacitación misionera"
   }
  }
 }

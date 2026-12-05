@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:11.630Z\"},\"slug\":\"ser-de-servicio-a-dios\",\"title\":\"Ser de servicio a Dios\",\"publishDate\":\"2022-06-02T00:07:00.000Z\",\"description\":\"El deseo por servir a través de nuestra profesión es para hacerlo en nuestro día a día y no solo en determinadas fechas o eventos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RMWZjOC7wgmpvzmbnSUL3/07d0f6cac56d19d9551c89595d851c2f/doc-7_7.jpg\",\"width\":314,\"height\":210,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:11.630Z\"},\"slug\":\"ser-de-servicio-a-dios\",\"title\":\"Ser de servicio a Dios\",\"publishDate\":\"2022-06-02T00:07:00.000Z\",\"description\":\"El deseo por servir a través de nuestra profesión es para hacerlo en nuestro día a día y no solo en determinadas fechas o eventos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RMWZjOC7wgmpvzmbnSUL3/07d0f6cac56d19d9551c89595d851c2f/doc-7_7.jpg\",\"width\":314,\"height\":210,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1BpEPHdI3kMyCPjFaG3yBL",
    "publishedAt": "2026-09-03T02:32:11.630Z"
   },
   "slug": "ser-de-servicio-a-dios",
@@ -10,6 +11,10 @@
   "description": "El deseo por servir a través de nuestra profesión es para hacerlo en nuestro día a día y no solo en determinadas fechas o eventos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6RMWZjOC7wgmpvzmbnSUL3/07d0f6cac56d19d9551c89595d851c2f/doc-7_7.jpg",
    "width": 314,
@@ -160,10 +165,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

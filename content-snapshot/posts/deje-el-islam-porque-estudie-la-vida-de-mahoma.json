@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:54.672Z\"},\"slug\":\"deje-el-islam-porque-estudie-la-vida-de-mahoma\",\"title\":\"Dejé el Islam porque estudié la vida de Mahoma\",\"publishDate\":\"2015-02-01T00:27:00.000Z\",\"description\":\"Nabeel Qureshi fue un ex musulmán devoto que ahora está convencido de la verdad del Evangelio a través del razonamiento histórico y una búsqueda espiritual de D\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7wJdVwchKUjNjwxLRhUoK1/4934cd223032d436efc02fbc557774f4/doc-27_2.png\",\"width\":275,\"height\":416,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "XxBpSlGmGt6U1n1h1Pnbm",
    "publishedAt": "2026-11-09T10:12:54.672Z"
   },
   "slug": "deje-el-islam-porque-estudie-la-vida-de-mahoma",
@@ -10,6 +11,10 @@
   "description": "Nabeel Qureshi fue un ex musulmán devoto que ahora está convencido de la verdad del Evangelio a través del razonamiento histórico y una búsqueda espiritual de D",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7wJdVwchKUjNjwxLRhUoK1/4934cd223032d436efc02fbc557774f4/doc-27_2.png",
    "width": 275,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:24.842Z\"},\"slug\":\"el-ministerio-de-liderazgo\",\"title\":\"El ministerio de liderazgo\",\"publishDate\":\"2013-11-01T00:02:00.000Z\",\"description\":\"Hay una pregunta en particular que han hecho – de diferentes maneras, muchas personas y en varias ocasiones, la cual se refiere a una concepción particular sobr\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Ptl8wGeOYrxDKJenoteeP/b9ddd5ddffeef01b85de8a6ba6a6aeb8/doc-2_5.jpg\",\"width\":254,\"height\":214,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:24.842Z\"},\"slug\":\"el-ministerio-de-liderazgo\",\"title\":\"El ministerio de liderazgo\",\"publishDate\":\"2013-11-01T00:02:00.000Z\",\"description\":\"Hay una pregunta en particular que han hecho – de diferentes maneras, muchas personas y en varias ocasiones, la cual se refiere a una concepción particular sobr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Ptl8wGeOYrxDKJenoteeP/b9ddd5ddffeef01b85de8a6ba6a6aeb8/doc-2_5.jpg\",\"width\":254,\"height\":214,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5unHR8Nm3F7qNFt8UIQ4L8",
    "publishedAt": "2026-11-09T10:12:24.842Z"
   },
   "slug": "el-ministerio-de-liderazgo",
@@ -10,6 +11,10 @@
   "description": "Hay una pregunta en particular que han hecho – de diferentes maneras, muchas personas y en varias ocasiones, la cual se refiere a una concepción particular sobr",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5Ptl8wGeOYrxDKJenoteeP/b9ddd5ddffeef01b85de8a6ba6a6aeb8/doc-2_5.jpg",
    "width": 254,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/liderazgo-y-capacitacion-de-lideres",
-   "title": "Liderazgo Y Capacitación De Líderes"
   }
  }
 }

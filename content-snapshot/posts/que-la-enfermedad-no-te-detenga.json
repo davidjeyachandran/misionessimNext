@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.187Z\"},\"slug\":\"que-la-enfermedad-no-te-detenga\",\"title\":\"Que la enfermedad no te detenga\",\"publishDate\":\"2012-06-01T00:08:00.000Z\",\"description\":\"La enfermedad no debe ser una razón para que no salgas al campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HRj4fvMvooF9igScdX4OZ\"},\"slug\":\"/salud-fisica\",\"title\":\"Salud Física\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/47YoG2W4xxaE32fasB7Oa4/1c2be454c1a9be22fb55c0b2459cae3c/doc-8_2.jpg\",\"width\":720,\"height\":563,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2aVj0LT81enxpx5M23a9dn",
    "publishedAt": "2026-11-21T07:52:25.187Z"
   },
   "slug": "que-la-enfermedad-no-te-detenga",
@@ -10,6 +11,10 @@
   "description": "La enfermedad no debe ser una razón para que no salgas al campo misionero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-fisica",
+   "title": "Salud Física"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/47YoG2W4xxaE32fasB7Oa4/1c2be454c1a9be22fb55c0b2459cae3c/doc-8_2.jpg",
    "width": 720,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-fisica",
-   "title": "Salud Física"
   }
  }
 }

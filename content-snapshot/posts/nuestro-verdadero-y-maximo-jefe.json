@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:25.528Z\"},\"slug\":\"nuestro-verdadero-y-maximo-jefe\",\"title\":\"Nuestro verdadero y máximo Jefe\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"No soy indiferente al desaliento de sentirse menospreciado, pero a través de los años, he encontrado gran ayuda en la exhortación del apóstol Pablo en Colosenses 3:22:\\nUstedes los siervos, obedezcan en todo a sus amos terrenales, no sólo cuando los ven, como si quisieran agradar a sus semejantes, sino con sinceridad de corazón, por temor a Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/r2GBg3XV7aLPDzKHMLix6/4dbb41cb5a0a31f0fda361acf2d84635/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":898,\"height\":503,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2f5PGVwCCttqYOmG2199XD",
    "publishedAt": "2025-08-09T00:55:25.528Z"
   },
   "slug": "nuestro-verdadero-y-maximo-jefe",
@@ -10,6 +11,10 @@
   "description": "No soy indiferente al desaliento de sentirse menospreciado, pero a través de los años, he encontrado gran ayuda en la exhortación del apóstol Pablo en Colosenses 3:22:\nUstedes los siervos, obedezcan en todo a sus amos terrenales, no sólo cuando los ven, como si quisieran agradar a sus semejantes, sino con sinceridad de corazón, por temor a Dios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/r2GBg3XV7aLPDzKHMLix6/4dbb41cb5a0a31f0fda361acf2d84635/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
    "width": 898,
@@ -104,10 +109,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:06.577Z\"},\"slug\":\"la-iglesia-y-la-agencia\",\"title\":\"La iglesia y la agencia\",\"publishDate\":\"2010-11-01T00:02:00.000Z\",\"description\":\"Una buena agencia misionera debe ayudar a la iglesia proveyendo pasos prácticos para realizar el proceso de envío del misionero al campo de misión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3f0jBS5eHS7hmI5iq0OkzO/d18e971579b12737a11fe352a515a9d8/doc-2_3.jpg\",\"width\":453,\"height\":199,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:06.577Z\"},\"slug\":\"la-iglesia-y-la-agencia\",\"title\":\"La iglesia y la agencia\",\"publishDate\":\"2010-11-01T00:02:00.000Z\",\"description\":\"Una buena agencia misionera debe ayudar a la iglesia proveyendo pasos prácticos para realizar el proceso de envío del misionero al campo de misión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3f0jBS5eHS7hmI5iq0OkzO/d18e971579b12737a11fe352a515a9d8/doc-2_3.jpg\",\"width\":453,\"height\":199,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7pfrUNL71OgfZvAnmN24O6",
    "publishedAt": "2026-11-09T10:09:06.577Z"
   },
   "slug": "la-iglesia-y-la-agencia",

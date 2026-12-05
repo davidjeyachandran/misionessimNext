@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:03.672Z\"},\"slug\":\"autocuidado-antes-de-ir-al-campo-misionero\",\"title\":\"Autocuidado antes de ir al campo misionero\",\"publishDate\":\"2024-05-15T22:58:26.000Z\",\"description\":\"Recuerda: El cuidado integral debe ser proactivo y preventivoEs muy importante tener presente los siguientes puntos: ¡La Iglesia envía personas, no superhéroes! Muchos misioneros van al campo con expectativas sobre cómo van a ayudar a otras personas a conocer a Jesús mejor, sin pensar que tienen limitaciones. Desafortunadamente, no piensan mucho en cómo van a\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5IbAH0vGCwEzIBIoDBZlVn/a4e9e147da27b6007ba01fc2a51df31d/autocuidado-antes-de-ir-al-campo-misionero.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:03.672Z\"},\"slug\":\"autocuidado-antes-de-ir-al-campo-misionero\",\"title\":\"Autocuidado antes de ir al campo misionero\",\"publishDate\":\"2024-05-15T22:58:26.000Z\",\"description\":\"Recuerda: El cuidado integral debe ser proactivo y preventivoEs muy importante tener presente los siguientes puntos: ¡La Iglesia envía personas, no superhéroes! Muchos misioneros van al campo con expectativas sobre cómo van a ayudar a otras personas a conocer a Jesús mejor, sin pensar que tienen limitaciones. Desafortunadamente, no piensan mucho en cómo van a\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5IbAH0vGCwEzIBIoDBZlVn/a4e9e147da27b6007ba01fc2a51df31d/autocuidado-antes-de-ir-al-campo-misionero.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5lRE7Ka1EQVjcqtqmBMZoG",
    "publishedAt": "2026-08-15T07:14:03.672Z"
   },
   "slug": "autocuidado-antes-de-ir-al-campo-misionero",
@@ -14,6 +15,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/autocuidado",
+   "title": "Autocuidado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5IbAH0vGCwEzIBIoDBZlVn/a4e9e147da27b6007ba01fc2a51df31d/autocuidado-antes-de-ir-al-campo-misionero.jpg",
    "width": 1279,
@@ -370,10 +375,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/autocuidado",
-   "title": "Autocuidado"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:10.979Z\"},\"slug\":\"facebook-arma-de-doble-filo-el-efecto-viral\",\"title\":\"Facebook, arma de doble filo… el efecto viral\",\"publishDate\":\"2013-08-01T00:15:00.000Z\",\"description\":\"Lola, una misionera en China, nos comenta que unos amigos suyos, misioneros, tuvieron que cerrar su cuenta personal de Facebook, porque la información que ellos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SSIWiXws6TWaWFrJ5dpAB/292d64a208a2b7356363cc16bd6bb7c8/Redesportada__Large_.jpg\",\"width\":763,\"height\":1080,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:10.979Z\"},\"slug\":\"facebook-arma-de-doble-filo-el-efecto-viral\",\"title\":\"Facebook, arma de doble filo… el efecto viral\",\"publishDate\":\"2013-08-01T00:15:00.000Z\",\"description\":\"Lola, una misionera en China, nos comenta que unos amigos suyos, misioneros, tuvieron que cerrar su cuenta personal de Facebook, porque la información que ellos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SSIWiXws6TWaWFrJ5dpAB/292d64a208a2b7356363cc16bd6bb7c8/Redesportada__Large_.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2I4Z9SkLEVUUGyJha5VDeR",
    "publishedAt": "2026-11-09T10:12:10.979Z"
   },
   "slug": "facebook-arma-de-doble-filo-el-efecto-viral",
@@ -10,10 +11,6 @@
   "description": "Lola, una misionera en China, nos comenta que unos amigos suyos, misioneros, tuvieron que cerrar su cuenta personal de Facebook, porque la información que ellos",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1SSIWiXws6TWaWFrJ5dpAB/292d64a208a2b7356363cc16bd6bb7c8/Redesportada__Large_.jpg",
    "width": 763,
@@ -140,6 +137,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
   }
  }
 }

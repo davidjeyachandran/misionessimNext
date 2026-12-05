@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:19.288Z\"},\"slug\":\"le-debo-mi-vida\",\"title\":\"«Le debo mi vida»\",\"publishDate\":\"2024-09-01T00:17:00.000Z\",\"description\":\"“La Gran Comisión se está volviendo la gran omisión del cuerpo de Cristo”, dijo el pastor Jorge Luis Herrera Picado, sirviendo en El Salvador.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7vlpcdFRRAtNjdNwgqsQVc/e87ccf85d3a37a291381764e6aca628f/doc-17_4.jpg\",\"width\":530,\"height\":423,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:19.288Z\"},\"slug\":\"le-debo-mi-vida\",\"title\":\"«Le debo mi vida»\",\"publishDate\":\"2024-09-01T00:17:00.000Z\",\"description\":\"“La Gran Comisión se está volviendo la gran omisión del cuerpo de Cristo”, dijo el pastor Jorge Luis Herrera Picado, sirviendo en El Salvador.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7vlpcdFRRAtNjdNwgqsQVc/e87ccf85d3a37a291381764e6aca628f/doc-17_4.jpg\",\"width\":530,\"height\":423,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3nqhRPC45ROV1Bkg6D3Q7k",
    "publishedAt": "2026-10-06T07:32:19.288Z"
   },
   "slug": "le-debo-mi-vida",
@@ -10,6 +11,10 @@
   "description": "“La Gran Comisión se está volviendo la gran omisión del cuerpo de Cristo”, dijo el pastor Jorge Luis Herrera Picado, sirviendo en El Salvador.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7vlpcdFRRAtNjdNwgqsQVc/e87ccf85d3a37a291381764e6aca628f/doc-17_4.jpg",
    "width": 530,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:48.691Z\"},\"slug\":\"misioneros-de-alta-calidad\",\"title\":\"Misioneros de alta calidad\",\"publishDate\":\"2010-07-01T00:05:00.000Z\",\"description\":\"Creer que con lo que sabemos basta para las misiones es un error. Muchas veces el orgullo puede ser un temible obstáculo que nos impide seguir aprendiendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/40ZVUEn8bN4YZsbJjemyeG/214710a485d62886185af97aea41ab32/doc-5_3.jpg\",\"width\":529,\"height\":322,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3uUQZWbUgNZcvAbftshc8w\"},\"slug\":\"/preparacion-misionera\",\"title\":\"Preparacion misionera\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:48.691Z\"},\"slug\":\"misioneros-de-alta-calidad\",\"title\":\"Misioneros de alta calidad\",\"publishDate\":\"2010-07-01T00:05:00.000Z\",\"description\":\"Creer que con lo que sabemos basta para las misiones es un error. Muchas veces el orgullo puede ser un temible obstáculo que nos impide seguir aprendiendo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3uUQZWbUgNZcvAbftshc8w\"},\"slug\":\"/preparacion-misionera\",\"title\":\"Preparacion misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/40ZVUEn8bN4YZsbJjemyeG/214710a485d62886185af97aea41ab32/doc-5_3.jpg\",\"width\":529,\"height\":322,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4kGRPXx2btRJaa7F4wFSCN",
    "publishedAt": "2026-11-09T10:08:48.691Z"
   },
   "slug": "misioneros-de-alta-calidad",
@@ -10,6 +11,10 @@
   "description": "Creer que con lo que sabemos basta para las misiones es un error. Muchas veces el orgullo puede ser un temible obstáculo que nos impide seguir aprendiendo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/preparacion-misionera",
+   "title": "Preparacion misionera"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/40ZVUEn8bN4YZsbJjemyeG/214710a485d62886185af97aea41ab32/doc-5_3.jpg",
    "width": 529,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/preparacion-misionera",
-   "title": "Preparacion misionera"
   }
  }
 }

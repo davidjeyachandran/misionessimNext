@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:30.704Z\"},\"slug\":\"una-esperanza-en-medio-de-la-tragedia\",\"title\":\"Una esperanza en medio de la tragedia\",\"publishDate\":\"2010-04-01T00:01:00.000Z\",\"description\":\"Estuvo atrapado debajo de una pared por 15 horas, entre los escombros de una casona antigua donde trabajaba (un canal de televisión católico), escuchó impotente\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18JqPOWeKkDGYPkH04OBdL/51b23941e368965f033c0f30025a673f/doc-1_2.jpg\",\"width\":419,\"height\":283,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:30.704Z\"},\"slug\":\"una-esperanza-en-medio-de-la-tragedia\",\"title\":\"Una esperanza en medio de la tragedia\",\"publishDate\":\"2010-04-01T00:01:00.000Z\",\"description\":\"Estuvo atrapado debajo de una pared por 15 horas, entre los escombros de una casona antigua donde trabajaba (un canal de televisión católico), escuchó impotente\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18JqPOWeKkDGYPkH04OBdL/51b23941e368965f033c0f30025a673f/doc-1_2.jpg\",\"width\":419,\"height\":283,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "26KDjUnrsgBJMiYmQ3guB3",
    "publishedAt": "2026-11-09T10:08:30.704Z"
   },
   "slug": "una-esperanza-en-medio-de-la-tragedia",

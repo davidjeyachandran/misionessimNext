@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:56.923Z\"},\"slug\":\"compartiendo-las-buenas-practicas-en-el-cuidado-los-familiares-del-obrero\",\"title\":\"Compartiendo las buenas prácticas en el cuidado a los familiares del obrero\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Si bien esta es un área que aún no ha sido tan explorada por las iglesias y agencias en Latinoamérica e incluso, en el mundo, uno de los pioneros en hacerlo es la agencia Fedemec en Costa Rica. Alexandra Mantilla es la directora del Departamento de Cuidado Integral, y compartió cuáles son las prácticas que el ministerio ha implementado para acompañar a los familiares de los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6yhwilqt2WqpVZrx9kvf1/00e033130653e3525e757d9552370fed/compartiendo_las_buenas_practicas_en_el_cuidado_a_los_familiares_del_obrero.jpg\",\"width\":656,\"height\":438,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/compartiendo-las-buenas-practicas-en-el-cuidado-los-familiares-del-obrero\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:56.923Z\"},\"slug\":\"compartiendo-las-buenas-practicas-en-el-cuidado-los-familiares-del-obrero\",\"title\":\"Compartiendo las buenas prácticas en el cuidado a los familiares del obrero\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Si bien esta es un área que aún no ha sido tan explorada por las iglesias y agencias en Latinoamérica e incluso, en el mundo, uno de los pioneros en hacerlo es la agencia Fedemec en Costa Rica. Alexandra Mantilla es la directora del Departamento de Cuidado Integral, y compartió cuáles son las prácticas que el ministerio ha implementado para acompañar a los familiares de los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6yhwilqt2WqpVZrx9kvf1/00e033130653e3525e757d9552370fed/compartiendo_las_buenas_practicas_en_el_cuidado_a_los_familiares_del_obrero.jpg\",\"width\":656,\"height\":438,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/compartiendo-las-buenas-practicas-en-el-cuidado-los-familiares-del-obrero\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "fjRx0dzbOwNarvl06unOT",
    "publishedAt": "2025-08-08T23:25:56.923Z"
   },
   "slug": "compartiendo-las-buenas-practicas-en-el-cuidado-los-familiares-del-obrero",
@@ -10,6 +11,10 @@
   "description": "Si bien esta es un área que aún no ha sido tan explorada por las iglesias y agencias en Latinoamérica e incluso, en el mundo, uno de los pioneros en hacerlo es la agencia Fedemec en Costa Rica. Alexandra Mantilla es la directora del Departamento de Cuidado Integral, y compartió cuáles son las prácticas que el ministerio ha implementado para acompañar a los familiares de los misioneros.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6yhwilqt2WqpVZrx9kvf1/00e033130653e3525e757d9552370fed/compartiendo_las_buenas_practicas_en_el_cuidado_a_los_familiares_del_obrero.jpg",
    "width": 656,
@@ -130,10 +135,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:58.308Z\"},\"slug\":\"una-vida-al-estilo-gran-comision\",\"title\":\"Una vida al estilo “Gran Comisión”\",\"publishDate\":\"2014-01-01T00:00:00.000Z\",\"description\":\"¡El ser discípulo es abandonar nuestros planes para unirnos a los planes de Dios en todo!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6pNx9XTEZbQ996G0zbMgFR\"},\"slug\":\"/el-discipulado\",\"title\":\"El Discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5n4KN0PTRkvbjBriIyh1Qv/3ff241c58e54f6916d844909f97d9cf5/2014-01-DiscipuladoVAMOS-pdf.png\",\"width\":538,\"height\":298,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "mvI2urvN3bYA5xoU79hLB",
    "publishedAt": "2025-08-08T23:42:58.308Z"
   },
   "slug": "una-vida-al-estilo-gran-comision",
@@ -10,6 +11,10 @@
   "description": "¡El ser discípulo es abandonar nuestros planes para unirnos a los planes de Dios en todo!",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-discipulado",
+   "title": "El Discipulado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5n4KN0PTRkvbjBriIyh1Qv/3ff241c58e54f6916d844909f97d9cf5/2014-01-DiscipuladoVAMOS-pdf.png",
    "width": 538,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-discipulado",
-   "title": "El Discipulado"
   }
  }
 }

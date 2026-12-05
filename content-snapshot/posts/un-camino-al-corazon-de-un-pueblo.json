@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.686Z\"},\"slug\":\"un-camino-al-corazon-de-un-pueblo\",\"title\":\"Un camino al corazón de un pueblo\",\"publishDate\":\"2013-06-01T00:10:00.000Z\",\"description\":\"Las cabras, los caminos, las motocicletas y las maquinas de coser: una lista aparentemente poco propicia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rKQQLakzcTzBkOb71CNtf/ad1bc92b6cd9760eec5176a961b611f3/doc-10_3.jpg\",\"width\":568,\"height\":379,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.686Z\"},\"slug\":\"un-camino-al-corazon-de-un-pueblo\",\"title\":\"Un camino al corazón de un pueblo\",\"publishDate\":\"2013-06-01T00:10:00.000Z\",\"description\":\"Las cabras, los caminos, las motocicletas y las maquinas de coser: una lista aparentemente poco propicia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6rKQQLakzcTzBkOb71CNtf/ad1bc92b6cd9760eec5176a961b611f3/doc-10_3.jpg\",\"width\":568,\"height\":379,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "vLdMNyOAwztua4Djwz5Au",
    "publishedAt": "2026-11-21T07:52:25.686Z"
   },
   "slug": "un-camino-al-corazon-de-un-pueblo",
@@ -10,6 +11,10 @@
   "description": "Las cabras, los caminos, las motocicletas y las maquinas de coser: una lista aparentemente poco propicia.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6rKQQLakzcTzBkOb71CNtf/ad1bc92b6cd9760eec5176a961b611f3/doc-10_3.jpg",
    "width": 568,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
   }
  }
 }

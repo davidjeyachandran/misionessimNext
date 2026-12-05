@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:19.458Z\"},\"slug\":\"invitales-a-ver-tu-fe-en-accion\",\"title\":\"Invítales a ver tu fe en acción\",\"publishDate\":\"2022-06-02T00:21:00.000Z\",\"description\":\"Jesús dijo “venid y ved” a los primeros discípulos. Él invita a la gente a Su mundo, y ellos lo siguieron.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cbEFWP4T8KTSk9P9Ohnf0/b7c2393cf7afb18da11f8da918cfb2f5/doc-21_5.jpg\",\"width\":219,\"height\":171,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:19.458Z\"},\"slug\":\"invitales-a-ver-tu-fe-en-accion\",\"title\":\"Invítales a ver tu fe en acción\",\"publishDate\":\"2022-06-02T00:21:00.000Z\",\"description\":\"Jesús dijo “venid y ved” a los primeros discípulos. Él invita a la gente a Su mundo, y ellos lo siguieron.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cbEFWP4T8KTSk9P9Ohnf0/b7c2393cf7afb18da11f8da918cfb2f5/doc-21_5.jpg\",\"width\":219,\"height\":171,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6NEdDTEvXTWSDGSkXIzDLQ",
    "publishedAt": "2026-09-03T02:32:19.458Z"
   },
   "slug": "invitales-a-ver-tu-fe-en-accion",
@@ -10,6 +11,10 @@
   "description": "Jesús dijo “venid y ved” a los primeros discípulos. Él invita a la gente a Su mundo, y ellos lo siguieron.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6cbEFWP4T8KTSk9P9Ohnf0/b7c2393cf7afb18da11f8da918cfb2f5/doc-21_5.jpg",
    "width": 219,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

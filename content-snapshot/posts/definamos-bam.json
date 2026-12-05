@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:30.384Z\"},\"slug\":\"definamos-bam\",\"title\":\"Definamos BAM\",\"publishDate\":\"2011-05-01T00:01:00.000Z\",\"description\":\"BAM (Business as Mission), en castellano es Negocios como Misión, es llamado también Negocios del Reino o Negocios para Transformación, es un movimiento misione\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5WwW9auZYc3z7h89o77d4/64e96510e549e7d9da9702027ba2bbdd/doc-1_3.jpg\",\"width\":247,\"height\":250,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:30.384Z\"},\"slug\":\"definamos-bam\",\"title\":\"Definamos BAM\",\"publishDate\":\"2011-05-01T00:01:00.000Z\",\"description\":\"BAM (Business as Mission), en castellano es Negocios como Misión, es llamado también Negocios del Reino o Negocios para Transformación, es un movimiento misione\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5WwW9auZYc3z7h89o77d4/64e96510e549e7d9da9702027ba2bbdd/doc-1_3.jpg\",\"width\":247,\"height\":250,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5OtjqWs1OnybriNz4LsWeo",
    "publishedAt": "2026-11-09T10:09:30.384Z"
   },
   "slug": "definamos-bam",
@@ -10,6 +11,10 @@
   "description": "BAM (Business as Mission), en castellano es Negocios como Misión, es llamado también Negocios del Reino o Negocios para Transformación, es un movimiento misione",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5WwW9auZYc3z7h89o77d4/64e96510e549e7d9da9702027ba2bbdd/doc-1_3.jpg",
    "width": 247,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocio-como-mision",
-   "title": "Negocio como mision"
   }
  }
 }

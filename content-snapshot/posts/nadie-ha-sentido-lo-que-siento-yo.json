@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:28.623Z\"},\"slug\":\"nadie-ha-sentido-lo-que-siento-yo\",\"title\":\"Nadie ha sentido lo que siento yo\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"El pastor Antonio cayó en un profundo agujero de depresión con pensamientos obsesivos cuando tenía 31 años. Se puso tan mal que no pudo levantarse físicamente del suelo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wngYpdoKSgHR9N1qUg6H7/79d5eb7e2bc546ae64625b51b529f6ac/81890138_10158756315027502_261028759128244224_o.jpg\",\"width\":1920,\"height\":1440,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/nadie-ha-sentido-lo-que-siento-yo\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "2vz1QlmXOOUzM3yAlniB9K",
    "publishedAt": "2025-08-08T23:39:28.623Z"
   },
   "slug": "nadie-ha-sentido-lo-que-siento-yo",
@@ -10,6 +11,10 @@
   "description": "El pastor Antonio cayó en un profundo agujero de depresión con pensamientos obsesivos cuando tenía 31 años. Se puso tan mal que no pudo levantarse físicamente del suelo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3wngYpdoKSgHR9N1qUg6H7/79d5eb7e2bc546ae64625b51b529f6ac/81890138_10158756315027502_261028759128244224_o.jpg",
    "width": 1920,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
   }
  }
 }

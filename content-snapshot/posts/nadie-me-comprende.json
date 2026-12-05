@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:02.431Z\"},\"slug\":\"nadie-me-comprende\",\"title\":\"“Nadie me comprende”\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Hay circunstancias en las que los jóvenes con llamado se desaniman o desesperan debido a que sienten que nada marcha bien, quizás algunas de estas ideas han pasado por tu mente:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7xYvgWAB1iM9G7TcPflNv8/677bea27c5dc7b87cf4d97e08a10fb6e/23.jpeg\",\"width\":246,\"height\":248,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:02.431Z\"},\"slug\":\"nadie-me-comprende\",\"title\":\"“Nadie me comprende”\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Hay circunstancias en las que los jóvenes con llamado se desaniman o desesperan debido a que sienten que nada marcha bien, quizás algunas de estas ideas han pasado por tu mente:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7xYvgWAB1iM9G7TcPflNv8/677bea27c5dc7b87cf4d97e08a10fb6e/23.jpeg\",\"width\":246,\"height\":248,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "BXXSbMZ9YByEXb1aK2S4d",
    "publishedAt": "2025-08-08T23:26:02.431Z"
   },
   "slug": "nadie-me-comprende",

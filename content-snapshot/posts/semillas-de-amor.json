@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-17T07:52:07.342Z\"},\"slug\":\"semillas-de-amor\",\"title\":\"Semillas de amor\",\"publishDate\":\"2024-03-10T00:00:00.000Z\",\"description\":\"Elkin Useche, Misionero en Madrid- España, acompañando a la iglesia a través de la consejería, mentoría, predicación, formación de lideres y, asesoría organizacional. También brinda algunas clases de consejería en YouTube [https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY](https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY)\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Yx7Co8YdDGX9gWj5kIQAy/e9f1d0b1b17a13243419b3676c19df96/influencersvamosmar24-pdf.png\",\"width\":544,\"height\":364,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-17T07:52:07.342Z\"},\"slug\":\"semillas-de-amor\",\"title\":\"Semillas de amor\",\"publishDate\":\"2024-03-10T00:00:00.000Z\",\"description\":\"Elkin Useche, Misionero en Madrid- España, acompañando a la iglesia a través de la consejería, mentoría, predicación, formación de lideres y, asesoría organizacional. También brinda algunas clases de consejería en YouTube [https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY](https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY)\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Yx7Co8YdDGX9gWj5kIQAy/e9f1d0b1b17a13243419b3676c19df96/influencersvamosmar24-pdf.png\",\"width\":544,\"height\":364,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1F9fWcdtkbSILwiGhtOvDK",
    "publishedAt": "2025-03-17T07:52:07.342Z"
   },
   "slug": "semillas-de-amor",
@@ -10,6 +11,10 @@
   "description": "Elkin Useche, Misionero en Madrid- España, acompañando a la iglesia a través de la consejería, mentoría, predicación, formación de lideres y, asesoría organizacional. También brinda algunas clases de consejería en YouTube [https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY](https://youtube.com/playlist?list=PLF1iHECTYj-2nOK06-HJkXy-CA4VTb9ru&si=WkcGlQFzKHOTOzRY)",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2Yx7Co8YdDGX9gWj5kIQAy/e9f1d0b1b17a13243419b3676c19df96/influencersvamosmar24-pdf.png",
    "width": 544,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

@@ -1,15 +1,20 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:56.471Z\"},\"slug\":\"los-10-paises-con-mayor-poblacion-hindu\",\"title\":\"Los 10 países con mayor población hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"El hinduismo tiene aproximadamente 1.200 millones de seguidores (15% de la población mundial).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UIaE5dUqDSvOaGpPSravE/cfad15dad5ffae49c9384adebc2ab483/sin_titulo_33.png\",\"width\":800,\"height\":436,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-12-03T03:59:49.017Z\"},\"slug\":\"los-10-paises-con-mayor-poblacion-hindu\",\"title\":\"Países hinduistas: los 10 con mayor población hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"India, Nepal y Bangladesh encabezan la lista. Los 10 países con más hindúes de los cerca de 1.200 millones que hay en el mundo, y qué significa para la misión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UIaE5dUqDSvOaGpPSravE/cfad15dad5ffae49c9384adebc2ab483/sin_titulo_33.png\",\"width\":800,\"height\":436,\"description\":\"\"}}",
  "post": {
   "sys": {
-   "publishedAt": "2025-08-08T23:36:56.471Z"
+   "id": "2nFoijSjvfItIZ32yo656d",
+   "publishedAt": "2026-12-03T03:59:49.017Z"
   },
   "slug": "los-10-paises-con-mayor-poblacion-hindu",
-  "title": "Los 10 países con mayor población hindú",
+  "title": "Países hinduistas: los 10 con mayor población hindú",
   "publishDate": "2021-06-01T00:00:00.000Z",
-  "description": "El hinduismo tiene aproximadamente 1.200 millones de seguidores (15% de la población mundial).",
+  "description": "India, Nepal y Bangladesh encabezan la lista. Los 10 países con más hindúes de los cerca de 1.200 millones que hay en el mundo, y qué significa para la misión.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1UIaE5dUqDSvOaGpPSravE/cfad15dad5ffae49c9384adebc2ab483/sin_titulo_33.png",
    "width": 800,
@@ -278,10 +283,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

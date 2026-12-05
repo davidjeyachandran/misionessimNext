@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:35.675Z\"},\"slug\":\"preguntas-que-toda-familia-misionera-se-debe-hacer\",\"title\":\"Preguntas que toda familia misionera se debe hacer\",\"publishDate\":\"2022-05-15T00:00:00.000Z\",\"description\":\"Si bien ciertos factores no se pueden prevenir de manera general, algunos sí pueden evitarse con la preparación, el cuidado y el tratamiento adecuado.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6nhnJM7bBPBn66mO7Q5ot8/8de4adc206d181aec0c4312fa8fe02b5/11534261026_528fef6b37_k-small_0.jpg\",\"width\":1000,\"height\":667,\"description\":\"Hero blog image for <a href=\\\"/blog/2022-05/preguntas-que-toda-familia-misionera-se-debe-hacer\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:35.675Z\"},\"slug\":\"preguntas-que-toda-familia-misionera-se-debe-hacer\",\"title\":\"Preguntas que toda familia misionera se debe hacer\",\"publishDate\":\"2022-05-15T00:00:00.000Z\",\"description\":\"Si bien ciertos factores no se pueden prevenir de manera general, algunos sí pueden evitarse con la preparación, el cuidado y el tratamiento adecuado.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6nhnJM7bBPBn66mO7Q5ot8/8de4adc206d181aec0c4312fa8fe02b5/11534261026_528fef6b37_k-small_0.jpg\",\"width\":1000,\"height\":667,\"description\":\"Hero blog image for <a href=\\\"/blog/2022-05/preguntas-que-toda-familia-misionera-se-debe-hacer\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "35LQVYPvXuvHx89fSPPoNN",
    "publishedAt": "2025-08-08T23:38:35.675Z"
   },
   "slug": "preguntas-que-toda-familia-misionera-se-debe-hacer",
@@ -10,10 +11,6 @@
   "description": "Si bien ciertos factores no se pueden prevenir de manera general, algunos sí pueden evitarse con la preparación, el cuidado y el tratamiento adecuado.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6nhnJM7bBPBn66mO7Q5ot8/8de4adc206d181aec0c4312fa8fe02b5/11534261026_528fef6b37_k-small_0.jpg",
    "width": 1000,
@@ -240,6 +237,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
   }
  }
 }

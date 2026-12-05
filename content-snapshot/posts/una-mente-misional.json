@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:30.566Z\"},\"slug\":\"una-mente-misional\",\"title\":\"Una mente misional\",\"publishDate\":\"2022-06-02T00:39:00.000Z\",\"description\":\"Hace algunos años R. C. Sproul decía que “cualquier vocación que responde a las necesidades del mundo que Dios creó se puede considerar un llamado divino”, y no\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4dGLHujDGlnQZHBzydC1sL/8b466c45de02a7f72d7a04509e66b099/doc-39_5.jpg\",\"width\":128,\"height\":168,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:30.566Z\"},\"slug\":\"una-mente-misional\",\"title\":\"Una mente misional\",\"publishDate\":\"2022-06-02T00:39:00.000Z\",\"description\":\"Hace algunos años R. C. Sproul decía que “cualquier vocación que responde a las necesidades del mundo que Dios creó se puede considerar un llamado divino”, y no\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4dGLHujDGlnQZHBzydC1sL/8b466c45de02a7f72d7a04509e66b099/doc-39_5.jpg\",\"width\":128,\"height\":168,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6qiHhyMJCMdaf67PGmsKRI",
    "publishedAt": "2026-09-03T02:32:30.566Z"
   },
   "slug": "una-mente-misional",
@@ -10,6 +11,10 @@
   "description": "Hace algunos años R. C. Sproul decía que “cualquier vocación que responde a las necesidades del mundo que Dios creó se puede considerar un llamado divino”, y no",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4dGLHujDGlnQZHBzydC1sL/8b466c45de02a7f72d7a04509e66b099/doc-39_5.jpg",
    "width": 128,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

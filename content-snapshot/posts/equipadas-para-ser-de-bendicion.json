@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:45.690Z\"},\"slug\":\"equipadas-para-ser-de-bendicion\",\"title\":\"Equipadas para ser de bendición\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"Dios nos ha puesto en un lugar de privilegio dentro de Su Reino y son muchas las oportunidades para servir:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6JfyNIwLFBJX7ljCBvHodX/cec563a2d6c0dcf3592c5079e170f35d/imagen_11.jpg\",\"width\":525,\"height\":451,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/equipadas-para-ser-de-bendicion\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:45.690Z\"},\"slug\":\"equipadas-para-ser-de-bendicion\",\"title\":\"Equipadas para ser de bendición\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"Dios nos ha puesto en un lugar de privilegio dentro de Su Reino y son muchas las oportunidades para servir:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6JfyNIwLFBJX7ljCBvHodX/cec563a2d6c0dcf3592c5079e170f35d/imagen_11.jpg\",\"width\":525,\"height\":451,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/equipadas-para-ser-de-bendicion\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "3Ib3PMLiVIu8CpxKKN3PSf",
    "publishedAt": "2025-08-08T23:21:45.690Z"
   },
   "slug": "equipadas-para-ser-de-bendicion",
@@ -10,6 +11,10 @@
   "description": "Dios nos ha puesto en un lugar de privilegio dentro de Su Reino y son muchas las oportunidades para servir:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6JfyNIwLFBJX7ljCBvHodX/cec563a2d6c0dcf3592c5079e170f35d/imagen_11.jpg",
    "width": 525,
@@ -260,10 +265,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
   }
  }
 }

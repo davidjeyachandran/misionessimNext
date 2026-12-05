@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:25.190Z\"},\"slug\":\"la-permanencia-depende-de-expectativas-realistas\",\"title\":\"La permanencia depende de expectativas realistas\",\"publishDate\":\"2026-12-01T00:31:00.000Z\",\"description\":\"Según Guillermo Taylor, misionero y autor, debemos preguntarnos si ese retorno podría haberse evitado mediante una mejor selección y análisis iniciales, un equi\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/77SfcxJDb6fVgWYxx4hgy5/385f7d66df31dea173623aa8fe04a420/la-permanencia-depende-de-expectativas-realistas.jpg\",\"width\":1024,\"height\":1536,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6dZYewj5O1KdfWqn3nuTWR",
    "publishedAt": "2026-11-30T00:13:25.190Z"
   },
   "slug": "la-permanencia-depende-de-expectativas-realistas",
@@ -10,6 +11,10 @@
   "description": "Según Guillermo Taylor, misionero y autor, debemos preguntarnos si ese retorno podría haberse evitado mediante una mejor selección y análisis iniciales, un equi",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/77SfcxJDb6fVgWYxx4hgy5/385f7d66df31dea173623aa8fe04a420/la-permanencia-depende-de-expectativas-realistas.jpg",
    "width": 1024,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "expectativas-realidades",
-   "title": "Expectativas y realidades en misiones"
   }
  }
 }

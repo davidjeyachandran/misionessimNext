@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:11.195Z\"},\"slug\":\"mike-y-jacky-hammond-coordinadores-en-malawi\",\"title\":\"Mike y Jacky Hammond, coordinadores en Malawi\",\"publishDate\":\"2010-12-01T00:04:00.000Z\",\"description\":\"Mike es un ingeniero químico y Jacky ingeniera electrónica.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2nsiGMLq2RShqoQZfckGwb/0ca6e368cdc1f1bebce5a104fb04ff06/doc-4_4.jpg\",\"width\":155,\"height\":186,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:11.195Z\"},\"slug\":\"mike-y-jacky-hammond-coordinadores-en-malawi\",\"title\":\"Mike y Jacky Hammond, coordinadores en Malawi\",\"publishDate\":\"2010-12-01T00:04:00.000Z\",\"description\":\"Mike es un ingeniero químico y Jacky ingeniera electrónica.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2nsiGMLq2RShqoQZfckGwb/0ca6e368cdc1f1bebce5a104fb04ff06/doc-4_4.jpg\",\"width\":155,\"height\":186,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "49wolFwCWV9oKTqgZp1iro",
    "publishedAt": "2026-11-09T10:09:11.195Z"
   },
   "slug": "mike-y-jacky-hammond-coordinadores-en-malawi",
@@ -10,6 +11,10 @@
   "description": "Mike es un ingeniero químico y Jacky ingeniera electrónica.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2nsiGMLq2RShqoQZfckGwb/0ca6e368cdc1f1bebce5a104fb04ff06/doc-4_4.jpg",
    "width": 155,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/sida",
-   "title": "SIDA"
   }
  }
 }

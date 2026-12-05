@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:34.174Z\"},\"slug\":\"la-parte-operativa-de-bam\",\"title\":\"La parte operativa de BAM\",\"publishDate\":\"2011-05-01T00:05:00.000Z\",\"description\":\"Entrevista a PHD.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1HLfUEb9NlpCwm56VhpYOB/021417b0375817071c642ac86dbe43a8/vamosmayo2011-05.png\",\"width\":1264,\"height\":1702,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:34.174Z\"},\"slug\":\"la-parte-operativa-de-bam\",\"title\":\"La parte operativa de BAM\",\"publishDate\":\"2011-05-01T00:05:00.000Z\",\"description\":\"Entrevista a PHD.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1HLfUEb9NlpCwm56VhpYOB/021417b0375817071c642ac86dbe43a8/vamosmayo2011-05.png\",\"width\":1264,\"height\":1702,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5zPgZSkcaPTdYVXIhgaCdf",
    "publishedAt": "2026-11-09T10:09:34.174Z"
   },
   "slug": "la-parte-operativa-de-bam",
@@ -10,6 +11,10 @@
   "description": "Entrevista a PHD.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1HLfUEb9NlpCwm56VhpYOB/021417b0375817071c642ac86dbe43a8/vamosmayo2011-05.png",
    "width": 1264,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocio-como-mision",
-   "title": "Negocio como mision"
   }
  }
 }

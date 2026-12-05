@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:36.577Z\"},\"slug\":\"el-reto-puede-ser-abrumador\",\"title\":\"El reto puede ser abrumador\",\"publishDate\":\"2023-09-01T00:20:00.000Z\",\"description\":\"Hay demasiada información que puede abrumarnos. Lo que debemos hacer cuando leamos alguna noticia, es buscar y investigar más acerca de esos pueblos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4JuBVPJSxSejbluosVbBJt/63203e1de65a5034982da17e6462b0eb/doc-20_3.jpg\",\"width\":544,\"height\":463,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5kdV7v00nbmU6RgHSVX4oy",
    "publishedAt": "2026-09-13T11:15:36.577Z"
   },
   "slug": "el-reto-puede-ser-abrumador",
@@ -10,6 +11,10 @@
   "description": "Hay demasiada información que puede abrumarnos. Lo que debemos hacer cuando leamos alguna noticia, es buscar y investigar más acerca de esos pueblos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4JuBVPJSxSejbluosVbBJt/63203e1de65a5034982da17e6462b0eb/doc-20_3.jpg",
    "width": 544,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

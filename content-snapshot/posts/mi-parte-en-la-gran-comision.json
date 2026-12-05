@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:48.376Z\"},\"slug\":\"mi-parte-en-la-gran-comision\",\"title\":\"Mi parte en la Gran Comisión\",\"publishDate\":\"2020-01-16T17:46:52.000Z\",\"description\":\"Durante mis primeros años de cristiana me dediqué a orar por los misioneros y por los pastores, estando convencida que era Dios quien los había llamado para la tarea específica de ir y anunciar las Buenas Nuevas. Después, Dios me enseñó a involucrarme de manera más directa en las misiones, es ahí donde aprendí a\",\"categories\":[\"Discipulado\",\"Iglesia, pastores y líderes\",\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32A3zlWcILcCTy8YlQIHPL/76745bc883e5c1e5fecafb15c9738739/mi-parte-en-la-gran-comision.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:48.376Z\"},\"slug\":\"mi-parte-en-la-gran-comision\",\"title\":\"Mi parte en la Gran Comisión\",\"publishDate\":\"2020-01-16T17:46:52.000Z\",\"description\":\"Durante mis primeros años de cristiana me dediqué a orar por los misioneros y por los pastores, estando convencida que era Dios quien los había llamado para la tarea específica de ir y anunciar las Buenas Nuevas. Después, Dios me enseñó a involucrarme de manera más directa en las misiones, es ahí donde aprendí a\",\"categories\":[\"Discipulado\",\"Iglesia, pastores y líderes\",\"Llamado\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/32A3zlWcILcCTy8YlQIHPL/76745bc883e5c1e5fecafb15c9738739/mi-parte-en-la-gran-comision.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5r33rtIfvWDPu4gWdCYY3o",
    "publishedAt": "2026-08-15T07:17:48.376Z"
   },
   "slug": "mi-parte-en-la-gran-comision",
@@ -15,6 +16,10 @@
    "Voluntariado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/32A3zlWcILcCTy8YlQIHPL/76745bc883e5c1e5fecafb15c9738739/mi-parte-en-la-gran-comision.jpg",
    "width": 1280,
@@ -218,10 +223,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
   }
  }
 }

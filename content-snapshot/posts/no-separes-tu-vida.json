@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:12.744Z\"},\"slug\":\"no-separes-tu-vida\",\"title\":\"No separes tu vida\",\"publishDate\":\"2022-06-02T00:08:00.000Z\",\"description\":\"Todo profesional debe aprender a través de la Palabra de Dios, y su vida debe ser modelo de servicio vivencial, es decir, 24 horas del día y los 7 días de la se\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UjwxfDdWhB4TsyYPCGbNB/73c1f561ca4526ed2a22f5088653cab3/doc-8_4.jpg\",\"width\":258,\"height\":323,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:12.744Z\"},\"slug\":\"no-separes-tu-vida\",\"title\":\"No separes tu vida\",\"publishDate\":\"2022-06-02T00:08:00.000Z\",\"description\":\"Todo profesional debe aprender a través de la Palabra de Dios, y su vida debe ser modelo de servicio vivencial, es decir, 24 horas del día y los 7 días de la se\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3UjwxfDdWhB4TsyYPCGbNB/73c1f561ca4526ed2a22f5088653cab3/doc-8_4.jpg\",\"width\":258,\"height\":323,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6tJBCCsT47lDRt6WRBSDo9",
    "publishedAt": "2026-09-03T02:32:12.744Z"
   },
   "slug": "no-separes-tu-vida",
@@ -10,6 +11,10 @@
   "description": "Todo profesional debe aprender a través de la Palabra de Dios, y su vida debe ser modelo de servicio vivencial, es decir, 24 horas del día y los 7 días de la se",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3UjwxfDdWhB4TsyYPCGbNB/73c1f561ca4526ed2a22f5088653cab3/doc-8_4.jpg",
    "width": 258,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

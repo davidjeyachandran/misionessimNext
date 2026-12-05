@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:50.977Z\"},\"slug\":\"el-mas-grande-movilizador\",\"title\":\"El más grande movilizador\",\"publishDate\":\"2011-08-01T00:04:00.000Z\",\"description\":\"Dios es el primer movilizador y enviador, como lo podemos ver en Su Palabra.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6A8Bvw7NLTv3KihdbykXVO/e90528fd1897eec4d2f4aa3044fef215/doc-4_4.jpg\",\"width\":230,\"height\":303,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:50.977Z\"},\"slug\":\"el-mas-grande-movilizador\",\"title\":\"El más grande movilizador\",\"publishDate\":\"2011-08-01T00:04:00.000Z\",\"description\":\"Dios es el primer movilizador y enviador, como lo podemos ver en Su Palabra.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3tkpim1fJ0W6vwl1cb0FsV\"},\"slug\":\"/mobilizacion\",\"title\":\"Movilizacion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6A8Bvw7NLTv3KihdbykXVO/e90528fd1897eec4d2f4aa3044fef215/doc-4_4.jpg\",\"width\":230,\"height\":303,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1TP9SDEp1mVIsNqWlK2ewB",
    "publishedAt": "2026-11-09T10:09:50.977Z"
   },
   "slug": "el-mas-grande-movilizador",
@@ -10,6 +11,10 @@
   "description": "Dios es el primer movilizador y enviador, como lo podemos ver en Su Palabra.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mobilizacion",
+   "title": "Movilizacion"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6A8Bvw7NLTv3KihdbykXVO/e90528fd1897eec4d2f4aa3044fef215/doc-4_4.jpg",
    "width": 230,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mobilizacion",
-   "title": "Movilizacion"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:01.872Z\"},\"slug\":\"camaleones-culturales\",\"title\":\"Camaleones culturales\",\"publishDate\":\"2020-09-21T00:00:00.000Z\",\"description\":\"La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de la tercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/21bamtWS2KQWRjZmiUHElE/83be41d5c6bfc41add8dc3d7a3787c97/ninos_en_nieve.jpg\",\"width\":325,\"height\":337,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/camaleones-culturales\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:01.872Z\"},\"slug\":\"camaleones-culturales\",\"title\":\"Camaleones culturales\",\"publishDate\":\"2020-09-21T00:00:00.000Z\",\"description\":\"La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de la tercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/21bamtWS2KQWRjZmiUHElE/83be41d5c6bfc41add8dc3d7a3787c97/ninos_en_nieve.jpg\",\"width\":325,\"height\":337,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/camaleones-culturales\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "DpL6bXCpmJ0fYjAGUPgBt",
    "publishedAt": "2025-08-08T23:19:01.872Z"
   },
   "slug": "camaleones-culturales",
@@ -10,6 +11,10 @@
   "description": "La mamá de Agustina estaba tan aliviada cuando se enteró de que su hija formaba parte de la tercera cultura, que comentó: “Como se crió en 4 países, ¡seguramente ella es de la cuarta cultura!”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/21bamtWS2KQWRjZmiUHElE/83be41d5c6bfc41add8dc3d7a3787c97/ninos_en_nieve.jpg",
    "width": 325,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

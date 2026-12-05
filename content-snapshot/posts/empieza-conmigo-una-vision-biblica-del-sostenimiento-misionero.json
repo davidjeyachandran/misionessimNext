@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:00.271Z\"},\"slug\":\"empieza-conmigo-una-vision-biblica-del-sostenimiento-misionero\",\"title\":\"Empieza conmigo: una visión bíblica del sostenimiento misionero\",\"publishDate\":\"2025-12-01T00:17:00.000Z\",\"description\":\"Para Gio, director de SIM Latinoamérica, el levantamiento de fondos no es simplemente una barrera logística, sino una oportunidad espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5lJd57GZSkaIUGeWTZdHHt/7d7bb08b201a64391112c3c122617e23/doc-17_5.jpg\",\"width\":276,\"height\":390,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:00.271Z\"},\"slug\":\"empieza-conmigo-una-vision-biblica-del-sostenimiento-misionero\",\"title\":\"Empieza conmigo: una visión bíblica del sostenimiento misionero\",\"publishDate\":\"2025-12-01T00:17:00.000Z\",\"description\":\"Para Gio, director de SIM Latinoamérica, el levantamiento de fondos no es simplemente una barrera logística, sino una oportunidad espiritual.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5lJd57GZSkaIUGeWTZdHHt/7d7bb08b201a64391112c3c122617e23/doc-17_5.jpg\",\"width\":276,\"height\":390,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "13TJAjmG59Q4lsovxnQ8kZ",
    "publishedAt": "2026-09-17T09:46:00.271Z"
   },
   "slug": "empieza-conmigo-una-vision-biblica-del-sostenimiento-misionero",
@@ -10,6 +11,10 @@
   "description": "Para Gio, director de SIM Latinoamérica, el levantamiento de fondos no es simplemente una barrera logística, sino una oportunidad espiritual.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5lJd57GZSkaIUGeWTZdHHt/7d7bb08b201a64391112c3c122617e23/doc-17_5.jpg",
    "width": 276,
@@ -172,10 +177,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

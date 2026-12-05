@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:37.629Z\"},\"slug\":\"una-generacion-de-martires\",\"title\":\"Una generación de mártires\",\"publishDate\":\"2013-02-01T00:09:00.000Z\",\"description\":\"Los misioneros vivirán rechazo, peligros y la muerte misma por causa de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/l8XiWByxzenvRFdoqH764/2b2127e65fdae6a435cb932e579da763/doc-9_3.jpg\",\"width\":340,\"height\":600,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:37.629Z\"},\"slug\":\"una-generacion-de-martires\",\"title\":\"Una generación de mártires\",\"publishDate\":\"2013-02-01T00:09:00.000Z\",\"description\":\"Los misioneros vivirán rechazo, peligros y la muerte misma por causa de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/l8XiWByxzenvRFdoqH764/2b2127e65fdae6a435cb932e579da763/doc-9_3.jpg\",\"width\":340,\"height\":600,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3xSThkYQJyMV8c8taLwVID",
    "publishedAt": "2026-11-09T10:11:37.629Z"
   },
   "slug": "una-generacion-de-martires",
@@ -10,6 +11,10 @@
   "description": "Los misioneros vivirán rechazo, peligros y la muerte misma por causa de Cristo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/seguridad-en-el-campo",
+   "title": "Seguridad en el campo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/l8XiWByxzenvRFdoqH764/2b2127e65fdae6a435cb932e579da763/doc-9_3.jpg",
    "width": 340,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/seguridad-en-el-campo",
-   "title": "Seguridad en el campo"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:33.831Z\"},\"slug\":\"tema-principal\",\"title\":\"El alivio de Moisés: Un equipo\",\"publishDate\":\"2020-01-21T18:08:11.000Z\",\"description\":\"Moisés es el mejor ejemplo presente en la Biblia de cómo liderar y cómo no liderar un equipo. En pocas palabras, si miramos el trayecto de su liderazgo, cuando Dios llamó a Moisés para dirigir, él trató desesperadamente de volverse para atrás. Luego, cuando condujo a la nación de Israel a través del desierto, intentó\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4yPeJmJ8lkdMr66etcTUAd/536034ae605b98ac7da58f8c6139c5c9/pexels-fox-1595385.jpg\",\"width\":3000,\"height\":2000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:33.831Z\"},\"slug\":\"tema-principal\",\"title\":\"El alivio de Moisés: Un equipo\",\"publishDate\":\"2020-01-21T18:08:11.000Z\",\"description\":\"Moisés es el mejor ejemplo presente en la Biblia de cómo liderar y cómo no liderar un equipo. En pocas palabras, si miramos el trayecto de su liderazgo, cuando Dios llamó a Moisés para dirigir, él trató desesperadamente de volverse para atrás. Luego, cuando condujo a la nación de Israel a través del desierto, intentó\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4yPeJmJ8lkdMr66etcTUAd/536034ae605b98ac7da58f8c6139c5c9/pexels-fox-1595385.jpg\",\"width\":3000,\"height\":2000,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6MAaAWnyhmw8NOCiGhSAJM",
    "publishedAt": "2026-08-15T07:19:33.831Z"
   },
   "slug": "tema-principal",
@@ -14,6 +15,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4yPeJmJ8lkdMr66etcTUAd/536034ae605b98ac7da58f8c6139c5c9/pexels-fox-1595385.jpg",
    "width": 3000,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

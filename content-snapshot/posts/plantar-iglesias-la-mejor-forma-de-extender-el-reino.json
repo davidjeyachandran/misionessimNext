@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:43.032Z\"},\"slug\":\"plantar-iglesias-la-mejor-forma-de-extender-el-reino\",\"title\":\"Plantar iglesias, la mejor forma de extender el reino\",\"publishDate\":\"2020-02-03T17:07:13.000Z\",\"description\":\"Si queremos enfocarnos en completar la Gran Comisión, necesitamos impulsar la multiplicación del evangelio a través de la plantación de nuevas iglesias. Por otro lado, estar dispuestos a aprender, a salir del molde tradicional y a ser sensibles a la verdadera necesidad de la sociedad de hoy. Es nuestra responsabilidad que el mundo conozca la\",\"categories\":[\"Iglesia\",\"Pastor\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UI709ynhzi4db6cuhXF1U/7e697c42b4221c926e3587faecd4841e/plantar-iglesias-la-mejor-forma-de-extender-el-reino.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:43.032Z\"},\"slug\":\"plantar-iglesias-la-mejor-forma-de-extender-el-reino\",\"title\":\"Plantar iglesias, la mejor forma de extender el reino\",\"publishDate\":\"2020-02-03T17:07:13.000Z\",\"description\":\"Si queremos enfocarnos en completar la Gran Comisión, necesitamos impulsar la multiplicación del evangelio a través de la plantación de nuevas iglesias. Por otro lado, estar dispuestos a aprender, a salir del molde tradicional y a ser sensibles a la verdadera necesidad de la sociedad de hoy. Es nuestra responsabilidad que el mundo conozca la\",\"categories\":[\"Iglesia\",\"Pastor\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UI709ynhzi4db6cuhXF1U/7e697c42b4221c926e3587faecd4841e/plantar-iglesias-la-mejor-forma-de-extender-el-reino.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "67NMzkBz49QWj3uOMjJKJ5",
    "publishedAt": "2026-08-15T07:18:43.032Z"
   },
   "slug": "plantar-iglesias-la-mejor-forma-de-extender-el-reino",
@@ -14,6 +15,10 @@
    "Plantación de iglesias"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4UI709ynhzi4db6cuhXF1U/7e697c42b4221c926e3587faecd4841e/plantar-iglesias-la-mejor-forma-de-extender-el-reino.jpg",
    "width": 1280,
@@ -244,10 +249,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
   }
  }
 }

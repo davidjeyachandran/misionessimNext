@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:05.289Z\"},\"slug\":\"el-apoyo-tiene-mil-formas\",\"title\":\"El apoyo tiene mil formas\",\"publishDate\":\"2016-02-01T00:12:00.000Z\",\"description\":\"Muchas personas piensan que el apoyo que los misioneros necesitan es meramente financiero, sin embargo ¡es muy diferente!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7KYC3J83COCw9mHRzpDkVE/e186fa0aff49f69c90af55d979bdb8fd/doc-12_7.png\",\"width\":434,\"height\":786,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4LFXTrpc7WWkW1I6mFAm0w",
    "publishedAt": "2026-11-09T10:13:05.289Z"
   },
   "slug": "el-apoyo-tiene-mil-formas",
@@ -10,6 +11,10 @@
   "description": "Muchas personas piensan que el apoyo que los misioneros necesitan es meramente financiero, sin embargo ¡es muy diferente!",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7KYC3J83COCw9mHRzpDkVE/e186fa0aff49f69c90af55d979bdb8fd/doc-12_7.png",
    "width": 434,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros",
-   "title": "Fondos Misioneros"
   }
  }
 }

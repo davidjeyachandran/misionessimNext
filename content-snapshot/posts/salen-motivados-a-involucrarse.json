@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:15.212Z\"},\"slug\":\"salen-motivados-a-involucrarse\",\"title\":\"Salen motivados a involucrarse en las misiones\",\"publishDate\":\"2024-06-25T15:51:04.000Z\",\"description\":\"Impacto Mundial en Ecuador ha hecho 11 Seminarios Internacionales de Misioneros hasta la fecha, y ha crecido la asistencia cada año, y también el impacto en el país.“Como resultado de los seminarios, no solo nuestro equipo de movilizadores y voluntarios creció, sino que también de cada seminario salieron personas con el llamado misionero, otros recibieron\",\"categories\":[\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3bpj2Ui6bMIpNM7kpaYjWc/8d4dd60045de16e74254998ff73cd81b/salen-motivados-a-involucrarse.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "21Wyd4K0AGAZvHXmzIS7d2",
    "publishedAt": "2026-08-15T07:19:15.212Z"
   },
   "slug": "salen-motivados-a-involucrarse",
@@ -13,6 +14,10 @@
    "Llamado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3bpj2Ui6bMIpNM7kpaYjWc/8d4dd60045de16e74254998ff73cd81b/salen-motivados-a-involucrarse.jpg",
    "width": 1280,
@@ -297,10 +302,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

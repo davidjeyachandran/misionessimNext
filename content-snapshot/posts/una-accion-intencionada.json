@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:08.112Z\"},\"slug\":\"una-accion-intencionada\",\"title\":\"Una acción intencionada de autocuidado\",\"publishDate\":\"2024-05-15T22:23:07.000Z\",\"description\":\"Iglesia, misioneros y agencias sabemos del autocuidado, y estamos en el proceso de aplicarlo y/o mejorarlo, para lograr un cumplimiento integral de nuestra misión. Y justamente, como contraparte o complemento al cuidado integral (del misionero), está el “autocuidado”. La tarea de cuidar viene de dos fuentes: exterior e interior. “Hay momentos en nuestras vidas cuando\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Evangelismo, movilización y discipulado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5VRq9kvbcs84OW6c8gpY94/1558d0985d14c76128d348d4840289c8/una-accion-intencionada.jpg\",\"width\":1280,\"height\":672,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:08.112Z\"},\"slug\":\"una-accion-intencionada\",\"title\":\"Una acción intencionada de autocuidado\",\"publishDate\":\"2024-05-15T22:23:07.000Z\",\"description\":\"Iglesia, misioneros y agencias sabemos del autocuidado, y estamos en el proceso de aplicarlo y/o mejorarlo, para lograr un cumplimiento integral de nuestra misión. Y justamente, como contraparte o complemento al cuidado integral (del misionero), está el “autocuidado”. La tarea de cuidar viene de dos fuentes: exterior e interior. “Hay momentos en nuestras vidas cuando\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Evangelismo, movilización y discipulado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2tk3ZHlKuWUJhkRn5LPwME\"},\"slug\":\"/autocuidado\",\"title\":\"Autocuidado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5VRq9kvbcs84OW6c8gpY94/1558d0985d14c76128d348d4840289c8/una-accion-intencionada.jpg\",\"width\":1280,\"height\":672,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "70DDStneWbs3QdKZWJ5qTj",
    "publishedAt": "2026-08-15T07:20:08.112Z"
   },
   "slug": "una-accion-intencionada",
@@ -14,6 +15,10 @@
    "Evangelismo, movilización y discipulado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/autocuidado",
+   "title": "Autocuidado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5VRq9kvbcs84OW6c8gpY94/1558d0985d14c76128d348d4840289c8/una-accion-intencionada.jpg",
    "width": 1280,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/autocuidado",
-   "title": "Autocuidado"
   }
  }
 }

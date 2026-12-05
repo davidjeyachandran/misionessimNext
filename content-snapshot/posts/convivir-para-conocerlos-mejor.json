@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:31.651Z\"},\"slug\":\"convivir-para-conocerlos-mejor\",\"title\":\"Convivir para conocerlos mejor\",\"publishDate\":\"2022-09-01T00:32:00.000Z\",\"description\":\"La cultura es muy importante en las sociedades y está completamente ligada con el idioma, y para compartir la palabra es necesario llegar al corazón de las pers\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/B5lkClteBlox4R78hvUof/132683e742a3ebe8684fa8823179359c/doc-32_3.jpg\",\"width\":479,\"height\":340,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:31.651Z\"},\"slug\":\"convivir-para-conocerlos-mejor\",\"title\":\"Convivir para conocerlos mejor\",\"publishDate\":\"2022-09-01T00:32:00.000Z\",\"description\":\"La cultura es muy importante en las sociedades y está completamente ligada con el idioma, y para compartir la palabra es necesario llegar al corazón de las pers\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/B5lkClteBlox4R78hvUof/132683e742a3ebe8684fa8823179359c/doc-32_3.jpg\",\"width\":479,\"height\":340,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "72Ny3q9JOv7ZwnZm6QiRHb",
    "publishedAt": "2026-09-05T21:17:31.651Z"
   },
   "slug": "convivir-para-conocerlos-mejor",
@@ -10,6 +11,10 @@
   "description": "La cultura es muy importante en las sociedades y está completamente ligada con el idioma, y para compartir la palabra es necesario llegar al corazón de las pers",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/B5lkClteBlox4R78hvUof/132683e742a3ebe8684fa8823179359c/doc-32_3.jpg",
    "width": 479,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

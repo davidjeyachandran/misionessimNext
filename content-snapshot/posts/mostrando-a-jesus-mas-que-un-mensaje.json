@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:17.822Z\"},\"slug\":\"mostrando-a-jesus-mas-que-un-mensaje\",\"title\":\"Mostrando a Jesús más que un mensaje\",\"publishDate\":\"2022-06-02T00:17:00.000Z\",\"description\":\"Los profesionales que contestaron una encuesta con 130 latinos nos cuentan cómo es evangelizar en el trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QztMcJdLSUpxD3MyrBxac/c3d14c050b29fb23619190ecfaa65d04/doc-17_7.jpg\",\"width\":727,\"height\":531,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:17.822Z\"},\"slug\":\"mostrando-a-jesus-mas-que-un-mensaje\",\"title\":\"Mostrando a Jesús más que un mensaje\",\"publishDate\":\"2022-06-02T00:17:00.000Z\",\"description\":\"Los profesionales que contestaron una encuesta con 130 latinos nos cuentan cómo es evangelizar en el trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QztMcJdLSUpxD3MyrBxac/c3d14c050b29fb23619190ecfaa65d04/doc-17_7.jpg\",\"width\":727,\"height\":531,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "596vSBqiBjHuuGVEGp1hcT",
    "publishedAt": "2026-09-03T02:32:17.822Z"
   },
   "slug": "mostrando-a-jesus-mas-que-un-mensaje",
@@ -10,6 +11,10 @@
   "description": "Los profesionales que contestaron una encuesta con 130 latinos nos cuentan cómo es evangelizar en el trabajo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6QztMcJdLSUpxD3MyrBxac/c3d14c050b29fb23619190ecfaa65d04/doc-17_7.jpg",
    "width": 727,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

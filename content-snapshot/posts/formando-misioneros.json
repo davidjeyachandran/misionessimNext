@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:36.367Z\"},\"slug\":\"formando-misioneros\",\"title\":\"Formando misioneros\",\"publishDate\":\"2012-04-01T00:06:00.000Z\",\"description\":\"¡Qué maravillosa tarea es formar vidas! Y cuánto más si podemos enseñarles a que sean vidas que ganen a otros para Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5R9VKQc5hADAFNpN5KqDmI\"},\"slug\":\"/trabajando-con-ninos\",\"title\":\"Trabajando con Niños\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5SJ5XfYeV0JfRJmFgUHueK/b55db158c054aaefa77093f66c652442/doc-6_5.jpg\",\"width\":366,\"height\":279,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6yEdM5fvzqZwW5DZkOsnFw",
    "publishedAt": "2026-11-09T10:10:36.367Z"
   },
   "slug": "formando-misioneros",
@@ -10,6 +11,10 @@
   "description": "¡Qué maravillosa tarea es formar vidas! Y cuánto más si podemos enseñarles a que sean vidas que ganen a otros para Cristo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajando-con-ninos",
+   "title": "Trabajando con Niños"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5SJ5XfYeV0JfRJmFgUHueK/b55db158c054aaefa77093f66c652442/doc-6_5.jpg",
    "width": 366,
@@ -244,10 +249,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajando-con-ninos",
-   "title": "Trabajando con Niños"
   }
  }
 }

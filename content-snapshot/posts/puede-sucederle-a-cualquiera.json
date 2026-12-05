@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:15.362Z\"},\"slug\":\"puede-sucederle-a-cualquiera\",\"title\":\"Puede sucederle a cualquiera\",\"publishDate\":\"2012-10-01T00:12:00.000Z\",\"description\":\"No lo habían notado, pero su esposa empezó a experimentar una serie de dificultades.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/79PjXrIIbZNxSqUTfnsXUx/f6f23e1392d99500a72493e04ec1b062/doc-12_7.jpg\",\"width\":783,\"height\":386,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:15.362Z\"},\"slug\":\"puede-sucederle-a-cualquiera\",\"title\":\"Puede sucederle a cualquiera\",\"publishDate\":\"2012-10-01T00:12:00.000Z\",\"description\":\"No lo habían notado, pero su esposa empezó a experimentar una serie de dificultades.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/79PjXrIIbZNxSqUTfnsXUx/f6f23e1392d99500a72493e04ec1b062/doc-12_7.jpg\",\"width\":783,\"height\":386,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7gbt7f6fs69iWrPw78eGef",
    "publishedAt": "2026-11-09T10:11:15.362Z"
   },
   "slug": "puede-sucederle-a-cualquiera",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:26.692Z\"},\"slug\":\"para-ser-un-plantador-de-iglesia-primero-tienes-que-ser-un-lider-eficaz\",\"title\":\"Para ser un plantador de iglesia, primero tienes que ser un líder eficaz\",\"publishDate\":\"2013-11-01T00:06:00.000Z\",\"description\":\"El misionero debe de compartir con los miembros de la iglesia local que en el momento de madurez espiritual, ellos son quienes estarán a cargo de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1AHeFN72xT7zTQyCHbIv97/add04e347b0f0fb4b54a8a5e9baef209/doc-6_1.jpg\",\"width\":279,\"height\":135,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:26.692Z\"},\"slug\":\"para-ser-un-plantador-de-iglesia-primero-tienes-que-ser-un-lider-eficaz\",\"title\":\"Para ser un plantador de iglesia, primero tienes que ser un líder eficaz\",\"publishDate\":\"2013-11-01T00:06:00.000Z\",\"description\":\"El misionero debe de compartir con los miembros de la iglesia local que en el momento de madurez espiritual, ellos son quienes estarán a cargo de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1AHeFN72xT7zTQyCHbIv97/add04e347b0f0fb4b54a8a5e9baef209/doc-6_1.jpg\",\"width\":279,\"height\":135,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6RMLBtzqc2lqsI5E9VYA3G",
    "publishedAt": "2026-11-09T10:12:26.692Z"
   },
   "slug": "para-ser-un-plantador-de-iglesia-primero-tienes-que-ser-un-lider-eficaz",
@@ -10,6 +11,10 @@
   "description": "El misionero debe de compartir con los miembros de la iglesia local que en el momento de madurez espiritual, ellos son quienes estarán a cargo de la iglesia.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1AHeFN72xT7zTQyCHbIv97/add04e347b0f0fb4b54a8a5e9baef209/doc-6_1.jpg",
    "width": 279,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/liderazgo-y-capacitacion-de-lideres",
-   "title": "Liderazgo Y Capacitación De Líderes"
   }
  }
 }

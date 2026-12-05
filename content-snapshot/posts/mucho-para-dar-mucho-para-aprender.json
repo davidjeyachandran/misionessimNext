@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.550Z\"},\"slug\":\"mucho-para-dar-mucho-para-aprender\",\"title\":\"Mucho para dar, mucho para aprender\",\"publishDate\":\"2013-06-01T00:02:00.000Z\",\"description\":\"Los misioneros latinoamericanos tiene mucho para dar en Asia, dice Diana, líder de los campos en Asia con SIM, y quien trabajó en Latinoamérica durante muchos a\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1YEN5GDABkYW3IEDsu0xsl/f6dd4fb94fffc87f7d16279e2e07d344/doc-2_2.jpg\",\"width\":705,\"height\":541,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.550Z\"},\"slug\":\"mucho-para-dar-mucho-para-aprender\",\"title\":\"Mucho para dar, mucho para aprender\",\"publishDate\":\"2013-06-01T00:02:00.000Z\",\"description\":\"Los misioneros latinoamericanos tiene mucho para dar en Asia, dice Diana, líder de los campos en Asia con SIM, y quien trabajó en Latinoamérica durante muchos a\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1YEN5GDABkYW3IEDsu0xsl/f6dd4fb94fffc87f7d16279e2e07d344/doc-2_2.jpg\",\"width\":705,\"height\":541,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "46oiF4nkzJ7cJQqSskypy1",
    "publishedAt": "2026-11-21T07:52:25.550Z"
   },
   "slug": "mucho-para-dar-mucho-para-aprender",
@@ -10,6 +11,10 @@
   "description": "Los misioneros latinoamericanos tiene mucho para dar en Asia, dice Diana, líder de los campos en Asia con SIM, y quien trabajó en Latinoamérica durante muchos a",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1YEN5GDABkYW3IEDsu0xsl/f6dd4fb94fffc87f7d16279e2e07d344/doc-2_2.jpg",
    "width": 705,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
   }
  }
 }

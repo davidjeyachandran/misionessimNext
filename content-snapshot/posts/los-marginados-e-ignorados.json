@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:11.959Z\"},\"slug\":\"los-marginados-e-ignorados\",\"title\":\"Los marginados e ignorados\",\"publishDate\":\"2024-09-01T00:05:00.000Z\",\"description\":\"SIM surgió como asociación misionera y sigue sirviendo con el enfoque a grupos no alcanzados desde hace ya 131 años.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3LvJLnXpaOASlwcATQd9Q6/aa4d1e116f691067128c77ba868e903d/doc-5_4.jpg\",\"width\":447,\"height\":430,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4OYyjOG9bH9XPtQztVlS3V",
    "publishedAt": "2026-10-06T07:32:11.959Z"
   },
   "slug": "los-marginados-e-ignorados",
@@ -10,6 +11,10 @@
   "description": "SIM surgió como asociación misionera y sigue sirviendo con el enfoque a grupos no alcanzados desde hace ya 131 años.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3LvJLnXpaOASlwcATQd9Q6/aa4d1e116f691067128c77ba868e903d/doc-5_4.jpg",
    "width": 447,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

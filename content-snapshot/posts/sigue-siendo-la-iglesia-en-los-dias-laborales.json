@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:10.544Z\"},\"slug\":\"sigue-siendo-la-iglesia-en-los-dias-laborales\",\"title\":\"Sigue siendo la Iglesia en los días laborales\",\"publishDate\":\"2022-06-02T00:04:00.000Z\",\"description\":\"Usamos el término “Iglesia dispersa” para referirnos a los discípulos de Cristo esparcidos por toda la sociedad y especialmente en el trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rzSOgAcXo0GMgJGNv2xbM/8048d09313ec0f469b28789e4e493930/doc-4_5.jpg\",\"width\":413,\"height\":329,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:10.544Z\"},\"slug\":\"sigue-siendo-la-iglesia-en-los-dias-laborales\",\"title\":\"Sigue siendo la Iglesia en los días laborales\",\"publishDate\":\"2022-06-02T00:04:00.000Z\",\"description\":\"Usamos el término “Iglesia dispersa” para referirnos a los discípulos de Cristo esparcidos por toda la sociedad y especialmente en el trabajo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rzSOgAcXo0GMgJGNv2xbM/8048d09313ec0f469b28789e4e493930/doc-4_5.jpg\",\"width\":413,\"height\":329,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4fC9ioExvu0rq7r8jzhBON",
    "publishedAt": "2026-09-03T02:32:10.544Z"
   },
   "slug": "sigue-siendo-la-iglesia-en-los-dias-laborales",
@@ -10,6 +11,10 @@
   "description": "Usamos el término “Iglesia dispersa” para referirnos a los discípulos de Cristo esparcidos por toda la sociedad y especialmente en el trabajo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1rzSOgAcXo0GMgJGNv2xbM/8048d09313ec0f469b28789e4e493930/doc-4_5.jpg",
    "width": 413,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

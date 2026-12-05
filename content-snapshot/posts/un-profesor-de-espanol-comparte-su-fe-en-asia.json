@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:32.160Z\"},\"slug\":\"un-profesor-de-espanol-comparte-su-fe-en-asia\",\"title\":\"Un profesor de español comparte su fe en Asia\",\"publishDate\":\"2022-06-02T00:40:00.000Z\",\"description\":\"La forma en que un creyente puede compartir sobre Jesús en su centro laboral es diferente dependiendo de cada profesión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4iM229zljqDmem4O3k3aKr/ae44d215eaf978975ab0c41c4ec017c1/doc-40_4.jpg\",\"width\":235,\"height\":232,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:32.160Z\"},\"slug\":\"un-profesor-de-espanol-comparte-su-fe-en-asia\",\"title\":\"Un profesor de español comparte su fe en Asia\",\"publishDate\":\"2022-06-02T00:40:00.000Z\",\"description\":\"La forma en que un creyente puede compartir sobre Jesús en su centro laboral es diferente dependiendo de cada profesión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4iM229zljqDmem4O3k3aKr/ae44d215eaf978975ab0c41c4ec017c1/doc-40_4.jpg\",\"width\":235,\"height\":232,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4ioqOfOKjP5xbXupzLnPj2",
    "publishedAt": "2026-09-03T02:32:32.160Z"
   },
   "slug": "un-profesor-de-espanol-comparte-su-fe-en-asia",
@@ -10,6 +11,10 @@
   "description": "La forma en que un creyente puede compartir sobre Jesús en su centro laboral es diferente dependiendo de cada profesión.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4iM229zljqDmem4O3k3aKr/ae44d215eaf978975ab0c41c4ec017c1/doc-40_4.jpg",
    "width": 235,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:27:27.022Z\"},\"slug\":\"con-el-corazon-dispuesto-y-los-pies-en-movimiento\",\"title\":\"Con el corazón dispuesto y los pies en movimiento\",\"publishDate\":\"2026-06-01T00:17:00.000Z\",\"description\":\"Cuando Pablo respondió al llamado macedónico, lo hizo con rapidez y decisión. Probablemente porque ya estaba en misión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GWfwvBSSFSNkcgh9XvG15/6f80b7626d1dfcf202d61fd635f7a20d/doc-17_5.jpg\",\"width\":729,\"height\":470,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3PMeOQ5L5uYY1cC14WXx50",
    "publishedAt": "2026-08-22T10:27:27.022Z"
   },
   "slug": "con-el-corazon-dispuesto-y-los-pies-en-movimiento",
@@ -10,6 +11,10 @@
   "description": "Cuando Pablo respondió al llamado macedónico, lo hizo con rapidez y decisión. Probablemente porque ya estaba en misión.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2GWfwvBSSFSNkcgh9XvG15/6f80b7626d1dfcf202d61fd635f7a20d/doc-17_5.jpg",
    "width": 729,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

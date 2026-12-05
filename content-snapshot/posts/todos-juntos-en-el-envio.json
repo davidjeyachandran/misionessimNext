@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:15.592Z\"},\"slug\":\"todos-juntos-en-el-envio\",\"title\":\"Todos Juntos en el Envío\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"La Iglesia Enviando Juntamente con la Agencia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4lETZEjpZJqn4uIb4Yd5Gz/1de26b76ba58ffb73dddcff33fff3a42/pexels-fauxels-3184398.jpg\",\"width\":6000,\"height\":3887,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "SVE39DKAo0ZjX31QQpylS",
    "publishedAt": "2025-08-09T00:01:15.592Z"
   },
   "slug": "todos-juntos-en-el-envio",
@@ -10,6 +11,10 @@
   "description": "La Iglesia Enviando Juntamente con la Agencia",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4lETZEjpZJqn4uIb4Yd5Gz/1de26b76ba58ffb73dddcff33fff3a42/pexels-fauxels-3184398.jpg",
    "width": 6000,
@@ -382,10 +387,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alianzas-estrategicas",
-   "title": "Alianzas Estratégicas"
   }
  }
 }

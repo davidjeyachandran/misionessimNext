@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:31.200Z\"},\"slug\":\"las-consecuencias-y-necesidades-en-zona-de-conflicto\",\"title\":\"Las consecuencias y necesidades en zona de conflicto\",\"publishDate\":\"2010-04-01T00:02:00.000Z\",\"description\":\"Los niños son las principales víctimas de la tragedia, pues “ven su mundo derrumbarse, perdieron a sus parientes, casa, amigos; perdieron la referencia de todo \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EqEO7JcgCHzA1rU4IeRis/bf9846bdde08841253811f1ae89267d9/doc-2_4.jpg\",\"width\":299,\"height\":198,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:31.200Z\"},\"slug\":\"las-consecuencias-y-necesidades-en-zona-de-conflicto\",\"title\":\"Las consecuencias y necesidades en zona de conflicto\",\"publishDate\":\"2010-04-01T00:02:00.000Z\",\"description\":\"Los niños son las principales víctimas de la tragedia, pues “ven su mundo derrumbarse, perdieron a sus parientes, casa, amigos; perdieron la referencia de todo \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EqEO7JcgCHzA1rU4IeRis/bf9846bdde08841253811f1ae89267d9/doc-2_4.jpg\",\"width\":299,\"height\":198,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6P3s06P6kNd3g9HqgIAFpQ",
    "publishedAt": "2026-11-09T10:08:31.200Z"
   },
   "slug": "las-consecuencias-y-necesidades-en-zona-de-conflicto",
@@ -10,6 +11,10 @@
   "description": "Los niños son las principales víctimas de la tragedia, pues “ven su mundo derrumbarse, perdieron a sus parientes, casa, amigos; perdieron la referencia de todo ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-en-zonas-de-conflicto",
+   "title": "Misiones en zonas de conflicto"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4EqEO7JcgCHzA1rU4IeRis/bf9846bdde08841253811f1ae89267d9/doc-2_4.jpg",
    "width": 299,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-en-zonas-de-conflicto",
-   "title": "Misiones en zonas de conflicto"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:13:05.765Z\"},\"slug\":\"cakes-misioneros\",\"title\":\"Cakes misioneros\",\"publishDate\":\"2016-02-01T00:18:00.000Z\",\"description\":\"En el Norte de Londres en el año 1996 tuve la oportunidad de predicar en una pequeña, pero entusiasta y misionera iglesia bautista.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4dfMIElcTDO6mY9OaLXiXC\"},\"slug\":\"/fondos-misioneros\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4nVLHGYsdKgtWxyqS7dILi/be9ad4ee1e47196df97132d4173f6a87/doc-18_4.png\",\"width\":1426,\"height\":586,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2TCtPWymlB54GssOZodz9l",
    "publishedAt": "2026-11-09T10:13:05.765Z"
   },
   "slug": "cakes-misioneros",
@@ -10,6 +11,10 @@
   "description": "En el Norte de Londres en el año 1996 tuve la oportunidad de predicar en una pequeña, pero entusiasta y misionera iglesia bautista.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4nVLHGYsdKgtWxyqS7dILi/be9ad4ee1e47196df97132d4173f6a87/doc-18_4.png",
    "width": 1426,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros",
-   "title": "Fondos Misioneros"
   }
  }
 }

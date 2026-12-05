@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:38.871Z\"},\"slug\":\"tu-hogar-cambia\",\"title\":\"Tu \\\"hogar\\\" cambia\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una conversación con Edgard Rueda Miranda, director de Jibacam\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7AOq0u7Lr6T0q9gWIMg7Gl/50436e2b20b904bef9453fd91a59dc21/regresoacasavamosdic23-pdf.png\",\"width\":298,\"height\":364,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:38.871Z\"},\"slug\":\"tu-hogar-cambia\",\"title\":\"Tu \\\"hogar\\\" cambia\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Una conversación con Edgard Rueda Miranda, director de Jibacam\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7AOq0u7Lr6T0q9gWIMg7Gl/50436e2b20b904bef9453fd91a59dc21/regresoacasavamosdic23-pdf.png\",\"width\":298,\"height\":364,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4bhsQwsW5y9G4XOPyegcVQ",
    "publishedAt": "2025-08-08T23:39:38.871Z"
   },
   "slug": "tu-hogar-cambia",

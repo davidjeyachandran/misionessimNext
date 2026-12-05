@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:26.876Z\"},\"slug\":\"me-tomo-ocho-anos-entender-y-aceptar-la-soberania-de-dios\",\"title\":\"Me tomó ocho años entender y aceptar la soberanía de Dios \",\"publishDate\":\"2023-01-31T00:00:00.000Z\",\"description\":\"Didi es una misionera colombiana que estaba sirviendo en la India hasta que recibió la noticia del grave estado de su madre y tuvo que regresar a su patria tan pronto como pudo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UuNdlNW5SFwEl2gLZInlB/a9da5d891b651117406bb379af2fc96b/pexels-pramod-tiwari-14955236.jpeg\",\"width\":800,\"height\":491,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:09:26.876Z\"},\"slug\":\"me-tomo-ocho-anos-entender-y-aceptar-la-soberania-de-dios\",\"title\":\"Me tomó ocho años entender y aceptar la soberanía de Dios \",\"publishDate\":\"2023-01-31T00:00:00.000Z\",\"description\":\"Didi es una misionera colombiana que estaba sirviendo en la India hasta que recibió la noticia del grave estado de su madre y tuvo que regresar a su patria tan pronto como pudo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UuNdlNW5SFwEl2gLZInlB/a9da5d891b651117406bb379af2fc96b/pexels-pramod-tiwari-14955236.jpeg\",\"width\":800,\"height\":491,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7D5607soHI2xGTaOHyjyV2",
    "publishedAt": "2025-08-09T01:09:26.876Z"
   },
   "slug": "me-tomo-ocho-anos-entender-y-aceptar-la-soberania-de-dios",
@@ -10,6 +11,10 @@
   "description": "Didi es una misionera colombiana que estaba sirviendo en la India hasta que recibió la noticia del grave estado de su madre y tuvo que regresar a su patria tan pronto como pudo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4UuNdlNW5SFwEl2gLZInlB/a9da5d891b651117406bb379af2fc96b/pexels-pramod-tiwari-14955236.jpeg",
    "width": 800,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

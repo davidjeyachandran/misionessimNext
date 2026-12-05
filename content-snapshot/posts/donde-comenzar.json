@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:52.732Z\"},\"slug\":\"donde-comenzar\",\"title\":\"¿Dónde comenzar?\",\"publishDate\":\"2010-08-01T00:04:00.000Z\",\"description\":\"Si crees que Dios te está llamando para ser un biocupacional y no sabes qué hacer, considera estas ideas prácticas que te ayudarán a dar los primeros pasos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5i9JlLhQ4OuFh59Id7owMj/c03e7fcf187f67ee192e8270f6bb7f13/doc-4_3.jpg\",\"width\":557,\"height\":388,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:52.732Z\"},\"slug\":\"donde-comenzar\",\"title\":\"¿Dónde comenzar?\",\"publishDate\":\"2010-08-01T00:04:00.000Z\",\"description\":\"Si crees que Dios te está llamando para ser un biocupacional y no sabes qué hacer, considera estas ideas prácticas que te ayudarán a dar los primeros pasos:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5i9JlLhQ4OuFh59Id7owMj/c03e7fcf187f67ee192e8270f6bb7f13/doc-4_3.jpg\",\"width\":557,\"height\":388,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "nxeZFBJUS63P7KBlsdgZP",
    "publishedAt": "2026-11-09T10:08:52.732Z"
   },
   "slug": "donde-comenzar",
@@ -10,6 +11,10 @@
   "description": "Si crees que Dios te está llamando para ser un biocupacional y no sabes qué hacer, considera estas ideas prácticas que te ayudarán a dar los primeros pasos:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5i9JlLhQ4OuFh59Id7owMj/c03e7fcf187f67ee192e8270f6bb7f13/doc-4_3.jpg",
    "width": 557,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/biocupacionales",
-   "title": "Biocupacionales"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:56:24.490Z\"},\"slug\":\"los-traductores-tienen-muchos-roles\",\"title\":\"Los traductores tienen muchos roles\",\"publishDate\":\"2020-11-02T00:00:00.000Z\",\"description\":\"Cuando te lanzas al campo de la traducción bíblica debes ser consciente de que no solo serás un traductor; en realidad, te está comprometiendo a asumir diferentes “personalidades”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3AH08KIHkX9cEIKXDCtsMs\"},\"slug\":\"/traduccion-bibilica\",\"title\":\"Traducción Biblica\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2DOfGlXCXcPjaoCPGE4Zw2/cdb51dc7d29ed6ed7ec8ddcdee3bf355/traductores.jpg\",\"width\":1234,\"height\":800,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-11/los-traductores-tienen-muchos-roles\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "2xHyb5xUDQg3JRm1UOkQMa",
    "publishedAt": "2025-04-20T10:56:24.490Z"
   },
   "slug": "los-traductores-tienen-muchos-roles",
@@ -10,6 +11,10 @@
   "description": "Cuando te lanzas al campo de la traducción bíblica debes ser consciente de que no solo serás un traductor; en realidad, te está comprometiendo a asumir diferentes “personalidades”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/traduccion-bibilica",
+   "title": "Traducción Biblica"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2DOfGlXCXcPjaoCPGE4Zw2/cdb51dc7d29ed6ed7ec8ddcdee3bf355/traductores.jpg",
    "width": 1234,
@@ -120,10 +125,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/traduccion-bibilica",
-   "title": "Traducción Biblica"
   }
  }
 }

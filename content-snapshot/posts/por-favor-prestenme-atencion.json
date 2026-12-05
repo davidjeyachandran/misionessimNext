@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:02.075Z\"},\"slug\":\"por-favor-prestenme-atencion\",\"title\":\"¡Por favor, préstenme atención!\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Cuando un joven está herido o se ha decepcionado por sus autoridades, estos pueden presentar alguno de estos comportamientos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6hKMPulN4rk1e7ftDQ5jD8/d636a2aef2d4ad8729171754c69ae52c/window-view-1081788_1920.jpg\",\"width\":1920,\"height\":1281,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/por-favor-prestenme-atencion\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:02.075Z\"},\"slug\":\"por-favor-prestenme-atencion\",\"title\":\"¡Por favor, préstenme atención!\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Cuando un joven está herido o se ha decepcionado por sus autoridades, estos pueden presentar alguno de estos comportamientos:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6hKMPulN4rk1e7ftDQ5jD8/d636a2aef2d4ad8729171754c69ae52c/window-view-1081788_1920.jpg\",\"width\":1920,\"height\":1281,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/por-favor-prestenme-atencion\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "4zzC18X5PDlUQfImNuyc5P",
    "publishedAt": "2025-08-08T23:25:02.075Z"
   },
   "slug": "por-favor-prestenme-atencion",
@@ -10,6 +11,10 @@
   "description": "Cuando un joven está herido o se ha decepcionado por sus autoridades, estos pueden presentar alguno de estos comportamientos:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6hKMPulN4rk1e7ftDQ5jD8/d636a2aef2d4ad8729171754c69ae52c/window-view-1081788_1920.jpg",
    "width": 1920,
@@ -303,10 +308,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:10.684Z\"},\"slug\":\"una-fiesta-misionera\",\"title\":\"Una fiesta misionera para alcanzar a las naciones\",\"publishDate\":\"2024-06-25T15:41:53.000Z\",\"description\":\"“Era una fiesta en donde la mayoría de las veces logramos involucrar a toda la iglesia, El sentimiento de fiesta era maravilloso, porque no solo lo veíamos, sino sentíamos”, dijo Karla Coronado, guatemalteca, sirviendo con Light for the future. Al solo leer la palabra “fiesta”, se nos transmite la idea de una celebración grande que\",\"categories\":[\"conferencia misionera\",\"Iglesia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/0khNyCG6jnlkCgMjVPpF5/ec8d748f8e2dfc449f788db8eaa74a65/una-fiesta-misionera.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "53wdFVEhohzPvvi2e8zYAY",
    "publishedAt": "2026-08-15T07:20:10.684Z"
   },
   "slug": "una-fiesta-misionera",
@@ -13,6 +14,10 @@
    "Iglesia"
   ],
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/0khNyCG6jnlkCgMjVPpF5/ec8d748f8e2dfc449f788db8eaa74a65/una-fiesta-misionera.jpg",
    "width": 1280,
@@ -233,10 +238,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:17.688Z\"},\"slug\":\"caracteristicas-de-un-noviazgo-saludable\",\"title\":\"Características de un noviazgo saludable\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Las citas son difíciles a cualquier edad, aunque tal vez no podamos hacerle realidad todos sus sueños maritales, podemos darle una mejor alternativa: Aliento, orientación y sugerencias para ayudarle a mejorar un poco su vida sentimental.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2o1AFbbO886JzuYbGAiPWy/224f28c9cf59066911f3cf58f6d10413/misioneros_chilenos.jpeg\",\"width\":257,\"height\":296,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:17.688Z\"},\"slug\":\"caracteristicas-de-un-noviazgo-saludable\",\"title\":\"Características de un noviazgo saludable\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"Las citas son difíciles a cualquier edad, aunque tal vez no podamos hacerle realidad todos sus sueños maritales, podemos darle una mejor alternativa: Aliento, orientación y sugerencias para ayudarle a mejorar un poco su vida sentimental.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2o1AFbbO886JzuYbGAiPWy/224f28c9cf59066911f3cf58f6d10413/misioneros_chilenos.jpeg\",\"width\":257,\"height\":296,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "zjVoqMvGGBt0HWrKmW8QH",
    "publishedAt": "2025-08-08T23:21:17.688Z"
   },
   "slug": "caracteristicas-de-un-noviazgo-saludable",
@@ -10,6 +11,10 @@
   "description": "Las citas son difíciles a cualquier edad, aunque tal vez no podamos hacerle realidad todos sus sueños maritales, podemos darle una mejor alternativa: Aliento, orientación y sugerencias para ayudarle a mejorar un poco su vida sentimental.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2o1AFbbO886JzuYbGAiPWy/224f28c9cf59066911f3cf58f6d10413/misioneros_chilenos.jpeg",
    "width": 257,
@@ -254,10 +259,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
   }
  }
 }

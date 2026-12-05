@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:41.707Z\"},\"slug\":\"princesa-rescatada\",\"title\":\"Princesa rescatada\",\"publishDate\":\"2013-03-01T00:09:00.000Z\",\"description\":\"Le pregunté a Dios donde estaba cuando estaba en esa caja de carga escapando de China.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3I0EeyhIaBAye1JjcN0ENv/dd2cdc714debe418c7bad5e71be5dfbb/doc-9_2.jpg\",\"width\":323,\"height\":414,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:41.707Z\"},\"slug\":\"princesa-rescatada\",\"title\":\"Princesa rescatada\",\"publishDate\":\"2013-03-01T00:09:00.000Z\",\"description\":\"Le pregunté a Dios donde estaba cuando estaba en esa caja de carga escapando de China.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3I0EeyhIaBAye1JjcN0ENv/dd2cdc714debe418c7bad5e71be5dfbb/doc-9_2.jpg\",\"width\":323,\"height\":414,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7k7oNAfReyUr5fcOzmZP1q",
    "publishedAt": "2026-11-09T10:11:41.707Z"
   },
   "slug": "princesa-rescatada",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:32.829Z\"},\"slug\":\"5-caracteristicas-de-una-familia-en-mision\",\"title\":\"5 características de una familia en misión\",\"publishDate\":\"2020-02-03T17:12:02.000Z\",\"description\":\"Ser una familia en misión se trata de vivir en familia mientras caminamos cerca con Jesús e invitamos a otros a unirse mientras lo seguimos. Las familias en misión comparten varias características básicas: 1. Las comidas tienen más rostros nuevos: A veces recibimos a otras personas de la comunidad, a los artistas con los que\",\"categories\":[\"Familia\",\"Niños, adolescentes y jóvenes\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2afNLcfBlzM3M1B7Ac46Uh/8d9d839aab5f6385b871813183ee06d2/pexels-august-de-richelieu-4259138.jpg\",\"width\":1500,\"height\":1001,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/5-caracteristicas-de-una-familia-en-mision\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:32.829Z\"},\"slug\":\"5-caracteristicas-de-una-familia-en-mision\",\"title\":\"5 características de una familia en misión\",\"publishDate\":\"2020-02-03T17:12:02.000Z\",\"description\":\"Ser una familia en misión se trata de vivir en familia mientras caminamos cerca con Jesús e invitamos a otros a unirse mientras lo seguimos. Las familias en misión comparten varias características básicas: 1. Las comidas tienen más rostros nuevos: A veces recibimos a otras personas de la comunidad, a los artistas con los que\",\"categories\":[\"Familia\",\"Niños, adolescentes y jóvenes\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2afNLcfBlzM3M1B7Ac46Uh/8d9d839aab5f6385b871813183ee06d2/pexels-august-de-richelieu-4259138.jpg\",\"width\":1500,\"height\":1001,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/5-caracteristicas-de-una-familia-en-mision\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "2rz1jFtl8Qsarluip1ccDX",
    "publishedAt": "2026-08-15T07:13:32.829Z"
   },
   "slug": "5-caracteristicas-de-una-familia-en-mision",
@@ -14,6 +15,10 @@
    "Vida espiritual"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2afNLcfBlzM3M1B7Ac46Uh/8d9d839aab5f6385b871813183ee06d2/pexels-august-de-richelieu-4259138.jpg",
    "width": 1500,
@@ -242,10 +247,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familias-misioneras",
-   "title": "Familias Misioneras"
   }
  }
 }

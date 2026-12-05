@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:52.332Z\"},\"slug\":\"mas-multiculturales-que-nunca\",\"title\":\"Más multiculturales que nunca\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Con el objetivo de llegar a un grupo hindú no alcanzado, un equipo de tres sudamericanos, cuatro indios y dos europeas se instalaron en Asia y con todas sus lenguas, contextos y costumbres diferentes, se volvió todo un desafío y los problemas no tardaron en aparecer dentro de este equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MEYe2wN3evTKAMGE4cHJo/3546b128709e9ec426ea8bcdf03bcbab/mi15.png\",\"width\":437,\"height\":315,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/mas-multiculturales-que-nunca\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:52.332Z\"},\"slug\":\"mas-multiculturales-que-nunca\",\"title\":\"Más multiculturales que nunca\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Con el objetivo de llegar a un grupo hindú no alcanzado, un equipo de tres sudamericanos, cuatro indios y dos europeas se instalaron en Asia y con todas sus lenguas, contextos y costumbres diferentes, se volvió todo un desafío y los problemas no tardaron en aparecer dentro de este equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MEYe2wN3evTKAMGE4cHJo/3546b128709e9ec426ea8bcdf03bcbab/mi15.png\",\"width\":437,\"height\":315,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/mas-multiculturales-que-nunca\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1DYdJJ6fqUdoRE90w6wEXD",
    "publishedAt": "2025-08-08T23:20:52.332Z"
   },
   "slug": "mas-multiculturales-que-nunca",
@@ -10,6 +11,10 @@
   "description": "Con el objetivo de llegar a un grupo hindú no alcanzado, un equipo de tres sudamericanos, cuatro indios y dos europeas se instalaron en Asia y con todas sus lenguas, contextos y costumbres diferentes, se volvió todo un desafío y los problemas no tardaron en aparecer dentro de este equipo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4MEYe2wN3evTKAMGE4cHJo/3546b128709e9ec426ea8bcdf03bcbab/mi15.png",
    "width": 437,
@@ -96,10 +101,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

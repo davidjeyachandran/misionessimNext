@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:19.101Z\"},\"slug\":\"influencer-rapero-freestyler-y-pastor\",\"title\":\"Influencer: rapero, freestyler y pastor\",\"publishDate\":\"2024-03-12T00:00:00.000Z\",\"description\":\"\\\"Los influencers de afuera, no cristianos, se sienten con el derecho de poder opinar y comentar sin ningún filtro quizá, pero el cristiano que tiene un espacio en redes sociales no debería ser así, deberíamos asumir con responsabilidad aquello que vamos a expresar, comentar y compartir, porque en vez de ser de bendición podríamos terminar siendo piedra de tropiezo\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3eRItQKUt2OQrz3J0uUXbT/8d8ed9d2c2b2c1dfb8e2dd5b2d9cd3b5/influencersvamosmar24-pdf.png\",\"width\":563,\"height\":581,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:19.101Z\"},\"slug\":\"influencer-rapero-freestyler-y-pastor\",\"title\":\"Influencer: rapero, freestyler y pastor\",\"publishDate\":\"2024-03-12T00:00:00.000Z\",\"description\":\"\\\"Los influencers de afuera, no cristianos, se sienten con el derecho de poder opinar y comentar sin ningún filtro quizá, pero el cristiano que tiene un espacio en redes sociales no debería ser así, deberíamos asumir con responsabilidad aquello que vamos a expresar, comentar y compartir, porque en vez de ser de bendición podríamos terminar siendo piedra de tropiezo\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3eRItQKUt2OQrz3J0uUXbT/8d8ed9d2c2b2c1dfb8e2dd5b2d9cd3b5/influencersvamosmar24-pdf.png\",\"width\":563,\"height\":581,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6ICKouvLItcf7uQkTOUOh1",
    "publishedAt": "2025-03-15T05:13:19.101Z"
   },
   "slug": "influencer-rapero-freestyler-y-pastor",
@@ -10,6 +11,10 @@
   "description": "\"Los influencers de afuera, no cristianos, se sienten con el derecho de poder opinar y comentar sin ningún filtro quizá, pero el cristiano que tiene un espacio en redes sociales no debería ser así, deberíamos asumir con responsabilidad aquello que vamos a expresar, comentar y compartir, porque en vez de ser de bendición podríamos terminar siendo piedra de tropiezo\".",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3eRItQKUt2OQrz3J0uUXbT/8d8ed9d2c2b2c1dfb8e2dd5b2d9cd3b5/influencersvamosmar24-pdf.png",
    "width": 563,
@@ -166,10 +171,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

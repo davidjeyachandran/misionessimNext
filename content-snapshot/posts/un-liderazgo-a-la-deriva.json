@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:49.354Z\"},\"slug\":\"un-liderazgo-a-la-deriva\",\"title\":\"Un liderazgo a la deriva\",\"publishDate\":\"2023-03-01T00:23:00.000Z\",\"description\":\"¿Por qué no se notan sus limitaciones? ¿Por qué alguien no interviene y reemplaza al CEO o al jefe de sección, especialmente si no están haciendo su trabajo?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5waRR8gxwPwLUlWQLy0ScV/6a1f369c9c581e88947add09c7d59d20/doc-23_4.jpg\",\"width\":409,\"height\":167,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "BUAmR5WUD9XVyFFImYTr1",
    "publishedAt": "2026-09-13T11:15:49.354Z"
   },
   "slug": "un-liderazgo-a-la-deriva",
@@ -10,6 +11,10 @@
   "description": "¿Por qué no se notan sus limitaciones? ¿Por qué alguien no interviene y reemplaza al CEO o al jefe de sección, especialmente si no están haciendo su trabajo?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5waRR8gxwPwLUlWQLy0ScV/6a1f369c9c581e88947add09c7d59d20/doc-23_4.jpg",
    "width": 409,
@@ -328,10 +333,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

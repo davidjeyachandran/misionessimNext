@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:18.003Z\"},\"slug\":\"unidos-por-la-mision\",\"title\":\"Unidos por la misión\",\"publishDate\":\"2022-12-01T00:19:00.000Z\",\"description\":\"Roger Vergara, pastor de ACYM Pueblo Libre, nos comparte algunos pasos para formar un grupo como NED Global.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3DQVIaPBuHvHBOV2nNdNM/0e1adccdf40c8b5cffe18c446e03cb54/doc-19_3.jpg\",\"width\":311,\"height\":242,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:18.003Z\"},\"slug\":\"unidos-por-la-mision\",\"title\":\"Unidos por la misión\",\"publishDate\":\"2022-12-01T00:19:00.000Z\",\"description\":\"Roger Vergara, pastor de ACYM Pueblo Libre, nos comparte algunos pasos para formar un grupo como NED Global.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3DQVIaPBuHvHBOV2nNdNM/0e1adccdf40c8b5cffe18c446e03cb54/doc-19_3.jpg\",\"width\":311,\"height\":242,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2boDegIhna3ngawR4LFnIC",
    "publishedAt": "2026-09-13T11:15:18.003Z"
   },
   "slug": "unidos-por-la-mision",

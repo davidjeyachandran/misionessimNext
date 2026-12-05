@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:09.896Z\"},\"slug\":\"deja-que-la-iglesia-sea-parte\",\"title\":\"Deja que la iglesia sea parte\",\"publishDate\":\"2021-08-01T00:00:00.000Z\",\"description\":\"Al recibir una invitación para evangelizar y ayudar en la construcción de un templo en Matarani, Perú, Job Vargas, pastor y movilizador en Bolivia, comenzó a comunicar a las iglesias sobre el proyecto. Buscaba jóvenes con carga misionera y que querían ser capacitados para más adelante.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KcBVZyzOAhjZsbsxziuEA\"},\"slug\":\"/la-movilizacion-es-discipulado\",\"title\":\"La movilización es discipulado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5V4rDfCm39HdObA3oturtD/ee55bad8a8406336b85197e202768122/screenshot_2021-09-17_at_17-27-55_movilizacionesdiscipuladovamosjago21_pdf.png\",\"width\":422,\"height\":420,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1J7ELt5p8GJlHFXE6kxpOo",
    "publishedAt": "2025-08-08T23:30:09.896Z"
   },
   "slug": "deja-que-la-iglesia-sea-parte",
@@ -10,6 +11,10 @@
   "description": "Al recibir una invitación para evangelizar y ayudar en la construcción de un templo en Matarani, Perú, Job Vargas, pastor y movilizador en Bolivia, comenzó a comunicar a las iglesias sobre el proyecto. Buscaba jóvenes con carga misionera y que querían ser capacitados para más adelante.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-es-discipulado",
+   "title": "La movilización es discipulado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5V4rDfCm39HdObA3oturtD/ee55bad8a8406336b85197e202768122/screenshot_2021-09-17_at_17-27-55_movilizacionesdiscipuladovamosjago21_pdf.png",
    "width": 422,
@@ -180,10 +185,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-movilizacion-es-discipulado",
-   "title": "La movilización es discipulado"
   }
  }
 }

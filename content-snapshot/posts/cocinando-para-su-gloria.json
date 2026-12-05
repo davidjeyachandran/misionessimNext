@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:18.194Z\"},\"slug\":\"cocinando-para-su-gloria\",\"title\":\"Cocinando para  Su gloria\",\"publishDate\":\"2021-06-01T22:20:54.000Z\",\"description\":\"Para los hindúes, la cocina es algo sagrado y ritual. Desde la antigüedad, la gastronomía ha sido una vía para venerar a sus dioses y reconfortar el alma y el cuerpo de los seres humanos. Soy chef de profesión y discípulo de Cristo por redención. Cuando Dios me llamó a la India, pensé que tenía\",\"categories\":[\"Misiones transculturales\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/hOEK3KAtdxy211U1D2Eqd/1d587cc0fb74fc50dcb59205e73eee3c/cocinando-para-su-gloria.jpg\",\"width\":1279,\"height\":713,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1ooKlGytAUqZyLowWrtHqF",
    "publishedAt": "2026-08-15T07:14:18.194Z"
   },
   "slug": "cocinando-para-su-gloria",
@@ -14,6 +15,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/hOEK3KAtdxy211U1D2Eqd/1d587cc0fb74fc50dcb59205e73eee3c/cocinando-para-su-gloria.jpg",
    "width": 1279,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

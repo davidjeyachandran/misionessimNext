@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:55:27.855Z\"},\"slug\":\"solucionando-obstaculos-en-la-iglesia\",\"title\":\"Solucionando obstáculos en la Iglesia\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Siempre hay problemas comunes entre los pastores y hermanos; he aquí unas soluciones prácticas para mantener la comunión dentro de la Iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QHiRMERSeRRk0Xsvhr5Rf/e39968b0a781c61a276c7a7398d2d1c5/pexels-andrea-piacquadio-3763878.jpg\",\"width\":7680,\"height\":5120,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5uO0vFnHBctOY8l0eViDkU",
    "publishedAt": "2025-08-09T00:55:27.855Z"
   },
   "slug": "solucionando-obstaculos-en-la-iglesia",
@@ -10,10 +11,6 @@
   "description": "Siempre hay problemas comunes entre los pastores y hermanos; he aquí unas soluciones prácticas para mantener la comunión dentro de la Iglesia.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6QHiRMERSeRRk0Xsvhr5Rf/e39968b0a781c61a276c7a7398d2d1c5/pexels-andrea-piacquadio-3763878.jpg",
    "width": 7680,
@@ -104,6 +101,10 @@
      ]
     }
    }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

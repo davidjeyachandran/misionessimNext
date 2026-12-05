@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:31.424Z\"},\"slug\":\"el-bizcocho-de-la-tia-hilda-y-las-limitaciones-de-la-ciencia\",\"title\":\"El bizcocho de la tía Hilda y las limitaciones de la ciencia\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Imagina que mi tía Matilda ha horneado un bizcocho, y se lo entregamos a un grupo de los mejores científicos mundiales para que lo analicen.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NX9fH6qqRyyrt7D1XzFZA/f0f498615f21fedce10fe87ef84e38c6/screenshot_2021-11-02_at_15-39-30_apolgeticavamosoct21_pdf.png\",\"width\":463,\"height\":329,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:31.424Z\"},\"slug\":\"el-bizcocho-de-la-tia-hilda-y-las-limitaciones-de-la-ciencia\",\"title\":\"El bizcocho de la tía Hilda y las limitaciones de la ciencia\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Imagina que mi tía Matilda ha horneado un bizcocho, y se lo entregamos a un grupo de los mejores científicos mundiales para que lo analicen.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NX9fH6qqRyyrt7D1XzFZA/f0f498615f21fedce10fe87ef84e38c6/screenshot_2021-11-02_at_15-39-30_apolgeticavamosoct21_pdf.png\",\"width\":463,\"height\":329,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4PU6Z54qEMjbl0XbMof322",
    "publishedAt": "2025-08-08T23:29:31.424Z"
   },
   "slug": "el-bizcocho-de-la-tia-hilda-y-las-limitaciones-de-la-ciencia",
@@ -10,6 +11,10 @@
   "description": "Imagina que mi tía Matilda ha horneado un bizcocho, y se lo entregamos a un grupo de los mejores científicos mundiales para que lo analicen.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5NX9fH6qqRyyrt7D1XzFZA/f0f498615f21fedce10fe87ef84e38c6/screenshot_2021-11-02_at_15-39-30_apolgeticavamosoct21_pdf.png",
    "width": 463,
@@ -80,10 +85,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

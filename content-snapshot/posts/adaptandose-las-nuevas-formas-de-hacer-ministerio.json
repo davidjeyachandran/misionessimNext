@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:14.399Z\"},\"slug\":\"adaptandose-las-nuevas-formas-de-hacer-ministerio\",\"title\":\"Adaptándose a las  nuevas formas de  hacer ministerio\",\"publishDate\":\"2021-04-18T00:00:00.000Z\",\"description\":\"El uso de la tecnología se ha vuelto imprescindible para todo siervo de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5oFQd7Ix8MFW9j2bdCJFDv/0a85adac18db6efa86a0c3069c852546/sin_titulo_21.png\",\"width\":699,\"height\":528,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-04/adaptandose-las-nuevas-formas-de-hacer-ministerio\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "5obmlECuHIqjOxZYoMDieH",
    "publishedAt": "2025-04-20T10:57:14.399Z"
   },
   "slug": "adaptandose-las-nuevas-formas-de-hacer-ministerio",
@@ -10,6 +11,10 @@
   "description": "El uso de la tecnología se ha vuelto imprescindible para todo siervo de Dios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5oFQd7Ix8MFW9j2bdCJFDv/0a85adac18db6efa86a0c3069c852546/sin_titulo_21.png",
    "width": 699,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:04.570Z\"},\"slug\":\"soy-arabe-y-no-soy-musulman\",\"title\":\"Soy árabe y no soy musulmán\",\"publishDate\":\"2013-07-01T00:14:00.000Z\",\"description\":\"La gente nos dice que la razón por la que no aceptamos a Cristo es que no podemos cambiar, dicen que todos los árabes tienen que ser musulmanes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg\",\"width\":763,\"height\":1080,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:04.570Z\"},\"slug\":\"soy-arabe-y-no-soy-musulman\",\"title\":\"Soy árabe y no soy musulmán\",\"publishDate\":\"2013-07-01T00:14:00.000Z\",\"description\":\"La gente nos dice que la razón por la que no aceptamos a Cristo es que no podemos cambiar, dicen que todos los árabes tienen que ser musulmanes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2fo0chSe1J4Kzs4Kehi8DA",
    "publishedAt": "2026-11-09T10:12:04.570Z"
   },
   "slug": "soy-arabe-y-no-soy-musulman",
@@ -10,6 +11,10 @@
   "description": "La gente nos dice que la razón por la que no aceptamos a Cristo es que no podemos cambiar, dicen que todos los árabes tienen que ser musulmanes.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2wDqjzbVMIyaUirPdPz2PO/176595a54c9d3b0189ba648727d8054c/Africaportada-2013-07.jpg",
    "width": 763,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
   }
  }
 }

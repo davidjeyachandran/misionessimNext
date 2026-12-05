@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:11.767Z\"},\"slug\":\"ministrando-con-amor\",\"title\":\"Ministrando con amor\",\"publishDate\":\"2010-12-01T00:04:00.000Z\",\"description\":\"En una casa de Costa Rica, se encuentran muchas personas infectadas con el VIH.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3aEGpmSZjUycmoUwu4FBTW/98c72cf54acbec46597ee81ea47e4476/doc-4_5.jpg\",\"width\":173,\"height\":173,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:11.767Z\"},\"slug\":\"ministrando-con-amor\",\"title\":\"Ministrando con amor\",\"publishDate\":\"2010-12-01T00:04:00.000Z\",\"description\":\"En una casa de Costa Rica, se encuentran muchas personas infectadas con el VIH.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3aEGpmSZjUycmoUwu4FBTW/98c72cf54acbec46597ee81ea47e4476/doc-4_5.jpg\",\"width\":173,\"height\":173,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "rnTDwvvL6Y44FdWp4flY8",
    "publishedAt": "2026-11-09T10:09:11.767Z"
   },
   "slug": "ministrando-con-amor",

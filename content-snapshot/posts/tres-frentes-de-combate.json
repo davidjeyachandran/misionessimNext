@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:37.914Z\"},\"slug\":\"tres-frentes-de-combate\",\"title\":\"Tres frentes de combate\",\"publishDate\":\"2011-06-01T00:03:00.000Z\",\"description\":\"Hay una gran batalla siendo librada en el mundo espiritual. Es una batalla personal interior entre la carne y el espíritu.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rH9BFf8cl0JC2Xzv0HQBy/69a1d202ffcc1f9ff11faa6d45d01f31/doc-3_2.jpg\",\"width\":351,\"height\":263,\"description\":null},\"revista\":{\"sys\":{\"id\":\"26LBHQe8w8JAaYfDVUkIfb\"},\"slug\":\"/guerra-espiritual\",\"title\":\"Guerra Espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:37.914Z\"},\"slug\":\"tres-frentes-de-combate\",\"title\":\"Tres frentes de combate\",\"publishDate\":\"2011-06-01T00:03:00.000Z\",\"description\":\"Hay una gran batalla siendo librada en el mundo espiritual. Es una batalla personal interior entre la carne y el espíritu.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"26LBHQe8w8JAaYfDVUkIfb\"},\"slug\":\"/guerra-espiritual\",\"title\":\"Guerra Espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1rH9BFf8cl0JC2Xzv0HQBy/69a1d202ffcc1f9ff11faa6d45d01f31/doc-3_2.jpg\",\"width\":351,\"height\":263,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1tLE59M4vm8z59Szgzyjwj",
    "publishedAt": "2026-11-09T10:09:37.914Z"
   },
   "slug": "tres-frentes-de-combate",
@@ -10,6 +11,10 @@
   "description": "Hay una gran batalla siendo librada en el mundo espiritual. Es una batalla personal interior entre la carne y el espíritu.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/guerra-espiritual",
+   "title": "Guerra Espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1rH9BFf8cl0JC2Xzv0HQBy/69a1d202ffcc1f9ff11faa6d45d01f31/doc-3_2.jpg",
    "width": 351,
@@ -280,10 +285,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/guerra-espiritual",
-   "title": "Guerra Espiritual"
   }
  }
 }

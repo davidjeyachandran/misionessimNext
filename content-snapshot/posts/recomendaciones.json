@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:46.638Z\"},\"slug\":\"recomendaciones\",\"title\":\"Recomendaciones\",\"publishDate\":\"2013-04-01T00:05:00.000Z\",\"description\":\"Según diferentes entrevistas a misioneros, estas son algunas recomendaciones para ayudar a los hijos en la adaptación a un nuevo lugar: • Conversen con sus hijo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Hijos de Misioneros: 2013 abril\"},\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:46.638Z\"},\"slug\":\"recomendaciones\",\"title\":\"Recomendaciones\",\"publishDate\":\"2013-04-01T00:05:00.000Z\",\"description\":\"Según diferentes entrevistas a misioneros, estas son algunas recomendaciones para ayudar a los hijos en la adaptación a un nuevo lugar: • Conversen con sus hijo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Hijos de Misioneros: 2013 abril\"}}",
  "post": {
   "sys": {
+   "id": "3SBOyroTLP27Ww9U50Z8jx",
    "publishedAt": "2026-11-09T10:11:46.638Z"
   },
   "slug": "recomendaciones",
@@ -10,6 +11,10 @@
   "description": "Según diferentes entrevistas a misioneros, estas son algunas recomendaciones para ayudar a los hijos en la adaptación a un nuevo lugar: • Conversen con sus hijo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-misioneros",
+   "title": "Hijos de Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg",
    "width": 763,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-misioneros",
-   "title": "Hijos de Misioneros"
   }
  }
 }

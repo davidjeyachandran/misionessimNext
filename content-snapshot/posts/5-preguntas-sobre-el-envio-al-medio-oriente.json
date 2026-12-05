@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:34.016Z\"},\"slug\":\"5-preguntas-sobre-el-envio-al-medio-oriente\",\"title\":\"5 preguntas sobre el envío al Medio Oriente\",\"publishDate\":\"2020-02-03T16:45:39.000Z\",\"description\":\"¿Qué costos implica el envío de un obrero al Oriente Medio? Los costos realmente se dividen en tres categorías: ¿Es más caro vivir en cualquier país del Medio Oriente? Claro sí. La influencia del petróleo en la región significa que hay variaciones significativas en el costo de la vida entre países. Pero también hay variaciones\",\"categories\":[\"Islam\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6F4jd1jaZwEUkm2fv3IkZH/4cd9c3bf982d11d2936d544999851a82/pune-group-pictures-1.jpg\",\"width\":1280,\"height\":861,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/5-preguntas-sobre-el-envio-al-medio-oriente\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:34.016Z\"},\"slug\":\"5-preguntas-sobre-el-envio-al-medio-oriente\",\"title\":\"5 preguntas sobre el envío al Medio Oriente\",\"publishDate\":\"2020-02-03T16:45:39.000Z\",\"description\":\"¿Qué costos implica el envío de un obrero al Oriente Medio? Los costos realmente se dividen en tres categorías: ¿Es más caro vivir en cualquier país del Medio Oriente? Claro sí. La influencia del petróleo en la región significa que hay variaciones significativas en el costo de la vida entre países. Pero también hay variaciones\",\"categories\":[\"Islam\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1IcmIqlu338OWNBw5XslQJ\"},\"slug\":\"/luz-para-el-medio-oriente\",\"title\":\"Luz para el Medio Oriente\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6F4jd1jaZwEUkm2fv3IkZH/4cd9c3bf982d11d2936d544999851a82/pune-group-pictures-1.jpg\",\"width\":1280,\"height\":861,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/5-preguntas-sobre-el-envio-al-medio-oriente\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "vCb2LZGYsDCQ70K1Emakx",
    "publishedAt": "2026-08-15T07:13:34.016Z"
   },
   "slug": "5-preguntas-sobre-el-envio-al-medio-oriente",
@@ -14,6 +15,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/luz-para-el-medio-oriente",
+   "title": "Luz para el Medio Oriente"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6F4jd1jaZwEUkm2fv3IkZH/4cd9c3bf982d11d2936d544999851a82/pune-group-pictures-1.jpg",
    "width": 1280,
@@ -356,10 +361,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/luz-para-el-medio-oriente",
-   "title": "Luz para el Medio Oriente"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:21.510Z\"},\"slug\":\"nuestra-iglesia-nos-apoya-al-100\",\"title\":\"Nuestra iglesia nos apoya al 100%\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"Me llamo Érico y mi esposa Julie, y desde que éramos enamorados Dios puso el deseo de hacer misiones en Latinoamérica. Por eso oramos y se lo comunicamos a los líderes de nuestra iglesia (Nueva Iglesia Bautista en Manaos, Brasil).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5F5qvnpRundVVyFscdfaSZ/c1bb3906f58a09ac4d6f27d9b8752c82/2016-02-FondosVAMOS-pdf.png\",\"width\":674,\"height\":575,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5eUZRXSK3kyXimctkWaNtD",
    "publishedAt": "2025-08-09T00:58:21.510Z"
   },
   "slug": "nuestra-iglesia-nos-apoya-al-100",
@@ -10,6 +11,10 @@
   "description": "Me llamo Érico y mi esposa Julie, y desde que éramos enamorados Dios puso el deseo de hacer misiones en Latinoamérica. Por eso oramos y se lo comunicamos a los líderes de nuestra iglesia (Nueva Iglesia Bautista en Manaos, Brasil).",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5F5qvnpRundVVyFscdfaSZ/c1bb3906f58a09ac4d6f27d9b8752c82/2016-02-FondosVAMOS-pdf.png",
    "width": 674,
@@ -80,10 +85,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/invirtiendo-en-la-eternidad",
-   "title": "Invirtiendo en la eternidad"
   }
  }
 }

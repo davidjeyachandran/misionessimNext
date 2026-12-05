@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:51.563Z\"},\"slug\":\"ondas-de-impacto-mundial\",\"title\":\"Ondas de Impacto Mundial\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Los medios de comunicación como la radio y televisión en el ministerio impacto mundial los hemos usado como plataforma para difundir y dar a conocer misiones. Ayuda mucho el usar nuestra profesión y contactos de amigos estratégicos para llegar a más personas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Mf3ZbhVWmbZihI8qUWWeH/dcbb9dc578372c30972b8fe46b1803bd/2017-08-MediosenMisionVAMOS-pdf.png\",\"width\":620,\"height\":450,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:51.563Z\"},\"slug\":\"ondas-de-impacto-mundial\",\"title\":\"Ondas de Impacto Mundial\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Los medios de comunicación como la radio y televisión en el ministerio impacto mundial los hemos usado como plataforma para difundir y dar a conocer misiones. Ayuda mucho el usar nuestra profesión y contactos de amigos estratégicos para llegar a más personas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Mf3ZbhVWmbZihI8qUWWeH/dcbb9dc578372c30972b8fe46b1803bd/2017-08-MediosenMisionVAMOS-pdf.png\",\"width\":620,\"height\":450,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7mamWj4u3ThWIFw2LyddxN",
    "publishedAt": "2025-08-09T01:01:51.563Z"
   },
   "slug": "ondas-de-impacto-mundial",
@@ -10,10 +11,6 @@
   "description": "Los medios de comunicación como la radio y televisión en el ministerio impacto mundial los hemos usado como plataforma para difundir y dar a conocer misiones. Ayuda mucho el usar nuestra profesión y contactos de amigos estratégicos para llegar a más personas.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/los-medios-en-mision",
-   "title": "Los Medios en Misión"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5Mf3ZbhVWmbZihI8qUWWeH/dcbb9dc578372c30972b8fe46b1803bd/2017-08-MediosenMisionVAMOS-pdf.png",
    "width": 620,
@@ -128,6 +125,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
   }
  }
 }

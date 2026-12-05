@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:38.056Z\"},\"slug\":\"la-gestion-de-riesgos\",\"title\":\"La gestión de riesgos\",\"publishDate\":\"2024-12-01T00:35:00.000Z\",\"description\":\"HAZ FRENTE AL PELIGRO guía a los obreros transculturales a través de una discusión bíblica sobre el riesgo, y ofrece un marco práctico y espiritual para realiza\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5mM9zQxzsfQlANXNg1NRQC/23837b1549bdcf54ed682c461e32cf22/doc-35_6.jpg\",\"width\":212,\"height\":300,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:38.056Z\"},\"slug\":\"la-gestion-de-riesgos\",\"title\":\"La gestión de riesgos\",\"publishDate\":\"2024-12-01T00:35:00.000Z\",\"description\":\"HAZ FRENTE AL PELIGRO guía a los obreros transculturales a través de una discusión bíblica sobre el riesgo, y ofrece un marco práctico y espiritual para realiza\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5mM9zQxzsfQlANXNg1NRQC/23837b1549bdcf54ed682c461e32cf22/doc-35_6.jpg\",\"width\":212,\"height\":300,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "20krRwVvyrCNl6pOqRzwhB",
    "publishedAt": "2026-09-09T11:15:38.056Z"
   },
   "slug": "la-gestion-de-riesgos",
@@ -10,10 +11,6 @@
   "description": "HAZ FRENTE AL PELIGRO guía a los obreros transculturales a través de una discusión bíblica sobre el riesgo, y ofrece un marco práctico y espiritual para realiza",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5mM9zQxzsfQlANXNg1NRQC/23837b1549bdcf54ed682c461e32cf22/doc-35_6.jpg",
    "width": 212,
@@ -92,6 +89,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

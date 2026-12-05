@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:18.843Z\"},\"slug\":\"10-puntos-que-debes-saber-sobre-el-mundo-budista\",\"title\":\"10 puntos que debes saber sobre el mundo budista\",\"publishDate\":\"2020-10-30T03:09:53.000Z\",\"description\":\"1. El budismo Theravada enseña que cada persona es responsable de su propio karma, destino. 2. Aceptar cualquier tipo de cobertura benevolente de los pecados, especialmente de una persona o fuente desconocida, es inaceptable e incluso ofensivo en esta cultura. 3. El concepto de un ser personal y amoroso que creó el mundo y tiene\",\"categories\":[\"Capacitación\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2OJYKu7UVRtoavrOoPMGPT/56a37069c935aa68fa72c739c05d1609/10-puntos-que-debes-saber-sobre-el-mundo-budista.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1lOGLVjj56VRyzHKFG9i18",
    "publishedAt": "2026-08-15T07:13:18.843Z"
   },
   "slug": "10-puntos-que-debes-saber-sobre-el-mundo-budista",
@@ -14,6 +15,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2OJYKu7UVRtoavrOoPMGPT/56a37069c935aa68fa72c739c05d1609/10-puntos-que-debes-saber-sobre-el-mundo-budista.jpg",
    "width": 1280,
@@ -212,10 +217,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-budismo",
-   "title": "El Budismo"
   }
  }
 }

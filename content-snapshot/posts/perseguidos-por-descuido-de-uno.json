@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:41.397Z\"},\"slug\":\"perseguidos-por-descuido-de-uno\",\"title\":\"Perseguidos por descuido de uno\",\"publishDate\":\"2014-05-01T00:16:00.000Z\",\"description\":\"El trabajo en países restringidos tiene sus complicaciones, no sólo porque has de padecer persecución, si no porque hay una serie de cosas que uno debe saber y \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4xWrl6JzXUQoCiyKr0qEVg/8c4454e96d60ff6f0902bce7e902ea4c/doc-16_3.jpg\",\"width\":788,\"height\":406,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6SL4zq0tnwesQzF92DDZnH",
    "publishedAt": "2026-11-09T10:12:41.397Z"
   },
   "slug": "perseguidos-por-descuido-de-uno",
@@ -10,6 +11,10 @@
   "description": "El trabajo en países restringidos tiene sus complicaciones, no sólo porque has de padecer persecución, si no porque hay una serie de cosas que uno debe saber y ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4xWrl6JzXUQoCiyKr0qEVg/8c4454e96d60ff6f0902bce7e902ea4c/doc-16_3.jpg",
    "width": 788,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
   }
  }
 }

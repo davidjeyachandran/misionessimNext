@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:42.783Z\"},\"slug\":\"transiciones-mensaje-para-los-pastores-y-lideres\",\"title\":\"Transiciones: Mensaje para los pastores y líderes\",\"publishDate\":\"2024-05-27T16:36:36.000Z\",\"description\":\"MENTALIDAD #1: EL ÉXITO DEL LIDERAZGO SE MIDE POR LA SUCESIÓNUna de las cosas que me ha ayudado a tener mucho éxito en todas las historias anteriores, incluso en medio de desafíos, ha sido una joya de liderazgo que elegí de las 21 leyes irrefutables del liderazgo de John Maxwell hace unos 20 años. Según\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36udnUklxHK3Luaw09KaQs/dc11df5b72f78e6a29e165a449444af9/transiciones-mensaje-para-los-pastores-y-lideres.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:42.783Z\"},\"slug\":\"transiciones-mensaje-para-los-pastores-y-lideres\",\"title\":\"Transiciones: Mensaje para los pastores y líderes\",\"publishDate\":\"2024-05-27T16:36:36.000Z\",\"description\":\"MENTALIDAD #1: EL ÉXITO DEL LIDERAZGO SE MIDE POR LA SUCESIÓNUna de las cosas que me ha ayudado a tener mucho éxito en todas las historias anteriores, incluso en medio de desafíos, ha sido una joya de liderazgo que elegí de las 21 leyes irrefutables del liderazgo de John Maxwell hace unos 20 años. Según\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/36udnUklxHK3Luaw09KaQs/dc11df5b72f78e6a29e165a449444af9/transiciones-mensaje-para-los-pastores-y-lideres.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1TtjJ8qWKaQFo8jR9NXd1H",
    "publishedAt": "2026-08-15T07:19:42.783Z"
   },
   "slug": "transiciones-mensaje-para-los-pastores-y-lideres",
@@ -14,6 +15,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/36udnUklxHK3Luaw09KaQs/dc11df5b72f78e6a29e165a449444af9/transiciones-mensaje-para-los-pastores-y-lideres.jpg",
    "width": 1280,
@@ -114,10 +119,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

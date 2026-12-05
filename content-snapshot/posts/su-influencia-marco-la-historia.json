@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:30.860Z\"},\"slug\":\"su-influencia-marco-la-historia\",\"title\":\"Su influencia marcó la historia\",\"publishDate\":\"2024-06-19T21:07:24.000Z\",\"description\":\"A lo largo de la historia del cristianismo se han levantado importantes líderes que con su ejemplo y trabajo para la obra de Dios han dejado un impactante legado para todos los que formamos parte del cuerpo de Cristo.Hoy queremos dedicar esta publicación para recordar a algunos de esos hombres cuya vida y obra es\",\"categories\":[\"Medios digitales\",\"Misión Urbana\",\"Tecnología\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7y1mg4nftJPEB2NVmPWPFt/08da96e9e0475a7599936aeb8cca5918/su-influencia-marco-la-historia.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2mhhGZorRwHztkAOFrhTcD",
    "publishedAt": "2026-08-15T07:19:30.860Z"
   },
   "slug": "su-influencia-marco-la-historia",
@@ -14,10 +15,6 @@
    "Tecnología"
   ],
   "tags": null,
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7y1mg4nftJPEB2NVmPWPFt/08da96e9e0475a7599936aeb8cca5918/su-influencia-marco-la-historia.jpg",
    "width": 1280,
@@ -238,6 +235,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
   }
  }
 }

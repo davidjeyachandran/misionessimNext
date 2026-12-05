@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:35.982Z\"},\"slug\":\"por-que-capacitarme\",\"title\":\"¿Por qué capacitarme?\",\"publishDate\":\"2016-06-01T00:00:00.000Z\",\"description\":\"“La ignorancia es uno de nuestros peores enemigos y puede arrojar al suelo años de trabajo, nuestros o de otros.” Nora, sirve en el campo musulmán\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7tNcYJL9cdibQSVaGMiTEq\"},\"slug\":\"/la-capacitacion-misionera\",\"title\":\"La capacitación misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4orIfVuQsGJdKPupRRkerq/83883ba472c0bb59bf8a118cfdb1c6f0/2016-06-CapactiacionVAMOS-pdf.png\",\"width\":789,\"height\":419,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3wKY6Eu6XdcqagSKbdtARU",
    "publishedAt": "2025-08-09T00:59:35.982Z"
   },
   "slug": "por-que-capacitarme",
@@ -10,6 +11,10 @@
   "description": "“La ignorancia es uno de nuestros peores enemigos y puede arrojar al suelo años de trabajo, nuestros o de otros.” Nora, sirve en el campo musulmán",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-capacitacion-misionera",
+   "title": "La capacitación misionera"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4orIfVuQsGJdKPupRRkerq/83883ba472c0bb59bf8a118cfdb1c6f0/2016-06-CapactiacionVAMOS-pdf.png",
    "width": 789,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-capacitacion-misionera",
-   "title": "La capacitación misionera"
   }
  }
 }

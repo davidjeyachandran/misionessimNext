@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:09.528Z\"},\"slug\":\"entrevista-a-diane-marshall\",\"title\":\"Entrevista a Diane Marshall\",\"publishDate\":\"2010-12-01T00:02:00.000Z\",\"description\":\"Diane Marshall es consultora de SIM y trabaja en el Ministerio de VIH y SIDA.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6CE8qZak97uoJXIgYYr20J/734f449bd2bf02ef7f38f6b595f1f766/doc-2_3.jpg\",\"width\":639,\"height\":363,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:09.528Z\"},\"slug\":\"entrevista-a-diane-marshall\",\"title\":\"Entrevista a Diane Marshall\",\"publishDate\":\"2010-12-01T00:02:00.000Z\",\"description\":\"Diane Marshall es consultora de SIM y trabaja en el Ministerio de VIH y SIDA.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6CE8qZak97uoJXIgYYr20J/734f449bd2bf02ef7f38f6b595f1f766/doc-2_3.jpg\",\"width\":639,\"height\":363,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4K1WRzaJ3LyMYQIgtlRo1X",
    "publishedAt": "2026-11-09T10:09:09.528Z"
   },
   "slug": "entrevista-a-diane-marshall",

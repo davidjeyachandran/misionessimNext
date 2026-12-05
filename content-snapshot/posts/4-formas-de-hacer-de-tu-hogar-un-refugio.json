@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:20.910Z\"},\"slug\":\"4-formas-de-hacer-de-tu-hogar-un-refugio\",\"title\":\"4 formas de hacer de tu hogar, un refugio \",\"publishDate\":\"2020-06-23T00:00:00.000Z\",\"description\":\"4 formas de hacer de tu hogar, un refugio\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/329lMMQXIVcRZA1LUdGwxM/27ea20c75d00f135e930b6a11264b849/nicoalvarado.jpg\",\"width\":1024,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-06/4-formas-de-hacer-de-tu-hogar-un-refugio\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:20.910Z\"},\"slug\":\"4-formas-de-hacer-de-tu-hogar-un-refugio\",\"title\":\"4 formas de hacer de tu hogar, un refugio \",\"publishDate\":\"2020-06-23T00:00:00.000Z\",\"description\":\"4 formas de hacer de tu hogar, un refugio\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/329lMMQXIVcRZA1LUdGwxM/27ea20c75d00f135e930b6a11264b849/nicoalvarado.jpg\",\"width\":1024,\"height\":768,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-06/4-formas-de-hacer-de-tu-hogar-un-refugio\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "537soESutO0K7cZmH0K78k",
    "publishedAt": "2025-08-08T23:38:20.910Z"
   },
   "slug": "4-formas-de-hacer-de-tu-hogar-un-refugio",
@@ -10,6 +11,10 @@
   "description": "4 formas de hacer de tu hogar, un refugio",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/329lMMQXIVcRZA1LUdGwxM/27ea20c75d00f135e930b6a11264b849/nicoalvarado.jpg",
    "width": 1024,
@@ -118,10 +123,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

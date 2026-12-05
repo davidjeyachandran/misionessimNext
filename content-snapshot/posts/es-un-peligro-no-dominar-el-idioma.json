@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:19.242Z\"},\"slug\":\"es-un-peligro-no-dominar-el-idioma\",\"title\":\"Es un peligro no dominar el idioma\",\"publishDate\":\"2024-05-23T16:53:51.000Z\",\"description\":\"Aprender un nuevo idioma es un proceso necesario para que el misionero enviado a un país con un idioma que no es el suyo pueda ejercer su labor con responsabilidad y eficiencia. Aquí les dejamos algunos peligros para el misionero que no logra dominar el idioma local adecuadamente: Causan problemas en el equipo misionero porque\",\"categories\":[\"Capacitación\",\"Idiomas\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6oW6w76Uxrd94xrVkvye24/14d8fb9c9398a944d28c8f1b951e3afe/es-un-peligro-no-dominar-el-idioma.jpg\",\"width\":1280,\"height\":914,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:19.242Z\"},\"slug\":\"es-un-peligro-no-dominar-el-idioma\",\"title\":\"Es un peligro no dominar el idioma\",\"publishDate\":\"2024-05-23T16:53:51.000Z\",\"description\":\"Aprender un nuevo idioma es un proceso necesario para que el misionero enviado a un país con un idioma que no es el suyo pueda ejercer su labor con responsabilidad y eficiencia. Aquí les dejamos algunos peligros para el misionero que no logra dominar el idioma local adecuadamente: Causan problemas en el equipo misionero porque\",\"categories\":[\"Capacitación\",\"Idiomas\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6oW6w76Uxrd94xrVkvye24/14d8fb9c9398a944d28c8f1b951e3afe/es-un-peligro-no-dominar-el-idioma.jpg\",\"width\":1280,\"height\":914,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6VPP2iS1RTJpZfO84rpahr",
    "publishedAt": "2026-08-15T07:16:19.242Z"
   },
   "slug": "es-un-peligro-no-dominar-el-idioma",
@@ -13,6 +14,10 @@
    "Idiomas"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6oW6w76Uxrd94xrVkvye24/14d8fb9c9398a944d28c8f1b951e3afe/es-un-peligro-no-dominar-el-idioma.jpg",
    "width": 1280,
@@ -229,10 +234,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

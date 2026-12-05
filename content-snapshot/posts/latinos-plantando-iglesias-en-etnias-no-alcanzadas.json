@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:25.518Z\"},\"slug\":\"latinos-plantando-iglesias-en-etnias-no-alcanzadas\",\"title\":\"Latinos plantando iglesias en etnias no alcanzadas\",\"publishDate\":\"2020-01-30T16:55:37.000Z\",\"description\":\"Como latinos tenemos muchas ventajas para la plantación de las iglesias en las etnias menos alcanzadas. Debemos aprovechar nuestra experiencia dentro de nuestra propia cultura para integrarnos en sus culturas. El ser latinos nos permite integrarnos de una forma rápida a sus costumbres y a podernos identificar con ellos. En mi experiencia, aprendí que debemos\",\"categories\":[\"En el campo\",\"No alcanzados\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4hvtpSdXMKDuwxceXTjtTk/ab2dd44c3683205b608689fdf1e09b33/latinos-plantando-iglesias-en-etnias-no-alcanzadas.jpg\",\"width\":1279,\"height\":854,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:25.518Z\"},\"slug\":\"latinos-plantando-iglesias-en-etnias-no-alcanzadas\",\"title\":\"Latinos plantando iglesias en etnias no alcanzadas\",\"publishDate\":\"2020-01-30T16:55:37.000Z\",\"description\":\"Como latinos tenemos muchas ventajas para la plantación de las iglesias en las etnias menos alcanzadas. Debemos aprovechar nuestra experiencia dentro de nuestra propia cultura para integrarnos en sus culturas. El ser latinos nos permite integrarnos de una forma rápida a sus costumbres y a podernos identificar con ellos. En mi experiencia, aprendí que debemos\",\"categories\":[\"En el campo\",\"No alcanzados\",\"Plantación de iglesias\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4hvtpSdXMKDuwxceXTjtTk/ab2dd44c3683205b608689fdf1e09b33/latinos-plantando-iglesias-en-etnias-no-alcanzadas.jpg\",\"width\":1279,\"height\":854,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4VWcAfJrniFYvsDkbklJda",
    "publishedAt": "2026-08-15T07:17:25.518Z"
   },
   "slug": "latinos-plantando-iglesias-en-etnias-no-alcanzadas",
@@ -14,6 +15,10 @@
    "Plantación de iglesias"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4hvtpSdXMKDuwxceXTjtTk/ab2dd44c3683205b608689fdf1e09b33/latinos-plantando-iglesias-en-etnias-no-alcanzadas.jpg",
    "width": 1279,
@@ -288,10 +293,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.489Z\"},\"slug\":\"ayudando-a-los-que-rescatan\",\"title\":\"Ayudando a los que rescatan\",\"publishDate\":\"2013-03-01T00:06:00.000Z\",\"description\":\"En un pueblo en India, Brad vio a unos cuantos pequeños corriendo y se preguntaba por qué no veía a ninguna niña.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZXuHjsyA4bA9SH6z7KKGu/1c7566d52617ab4871feeef7a0a3f34f/doc-6_2.jpg\",\"width\":346,\"height\":534,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.489Z\"},\"slug\":\"ayudando-a-los-que-rescatan\",\"title\":\"Ayudando a los que rescatan\",\"publishDate\":\"2013-03-01T00:06:00.000Z\",\"description\":\"En un pueblo en India, Brad vio a unos cuantos pequeños corriendo y se preguntaba por qué no veía a ninguna niña.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZXuHjsyA4bA9SH6z7KKGu/1c7566d52617ab4871feeef7a0a3f34f/doc-6_2.jpg\",\"width\":346,\"height\":534,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "uWkfKaA625q6iTdLI4b8U",
    "publishedAt": "2026-11-21T07:52:25.489Z"
   },
   "slug": "ayudando-a-los-que-rescatan",

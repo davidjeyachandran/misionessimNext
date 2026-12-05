@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:03.433Z\"},\"slug\":\"conflicto-en-el-equipo\",\"title\":\"Conflicto en Equipo\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"No se trata de la tensión que puede pasar, es lo que hacemos con ésta lo que importa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5XZRkPGJCQVI9V21Fra7IM/7812ef6175be02f6b1368529bdb390e5/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":547,\"height\":525,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3PbZoO0DMnN0Qw1KfxWQxV",
    "publishedAt": "2025-08-08T23:42:03.433Z"
   },
   "slug": "conflicto-en-el-equipo",
@@ -10,6 +11,10 @@
   "description": "No se trata de la tensión que puede pasar, es lo que hacemos con ésta lo que importa.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5XZRkPGJCQVI9V21Fra7IM/7812ef6175be02f6b1368529bdb390e5/equiposmulticulturalesvamosjun23-pdf.png",
    "width": 547,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

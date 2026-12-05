@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:27.860Z\"},\"slug\":\"la-iglesia-ofrece-esperanza\",\"title\":\"La iglesia ofrece esperanza\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Testimonio de Jo Anne Lyon, fundadora de World Hope International y co-fundadora de la Alianza de Fe contra la Esclavitud y la Trata de Personas\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/28iQ9jDWqZN8n0aKeQHtfi/9c6b8287bab5cc6c2887cca0bb9c3353/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":600,\"height\":528,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3a1VJiPBhzphvXSHz6LjAf",
    "publishedAt": "2025-08-09T00:56:27.860Z"
   },
   "slug": "la-iglesia-ofrece-esperanza",
@@ -10,6 +11,10 @@
   "description": "Testimonio de Jo Anne Lyon, fundadora de World Hope International y co-fundadora de la Alianza de Fe contra la Esclavitud y la Trata de Personas",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/28iQ9jDWqZN8n0aKeQHtfi/9c6b8287bab5cc6c2887cca0bb9c3353/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 600,
@@ -190,10 +195,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
   }
  }
 }

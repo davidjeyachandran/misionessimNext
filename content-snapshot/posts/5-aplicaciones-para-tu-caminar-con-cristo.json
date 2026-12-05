@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:31.684Z\"},\"slug\":\"5-aplicaciones-para-tu-caminar-con-cristo\",\"title\":\"5 aplicaciones para  tu caminar con Cristo\",\"publishDate\":\"2021-04-18T21:20:31.000Z\",\"description\":\"Tu teléfono puede ser de ayuda no solo para seguir aprendiendo más de Dios, sino para compartir sobre Jesús con otros. A continuación, una lista de aplicaciones que puedes descargar y sacarles provecho. Descárgalas en Google Play o AppStore 1. Biblioteca de libros cristianos A través de esta aplicación podrás acceder a muchos libros que\",\"categories\":[\"Medios digitales\",\"Tecnología\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sLaldOssQDyTKkUBhyXhE\"},\"slug\":\"tecnologia-en-misiones\",\"title\":\"Tecnología en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18mjsJwZnAOkOfOpxoqUpN/5ef3248c8cb441c8a4cc7337c77349ba/5-aplicaciones-para-tu-caminar-con-cristo.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3MY0iI8vw2Z0vze8v2AX94",
    "publishedAt": "2026-08-15T07:13:31.684Z"
   },
   "slug": "5-aplicaciones-para-tu-caminar-con-cristo",
@@ -14,6 +15,10 @@
    "Vida espiritual"
   ],
   "tags": null,
+  "revista": {
+   "slug": "tecnologia-en-misiones",
+   "title": "Tecnología en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/18mjsJwZnAOkOfOpxoqUpN/5ef3248c8cb441c8a4cc7337c77349ba/5-aplicaciones-para-tu-caminar-con-cristo.jpg",
    "width": 1279,
@@ -240,10 +245,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tecnologia-en-misiones",
-   "title": "Tecnología en misiones"
   }
  }
 }

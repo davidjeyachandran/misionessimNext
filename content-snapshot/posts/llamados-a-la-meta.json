@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:03.913Z\"},\"slug\":\"llamados-a-la-meta\",\"title\":\"Llamados a la meta\",\"publishDate\":\"2012-09-01T00:02:00.000Z\",\"description\":\"Las risas de los pequeños llenan el corazón de Lola.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4PnpbKBPz6lzCjY3yxw24I/39ffe34ed2ebf49e2631fd43206f7f30/doc-2_2.jpg\",\"width\":482,\"height\":316,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3RqqsdFSWIBuh5BBc2eHhT",
    "publishedAt": "2026-11-09T10:11:03.913Z"
   },
   "slug": "llamados-a-la-meta",
@@ -10,6 +11,10 @@
   "description": "Las risas de los pequeños llenan el corazón de Lola.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4PnpbKBPz6lzCjY3yxw24I/39ffe34ed2ebf49e2631fd43206f7f30/doc-2_2.jpg",
    "width": 482,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/obstaculos-y-perseverancia",
-   "title": "Obstáculos y Perseverancia"
   }
  }
 }

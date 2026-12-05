@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:21.501Z\"},\"slug\":\"aprendamos-que\",\"title\":\"Aprendamos que…\",\"publishDate\":\"2011-02-01T00:04:00.000Z\",\"description\":\"En otros países de habla inglesa, los grupos misioneros de corto plazo son bastante comunes, y esto nos permite aprender de ellos algunas cosas:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QncqnpOaHmvrchwPvbS8e/72d7b2f04bf306ad81941e8f5c20b1fd/doc-4_3.jpg\",\"width\":282,\"height\":217,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:21.501Z\"},\"slug\":\"aprendamos-que\",\"title\":\"Aprendamos que…\",\"publishDate\":\"2011-02-01T00:04:00.000Z\",\"description\":\"En otros países de habla inglesa, los grupos misioneros de corto plazo son bastante comunes, y esto nos permite aprender de ellos algunas cosas:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5QncqnpOaHmvrchwPvbS8e/72d7b2f04bf306ad81941e8f5c20b1fd/doc-4_3.jpg\",\"width\":282,\"height\":217,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "Z2f86xSB6YQTGSHESwBGP",
    "publishedAt": "2026-11-09T10:09:21.501Z"
   },
   "slug": "aprendamos-que",

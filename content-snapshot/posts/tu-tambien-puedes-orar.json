@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:41.549Z\"},\"slug\":\"tu-tambien-puedes-orar\",\"title\":\"Tú también puedes orar\",\"publishDate\":\"2010-06-01T00:02:00.000Z\",\"description\":\"Andrés, Sonia y Abby, misioneros sirviendo a Dios en Uruguay. Que Dios siga derramando de su gracia sobre sus vidas y ministerios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BjhfCUia50KR2rJcVsPhQ/9fcfd2abdf8f21215b5e5ad9d555ecff/doc-2_4.jpg\",\"width\":239,\"height\":145,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:41.549Z\"},\"slug\":\"tu-tambien-puedes-orar\",\"title\":\"Tú también puedes orar\",\"publishDate\":\"2010-06-01T00:02:00.000Z\",\"description\":\"Andrés, Sonia y Abby, misioneros sirviendo a Dios en Uruguay. Que Dios siga derramando de su gracia sobre sus vidas y ministerios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BjhfCUia50KR2rJcVsPhQ/9fcfd2abdf8f21215b5e5ad9d555ecff/doc-2_4.jpg\",\"width\":239,\"height\":145,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7iXMUUcKbGSl2Dxm0GgWoM",
    "publishedAt": "2026-11-09T10:08:41.549Z"
   },
   "slug": "tu-tambien-puedes-orar",
@@ -10,10 +11,6 @@
   "description": "Andrés, Sonia y Abby, misioneros sirviendo a Dios en Uruguay. Que Dios siga derramando de su gracia sobre sus vidas y ministerios.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/la-oracion",
-   "title": "La Oracion"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7BjhfCUia50KR2rJcVsPhQ/9fcfd2abdf8f21215b5e5ad9d555ecff/doc-2_4.jpg",
    "width": 239,
@@ -68,6 +65,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oracion"
   }
  }
 }

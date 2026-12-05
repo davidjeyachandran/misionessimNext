@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:05.162Z\"},\"slug\":\"renueva-mis-fuerzas-para-continuar\",\"title\":\"Renueva mis fuerzas para continuar\",\"publishDate\":\"2025-03-01T00:18:00.000Z\",\"description\":\"Cuando enfrento momentos de incertidumbre y desgaste emocional en mi servicio misionero, tengo una mentora con quién puedo conversar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31wtQ2tA05mqIDSEcpsJZy/e01a42bb7e7580f8cfe276359f4fd776/doc-18_4.jpg\",\"width\":415,\"height\":562,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:05.162Z\"},\"slug\":\"renueva-mis-fuerzas-para-continuar\",\"title\":\"Renueva mis fuerzas para continuar\",\"publishDate\":\"2025-03-01T00:18:00.000Z\",\"description\":\"Cuando enfrento momentos de incertidumbre y desgaste emocional en mi servicio misionero, tengo una mentora con quién puedo conversar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/31wtQ2tA05mqIDSEcpsJZy/e01a42bb7e7580f8cfe276359f4fd776/doc-18_4.jpg\",\"width\":415,\"height\":562,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3TpErygNu7rh1sr9av6RxI",
    "publishedAt": "2026-10-06T07:32:05.162Z"
   },
   "slug": "renueva-mis-fuerzas-para-continuar",
@@ -10,6 +11,10 @@
   "description": "Cuando enfrento momentos de incertidumbre y desgaste emocional en mi servicio misionero, tengo una mentora con quién puedo conversar.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/31wtQ2tA05mqIDSEcpsJZy/e01a42bb7e7580f8cfe276359f4fd776/doc-18_4.jpg",
    "width": 415,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

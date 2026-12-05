@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:39.628Z\"},\"slug\":\"sanando-el-corazon\",\"title\":\"Sanando el corazón\",\"publishDate\":\"2013-03-01T00:02:00.000Z\",\"description\":\"Esta es una típica historia en India: Una familia en un pueblo tiene demasiados hijos, demasiadas deudas, y pocos recursos para manejar posibles peligros: cosec\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2x7xnbsihqEmpKDcANbD1W/b7a7648b67fabfe8015f8b235412150b/portadamujer_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Esperanza para las Mujeres Valiosas: 2013 marzo\"},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:39.628Z\"},\"slug\":\"sanando-el-corazon\",\"title\":\"Sanando el corazón\",\"publishDate\":\"2013-03-01T00:02:00.000Z\",\"description\":\"Esta es una típica historia en India: Una familia en un pueblo tiene demasiados hijos, demasiadas deudas, y pocos recursos para manejar posibles peligros: cosec\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2x7xnbsihqEmpKDcANbD1W/b7a7648b67fabfe8015f8b235412150b/portadamujer_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Esperanza para las Mujeres Valiosas: 2013 marzo\"}}",
  "post": {
   "sys": {
+   "id": "6qcx3xgp8dtZppnitGRqG6",
    "publishedAt": "2026-11-09T10:11:39.628Z"
   },
   "slug": "sanando-el-corazon",
@@ -10,6 +11,10 @@
   "description": "Esta es una típica historia en India: Una familia en un pueblo tiene demasiados hijos, demasiadas deudas, y pocos recursos para manejar posibles peligros: cosec",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2x7xnbsihqEmpKDcANbD1W/b7a7648b67fabfe8015f8b235412150b/portadamujer_large.jpg",
    "width": 763,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/esperanza-para-las-mujeres-valiosas",
-   "title": "Esperanza para las Mujeres Valiosas"
   }
  }
 }

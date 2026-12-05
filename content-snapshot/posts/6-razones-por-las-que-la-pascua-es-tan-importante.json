@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:07.910Z\"},\"slug\":\"6-razones-por-las-que-la-pascua-es-tan-importante\",\"title\":\"6 razones por las que la Pascua es tan importante\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"La Pascua es el segundo día más importante del año judío. Las familias judías se reúnen para una comida ritual llamada Séder, en dónde se relata la historia de Israel y la liberación de sus antepasados. La Pascua es importante porque Dios:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cdhAKFRIf8fCqEoufbyDx/fd47697f94dfbd7ff784e3c4fbb0b733/j5.png\",\"width\":271,\"height\":210,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/6-razones-por-las-que-la-pascua-es-tan-importante\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:07.910Z\"},\"slug\":\"6-razones-por-las-que-la-pascua-es-tan-importante\",\"title\":\"6 razones por las que la Pascua es tan importante\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"La Pascua es el segundo día más importante del año judío. Las familias judías se reúnen para una comida ritual llamada Séder, en dónde se relata la historia de Israel y la liberación de sus antepasados. La Pascua es importante porque Dios:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6cdhAKFRIf8fCqEoufbyDx/fd47697f94dfbd7ff784e3c4fbb0b733/j5.png\",\"width\":271,\"height\":210,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/6-razones-por-las-que-la-pascua-es-tan-importante\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "5f4iJP0E13xDnlyl9bXU3i",
    "publishedAt": "2025-08-08T23:25:07.910Z"
   },
   "slug": "6-razones-por-las-que-la-pascua-es-tan-importante",
@@ -10,6 +11,10 @@
   "description": "La Pascua es el segundo día más importante del año judío. Las familias judías se reúnen para una comida ritual llamada Séder, en dónde se relata la historia de Israel y la liberación de sus antepasados. La Pascua es importante porque Dios:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/judaismo",
+   "title": "Judaísmo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6cdhAKFRIf8fCqEoufbyDx/fd47697f94dfbd7ff784e3c4fbb0b733/j5.png",
    "width": 271,
@@ -248,10 +253,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/judaismo",
-   "title": "Judaísmo"
   }
  }
 }

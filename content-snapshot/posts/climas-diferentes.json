@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:24.238Z\"},\"slug\":\"climas-diferentes\",\"title\":\"Climas diferentes\",\"publishDate\":\"2023-06-02T00:00:00.000Z\",\"description\":\"El libro ¿Por qué somos diferentes? de Sarah A. Lanier, recorre las diferencias culturales entre personas que viven en lugares cálidos y fríos. No se puede generalizar, pero puedes tener una idea de lo que es la cultura.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4U5J4bf79Y9Pxbrdp6NW5k/75dd4c925dfdb3bd9024d63bb7503fe6/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":590,\"height\":411,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "nIssw9BJFfByOvNqKIKlp",
    "publishedAt": "2025-08-08T23:42:24.238Z"
   },
   "slug": "climas-diferentes",
@@ -10,6 +11,10 @@
   "description": "El libro ¿Por qué somos diferentes? de Sarah A. Lanier, recorre las diferencias culturales entre personas que viven en lugares cálidos y fríos. No se puede generalizar, pero puedes tener una idea de lo que es la cultura.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4U5J4bf79Y9Pxbrdp6NW5k/75dd4c925dfdb3bd9024d63bb7503fe6/equiposmulticulturalesvamosjun23-pdf.png",
    "width": 590,
@@ -384,10 +389,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

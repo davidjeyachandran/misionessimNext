@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:51.102Z\"},\"slug\":\"juntos-por-una-misma-causa\",\"title\":\"Juntos por una misma causa\",\"publishDate\":\"2020-10-13T02:36:54.000Z\",\"description\":\"A lo largo de la Biblia, vemos parejas trabajando juntos para cumplir el plan de Dios y difundir Su amor por las naciones. Como matrimonio, tenemos la bendición de compartir con alguien las alegrías y dificultades de la vida y el ministerio, alguien que nos brinde comodidad, nos conozca de adentro hacia afuera y nos\",\"categories\":[\"En el campo\",\"Familia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/33v6EHlvGzS0t1QASKzGxC/ee910a7c9ec537f78dcd194dbdce5db3/juntos-por-una-misma-causa.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:51.102Z\"},\"slug\":\"juntos-por-una-misma-causa\",\"title\":\"Juntos por una misma causa\",\"publishDate\":\"2020-10-13T02:36:54.000Z\",\"description\":\"A lo largo de la Biblia, vemos parejas trabajando juntos para cumplir el plan de Dios y difundir Su amor por las naciones. Como matrimonio, tenemos la bendición de compartir con alguien las alegrías y dificultades de la vida y el ministerio, alguien que nos brinde comodidad, nos conozca de adentro hacia afuera y nos\",\"categories\":[\"En el campo\",\"Familia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4VJKhcLepofoWk86jrqfJm\"},\"slug\":\"/matrimonio-misionero\",\"title\":\"Matrimonio misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/33v6EHlvGzS0t1QASKzGxC/ee910a7c9ec537f78dcd194dbdce5db3/juntos-por-una-misma-causa.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2t5kWT4IdApFfpsHV9gqtk",
    "publishedAt": "2026-08-15T07:16:51.102Z"
   },
   "slug": "juntos-por-una-misma-causa",
@@ -14,6 +15,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/matrimonio-misionero",
+   "title": "Matrimonio misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/33v6EHlvGzS0t1QASKzGxC/ee910a7c9ec537f78dcd194dbdce5db3/juntos-por-una-misma-causa.jpg",
    "width": 1280,
@@ -188,10 +193,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/matrimonio-misionero",
-   "title": "Matrimonio misionero"
   }
  }
 }

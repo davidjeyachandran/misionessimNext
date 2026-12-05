@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:22.004Z\"},\"slug\":\"que-hace-eficaz-a-un-equipo-misionero-de-corto-plazo\",\"title\":\"¿Qué hace eficaz a un equipo misionero de corto plazo?\",\"publishDate\":\"2011-02-01T00:05:00.000Z\",\"description\":\"1. Deben ir donde hay necesidad. Los equipos misioneros a corto plazo que son eficaces van a donde se les desea y se les necesita.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1uBgPHk5uqDsyvJ0LtvSYo/33a32820581b41acbf69f0b525fdc549/doc-5_4.jpg\",\"width\":145,\"height\":147,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:22.004Z\"},\"slug\":\"que-hace-eficaz-a-un-equipo-misionero-de-corto-plazo\",\"title\":\"¿Qué hace eficaz a un equipo misionero de corto plazo?\",\"publishDate\":\"2011-02-01T00:05:00.000Z\",\"description\":\"1. Deben ir donde hay necesidad. Los equipos misioneros a corto plazo que son eficaces van a donde se les desea y se les necesita.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1uBgPHk5uqDsyvJ0LtvSYo/33a32820581b41acbf69f0b525fdc549/doc-5_4.jpg\",\"width\":145,\"height\":147,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3FpzMRNaTrDSFcqOo73By6",
    "publishedAt": "2026-11-09T10:09:22.004Z"
   },
   "slug": "que-hace-eficaz-a-un-equipo-misionero-de-corto-plazo",
@@ -10,6 +11,10 @@
   "description": "1. Deben ir donde hay necesidad. Los equipos misioneros a corto plazo que son eficaces van a donde se les desea y se les necesita.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1uBgPHk5uqDsyvJ0LtvSYo/33a32820581b41acbf69f0b525fdc549/doc-5_4.jpg",
    "width": 145,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-de-corto-plazo",
-   "title": "Misiones de corto plazo"
   }
  }
 }

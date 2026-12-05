@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:42.399Z\"},\"slug\":\"declaracion-sobre-el-espiritu-santo-y-el-mundo-espiritual\",\"title\":\"Declaración sobre el Espíritu Santo y el mundo espiritual\",\"publishDate\":\"2026-03-01T00:13:00.000Z\",\"description\":\"El Espíritu Santo hace que la obra de Cristo sea eficaz en los pecadores, dándoles vida espiritual y haciéndolos parte de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WFE2WjmUx0dQC6hGiFP9t/7053b375de96f032560989844399218e/doc-13_3.jpg\",\"width\":939,\"height\":1024,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:42.399Z\"},\"slug\":\"declaracion-sobre-el-espiritu-santo-y-el-mundo-espiritual\",\"title\":\"Declaración sobre el Espíritu Santo y el mundo espiritual\",\"publishDate\":\"2026-03-01T00:13:00.000Z\",\"description\":\"El Espíritu Santo hace que la obra de Cristo sea eficaz en los pecadores, dándoles vida espiritual y haciéndolos parte de la iglesia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6WFE2WjmUx0dQC6hGiFP9t/7053b375de96f032560989844399218e/doc-13_3.jpg\",\"width\":939,\"height\":1024,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "pfuRKWPB1St2FEW0nkx5z",
    "publishedAt": "2026-09-17T09:45:42.399Z"
   },
   "slug": "declaracion-sobre-el-espiritu-santo-y-el-mundo-espiritual",
@@ -10,6 +11,10 @@
   "description": "El Espíritu Santo hace que la obra de Cristo sea eficaz en los pecadores, dándoles vida espiritual y haciéndolos parte de la iglesia.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6WFE2WjmUx0dQC6hGiFP9t/7053b375de96f032560989844399218e/doc-13_3.jpg",
    "width": 939,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

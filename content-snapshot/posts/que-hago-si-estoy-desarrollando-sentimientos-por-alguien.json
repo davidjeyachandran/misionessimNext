@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:42.977Z\"},\"slug\":\"que-hago-si-estoy-desarrollando-sentimientos-por-alguien\",\"title\":\"¿Qué hago si estoy desarrollando sentimientos por alguien?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Qué hago si estoy desarrollando sentimientos por alguien?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2aCUbfrQMYajHdgwq5WWRa/f8d12850da979ff78fed0fb16b5e93ea/quehago.png\",\"width\":702,\"height\":705,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-hago-si-estoy-desarrollando-sentimientos-por-alguien\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:42.977Z\"},\"slug\":\"que-hago-si-estoy-desarrollando-sentimientos-por-alguien\",\"title\":\"¿Qué hago si estoy desarrollando sentimientos por alguien?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"¿Qué hago si estoy desarrollando sentimientos por alguien?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5n4iwP5LjibBh3R6BjRwhR\"},\"slug\":\"/amor-en-misiones\",\"title\":\"Amor en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2aCUbfrQMYajHdgwq5WWRa/f8d12850da979ff78fed0fb16b5e93ea/quehago.png\",\"width\":702,\"height\":705,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-hago-si-estoy-desarrollando-sentimientos-por-alguien\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1QwMO0IUqJCrryigwgCwo0",
    "publishedAt": "2025-08-08T23:21:42.977Z"
   },
   "slug": "que-hago-si-estoy-desarrollando-sentimientos-por-alguien",
@@ -10,6 +11,10 @@
   "description": "¿Qué hago si estoy desarrollando sentimientos por alguien?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/amor-en-misiones",
+   "title": "Amor en Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2aCUbfrQMYajHdgwq5WWRa/f8d12850da979ff78fed0fb16b5e93ea/quehago.png",
    "width": 702,
@@ -77,10 +82,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/amor-en-misiones",
-   "title": "Amor en Misiones"
   }
  }
 }

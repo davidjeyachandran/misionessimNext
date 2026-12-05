@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.435Z\"},\"slug\":\"de-reclusa-a-maestra-de-discipulado-biblico-en-las-carceles\",\"title\":\"De reclusa a maestra de discipulado bíblico en las cárceles\",\"publishDate\":\"2026-09-01T00:21:00.000Z\",\"description\":\"Algunas vidas parecen condenadas a la oscuridad desde sus primeros pasos. Vanessa Hernaiz creció en un hogar marcado por el rechazo y la santería.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6CUnwCC8SIO1TLtI9d3OsT/15e8f4ff6f37743bdc935342bcd554e8/doc-21_4.jpg\",\"width\":1080,\"height\":738,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4gwYbfaXrJ2btILUoWsrMe",
    "publishedAt": "2026-09-01T00:17:27.435Z"
   },
   "slug": "de-reclusa-a-maestra-de-discipulado-biblico-en-las-carceles",
@@ -10,6 +11,10 @@
   "description": "Algunas vidas parecen condenadas a la oscuridad desde sus primeros pasos. Vanessa Hernaiz creció en un hogar marcado por el rechazo y la santería.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6CUnwCC8SIO1TLtI9d3OsT/15e8f4ff6f37743bdc935342bcd554e8/doc-21_4.jpg",
    "width": 1080,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

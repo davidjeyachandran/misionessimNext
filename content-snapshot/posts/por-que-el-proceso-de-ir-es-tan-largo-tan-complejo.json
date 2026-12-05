@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:03.251Z\"},\"slug\":\"por-que-el-proceso-de-ir-es-tan-largo-tan-complejo\",\"title\":\"¿Por qué el proceso de ir es tan largo, tan complejo?\",\"publishDate\":\"2025-12-01T00:22:00.000Z\",\"description\":\"\\\"Porque sabemos que el trabajo entre los no alcanzados lleva tiempo, no es rápido y porque uno de los valores que atesoramos es que los obreros tengan la oportu\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2NIneCQyNcVe5GDiTcWDgz/31dd7698e6bdd8712417efbdcc35d1b1/doc-22_4.jpg\",\"width\":821,\"height\":609,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:46:03.251Z\"},\"slug\":\"por-que-el-proceso-de-ir-es-tan-largo-tan-complejo\",\"title\":\"¿Por qué el proceso de ir es tan largo, tan complejo?\",\"publishDate\":\"2025-12-01T00:22:00.000Z\",\"description\":\"\\\"Porque sabemos que el trabajo entre los no alcanzados lleva tiempo, no es rápido y porque uno de los valores que atesoramos es que los obreros tengan la oportu\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2NIneCQyNcVe5GDiTcWDgz/31dd7698e6bdd8712417efbdcc35d1b1/doc-22_4.jpg\",\"width\":821,\"height\":609,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "29fyqjOEXEP5u09UHeuPZc",
    "publishedAt": "2026-09-17T09:46:03.251Z"
   },
   "slug": "por-que-el-proceso-de-ir-es-tan-largo-tan-complejo",
@@ -10,10 +11,6 @@
   "description": "\"Porque sabemos que el trabajo entre los no alcanzados lleva tiempo, no es rápido y porque uno de los valores que atesoramos es que los obreros tengan la oportu",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2NIneCQyNcVe5GDiTcWDgz/31dd7698e6bdd8712417efbdcc35d1b1/doc-22_4.jpg",
    "width": 821,
@@ -128,6 +125,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
   }
  }
 }

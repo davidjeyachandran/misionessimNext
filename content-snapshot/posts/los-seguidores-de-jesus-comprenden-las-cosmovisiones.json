@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:56.019Z\"},\"slug\":\"los-seguidores-de-jesus-comprenden-las-cosmovisiones\",\"title\":\"Los seguidores de Jesús comprenden las cosmovisiones\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"¿Qué entendemos por cosmovisión? Probablemente un concepto desafiante para algunos cristianos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/xuIjtyPF4lK8Xdqa1WyTS/3f4179dd5a5a2f7a5fa5d1aede5a96ad/screenshot_2021-10-28_at_15-20-22_apolgeticavamosoct21_pdf.png\",\"width\":469,\"height\":327,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:56.019Z\"},\"slug\":\"los-seguidores-de-jesus-comprenden-las-cosmovisiones\",\"title\":\"Los seguidores de Jesús comprenden las cosmovisiones\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"¿Qué entendemos por cosmovisión? Probablemente un concepto desafiante para algunos cristianos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/xuIjtyPF4lK8Xdqa1WyTS/3f4179dd5a5a2f7a5fa5d1aede5a96ad/screenshot_2021-10-28_at_15-20-22_apolgeticavamosoct21_pdf.png\",\"width\":469,\"height\":327,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7GDdlbiFgggkeS4kCUPcLd",
    "publishedAt": "2025-08-08T23:29:56.019Z"
   },
   "slug": "los-seguidores-de-jesus-comprenden-las-cosmovisiones",
@@ -10,6 +11,10 @@
   "description": "¿Qué entendemos por cosmovisión? Probablemente un concepto desafiante para algunos cristianos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/xuIjtyPF4lK8Xdqa1WyTS/3f4179dd5a5a2f7a5fa5d1aede5a96ad/screenshot_2021-10-28_at_15-20-22_apolgeticavamosoct21_pdf.png",
    "width": 469,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

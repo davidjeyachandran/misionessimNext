@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:28.223Z\"},\"slug\":\"las-bendiciones-de-estar-donde-dios-nos-llama\",\"title\":\"Las bendiciones de estar donde Dios nos llama\",\"publishDate\":\"2010-03-01T00:04:00.000Z\",\"description\":\"Para nosotros, es una bendición y un gran privilegio servir a Dios como misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UvsWTCx54fR7fsnKTwVg1/693a6e929a9d69fb4638def2580b63f8/doc-4_3.jpg\",\"width\":273,\"height\":211,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:28.223Z\"},\"slug\":\"las-bendiciones-de-estar-donde-dios-nos-llama\",\"title\":\"Las bendiciones de estar donde Dios nos llama\",\"publishDate\":\"2010-03-01T00:04:00.000Z\",\"description\":\"Para nosotros, es una bendición y un gran privilegio servir a Dios como misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UvsWTCx54fR7fsnKTwVg1/693a6e929a9d69fb4638def2580b63f8/doc-4_3.jpg\",\"width\":273,\"height\":211,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7jC0ehRuuqqzGga1tO9ujh",
    "publishedAt": "2026-11-09T10:08:28.223Z"
   },
   "slug": "las-bendiciones-de-estar-donde-dios-nos-llama",
@@ -10,6 +11,10 @@
   "description": "Para nosotros, es una bendición y un gran privilegio servir a Dios como misioneros.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1UvsWTCx54fR7fsnKTwVg1/693a6e929a9d69fb4638def2580b63f8/doc-4_3.jpg",
    "width": 273,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familia-en-misiones",
-   "title": "Familia en Misiones"
   }
  }
 }

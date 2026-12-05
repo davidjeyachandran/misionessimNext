@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:27.141Z\"},\"slug\":\"cual-seria-el-aporte-de-una-nueva-iglesia\",\"title\":\"¿Cuál sería el aporte de una nueva iglesia?\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"¿Cuál sería el aporte de una nueva iglesia?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1K0RptcxkVIr5c1mrLWqtZ/b3cfff52bb07c5d5156d4e361732911f/light-3176887_1920.jpg\",\"width\":1920,\"height\":1080,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/cual-seria-el-aporte-de-una-nueva-iglesia\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:27.141Z\"},\"slug\":\"cual-seria-el-aporte-de-una-nueva-iglesia\",\"title\":\"¿Cuál sería el aporte de una nueva iglesia?\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"¿Cuál sería el aporte de una nueva iglesia?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1K0RptcxkVIr5c1mrLWqtZ/b3cfff52bb07c5d5156d4e361732911f/light-3176887_1920.jpg\",\"width\":1920,\"height\":1080,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/cual-seria-el-aporte-de-una-nueva-iglesia\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1eVt2sVGuuPyOyQPVm5nYL",
    "publishedAt": "2025-08-08T23:22:27.141Z"
   },
   "slug": "cual-seria-el-aporte-de-una-nueva-iglesia",
@@ -10,6 +11,10 @@
   "description": "¿Cuál sería el aporte de una nueva iglesia?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias",
+   "title": "Plantación de Iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1K0RptcxkVIr5c1mrLWqtZ/b3cfff52bb07c5d5156d4e361732911f/light-3176887_1920.jpg",
    "width": 1920,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias",
-   "title": "Plantación de Iglesias"
   }
  }
 }

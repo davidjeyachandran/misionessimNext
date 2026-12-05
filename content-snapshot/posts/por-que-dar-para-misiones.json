@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:01.706Z\"},\"slug\":\"por-que-dar-para-misiones\",\"title\":\"¿Por qué dar para misiones?\",\"publishDate\":\"2010-10-01T00:02:00.000Z\",\"description\":\"La razón principal para ofrendar, es que misiones es el propósito y el gran plan de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FvyWjHX1OhpHBAO1eCYZS/a77bbda2029f4046272d61bf6dbf4bf8/doc-2_3.png\",\"width\":128,\"height\":85,\"description\":null},\"revista\":{\"sys\":{\"id\":\"43ds3NT4HhM6DS3Q6lj1bU\"},\"slug\":\"/fondos-y-misiones-orig\",\"title\":\"Fondos y misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:01.706Z\"},\"slug\":\"por-que-dar-para-misiones\",\"title\":\"¿Por qué dar para misiones?\",\"publishDate\":\"2010-10-01T00:02:00.000Z\",\"description\":\"La razón principal para ofrendar, es que misiones es el propósito y el gran plan de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"43ds3NT4HhM6DS3Q6lj1bU\"},\"slug\":\"/fondos-y-misiones-orig\",\"title\":\"Fondos y misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FvyWjHX1OhpHBAO1eCYZS/a77bbda2029f4046272d61bf6dbf4bf8/doc-2_3.png\",\"width\":128,\"height\":85,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4Nltw1UhZwMwVJ0p1GvDgq",
    "publishedAt": "2026-11-09T10:09:01.706Z"
   },
   "slug": "por-que-dar-para-misiones",
@@ -10,6 +11,10 @@
   "description": "La razón principal para ofrendar, es que misiones es el propósito y el gran plan de Dios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-y-misiones-orig",
+   "title": "Fondos y misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4FvyWjHX1OhpHBAO1eCYZS/a77bbda2029f4046272d61bf6dbf4bf8/doc-2_3.png",
    "width": 128,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-y-misiones-orig",
-   "title": "Fondos y misiones"
   }
  }
 }

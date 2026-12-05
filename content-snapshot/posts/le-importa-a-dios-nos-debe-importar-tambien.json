@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:45.865Z\"},\"slug\":\"le-importa-a-dios-nos-debe-importar-tambien\",\"title\":\"Le importa a Dios, nos debe importar también\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"Vivimos en un mundo en el que la interconectividad, la globalización y la tecnología han avanzado a pasos agigantados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/XdRuRMBgOz8PVtlNXz02H/5150984d81b0aa992ac1417c0e883427/noalcanzadosvamossep23-pdf.png\",\"width\":750,\"height\":307,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6xMinIff35YL5DcsUouted",
    "publishedAt": "2025-08-08T23:41:45.865Z"
   },
   "slug": "le-importa-a-dios-nos-debe-importar-tambien",
@@ -10,6 +11,10 @@
   "description": "Vivimos en un mundo en el que la interconectividad, la globalización y la tecnología han avanzado a pasos agigantados.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/XdRuRMBgOz8PVtlNXz02H/5150984d81b0aa992ac1417c0e883427/noalcanzadosvamossep23-pdf.png",
    "width": 750,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

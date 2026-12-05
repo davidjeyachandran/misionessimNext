@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:53.688Z\"},\"slug\":\"errores-comunes-sobre-el-llamado-misionero\",\"title\":\"Errores comunes sobre el llamado misionero\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Errores comunes sobre el llamado misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6pomj9yC3sBu8UtjEApuw1/aafeb4dd2d4f893f22c20a8ceb03a819/dance-3134828_1920.jpg\",\"width\":1920,\"height\":1280,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/errores-comunes-sobre-el-llamado-misionero\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:53.688Z\"},\"slug\":\"errores-comunes-sobre-el-llamado-misionero\",\"title\":\"Errores comunes sobre el llamado misionero\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Errores comunes sobre el llamado misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6pomj9yC3sBu8UtjEApuw1/aafeb4dd2d4f893f22c20a8ceb03a819/dance-3134828_1920.jpg\",\"width\":1920,\"height\":1280,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/errores-comunes-sobre-el-llamado-misionero\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "7hZrkw3pYZtgnGY9ZeEYmO",
    "publishedAt": "2025-08-08T23:26:53.688Z"
   },
   "slug": "errores-comunes-sobre-el-llamado-misionero",
@@ -10,6 +11,10 @@
   "description": "Errores comunes sobre el llamado misionero",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6pomj9yC3sBu8UtjEApuw1/aafeb4dd2d4f893f22c20a8ceb03a819/dance-3134828_1920.jpg",
    "width": 1920,
@@ -143,10 +148,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
   }
  }
 }

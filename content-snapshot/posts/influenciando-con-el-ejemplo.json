@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:32.147Z\"},\"slug\":\"influenciando-con-el-ejemplo\",\"title\":\"Influenciando con el ejemplo\",\"publishDate\":\"2011-05-01T00:03:00.000Z\",\"description\":\"Misionero Shane Treadway, Director de misión Pioneers en Perú, con su esposa, tiene dos empresas de BAM en el sur de ese país.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/72mLIzracEB6WsFWY3EsAr/18d0935fbe3af54ad896be88062cb0e6/doc-3_2.jpg\",\"width\":640,\"height\":480,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:32.147Z\"},\"slug\":\"influenciando-con-el-ejemplo\",\"title\":\"Influenciando con el ejemplo\",\"publishDate\":\"2011-05-01T00:03:00.000Z\",\"description\":\"Misionero Shane Treadway, Director de misión Pioneers en Perú, con su esposa, tiene dos empresas de BAM en el sur de ese país.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/72mLIzracEB6WsFWY3EsAr/18d0935fbe3af54ad896be88062cb0e6/doc-3_2.jpg\",\"width\":640,\"height\":480,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1dugSQJga8oXO3U4owmABk",
    "publishedAt": "2026-11-09T10:09:32.147Z"
   },
   "slug": "influenciando-con-el-ejemplo",
@@ -10,6 +11,10 @@
   "description": "Misionero Shane Treadway, Director de misión Pioneers en Perú, con su esposa, tiene dos empresas de BAM en el sur de ese país.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/72mLIzracEB6WsFWY3EsAr/18d0935fbe3af54ad896be88062cb0e6/doc-3_2.jpg",
    "width": 640,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocio-como-mision",
-   "title": "Negocio como mision"
   }
  }
 }

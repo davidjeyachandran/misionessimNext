@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:28.101Z\"},\"slug\":\"guatemaltecos-bendiciendo-a-guatemaltecos\",\"title\":\"Guatemaltecos bendiciendo a guatemaltecos\",\"publishDate\":\"2026-09-01T00:09:00.000Z\",\"description\":\"Fe en Acción, una asociación de fe cristiana que trabaja en soluciones integrales para combatir la desnutrición infantil y la pobreza extrema, tiene la visión d\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lCsK5yBYHvjghkWHEaDd4/cde0220a6fb3a2c847f83343deb8e871/doc-9_5.jpg\",\"width\":475,\"height\":482,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1SS0nnV1rz8P8NJ6DGtLRN",
    "publishedAt": "2026-09-01T00:17:28.101Z"
   },
   "slug": "guatemaltecos-bendiciendo-a-guatemaltecos",
@@ -10,6 +11,10 @@
   "description": "Fe en Acción, una asociación de fe cristiana que trabaja en soluciones integrales para combatir la desnutrición infantil y la pobreza extrema, tiene la visión d",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/lCsK5yBYHvjghkWHEaDd4/cde0220a6fb3a2c847f83343deb8e871/doc-9_5.jpg",
    "width": 475,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

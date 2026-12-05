@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:06.004Z\"},\"slug\":\"facilitadores-de-envio\",\"title\":\"Facilitadores de envío\",\"publishDate\":\"2010-11-01T00:01:00.000Z\",\"description\":\"En un pequeño pueblo de un país del Asia, Rafo lleva un mes comiendo sólo arroz y un poco de pan.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5qjg4OilmDIstDVVb4orOl/7da091aa21fbc3164a7afd637e11fbd8/doc-1_2.jpg\",\"width\":223,\"height\":327,\"description\":null},\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:06.004Z\"},\"slug\":\"facilitadores-de-envio\",\"title\":\"Facilitadores de envío\",\"publishDate\":\"2010-11-01T00:01:00.000Z\",\"description\":\"En un pequeño pueblo de un país del Asia, Rafo lleva un mes comiendo sólo arroz y un poco de pan.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2Bx32e2BfaUeXUUuJwHcOz\"},\"slug\":\"/agencias-misioneras\",\"title\":\"Agencias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5qjg4OilmDIstDVVb4orOl/7da091aa21fbc3164a7afd637e11fbd8/doc-1_2.jpg\",\"width\":223,\"height\":327,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3dH8kZLKIteM5VcTZxC4Vx",
    "publishedAt": "2026-11-09T10:09:06.004Z"
   },
   "slug": "facilitadores-de-envio",

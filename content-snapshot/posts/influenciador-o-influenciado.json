@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:36.189Z\"},\"slug\":\"influenciador-o-influenciado\",\"title\":\"¿Influenciador o influenciado?\",\"publishDate\":\"2024-03-03T00:00:00.000Z\",\"description\":\"Influenciado POR el mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/48QRsPF5M6x1b9Xy80ASks/4df2ac0b3a679cdd4701148fcdd434ba/influencersvamosmar24-pdf.png\",\"width\":369,\"height\":371,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:39:36.189Z\"},\"slug\":\"influenciador-o-influenciado\",\"title\":\"¿Influenciador o influenciado?\",\"publishDate\":\"2024-03-03T00:00:00.000Z\",\"description\":\"Influenciado POR el mundo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/48QRsPF5M6x1b9Xy80ASks/4df2ac0b3a679cdd4701148fcdd434ba/influencersvamosmar24-pdf.png\",\"width\":369,\"height\":371,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "55LYuk2xb1PKWW4kunC8Vk",
    "publishedAt": "2025-08-08T23:39:36.189Z"
   },
   "slug": "influenciador-o-influenciado",

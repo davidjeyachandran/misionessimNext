@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:23.845Z\"},\"slug\":\"misiones-o-ayuda-social\",\"title\":\"¿Misiones o Ayuda social?\",\"publishDate\":\"2014-12-01T00:00:00.000Z\",\"description\":\"“La misión global de Dios es a la vez integral, afecta todas las áreas del ser humano. Si sólo predico el Evangelio y no me preocupo por las otras necesidades nuestro trabajo es incompleto. Si sólo me enfoco en lo social sin una predicación clara del Evangelio, de igual forma también es incompleta. Cristian Castro, director de FEDEMEC sur\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2txb0lJU8SMSJSIRZmCzEn\"},\"slug\":\"/mision-local-y-global\",\"title\":\"Misión Local y Global\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GkiWL1dSyTaQc5cM3rXDc/23132c03a3be783b761bff937da2ca56/2014-12-GlocalVAMOS-pdf.png\",\"width\":722,\"height\":521,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1oMwceYuP2SoFYBscDnnbR",
    "publishedAt": "2025-08-09T00:54:23.845Z"
   },
   "slug": "misiones-o-ayuda-social",
@@ -10,6 +11,10 @@
   "description": "“La misión global de Dios es a la vez integral, afecta todas las áreas del ser humano. Si sólo predico el Evangelio y no me preocupo por las otras necesidades nuestro trabajo es incompleto. Si sólo me enfoco en lo social sin una predicación clara del Evangelio, de igual forma también es incompleta. Cristian Castro, director de FEDEMEC sur",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mision-local-y-global",
+   "title": "Misión Local y Global"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2GkiWL1dSyTaQc5cM3rXDc/23132c03a3be783b761bff937da2ca56/2014-12-GlocalVAMOS-pdf.png",
    "width": 722,
@@ -172,10 +177,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mision-local-y-global",
-   "title": "Misión Local y Global"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:03.739Z\"},\"slug\":\"t4t-equipa-los-entrenadores\",\"title\":\"T4T: Equipa a los entrenadores\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"T4T: Equipa a los entrenadores\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JUoxNONC0yej8mrwJASOn/386b106d86eafccdd29c7eb3e4ad18d3/t4t-equipa_a_los_entrenadores.jpg\",\"width\":503,\"height\":354,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/t4t-equipa-los-entrenadores\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:03.739Z\"},\"slug\":\"t4t-equipa-los-entrenadores\",\"title\":\"T4T: Equipa a los entrenadores\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"T4T: Equipa a los entrenadores\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JUoxNONC0yej8mrwJASOn/386b106d86eafccdd29c7eb3e4ad18d3/t4t-equipa_a_los_entrenadores.jpg\",\"width\":503,\"height\":354,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/t4t-equipa-los-entrenadores\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "32n9Q5N1towAItDCWxPY22",
    "publishedAt": "2025-08-08T23:24:03.739Z"
   },
   "slug": "t4t-equipa-los-entrenadores",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:33.334Z\"},\"slug\":\"en-el-camino-es-el-ministerio\",\"title\":\"En el camino es el ministerio\",\"publishDate\":\"2022-06-02T00:42:00.000Z\",\"description\":\"Las personas “a lo largo del camino” eran parte integral de la obra de Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sGB4uPfD5mft1oOtmARW/2d2d437a4ef7457429d649a1fb6e3114/doc-42_7.jpg\",\"width\":310,\"height\":188,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:33.334Z\"},\"slug\":\"en-el-camino-es-el-ministerio\",\"title\":\"En el camino es el ministerio\",\"publishDate\":\"2022-06-02T00:42:00.000Z\",\"description\":\"Las personas “a lo largo del camino” eran parte integral de la obra de Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5sGB4uPfD5mft1oOtmARW/2d2d437a4ef7457429d649a1fb6e3114/doc-42_7.jpg\",\"width\":310,\"height\":188,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "OsDuD1brTRqr5NzumCpJD",
    "publishedAt": "2026-09-03T02:32:33.334Z"
   },
   "slug": "en-el-camino-es-el-ministerio",
@@ -10,6 +11,10 @@
   "description": "Las personas “a lo largo del camino” eran parte integral de la obra de Jesús.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5sGB4uPfD5mft1oOtmARW/2d2d437a4ef7457429d649a1fb6e3114/doc-42_7.jpg",
    "width": 310,
@@ -208,10 +213,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:50.745Z\"},\"slug\":\"cada-tension-no-es-solo-sobre-la-cultura\",\"title\":\"Cada tensión no es solo sobre la cultura\",\"publishDate\":\"2023-06-01T00:28:00.000Z\",\"description\":\"Nuestra personalidad es única, somos creados (Salmo 139) y moldeados por historias de experiencias y una mezcla de pensamientos, emociones y comportamientos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2XJEFgMY4J0lvbbXq1shaD/8f1ac25251218dbd87448e61575f9a69/doc-28_3.jpg\",\"width\":1183,\"height\":631,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6qAl7WJbeYJes8yT1BBdrH",
    "publishedAt": "2026-09-09T11:14:50.745Z"
   },
   "slug": "cada-tension-no-es-solo-sobre-la-cultura",
@@ -10,6 +11,10 @@
   "description": "Nuestra personalidad es única, somos creados (Salmo 139) y moldeados por historias de experiencias y una mezcla de pensamientos, emociones y comportamientos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2XJEFgMY4J0lvbbXq1shaD/8f1ac25251218dbd87448e61575f9a69/doc-28_3.jpg",
    "width": 1183,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

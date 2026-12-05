@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:50.378Z\"},\"slug\":\"estas-quemado\",\"title\":\"¡Estás quemado!\",\"publishDate\":\"2012-07-01T00:02:00.000Z\",\"description\":\"Hace meses que sientes excesivo cansancio e irritabilidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1V8VoUN2kFyVNdHFtCf5Id\"},\"slug\":\"/agotamiento\",\"title\":\"Agotamiento\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2kRB7DIzRemJBukHTrIeJd/8aeaf3aa180296ad795f5369fbb8ff35/Portadaagotamiento-2012-07.jpg\",\"width\":763,\"height\":1080,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "24x12Odzezl6wPbFtsgKP5",
    "publishedAt": "2026-11-09T10:10:50.378Z"
   },
   "slug": "estas-quemado",
@@ -10,6 +11,10 @@
   "description": "Hace meses que sientes excesivo cansancio e irritabilidad.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/agotamiento",
+   "title": "Agotamiento"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2kRB7DIzRemJBukHTrIeJd/8aeaf3aa180296ad795f5369fbb8ff35/Portadaagotamiento-2012-07.jpg",
    "width": 763,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/agotamiento",
-   "title": "Agotamiento"
   }
  }
 }

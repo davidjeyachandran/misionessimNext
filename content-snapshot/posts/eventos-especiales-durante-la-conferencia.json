@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:25.826Z\"},\"slug\":\"eventos-especiales-durante-la-conferencia\",\"title\":\"Eventos especiales durante la conferencia\",\"publishDate\":\"2024-06-01T00:17:00.000Z\",\"description\":\"Almuerzos o desayunos en la iglesia: Es bueno, para que toda la iglesia tenga contacto personal con los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5zUJmWkqzjlLnmoBny1BkT/94ec56147e5daa6f1367e5c650e66a85/doc-17_5.jpg\",\"width\":535,\"height\":370,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5lxg4JYK3nj8ShotnXO9It",
    "publishedAt": "2026-09-22T11:10:25.826Z"
   },
   "slug": "eventos-especiales-durante-la-conferencia",
@@ -10,6 +11,10 @@
   "description": "Almuerzos o desayunos en la iglesia: Es bueno, para que toda la iglesia tenga contacto personal con los misioneros.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5zUJmWkqzjlLnmoBny1BkT/94ec56147e5daa6f1367e5c650e66a85/doc-17_5.jpg",
    "width": 535,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

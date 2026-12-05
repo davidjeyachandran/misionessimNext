@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:31.644Z\"},\"slug\":\"un-concurso-de-villancicos-en-asia\",\"title\":\"Un concurso de villancicos en Asia\",\"publishDate\":\"2022-06-02T00:40:00.000Z\",\"description\":\"Cuando comenzamos a trabajar como profesores de español en una institución cultural, el clima era bastante hostil y competitivo, así que implementamos celebrar \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2UsCUk8ytbmh1no4P2BGR3/b87b6aeb1b6e10a7169e1853f2a88499/doc-40_5.jpg\",\"width\":348,\"height\":167,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:31.644Z\"},\"slug\":\"un-concurso-de-villancicos-en-asia\",\"title\":\"Un concurso de villancicos en Asia\",\"publishDate\":\"2022-06-02T00:40:00.000Z\",\"description\":\"Cuando comenzamos a trabajar como profesores de español en una institución cultural, el clima era bastante hostil y competitivo, así que implementamos celebrar \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2UsCUk8ytbmh1no4P2BGR3/b87b6aeb1b6e10a7169e1853f2a88499/doc-40_5.jpg\",\"width\":348,\"height\":167,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7a7hzPqHgLchufORjZ7Ldq",
    "publishedAt": "2026-09-03T02:32:31.644Z"
   },
   "slug": "un-concurso-de-villancicos-en-asia",
@@ -10,6 +11,10 @@
   "description": "Cuando comenzamos a trabajar como profesores de español en una institución cultural, el clima era bastante hostil y competitivo, así que implementamos celebrar ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2UsCUk8ytbmh1no4P2BGR3/b87b6aeb1b6e10a7169e1853f2a88499/doc-40_5.jpg",
    "width": 348,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

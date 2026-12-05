@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:10.148Z\"},\"slug\":\"que-bajen-la-guardia\",\"title\":\"Que bajen la guardia\",\"publishDate\":\"2024-03-01T00:27:00.000Z\",\"description\":\"Yo uso el contenido en redes sociales para pre-evangelizar, por llamarlo de alguna manera.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gEtTQxsD3URuTCs0gZ6bF/ebfa1e31ead96de27cd8d167bee30d42/doc-27_7.jpg\",\"width\":588,\"height\":757,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:10.148Z\"},\"slug\":\"que-bajen-la-guardia\",\"title\":\"Que bajen la guardia\",\"publishDate\":\"2024-03-01T00:27:00.000Z\",\"description\":\"Yo uso el contenido en redes sociales para pre-evangelizar, por llamarlo de alguna manera.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gEtTQxsD3URuTCs0gZ6bF/ebfa1e31ead96de27cd8d167bee30d42/doc-27_7.jpg\",\"width\":588,\"height\":757,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4VJRVsZoi2KDRHPWu6TkZp",
    "publishedAt": "2026-09-09T11:15:10.148Z"
   },
   "slug": "que-bajen-la-guardia",

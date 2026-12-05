@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:17.755Z\"},\"slug\":\"la-mejor-estrategia-para-movilizar\",\"title\":\"La mejor estrategia para movilizar\",\"publishDate\":\"2024-06-01T00:04:00.000Z\",\"description\":\"Es viernes por la noche, es el último día de la conferencia misionera y el templo está lleno.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7DiRad8kZM5WU81XqPcFrn/2d9c0de921b00f379ec60f909266caf3/doc-4_4.jpg\",\"width\":884,\"height\":611,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3WFwdheRO5cfUJpXiOyMGx",
    "publishedAt": "2026-09-22T11:10:17.755Z"
   },
   "slug": "la-mejor-estrategia-para-movilizar",
@@ -10,6 +11,10 @@
   "description": "Es viernes por la noche, es el último día de la conferencia misionera y el templo está lleno.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7DiRad8kZM5WU81XqPcFrn/2d9c0de921b00f379ec60f909266caf3/doc-4_4.jpg",
    "width": 884,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

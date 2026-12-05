@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:51.722Z\"},\"slug\":\"atrevete-a-ser-diferente\",\"title\":\"Atrévete a ser diferente\",\"publishDate\":\"2010-08-01T00:02:00.000Z\",\"description\":\"Un profesional que recibe el llamado a ser un biocupacional tiene la bendición de ser tratado por el Señor de una forma muy especial, el carácter de uno será mo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1j1lmnYXvWdPbEkVkhEn2N/ff8b0571168aef0491dabfed8e07c3e0/doc-2_4.jpg\",\"width\":462,\"height\":697,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:51.722Z\"},\"slug\":\"atrevete-a-ser-diferente\",\"title\":\"Atrévete a ser diferente\",\"publishDate\":\"2010-08-01T00:02:00.000Z\",\"description\":\"Un profesional que recibe el llamado a ser un biocupacional tiene la bendición de ser tratado por el Señor de una forma muy especial, el carácter de uno será mo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1j1lmnYXvWdPbEkVkhEn2N/ff8b0571168aef0491dabfed8e07c3e0/doc-2_4.jpg\",\"width\":462,\"height\":697,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "UjaZsY1p3lCXXbzLKVt6n",
    "publishedAt": "2026-11-09T10:08:51.722Z"
   },
   "slug": "atrevete-a-ser-diferente",
@@ -10,6 +11,10 @@
   "description": "Un profesional que recibe el llamado a ser un biocupacional tiene la bendición de ser tratado por el Señor de una forma muy especial, el carácter de uno será mo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1j1lmnYXvWdPbEkVkhEn2N/ff8b0571168aef0491dabfed8e07c3e0/doc-2_4.jpg",
    "width": 462,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/biocupacionales",
-   "title": "Biocupacionales"
   }
  }
 }

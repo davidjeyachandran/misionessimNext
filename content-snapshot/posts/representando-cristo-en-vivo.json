@@ -1,8 +1,9 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:56.556Z\"},\"slug\":\"representando-cristo-en-vivo\",\"title\":\"Representando a Cristo en vivo\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"En una zona rural, con 1200 habitantes, la Comunidad Cristiana Shalom empezó con 4 personas y ahora son 700.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CbPOqcxNv4zNDo27M03j/f7d742387a3539f2f072736573b367b9/representando_a_cristo_en_vivo.jpg\",\"width\":459,\"height\":583,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/representando-cristo-en-vivo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T22:46:03.559Z\"},\"slug\":\"representando-cristo-en-vivo\",\"title\":\"Representando a Cristo en vivo\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"En una zona rural, con 1200 habitantes, la Comunidad Cristiana Shalom empezó con 4 personas y ahora son 700.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5CbPOqcxNv4zNDo27M03j/f7d742387a3539f2f072736573b367b9/representando_a_cristo_en_vivo.jpg\",\"width\":459,\"height\":583,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/representando-cristo-en-vivo\\\">vista</a>\"}}",
  "post": {
   "sys": {
-   "publishedAt": "2025-08-08T23:24:56.556Z"
+   "id": "3kmJCCrBeZK0Cj9re3eUWx",
+   "publishedAt": "2026-11-30T22:46:03.559Z"
   },
   "slug": "representando-cristo-en-vivo",
   "title": "Representando a Cristo en vivo",
@@ -547,7 +548,7 @@
        },
        {
         "data": {
-         "uri": "https://misionessim.org/blog/2020-01/www.roysotoblog.com"
+         "uri": "https://www.roysotoblog.com"
         },
         "content": [
          {

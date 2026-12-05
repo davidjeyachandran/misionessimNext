@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:06.036Z\"},\"slug\":\"la-iglesia-local-es-un-puerto\",\"title\":\"La Iglesia local es un puerto\",\"publishDate\":\"2023-12-01T00:11:00.000Z\",\"description\":\"Una iglesia local debe ser un puerto donde los misioneros puedan zarpar hacia sus viajes al extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UuH5GN1tW4vKgDGPVryWB/1fa7340d5b14218c45ad5e779519d1ae/doc-11_3.jpg\",\"width\":696,\"height\":464,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:06.036Z\"},\"slug\":\"la-iglesia-local-es-un-puerto\",\"title\":\"La Iglesia local es un puerto\",\"publishDate\":\"2023-12-01T00:11:00.000Z\",\"description\":\"Una iglesia local debe ser un puerto donde los misioneros puedan zarpar hacia sus viajes al extranjero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UuH5GN1tW4vKgDGPVryWB/1fa7340d5b14218c45ad5e779519d1ae/doc-11_3.jpg\",\"width\":696,\"height\":464,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6bbZ2cHLWuwPpZW4mRlg4B",
    "publishedAt": "2026-09-22T11:10:06.036Z"
   },
   "slug": "la-iglesia-local-es-un-puerto",
@@ -10,6 +11,10 @@
   "description": "Una iglesia local debe ser un puerto donde los misioneros puedan zarpar hacia sus viajes al extranjero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4UuH5GN1tW4vKgDGPVryWB/1fa7340d5b14218c45ad5e779519d1ae/doc-11_3.jpg",
    "width": 696,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:43.020Z\"},\"slug\":\"llamados-a-interceder-por-los-misioneros\",\"title\":\"Llamados a interceder por los misioneros\",\"publishDate\":\"2010-06-01T00:03:00.000Z\",\"description\":\"Pedir información de las circunstancias que pasan los misioneros en el mundo diariamente, investigar un poco sobre el lugar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6y5eAuAYzQe4xSfgth0eai/7512695fe1a8dfee6f9a30f9d17b3ae4/doc-3_2.jpg\",\"width\":281,\"height\":125,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:43.020Z\"},\"slug\":\"llamados-a-interceder-por-los-misioneros\",\"title\":\"Llamados a interceder por los misioneros\",\"publishDate\":\"2010-06-01T00:03:00.000Z\",\"description\":\"Pedir información de las circunstancias que pasan los misioneros en el mundo diariamente, investigar un poco sobre el lugar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6y5eAuAYzQe4xSfgth0eai/7512695fe1a8dfee6f9a30f9d17b3ae4/doc-3_2.jpg\",\"width\":281,\"height\":125,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7EM3qq3eNd7hJqXDAItsdd",
    "publishedAt": "2026-11-09T10:08:43.020Z"
   },
   "slug": "llamados-a-interceder-por-los-misioneros",

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:49.681Z\"},\"slug\":\"dios-me-parecia-tan-lejano\",\"title\":\"Dios me parecía tan lejano\",\"publishDate\":\"2015-02-01T00:17:00.000Z\",\"description\":\"“Más a todos los que lo recibieron (a Jesús), a quienes creen en Su nombre, les dio potestad de ser hechos hijos de Dios.” Juan 1:12\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg\",\"width\":543,\"height\":768,\"description\":\"Conociendo el Mundo Musulmán: 2015 febrero\"}}",
  "post": {
   "sys": {
+   "id": "51XqVWTk0BoMSfMwWZIWB1",
    "publishedAt": "2026-11-09T10:12:49.681Z"
   },
   "slug": "dios-me-parecia-tan-lejano",
@@ -10,6 +11,10 @@
   "description": "“Más a todos los que lo recibieron (a Jesús), a quienes creen en Su nombre, les dio potestad de ser hechos hijos de Dios.” Juan 1:12",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3sKyongGjAPDUczw5WkkHL/162f07d861fa5b26001dc4e0975cbe44/portadaislam_medium.jpg",
    "width": 543,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:47.078Z\"},\"slug\":\"y-el-teatro-y-la-danza-en-el-culto-misionero\",\"title\":\"¿Y el teatro y la danza en el culto misionero?\",\"publishDate\":\"2024-06-25T16:00:28.000Z\",\"description\":\"Alaben su nombre con danza; con pandero y arpa a él canten. Salmos 149:3Las artes escénicas son una herramienta poderosa en los cultos misioneros, ya que la pasión por compartir la fe y la misión es reflejada en la expresión de cada adorador.Para Dios, el teatro y la danza se hallan como más que una\",\"categories\":[\"Arte en misiones\",\"Iglesia\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2dJ2kKRcUNE7RnpN6qVScO/23437572edd48595ed76440e996057ca/y-el-teatro-y-la-danza-en-el-culto-misionero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "nyBTxA4xT6UyjlR2d7DXG",
    "publishedAt": "2026-08-15T07:20:47.078Z"
   },
   "slug": "y-el-teatro-y-la-danza-en-el-culto-misionero",
@@ -14,6 +15,10 @@
    "Niños, adolescentes y jóvenes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2dJ2kKRcUNE7RnpN6qVScO/23437572edd48595ed76440e996057ca/y-el-teatro-y-la-danza-en-el-culto-misionero.jpg",
    "width": 1280,
@@ -98,10 +103,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

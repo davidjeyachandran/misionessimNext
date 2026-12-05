@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:11.222Z\"},\"slug\":\"ejemplo-de-influencia-y-envio-de-misioneros\",\"title\":\"Ejemplo de influencia y envío de misioneros\",\"publishDate\":\"2024-03-01T00:31:00.000Z\",\"description\":\"“Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y sencillez de corazón, alabando a Dios, y teniendo f\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7hi34IbuNCvIQFX416UtBs/26c479f9c83de1c7d3a14b2bf5d60ed8/doc-31_4.jpg\",\"width\":530,\"height\":479,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:11.222Z\"},\"slug\":\"ejemplo-de-influencia-y-envio-de-misioneros\",\"title\":\"Ejemplo de influencia y envío de misioneros\",\"publishDate\":\"2024-03-01T00:31:00.000Z\",\"description\":\"“Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y sencillez de corazón, alabando a Dios, y teniendo f\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7hi34IbuNCvIQFX416UtBs/26c479f9c83de1c7d3a14b2bf5d60ed8/doc-31_4.jpg\",\"width\":530,\"height\":479,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5Z5sg2JeW0bb9lUqS3zVkw",
    "publishedAt": "2026-09-09T11:15:11.222Z"
   },
   "slug": "ejemplo-de-influencia-y-envio-de-misioneros",
@@ -10,6 +11,10 @@
   "description": "“Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y sencillez de corazón, alabando a Dios, y teniendo f",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7hi34IbuNCvIQFX416UtBs/26c479f9c83de1c7d3a14b2bf5d60ed8/doc-31_4.jpg",
    "width": 530,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:37.607Z\"},\"slug\":\"prevencion-y-preparacion-ante-el-riesgo\",\"title\":\"Prevención y preparación ante el riesgo\",\"publishDate\":\"2024-12-01T00:34:00.000Z\",\"description\":\"• Conozca el riesgo en su área. Busque asesoramiento confiable sobre áreas consideradas seguras para caminar y áreas que debe evitar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2PkQqA4FCS749V8FzCiAM5/089763a440840986cb665577e4463c1f/doc-34_3.jpg\",\"width\":559,\"height\":356,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:37.607Z\"},\"slug\":\"prevencion-y-preparacion-ante-el-riesgo\",\"title\":\"Prevención y preparación ante el riesgo\",\"publishDate\":\"2024-12-01T00:34:00.000Z\",\"description\":\"• Conozca el riesgo en su área. Busque asesoramiento confiable sobre áreas consideradas seguras para caminar y áreas que debe evitar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2PkQqA4FCS749V8FzCiAM5/089763a440840986cb665577e4463c1f/doc-34_3.jpg\",\"width\":559,\"height\":356,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6TQmW3vDYjnrb3fMWaMDGz",
    "publishedAt": "2026-09-09T11:15:37.607Z"
   },
   "slug": "prevencion-y-preparacion-ante-el-riesgo",
@@ -10,10 +11,6 @@
   "description": "• Conozca el riesgo en su área. Busque asesoramiento confiable sobre áreas consideradas seguras para caminar y áreas que debe evitar.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2PkQqA4FCS749V8FzCiAM5/089763a440840986cb665577e4463c1f/doc-34_3.jpg",
    "width": 559,
@@ -404,6 +401,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

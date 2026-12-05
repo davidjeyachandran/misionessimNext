@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:57.902Z\"},\"slug\":\"que-atrae-a-los-musulmanes\",\"title\":\"¿Qué atrae a los musulmanes?\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"En la investigación de Dudley Woodberry (misionólogo) en Fuller Theological Seminary donde entrevistó a 750 personas con trasfondo musulmán, preguntándoles qué les atrae a los musulmanes a seguir a Jesús. Entre los hallazgos encontrados, dos son importantes:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Gb6dJmLliFVZqxM8NCREk/f2f893988bce761887ae46b6cbd0e0aa/noalcanzadosvamossep23-pdf.png\",\"width\":330,\"height\":497,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5kFnJ5nLaD3p2HGpAQtopx",
    "publishedAt": "2025-08-08T23:40:57.902Z"
   },
   "slug": "que-atrae-a-los-musulmanes",
@@ -10,6 +11,10 @@
   "description": "En la investigación de Dudley Woodberry (misionólogo) en Fuller Theological Seminary donde entrevistó a 750 personas con trasfondo musulmán, preguntándoles qué les atrae a los musulmanes a seguir a Jesús. Entre los hallazgos encontrados, dos son importantes:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/Gb6dJmLliFVZqxM8NCREk/f2f893988bce761887ae46b6cbd0e0aa/noalcanzadosvamossep23-pdf.png",
    "width": 330,
@@ -176,10 +181,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

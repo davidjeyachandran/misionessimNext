@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:57.794Z\"},\"slug\":\"trabajando-tu-llamado-a-las-naciones\",\"title\":\"Trabajando tu llamado a las naciones\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Este curso por Jonatán Lewis es para personas que sienten el deseo de servir al Señor como misioneros transculturales a través de sus ocupaciones, oficios y profesiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Ce33nFP7O3JyGvk1eFkJJ/aa23b7b2abdb6fc4f7f02ac0c2997cf8/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":918,\"height\":516,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "567zYsv9ZoMpVyNQyiILyW",
    "publishedAt": "2025-08-09T00:54:57.794Z"
   },
   "slug": "trabajando-tu-llamado-a-las-naciones",
@@ -10,6 +11,10 @@
   "description": "Este curso por Jonatán Lewis es para personas que sienten el deseo de servir al Señor como misioneros transculturales a través de sus ocupaciones, oficios y profesiones.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6Ce33nFP7O3JyGvk1eFkJJ/aa23b7b2abdb6fc4f7f02ac0c2997cf8/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
    "width": 918,
@@ -108,10 +113,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

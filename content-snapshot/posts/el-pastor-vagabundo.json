@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.102Z\"},\"slug\":\"el-pastor-vagabundo\",\"title\":\"El pastor vagabundo\",\"publishDate\":\"2013-10-01T00:13:00.000Z\",\"description\":\"El pastor Jeremías Steepek, se disfrazó de mendigo y fue una iglesia de 10 mil miembros donde iba a ser presentado como pastor principal.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6zx3NXmWojOBUqNKGpHqOd/db8ad118527131c6072b83328af94453/doc-13_2.jpg\",\"width\":547,\"height\":555,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.102Z\"},\"slug\":\"el-pastor-vagabundo\",\"title\":\"El pastor vagabundo\",\"publishDate\":\"2013-10-01T00:13:00.000Z\",\"description\":\"El pastor Jeremías Steepek, se disfrazó de mendigo y fue una iglesia de 10 mil miembros donde iba a ser presentado como pastor principal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6zx3NXmWojOBUqNKGpHqOd/db8ad118527131c6072b83328af94453/doc-13_2.jpg\",\"width\":547,\"height\":555,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "58UObadCrOCc69CpN1aH8I",
    "publishedAt": "2026-11-21T07:59:46.102Z"
   },
   "slug": "el-pastor-vagabundo",
@@ -10,6 +11,10 @@
   "description": "El pastor Jeremías Steepek, se disfrazó de mendigo y fue una iglesia de 10 mil miembros donde iba a ser presentado como pastor principal.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6zx3NXmWojOBUqNKGpHqOd/db8ad118527131c6072b83328af94453/doc-13_2.jpg",
    "width": 547,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
   }
  }
 }

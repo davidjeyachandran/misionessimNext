@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:35.627Z\"},\"slug\":\"rol-de-latinos-con-los-no-alcanzados\",\"title\":\"Rol de latinos con los No Alcanzados\",\"publishDate\":\"2023-09-01T00:17:00.000Z\",\"description\":\"Los latinos tenemos ciertas ventajas, la cultura, el color, la forma de vivir, el enfoque a la familia, a las personas, eso nos identifica con otras culturas no\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1plat7V1UQCiQqRKhiZZ0V/a5b67b44cb61ad59542b3144276ec97d/doc-17_4.jpg\",\"width\":287,\"height\":368,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "vzdNqPjyekCyZnUhcM7pI",
    "publishedAt": "2026-09-13T11:15:35.627Z"
   },
   "slug": "rol-de-latinos-con-los-no-alcanzados",
@@ -10,6 +11,10 @@
   "description": "Los latinos tenemos ciertas ventajas, la cultura, el color, la forma de vivir, el enfoque a la familia, a las personas, eso nos identifica con otras culturas no",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1plat7V1UQCiQqRKhiZZ0V/a5b67b44cb61ad59542b3144276ec97d/doc-17_4.jpg",
    "width": 287,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

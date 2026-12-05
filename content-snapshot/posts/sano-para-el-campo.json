@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:11.386Z\"},\"slug\":\"sano-para-el-campo\",\"title\":\"Sano para el campo\",\"publishDate\":\"2012-10-01T00:03:00.000Z\",\"description\":\"Ana* salió hacia un campo misionero muy entusiasmada de la nueva experiencia, pronto sintió el golpe de tantas diferencias.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7D0b8DYZokFnLK2ny6H9DH/079338f65466ae79de31a26e7712817a/doc-3_4.png\",\"width\":198,\"height\":138,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:11.386Z\"},\"slug\":\"sano-para-el-campo\",\"title\":\"Sano para el campo\",\"publishDate\":\"2012-10-01T00:03:00.000Z\",\"description\":\"Ana* salió hacia un campo misionero muy entusiasmada de la nueva experiencia, pronto sintió el golpe de tantas diferencias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7D0b8DYZokFnLK2ny6H9DH/079338f65466ae79de31a26e7712817a/doc-3_4.png\",\"width\":198,\"height\":138,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "31bqEcfdBTurN5lN2BPhL3",
    "publishedAt": "2026-11-09T10:11:11.386Z"
   },
   "slug": "sano-para-el-campo",

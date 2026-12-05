@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:15.206Z\"},\"slug\":\"dolor-con-proposito\",\"title\":\"Dolor con propósito para Dios\",\"publishDate\":\"2020-01-29T16:32:28.000Z\",\"description\":\"El campo no es fácil, y mucho menos el camino hacia el campo. Varios jóvenes recibieron el llamado a temprana edad, pero pasaron muchos años para que llegaran al campo, otros sienten que la iglesia no los apoya, ni sus pastores los escuchan. Este tipo de situaciones los lleva, con cierta facilidad, hacia una rebelión\",\"categories\":[\"Cuidado integral\",\"Llamado\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1F5H8UZTJoHglAXoPrhCwf/19145ed22451ddab5981e289ed63dfec/dolor-con-proposito.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:15.206Z\"},\"slug\":\"dolor-con-proposito\",\"title\":\"Dolor con propósito para Dios\",\"publishDate\":\"2020-01-29T16:32:28.000Z\",\"description\":\"El campo no es fácil, y mucho menos el camino hacia el campo. Varios jóvenes recibieron el llamado a temprana edad, pero pasaron muchos años para que llegaran al campo, otros sienten que la iglesia no los apoya, ni sus pastores los escuchan. Este tipo de situaciones los lleva, con cierta facilidad, hacia una rebelión\",\"categories\":[\"Cuidado integral\",\"Llamado\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1F5H8UZTJoHglAXoPrhCwf/19145ed22451ddab5981e289ed63dfec/dolor-con-proposito.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3KsGq2P1LuXCdRtsJJujJ2",
    "publishedAt": "2026-08-15T07:15:15.206Z"
   },
   "slug": "dolor-con-proposito",
@@ -14,6 +15,10 @@
    "Niños, adolescentes y jóvenes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1F5H8UZTJoHglAXoPrhCwf/19145ed22451ddab5981e289ed63dfec/dolor-con-proposito.jpg",
    "width": 1279,
@@ -416,10 +421,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
   }
  }
 }

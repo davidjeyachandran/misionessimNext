@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:15.623Z\"},\"slug\":\"esto-es-lo-que-cuesta\",\"title\":\"Esto es lo que cuesta\",\"publishDate\":\"2022-09-01T00:08:00.000Z\",\"description\":\"Cuando somos adultos, cuesta más por el trabajo, el hogar y muchas otras cosas más, dice Maribel Vallejos, maestra de inglés en Mission Language (ML), academia \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71DwWS7DqpHahKgln10F9d/ee7fe9f4840181e624bb0df5eba6b888/doc-8_4.jpg\",\"width\":700,\"height\":466,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:15.623Z\"},\"slug\":\"esto-es-lo-que-cuesta\",\"title\":\"Esto es lo que cuesta\",\"publishDate\":\"2022-09-01T00:08:00.000Z\",\"description\":\"Cuando somos adultos, cuesta más por el trabajo, el hogar y muchas otras cosas más, dice Maribel Vallejos, maestra de inglés en Mission Language (ML), academia \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71DwWS7DqpHahKgln10F9d/ee7fe9f4840181e624bb0df5eba6b888/doc-8_4.jpg\",\"width\":700,\"height\":466,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5d5AYCMrVi9zpT4CrvfkC",
    "publishedAt": "2026-09-05T21:17:15.623Z"
   },
   "slug": "esto-es-lo-que-cuesta",
@@ -10,6 +11,10 @@
   "description": "Cuando somos adultos, cuesta más por el trabajo, el hogar y muchas otras cosas más, dice Maribel Vallejos, maestra de inglés en Mission Language (ML), academia ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/71DwWS7DqpHahKgln10F9d/ee7fe9f4840181e624bb0df5eba6b888/doc-8_4.jpg",
    "width": 700,
@@ -160,10 +165,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

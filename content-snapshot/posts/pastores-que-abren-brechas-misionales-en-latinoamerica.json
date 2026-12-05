@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-05-05T06:51:42.407Z\"},\"slug\":\"pastores-que-abren-brechas-misionales-en-latinoamerica\",\"title\":\" Pastores que abren brechas misionales en Latinoamérica\",\"publishDate\":\"2026-05-05T00:00:00.000Z\",\"description\":\"La misionera Julieta Murillo y el pastor Orlando Álvarez (Costa Rica) conversan sobre la importancia de las misiones transculturales, celebrando 27 años de colaboración desde que iniciaron proyectos en la India.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18AKOBBcqJOSEYG11Wfst2/95112a58d1ba288f216aa7e2ecd4bc17/pastores.jpeg\",\"width\":700,\"height\":394,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-05-05T06:51:42.407Z\"},\"slug\":\"pastores-que-abren-brechas-misionales-en-latinoamerica\",\"title\":\" Pastores que abren brechas misionales en Latinoamérica\",\"publishDate\":\"2026-05-05T00:00:00.000Z\",\"description\":\"La misionera Julieta Murillo y el pastor Orlando Álvarez (Costa Rica) conversan sobre la importancia de las misiones transculturales, celebrando 27 años de colaboración desde que iniciaron proyectos en la India.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7DccJ9PbrqhRVu8TTJyo2b\"},\"slug\":\"/el-pastor-es-clave\",\"title\":\"El Pastor es Clave\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/18AKOBBcqJOSEYG11Wfst2/95112a58d1ba288f216aa7e2ecd4bc17/pastores.jpeg\",\"width\":700,\"height\":394,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "bCVgYdMq0R5qLXnWgY7Pq",
    "publishedAt": "2026-05-05T06:51:42.407Z"
   },
   "slug": "pastores-que-abren-brechas-misionales-en-latinoamerica",
@@ -10,10 +11,6 @@
   "description": "La misionera Julieta Murillo y el pastor Orlando Álvarez (Costa Rica) conversan sobre la importancia de las misiones transculturales, celebrando 27 años de colaboración desde que iniciaron proyectos en la India.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/el-pastor-es-clave",
-   "title": "El Pastor es Clave"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/18AKOBBcqJOSEYG11Wfst2/95112a58d1ba288f216aa7e2ecd4bc17/pastores.jpeg",
    "width": 700,
@@ -64,6 +61,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/el-pastor-es-clave",
+   "title": "El Pastor es Clave"
   }
  }
 }

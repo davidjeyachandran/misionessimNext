@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:33.140Z\"},\"slug\":\"los-equipos-pequenos-y-el-valor-de-la-vision\",\"title\":\"Los equipos pequeños y el valor de la visión\",\"publishDate\":\"2020-01-27T17:32:12.000Z\",\"description\":\"Desarrollar una visión puede ser un trabajo difícil (pero no tiene que serlo). Tomará un poco de reflexión y cuidadosa oración, y probablemente un poco de atención enfocada e interacción con otros en el equipo. ¿Entonces vale la pena? Aquí hay tres razones para seguir adelante e invertir tu tiempo, energía y oración en compartir\",\"categories\":[\"Cuidado integral\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6xIAVBzM3L8WorBaCPnK4R/f4752fa8d9cc260b5b3587b134da6078/los-equipos-pequenos-y-el-valor-de-la-vision.jpg\",\"width\":1280,\"height\":851,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:33.140Z\"},\"slug\":\"los-equipos-pequenos-y-el-valor-de-la-vision\",\"title\":\"Los equipos pequeños y el valor de la visión\",\"publishDate\":\"2020-01-27T17:32:12.000Z\",\"description\":\"Desarrollar una visión puede ser un trabajo difícil (pero no tiene que serlo). Tomará un poco de reflexión y cuidadosa oración, y probablemente un poco de atención enfocada e interacción con otros en el equipo. ¿Entonces vale la pena? Aquí hay tres razones para seguir adelante e invertir tu tiempo, energía y oración en compartir\",\"categories\":[\"Cuidado integral\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6xIAVBzM3L8WorBaCPnK4R/f4752fa8d9cc260b5b3587b134da6078/los-equipos-pequenos-y-el-valor-de-la-vision.jpg\",\"width\":1280,\"height\":851,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2hHBa6EfJ09yeAbqQ47eFO",
    "publishedAt": "2026-08-15T07:17:33.140Z"
   },
   "slug": "los-equipos-pequenos-y-el-valor-de-la-vision",
@@ -13,6 +14,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6xIAVBzM3L8WorBaCPnK4R/f4752fa8d9cc260b5b3587b134da6078/los-equipos-pequenos-y-el-valor-de-la-vision.jpg",
    "width": 1280,
@@ -353,10 +358,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:20.165Z\"},\"slug\":\"ubuntu-yo-soy-lo-que-nosotros-somos\",\"title\":\"“Ubuntu” Yo soy lo que nosotros somos\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Ubuntu es una ética clásica africana que, en esencia, declara y cree: “Yo soy quien soy debido a quienes somos todos”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/58UVfDhgoUzLL9hHTuAGXB/a273f2c4bb79f0c0a8c68cdbb98d1242/mi24.png\",\"width\":417,\"height\":271,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ubuntu-yo-soy-lo-que-nosotros-somos\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:20.165Z\"},\"slug\":\"ubuntu-yo-soy-lo-que-nosotros-somos\",\"title\":\"“Ubuntu” Yo soy lo que nosotros somos\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Ubuntu es una ética clásica africana que, en esencia, declara y cree: “Yo soy quien soy debido a quienes somos todos”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/58UVfDhgoUzLL9hHTuAGXB/a273f2c4bb79f0c0a8c68cdbb98d1242/mi24.png\",\"width\":417,\"height\":271,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/ubuntu-yo-soy-lo-que-nosotros-somos\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "Z2j9LZG5YMvv6KkTSNHM5",
    "publishedAt": "2025-08-08T23:20:20.165Z"
   },
   "slug": "ubuntu-yo-soy-lo-que-nosotros-somos",

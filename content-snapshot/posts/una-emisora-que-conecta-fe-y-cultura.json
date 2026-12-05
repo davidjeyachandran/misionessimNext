@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.542Z\"},\"slug\":\"una-emisora-que-conecta-fe-y-cultura\",\"title\":\"Una emisora que conecta fe y cultura\",\"publishDate\":\"2026-09-01T00:16:00.000Z\",\"description\":\"Con un amigo comenzamos Nueveynueveradio, una emisora que transmite música cristiana y también secular, siempre cuidando el mensaje.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Skw0Pij9nOoCWq6z0TZMc/3e174bdcc8083575538f238fbab9cf4d/doc-16_4.jpg\",\"width\":422,\"height\":389,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5MpLiJRKvfc7BvdJlQcILG",
    "publishedAt": "2026-09-01T00:17:27.542Z"
   },
   "slug": "una-emisora-que-conecta-fe-y-cultura",
@@ -10,6 +11,10 @@
   "description": "Con un amigo comenzamos Nueveynueveradio, una emisora que transmite música cristiana y también secular, siempre cuidando el mensaje.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3Skw0Pij9nOoCWq6z0TZMc/3e174bdcc8083575538f238fbab9cf4d/doc-16_4.jpg",
    "width": 422,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

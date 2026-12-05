@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.449Z\"},\"slug\":\"una-propuesta-dificil-para-el-lider-musulman\",\"title\":\"Una propuesta difícil para el líder musulmán\",\"publishDate\":\"2026-09-01T00:20:00.000Z\",\"description\":\"La comunidad en la que vivíamos tenía 23 mezquitas. Con el equipo nos propusimos conocer cada una, compartir tiempo con los líderes y orar por ellos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/j13PCzM7SfltgnIDqWNok/140da5b1b8f8ebb2a500f98fc917ca61/doc-20_3.jpg\",\"width\":740,\"height\":507,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2QJxQCQ1dilKJOjS4LBg4Z",
    "publishedAt": "2026-09-01T00:17:27.449Z"
   },
   "slug": "una-propuesta-dificil-para-el-lider-musulman",
@@ -10,6 +11,10 @@
   "description": "La comunidad en la que vivíamos tenía 23 mezquitas. Con el equipo nos propusimos conocer cada una, compartir tiempo con los líderes y orar por ellos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/j13PCzM7SfltgnIDqWNok/140da5b1b8f8ebb2a500f98fc917ca61/doc-20_3.jpg",
    "width": 740,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

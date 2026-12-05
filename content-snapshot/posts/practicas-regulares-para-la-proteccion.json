@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:48.697Z\"},\"slug\":\"practicas-regulares-para-la-proteccion\",\"title\":\"Prácticas regulares para la protección\",\"publishDate\":\"2026-03-01T00:24:00.000Z\",\"description\":\"Estas diez prácticas comprobadas te ayudarán a resistir ataques espirituales y opresión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/19Tlb6eoq97RPnRkrijlH0/d1529719b445a12031b18c7d966d185c/doc-24_5.jpg\",\"width\":794,\"height\":732,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:48.697Z\"},\"slug\":\"practicas-regulares-para-la-proteccion\",\"title\":\"Prácticas regulares para la protección\",\"publishDate\":\"2026-03-01T00:24:00.000Z\",\"description\":\"Estas diez prácticas comprobadas te ayudarán a resistir ataques espirituales y opresión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/19Tlb6eoq97RPnRkrijlH0/d1529719b445a12031b18c7d966d185c/doc-24_5.jpg\",\"width\":794,\"height\":732,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5BbxC4bRzs9QicgVtpyR9y",
    "publishedAt": "2026-09-17T09:45:48.697Z"
   },
   "slug": "practicas-regulares-para-la-proteccion",
@@ -10,6 +11,10 @@
   "description": "Estas diez prácticas comprobadas te ayudarán a resistir ataques espirituales y opresión.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/19Tlb6eoq97RPnRkrijlH0/d1529719b445a12031b18c7d966d185c/doc-24_5.jpg",
    "width": 794,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

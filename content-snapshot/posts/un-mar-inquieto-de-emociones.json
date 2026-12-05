@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:10.924Z\"},\"slug\":\"un-mar-inquieto-de-emociones\",\"title\":\"Un mar inquieto de emociones\",\"publishDate\":\"2012-10-01T00:02:00.000Z\",\"description\":\"Por un momento es apacible, quieto e inspirador y otro día, olas alborotadas levantan sus aguas y un mar furioso se muestra ante nuestros ojos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uEJBUxsE4YtoV6rPccsv3/5bf69caf78bdb2e981c949f8491d7b77/doc-2_2.png\",\"width\":463,\"height\":373,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:10.924Z\"},\"slug\":\"un-mar-inquieto-de-emociones\",\"title\":\"Un mar inquieto de emociones\",\"publishDate\":\"2012-10-01T00:02:00.000Z\",\"description\":\"Por un momento es apacible, quieto e inspirador y otro día, olas alborotadas levantan sus aguas y un mar furioso se muestra ante nuestros ojos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6uEJBUxsE4YtoV6rPccsv3/5bf69caf78bdb2e981c949f8491d7b77/doc-2_2.png\",\"width\":463,\"height\":373,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1fdDHnSUR7l1SebOC6SJMj",
    "publishedAt": "2026-11-09T10:11:10.924Z"
   },
   "slug": "un-mar-inquieto-de-emociones",

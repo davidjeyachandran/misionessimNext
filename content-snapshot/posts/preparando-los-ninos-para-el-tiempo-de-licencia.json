@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:18.418Z\"},\"slug\":\"preparando-los-ninos-para-el-tiempo-de-licencia\",\"title\":\"Preparando a los niños para el tiempo de licencia\",\"publishDate\":\"2020-06-23T00:00:00.000Z\",\"description\":\"Caminar otra vez por un espacio en blanco puede ser una etapa dura. Si eres padre de un HTC y te encuentras en transición para otro proyecto misionero o de licencia, ten en cuenta estas recomendaciones:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6oOQlDuNmsuEXK4Dtgozc6/881066aaaab9c498557778465fc2d328/viajar.jpeg\",\"width\":800,\"height\":316,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:19:18.418Z\"},\"slug\":\"preparando-los-ninos-para-el-tiempo-de-licencia\",\"title\":\"Preparando a los niños para el tiempo de licencia\",\"publishDate\":\"2020-06-23T00:00:00.000Z\",\"description\":\"Caminar otra vez por un espacio en blanco puede ser una etapa dura. Si eres padre de un HTC y te encuentras en transición para otro proyecto misionero o de licencia, ten en cuenta estas recomendaciones:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1MxX2By5NboRZoLXL3fjXu\"},\"slug\":\"/hijos-de-la-tercera-cultura\",\"title\":\"Hijos de la Tercera Cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6oOQlDuNmsuEXK4Dtgozc6/881066aaaab9c498557778465fc2d328/viajar.jpeg\",\"width\":800,\"height\":316,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "76FCdGrOeIoj5quFhU232B",
    "publishedAt": "2025-08-08T23:19:18.418Z"
   },
   "slug": "preparando-los-ninos-para-el-tiempo-de-licencia",
@@ -10,6 +11,10 @@
   "description": "Caminar otra vez por un espacio en blanco puede ser una etapa dura. Si eres padre de un HTC y te encuentras en transición para otro proyecto misionero o de licencia, ten en cuenta estas recomendaciones:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-la-tercera-cultura",
+   "title": "Hijos de la Tercera Cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6oOQlDuNmsuEXK4Dtgozc6/881066aaaab9c498557778465fc2d328/viajar.jpeg",
    "width": 800,
@@ -260,10 +265,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-la-tercera-cultura",
-   "title": "Hijos de la Tercera Cultura"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:41.055Z\"},\"slug\":\"cambiando-el-mundo-con-el-poder-de-la-oracion\",\"title\":\"Cambiando el mundo con el poder de la oración\",\"publishDate\":\"2010-06-01T00:01:00.000Z\",\"description\":\"“Estaba leyendo el periódico en mi trabajo, cuando saltó a mi vista una noticia urgente. Decía que recién habían apresado a un misionero en Marruecos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FbGIa0jaGtdXwBT0NZMJh/fea16c5f433b8d48f02bff48bf34e2a2/doc-1_3.jpg\",\"width\":357,\"height\":244,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:41.055Z\"},\"slug\":\"cambiando-el-mundo-con-el-poder-de-la-oracion\",\"title\":\"Cambiando el mundo con el poder de la oración\",\"publishDate\":\"2010-06-01T00:01:00.000Z\",\"description\":\"“Estaba leyendo el periódico en mi trabajo, cuando saltó a mi vista una noticia urgente. Decía que recién habían apresado a un misionero en Marruecos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FbGIa0jaGtdXwBT0NZMJh/fea16c5f433b8d48f02bff48bf34e2a2/doc-1_3.jpg\",\"width\":357,\"height\":244,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5NTRrA6aSeQPJLQ08afXUl",
    "publishedAt": "2026-11-09T10:08:41.055Z"
   },
   "slug": "cambiando-el-mundo-con-el-poder-de-la-oracion",

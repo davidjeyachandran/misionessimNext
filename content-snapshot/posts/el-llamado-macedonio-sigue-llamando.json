@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:36.559Z\"},\"slug\":\"el-llamado-macedonio-sigue-llamando\",\"title\":\"El llamado macedonio sigue llamando\",\"publishDate\":\"2026-06-01T00:04:00.000Z\",\"description\":\"Es asombroso y, al mismo tiempo, profundamente inquietante pensar que 4 de cada 10 personas que viven hoy son no alcanzadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5IysSgvfqhqhKwE5uAToyP/e2c5c894756968e00b8f3c62ce366e13/doc-4_4.jpg\",\"width\":736,\"height\":491,\"description\":null},\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:26:36.559Z\"},\"slug\":\"el-llamado-macedonio-sigue-llamando\",\"title\":\"El llamado macedonio sigue llamando\",\"publishDate\":\"2026-06-01T00:04:00.000Z\",\"description\":\"Es asombroso y, al mismo tiempo, profundamente inquietante pensar que 4 de cada 10 personas que viven hoy son no alcanzadas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5IysSgvfqhqhKwE5uAToyP/e2c5c894756968e00b8f3c62ce366e13/doc-4_4.jpg\",\"width\":736,\"height\":491,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "wQ45n7mk8Xp0ImaWqGXbV",
    "publishedAt": "2026-08-22T10:26:36.559Z"
   },
   "slug": "el-llamado-macedonio-sigue-llamando",
@@ -10,6 +11,10 @@
   "description": "Es asombroso y, al mismo tiempo, profundamente inquietante pensar que 4 de cada 10 personas que viven hoy son no alcanzadas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5IysSgvfqhqhKwE5uAToyP/e2c5c894756968e00b8f3c62ce366e13/doc-4_4.jpg",
    "width": 736,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

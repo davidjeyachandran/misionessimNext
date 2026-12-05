@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:26.218Z\"},\"slug\":\"quien-es-la-base\",\"title\":\"¿Quién es la base?\",\"publishDate\":\"2022-12-01T00:32:00.000Z\",\"description\":\"La base para el levantamiento de fondos es la dependencia total en Dios, reconocer claramente tu llamado y avanzar de modo que Dios va confirmando cosas en tu v\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4TfGCaV48maX9ZTEfI5hxO/27daaf04137bc1ef69e6e74b11644932/doc-32_4.jpg\",\"width\":432,\"height\":224,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:26.218Z\"},\"slug\":\"quien-es-la-base\",\"title\":\"¿Quién es la base?\",\"publishDate\":\"2022-12-01T00:32:00.000Z\",\"description\":\"La base para el levantamiento de fondos es la dependencia total en Dios, reconocer claramente tu llamado y avanzar de modo que Dios va confirmando cosas en tu v\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4TfGCaV48maX9ZTEfI5hxO/27daaf04137bc1ef69e6e74b11644932/doc-32_4.jpg\",\"width\":432,\"height\":224,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6I3akzgtK0nTqtzzlvaKjE",
    "publishedAt": "2026-09-13T11:15:26.218Z"
   },
   "slug": "quien-es-la-base",
@@ -10,6 +11,10 @@
   "description": "La base para el levantamiento de fondos es la dependencia total en Dios, reconocer claramente tu llamado y avanzar de modo que Dios va confirmando cosas en tu v",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4TfGCaV48maX9ZTEfI5hxO/27daaf04137bc1ef69e6e74b11644932/doc-32_4.jpg",
    "width": 432,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

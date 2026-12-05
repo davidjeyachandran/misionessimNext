@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:44.361Z\"},\"slug\":\"los-negocios-como-una-puerta-de-entrada\",\"title\":\"Los negocios como una puerta de entrada\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Los negocios no solo alcanzan con el Evangelio sino también transforman vidas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/63D6fjXSkx9FbtE8CHCMOh/5fe1c181c26631e94dc62b4b0036f9be/sin_titulo_53.png\",\"width\":800,\"height\":174,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7dWJLfoCVRI68V274ipzXv",
    "publishedAt": "2025-08-08T23:30:44.361Z"
   },
   "slug": "los-negocios-como-una-puerta-de-entrada",
@@ -10,6 +11,10 @@
   "description": "Los negocios no solo alcanzan con el Evangelio sino también transforman vidas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/63D6fjXSkx9FbtE8CHCMOh/5fe1c181c26631e94dc62b4b0036f9be/sin_titulo_53.png",
    "width": 800,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

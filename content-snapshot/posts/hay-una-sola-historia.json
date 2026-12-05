@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:17.157Z\"},\"slug\":\"hay-una-sola-historia\",\"title\":\"Hay una sola historia\",\"publishDate\":\"2013-09-01T00:15:00.000Z\",\"description\":\"A través de los siglos la forma de comunicación más perdurable ha sido el contar historias.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7vOrxGmWjcvjgpis6jFxNJ/48b31694aa794333dd4baa1b7b3b0bb7/doc-15_2.jpg\",\"width\":313,\"height\":349,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:17.157Z\"},\"slug\":\"hay-una-sola-historia\",\"title\":\"Hay una sola historia\",\"publishDate\":\"2013-09-01T00:15:00.000Z\",\"description\":\"A través de los siglos la forma de comunicación más perdurable ha sido el contar historias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7vOrxGmWjcvjgpis6jFxNJ/48b31694aa794333dd4baa1b7b3b0bb7/doc-15_2.jpg\",\"width\":313,\"height\":349,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "LSM790IZxQnMj7wrTaF6s",
    "publishedAt": "2026-11-09T10:12:17.157Z"
   },
   "slug": "hay-una-sola-historia",
@@ -10,6 +11,10 @@
   "description": "A través de los siglos la forma de comunicación más perdurable ha sido el contar historias.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7vOrxGmWjcvjgpis6jFxNJ/48b31694aa794333dd4baa1b7b3b0bb7/doc-15_2.jpg",
    "width": 313,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alcanzando-los-aprendices-de-orales",
-   "title": "Alcanzando a los Aprendices de Orales"
   }
  }
 }

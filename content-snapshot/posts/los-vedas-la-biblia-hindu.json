@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:48.190Z\"},\"slug\":\"los-vedas-la-biblia-hindu\",\"title\":\"Los Vedas, “la Biblia” hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Debido a que el hinduismo mezcla tantas creencias, se cree que existen múltiples textos sagrados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27Suttyds7pc5yYUs4YsPb/a763c139860fc731d5159969bfde7e3a/sin_titulo_40.png\",\"width\":800,\"height\":442,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1UVjGeJNsuvbpIuaQZruIs",
    "publishedAt": "2025-08-08T23:36:48.190Z"
   },
   "slug": "los-vedas-la-biblia-hindu",
@@ -10,6 +11,10 @@
   "description": "Debido a que el hinduismo mezcla tantas creencias, se cree que existen múltiples textos sagrados.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/27Suttyds7pc5yYUs4YsPb/a763c139860fc731d5159969bfde7e3a/sin_titulo_40.png",
    "width": 800,
@@ -178,10 +183,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

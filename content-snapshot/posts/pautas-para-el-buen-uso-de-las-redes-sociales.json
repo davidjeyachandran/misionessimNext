@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.619Z\"},\"slug\":\"pautas-para-el-buen-uso-de-las-redes-sociales\",\"title\":\"Pautas para el buen uso de las redes sociales\",\"publishDate\":\"2013-08-01T00:14:00.000Z\",\"description\":\"Cumplir la misión en la actualidad no se puede hacer sólo con los medios tradicionales, es preciso incursionar en otros ámbitos, de otro modo, no se podrá llega\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6AURub9GoJM2LBqp0CkfWq/2ae5a253bedf7b285f14f398e57a9e11/doc-14_8.jpg\",\"width\":234,\"height\":304,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.619Z\"},\"slug\":\"pautas-para-el-buen-uso-de-las-redes-sociales\",\"title\":\"Pautas para el buen uso de las redes sociales\",\"publishDate\":\"2013-08-01T00:14:00.000Z\",\"description\":\"Cumplir la misión en la actualidad no se puede hacer sólo con los medios tradicionales, es preciso incursionar en otros ámbitos, de otro modo, no se podrá llega\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6AURub9GoJM2LBqp0CkfWq/2ae5a253bedf7b285f14f398e57a9e11/doc-14_8.jpg\",\"width\":234,\"height\":304,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4dYA5wuImt7yrtiUiuqDf1",
    "publishedAt": "2026-11-21T07:59:46.619Z"
   },
   "slug": "pautas-para-el-buen-uso-de-las-redes-sociales",
@@ -10,6 +11,10 @@
   "description": "Cumplir la misión en la actualidad no se puede hacer sólo con los medios tradicionales, es preciso incursionar en otros ámbitos, de otro modo, no se podrá llega",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6AURub9GoJM2LBqp0CkfWq/2ae5a253bedf7b285f14f398e57a9e11/doc-14_8.jpg",
    "width": 234,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

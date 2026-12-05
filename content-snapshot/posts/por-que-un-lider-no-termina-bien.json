@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:53.385Z\"},\"slug\":\"por-que-un-lider-no-termina-bien\",\"title\":\"Por qué un líder no termina bien\",\"publishDate\":\"2023-03-01T00:27:00.000Z\",\"description\":\"Es importante que el mentor tenga muy en claro este tipo de barreras para orientar a su mentoreado en cuanto a los los peligros que se pueden presentar y las cl\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3dJToSw22NR7gmnlGVn6vq/cb19e6d5e380a7673287acc6a3b56fc9/doc-27_4.jpg\",\"width\":729,\"height\":293,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "76IlZGs3XEtkny12xPaRGF",
    "publishedAt": "2026-09-13T11:15:53.385Z"
   },
   "slug": "por-que-un-lider-no-termina-bien",
@@ -10,6 +11,10 @@
   "description": "Es importante que el mentor tenga muy en claro este tipo de barreras para orientar a su mentoreado en cuanto a los los peligros que se pueden presentar y las cl",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3dJToSw22NR7gmnlGVn6vq/cb19e6d5e380a7673287acc6a3b56fc9/doc-27_4.jpg",
    "width": 729,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

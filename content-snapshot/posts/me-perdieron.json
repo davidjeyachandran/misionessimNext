@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:47.117Z\"},\"slug\":\"me-perdieron\",\"title\":\"“Me perdieron”\",\"publishDate\":\"2020-01-29T17:06:45.000Z\",\"description\":\"Héctor Martínez en un viaje misionero con su iglesia local tuvo un encuentro que le cambió la vida. Estábamos evangelizando en un parque en Managua, y con mucho entusiasmo me acerqué a hombre para compartirle el evangelio , dijo él. Este hombre le empezó a contar su historia de cómo un día él también había\",\"categories\":[\"Iglesia\",\"Iglesia, pastores y líderes\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4jlH5O4FHhQ6TXGV7vYgxt/ba52cf5da9776342591db6c1fb5754a4/me-perdieron.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"3dWykivVsZmSrWcwH1qYPK\"},\"slug\":\"/misiones-y-jovenes\",\"title\":\"Misiones y jovenes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:47.117Z\"},\"slug\":\"me-perdieron\",\"title\":\"“Me perdieron”\",\"publishDate\":\"2020-01-29T17:06:45.000Z\",\"description\":\"Héctor Martínez en un viaje misionero con su iglesia local tuvo un encuentro que le cambió la vida. Estábamos evangelizando en un parque en Managua, y con mucho entusiasmo me acerqué a hombre para compartirle el evangelio , dijo él. Este hombre le empezó a contar su historia de cómo un día él también había\",\"categories\":[\"Iglesia\",\"Iglesia, pastores y líderes\",\"Niños, adolescentes y jóvenes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3dWykivVsZmSrWcwH1qYPK\"},\"slug\":\"/misiones-y-jovenes\",\"title\":\"Misiones y jovenes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4jlH5O4FHhQ6TXGV7vYgxt/ba52cf5da9776342591db6c1fb5754a4/me-perdieron.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5dM0bYwdm0qWyGWD3vdwjY",
    "publishedAt": "2026-08-15T07:17:47.117Z"
   },
   "slug": "me-perdieron",
@@ -14,6 +15,10 @@
    "Niños, adolescentes y jóvenes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/misiones-y-jovenes",
+   "title": "Misiones y jovenes"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4jlH5O4FHhQ6TXGV7vYgxt/ba52cf5da9776342591db6c1fb5754a4/me-perdieron.jpg",
    "width": 1280,
@@ -248,10 +253,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-y-jovenes",
-   "title": "Misiones y jovenes"
   }
  }
 }

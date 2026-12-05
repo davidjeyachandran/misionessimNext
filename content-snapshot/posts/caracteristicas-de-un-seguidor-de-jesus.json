@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:14.318Z\"},\"slug\":\"caracteristicas-de-un-seguidor-de-jesus\",\"title\":\"Características de un seguidor de Jesús\",\"publishDate\":\"2022-06-02T00:11:00.000Z\",\"description\":\"Fidelidad – Alguien llegó a pensar que no hacía nada para que sus compañeros creyeran en Dios, pero un día una compañera reconoció lo dura y difícil que había s\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/pHGh2TxTIkKAsSNW0ud9O/fed312d44fdc22fa804c7771e3002ef6/doc-11_4.jpg\",\"width\":473,\"height\":334,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:14.318Z\"},\"slug\":\"caracteristicas-de-un-seguidor-de-jesus\",\"title\":\"Características de un seguidor de Jesús\",\"publishDate\":\"2022-06-02T00:11:00.000Z\",\"description\":\"Fidelidad – Alguien llegó a pensar que no hacía nada para que sus compañeros creyeran en Dios, pero un día una compañera reconoció lo dura y difícil que había s\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/pHGh2TxTIkKAsSNW0ud9O/fed312d44fdc22fa804c7771e3002ef6/doc-11_4.jpg\",\"width\":473,\"height\":334,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1dAQSBwQPd2DIg3lAqsLA3",
    "publishedAt": "2026-09-03T02:32:14.318Z"
   },
   "slug": "caracteristicas-de-un-seguidor-de-jesus",
@@ -10,6 +11,10 @@
   "description": "Fidelidad – Alguien llegó a pensar que no hacía nada para que sus compañeros creyeran en Dios, pero un día una compañera reconoció lo dura y difícil que había s",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/pHGh2TxTIkKAsSNW0ud9O/fed312d44fdc22fa804c7771e3002ef6/doc-11_4.jpg",
    "width": 473,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:30.852Z\"},\"slug\":\"como-iran-si-no-hay-quien-los-envie\",\"title\":\"Cómo irán si no hay quien los envíe\",\"publishDate\":\"2012-03-01T00:08:00.000Z\",\"description\":\"Hay muchos que no tienen apoyo de sus pastores.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4eFBwitLfuDdhL568mjfys\"},\"slug\":\"/de-pastor-pastor\",\"title\":\"De Pastor a Pastor\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/nWXzsE5zA5Esmub7Bl1s0/d13790eb8e496d7aa5bfbb29fed453d5/doc-8_3.jpg\",\"width\":862,\"height\":626,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7GXvBN3BaHDNOfsvyEQFFl",
    "publishedAt": "2026-11-09T10:10:30.852Z"
   },
   "slug": "como-iran-si-no-hay-quien-los-envie",
@@ -10,6 +11,10 @@
   "description": "Hay muchos que no tienen apoyo de sus pastores.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/de-pastor-pastor",
+   "title": "De Pastor a Pastor"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/nWXzsE5zA5Esmub7Bl1s0/d13790eb8e496d7aa5bfbb29fed453d5/doc-8_3.jpg",
    "width": 862,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/de-pastor-pastor",
-   "title": "De Pastor a Pastor"
   }
  }
 }

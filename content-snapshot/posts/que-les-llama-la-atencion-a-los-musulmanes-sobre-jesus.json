@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:01.785Z\"},\"slug\":\"que-les-llama-la-atencion-a-los-musulmanes-sobre-jesus\",\"title\":\"¿Qué les llama la atención a los musulmanes sobre Jesús?\",\"publishDate\":\"2023-09-19T02:19:29.000Z\",\"description\":\"En la investigación de Dudley Woodberry (misionólogo) en Fuller Theological Seminary donde entrevistó a 750 personas con trasfondo musulmán, preguntándoles qué les atrae a los musulmanes a seguir a Jesús. Entre los hallazgos encontrados, dos son importantes:    El primero es al ver una fe viva. Esto fue visto en el amor a los demás,\",\"categories\":[\"Islam\",\"Misiones transculturales\",\"No alcanzados\",\"Oración\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xQRUYise7n1iG7ea6nfaC/42565d845d1a145837a3e8c21572b3ba/que-les-llama-la-atencion-a-los-musulmanes-sobre-jesus.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:01.785Z\"},\"slug\":\"que-les-llama-la-atencion-a-los-musulmanes-sobre-jesus\",\"title\":\"¿Qué les llama la atención a los musulmanes sobre Jesús?\",\"publishDate\":\"2023-09-19T02:19:29.000Z\",\"description\":\"En la investigación de Dudley Woodberry (misionólogo) en Fuller Theological Seminary donde entrevistó a 750 personas con trasfondo musulmán, preguntándoles qué les atrae a los musulmanes a seguir a Jesús. Entre los hallazgos encontrados, dos son importantes:    El primero es al ver una fe viva. Esto fue visto en el amor a los demás,\",\"categories\":[\"Islam\",\"Misiones transculturales\",\"No alcanzados\",\"Oración\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1xQRUYise7n1iG7ea6nfaC/42565d845d1a145837a3e8c21572b3ba/que-les-llama-la-atencion-a-los-musulmanes-sobre-jesus.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1zE04mJuEo6k4A4GBwakfa",
    "publishedAt": "2026-08-15T07:19:01.785Z"
   },
   "slug": "que-les-llama-la-atencion-a-los-musulmanes-sobre-jesus",
@@ -15,6 +16,10 @@
    "Oración"
   ],
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1xQRUYise7n1iG7ea6nfaC/42565d845d1a145837a3e8c21572b3ba/que-les-llama-la-atencion-a-los-musulmanes-sobre-jesus.jpg",
    "width": 1280,
@@ -109,10 +114,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

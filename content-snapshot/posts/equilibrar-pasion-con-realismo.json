@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:11.024Z\"},\"slug\":\"equilibrar-pasion-con-realismo\",\"title\":\"Equilibrar pasión con realismo\",\"publishDate\":\"2026-12-01T00:05:00.000Z\",\"description\":\"Conversar con un joven recién salido de un curso o conferencia misionera suele ser inspirador.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4u335qr7VU4oRKCn4zPDfH/3714c4490441d8ababb693eff8c00922/doc-5_3.jpg\",\"width\":643,\"height\":429,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7tuYYFowD1i3F5zzkSuZ28",
    "publishedAt": "2026-11-30T00:13:11.024Z"
   },
   "slug": "equilibrar-pasion-con-realismo",
@@ -10,6 +11,10 @@
   "description": "Conversar con un joven recién salido de un curso o conferencia misionera suele ser inspirador.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4u335qr7VU4oRKCn4zPDfH/3714c4490441d8ababb693eff8c00922/doc-5_3.jpg",
    "width": 643,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "expectativas-realidades",
-   "title": "Expectativas y realidades en misiones"
   }
  }
 }

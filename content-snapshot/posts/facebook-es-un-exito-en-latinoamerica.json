@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.091Z\"},\"slug\":\"facebook-es-un-exito-en-latinoamerica\",\"title\":\"Facebook es un éxito en Latinoamérica\",\"publishDate\":\"2013-08-01T00:06:00.000Z\",\"description\":\"Actualmente Facebook es la red social más importante en 127 países y recibe la mayor cantidad de visitantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GheWk79uTCRvh9D32cGJu/caffe67d921bce2e44fa189583d48521/doc-6_3.png\",\"width\":450,\"height\":182,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.091Z\"},\"slug\":\"facebook-es-un-exito-en-latinoamerica\",\"title\":\"Facebook es un éxito en Latinoamérica\",\"publishDate\":\"2013-08-01T00:06:00.000Z\",\"description\":\"Actualmente Facebook es la red social más importante en 127 países y recibe la mayor cantidad de visitantes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GheWk79uTCRvh9D32cGJu/caffe67d921bce2e44fa189583d48521/doc-6_3.png\",\"width\":450,\"height\":182,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "Zia485mmznxxTG5H9GsJU",
    "publishedAt": "2026-11-21T07:52:26.091Z"
   },
   "slug": "facebook-es-un-exito-en-latinoamerica",
@@ -10,6 +11,10 @@
   "description": "Actualmente Facebook es la red social más importante en 127 países y recibe la mayor cantidad de visitantes.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4GheWk79uTCRvh9D32cGJu/caffe67d921bce2e44fa189583d48521/doc-6_3.png",
    "width": 450,
@@ -232,10 +237,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

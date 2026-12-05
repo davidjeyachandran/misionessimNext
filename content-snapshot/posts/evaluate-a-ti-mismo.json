@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:47.601Z\"},\"slug\":\"evaluate-a-ti-mismo\",\"title\":\"Evalúate a ti mismo\",\"publishDate\":\"2010-07-01T00:03:00.000Z\",\"description\":\"1. De una escala del 1 al 10, ¿cuanto conoces de la Biblia?, ¿Qué temas deberías dominar mejor?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4dCp96KjTARHbOZxpYi6Aq/6dc23c3ce1461d92a984df8f32f12ab5/doc-3_3.jpg\",\"width\":447,\"height\":337,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3uUQZWbUgNZcvAbftshc8w\"},\"slug\":\"/preparacion-misionera\",\"title\":\"Preparacion misionera\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:47.601Z\"},\"slug\":\"evaluate-a-ti-mismo\",\"title\":\"Evalúate a ti mismo\",\"publishDate\":\"2010-07-01T00:03:00.000Z\",\"description\":\"1. De una escala del 1 al 10, ¿cuanto conoces de la Biblia?, ¿Qué temas deberías dominar mejor?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3uUQZWbUgNZcvAbftshc8w\"},\"slug\":\"/preparacion-misionera\",\"title\":\"Preparacion misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4dCp96KjTARHbOZxpYi6Aq/6dc23c3ce1461d92a984df8f32f12ab5/doc-3_3.jpg\",\"width\":447,\"height\":337,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2bKJeQX4Sb2P440OrM3Sp",
    "publishedAt": "2026-11-09T10:08:47.601Z"
   },
   "slug": "evaluate-a-ti-mismo",

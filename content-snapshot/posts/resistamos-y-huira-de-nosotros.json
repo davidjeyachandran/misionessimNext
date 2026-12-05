@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:39.406Z\"},\"slug\":\"resistamos-y-huira-de-nosotros\",\"title\":\"Resistamos y huirá de nosotros\",\"publishDate\":\"2026-03-01T00:08:00.000Z\",\"description\":\"Edgardo Surenian, pastor, misionero y profesor, acaba de cumplir 50 años de ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2HNFi7oPFjEJmNgF8ES77X/8508e05cd9cc2f262180a8bb411cb585/doc-8_3.jpg\",\"width\":540,\"height\":440,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:39.406Z\"},\"slug\":\"resistamos-y-huira-de-nosotros\",\"title\":\"Resistamos y huirá de nosotros\",\"publishDate\":\"2026-03-01T00:08:00.000Z\",\"description\":\"Edgardo Surenian, pastor, misionero y profesor, acaba de cumplir 50 años de ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2HNFi7oPFjEJmNgF8ES77X/8508e05cd9cc2f262180a8bb411cb585/doc-8_3.jpg\",\"width\":540,\"height\":440,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3F4wt9emLK8a7fyoaE5NGZ",
    "publishedAt": "2026-09-17T09:45:39.406Z"
   },
   "slug": "resistamos-y-huira-de-nosotros",
@@ -10,6 +11,10 @@
   "description": "Edgardo Surenian, pastor, misionero y profesor, acaba de cumplir 50 años de ministerio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2HNFi7oPFjEJmNgF8ES77X/8508e05cd9cc2f262180a8bb411cb585/doc-8_3.jpg",
    "width": 540,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

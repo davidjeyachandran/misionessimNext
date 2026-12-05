@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:46.389Z\"},\"slug\":\"me-siento-como-caleb-la-vida-es-emocionante\",\"title\":\"“Me siento como Caleb, la vida es emocionante”\",\"publishDate\":\"2023-03-01T00:13:00.000Z\",\"description\":\"Wally y Diana Cassellius han servido en México durante 36 años como plantadores de iglesias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/38w4rhvD9KyCQz4FRT0pOy/b1b6f1d41f66bf0e39f3c4795aae53e6/doc-13_3.jpg\",\"width\":135,\"height\":191,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6fhrJQTxAnsoDGH2FtEz9X",
    "publishedAt": "2026-09-13T11:15:46.389Z"
   },
   "slug": "me-siento-como-caleb-la-vida-es-emocionante",
@@ -10,6 +11,10 @@
   "description": "Wally y Diana Cassellius han servido en México durante 36 años como plantadores de iglesias.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/38w4rhvD9KyCQz4FRT0pOy/b1b6f1d41f66bf0e39f3c4795aae53e6/doc-13_3.jpg",
    "width": 135,
@@ -292,10 +297,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

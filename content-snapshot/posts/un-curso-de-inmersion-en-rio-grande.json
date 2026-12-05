@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:22.430Z\"},\"slug\":\"un-curso-de-inmersion-en-rio-grande\",\"title\":\"Un curso de inmersión en Rio Grande\",\"publishDate\":\"2022-09-01T00:18:00.000Z\",\"description\":\"El Instituto Bíblico de Rio Grande, Texas, está en plena planificación y redacción de un curso de Inmersión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1RKKlESWLnTOvoP4zhd1Vd/2a3e48762beb3cb30ce37f017aed5aa1/doc-18_3.png\",\"width\":553,\"height\":874,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:22.430Z\"},\"slug\":\"un-curso-de-inmersion-en-rio-grande\",\"title\":\"Un curso de inmersión en Rio Grande\",\"publishDate\":\"2022-09-01T00:18:00.000Z\",\"description\":\"El Instituto Bíblico de Rio Grande, Texas, está en plena planificación y redacción de un curso de Inmersión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1RKKlESWLnTOvoP4zhd1Vd/2a3e48762beb3cb30ce37f017aed5aa1/doc-18_3.png\",\"width\":553,\"height\":874,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5K3XpoQxHSW21bMRD8XuUs",
    "publishedAt": "2026-09-05T21:17:22.430Z"
   },
   "slug": "un-curso-de-inmersion-en-rio-grande",
@@ -10,6 +11,10 @@
   "description": "El Instituto Bíblico de Rio Grande, Texas, está en plena planificación y redacción de un curso de Inmersión.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1RKKlESWLnTOvoP4zhd1Vd/2a3e48762beb3cb30ce37f017aed5aa1/doc-18_3.png",
    "width": 553,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

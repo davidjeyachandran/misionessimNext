@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:34.811Z\"},\"slug\":\"cuanto-se-logra-con-una-conferencia-misionera\",\"title\":\"¿Cuánto se logra con una conferencia misionera?\",\"publishDate\":\"2013-12-01T00:07:00.000Z\",\"description\":\"El Pastor Andrés Robert nos comparte que se pueden consiguir los siguientes objetivos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Lz2bsXz3f0125K958ETig/dbe01a78d90c9ffcec51472fb20e6de7/doc-7_2.jpg\",\"width\":228,\"height\":301,\"description\":null},\"revista\":{\"sys\":{\"id\":\"49DqUNSlOQHaxQRyyrDOwd\"},\"slug\":\"/la-movilizacion-misionera\",\"title\":\"La Movilización Misionera\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:34.811Z\"},\"slug\":\"cuanto-se-logra-con-una-conferencia-misionera\",\"title\":\"¿Cuánto se logra con una conferencia misionera?\",\"publishDate\":\"2013-12-01T00:07:00.000Z\",\"description\":\"El Pastor Andrés Robert nos comparte que se pueden consiguir los siguientes objetivos:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"49DqUNSlOQHaxQRyyrDOwd\"},\"slug\":\"/la-movilizacion-misionera\",\"title\":\"La Movilización Misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Lz2bsXz3f0125K958ETig/dbe01a78d90c9ffcec51472fb20e6de7/doc-7_2.jpg\",\"width\":228,\"height\":301,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6ADC2e5PAnNYYyLu5y5AKG",
    "publishedAt": "2026-11-09T10:12:34.811Z"
   },
   "slug": "cuanto-se-logra-con-una-conferencia-misionera",
@@ -10,6 +11,10 @@
   "description": "El Pastor Andrés Robert nos comparte que se pueden consiguir los siguientes objetivos:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-misionera",
+   "title": "La Movilización Misionera"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4Lz2bsXz3f0125K958ETig/dbe01a78d90c9ffcec51472fb20e6de7/doc-7_2.jpg",
    "width": 228,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-movilizacion-misionera",
-   "title": "La Movilización Misionera"
   }
  }
 }

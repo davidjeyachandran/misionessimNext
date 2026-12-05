@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:54.214Z\"},\"slug\":\"mosoj-chaski-tradicion-y-modernidad-juntas\",\"title\":\"Mosoj chaski. Tradición y modernidad juntas\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Somos misioneros en nuestros propios pueblos y alcanzando a nuestros propios paisanos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FqUOz8XPMZEzwtB3PPMt5/00171cc76bfdb803d138017e20298cf1/pexels-aboodi-vesakaran-13899110.jpg\",\"width\":3847,\"height\":5247,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:01:54.214Z\"},\"slug\":\"mosoj-chaski-tradicion-y-modernidad-juntas\",\"title\":\"Mosoj chaski. Tradición y modernidad juntas\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Somos misioneros en nuestros propios pueblos y alcanzando a nuestros propios paisanos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4FqUOz8XPMZEzwtB3PPMt5/00171cc76bfdb803d138017e20298cf1/pexels-aboodi-vesakaran-13899110.jpg\",\"width\":3847,\"height\":5247,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5xlhLjAsb1RwJy7a2EXzi8",
    "publishedAt": "2025-08-09T01:01:54.214Z"
   },
   "slug": "mosoj-chaski-tradicion-y-modernidad-juntas",
@@ -10,6 +11,10 @@
   "description": "Somos misioneros en nuestros propios pueblos y alcanzando a nuestros propios paisanos",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4FqUOz8XPMZEzwtB3PPMt5/00171cc76bfdb803d138017e20298cf1/pexels-aboodi-vesakaran-13899110.jpg",
    "width": 3847,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/los-medios-en-mision",
-   "title": "Los Medios en Misión"
   }
  }
 }

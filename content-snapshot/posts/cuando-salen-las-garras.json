@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:15.682Z\"},\"slug\":\"cuando-salen-las-garras\",\"title\":\"Cuando salen las garras\",\"publishDate\":\"2012-01-01T00:02:00.000Z\",\"description\":\"“Nunca había tenido tantos problemas con una persona y creo que por eso no sabía cómo reaccionar”, dijo Karen* hablando del conflicto que tuvo con una de sus co\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7LnrF2Zj5hWZd4WDIGR0hd/eecb9dcf93459fe2d1123d5058ed6b20/doc-2_4.jpg\",\"width\":337,\"height\":227,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5MAYAdImXoyNl9lqrStIIT",
    "publishedAt": "2026-11-09T10:10:15.682Z"
   },
   "slug": "cuando-salen-las-garras",
@@ -10,6 +11,10 @@
   "description": "“Nunca había tenido tantos problemas con una persona y creo que por eso no sabía cómo reaccionar”, dijo Karen* hablando del conflicto que tuvo con una de sus co",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7LnrF2Zj5hWZd4WDIGR0hd/eecb9dcf93459fe2d1123d5058ed6b20/doc-2_4.jpg",
    "width": 337,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/resolucion-de-conflictos",
-   "title": "Resolución de Conflictos"
   }
  }
 }

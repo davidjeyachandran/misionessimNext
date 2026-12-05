@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:14.820Z\"},\"slug\":\"no-se-necesitan-actividades-millonarias\",\"title\":\"No se necesitan actividades millonarias\",\"publishDate\":\"2020-01-23T15:44:08.000Z\",\"description\":\"El presupuesto es algo importante en cualquier tipo de organización, y las iglesias no son inmunes a preocupaciones relacionadas. Para muchos, el cuidado integral implica ‘un gran gasto’ y peor si pensamos en cuidar también a la familia del obrero que se queda. Sin embargo, ¡nada podría estar más lejos de la verdad! Lo cierto\",\"categories\":[\"Cuidado integral\",\"Familia\",\"Iglesia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ALU9z2I9ssTOpasOUDziD/331e3168d3dcae542af7b0067b5c989b/no-se-necesitan-actividades-millonarias.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:14.820Z\"},\"slug\":\"no-se-necesitan-actividades-millonarias\",\"title\":\"No se necesitan actividades millonarias\",\"publishDate\":\"2020-01-23T15:44:08.000Z\",\"description\":\"El presupuesto es algo importante en cualquier tipo de organización, y las iglesias no son inmunes a preocupaciones relacionadas. Para muchos, el cuidado integral implica ‘un gran gasto’ y peor si pensamos en cuidar también a la familia del obrero que se queda. Sin embargo, ¡nada podría estar más lejos de la verdad! Lo cierto\",\"categories\":[\"Cuidado integral\",\"Familia\",\"Iglesia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ALU9z2I9ssTOpasOUDziD/331e3168d3dcae542af7b0067b5c989b/no-se-necesitan-actividades-millonarias.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7JXtURPCjA2M4D5ixZTBis",
    "publishedAt": "2026-08-15T07:18:14.820Z"
   },
   "slug": "no-se-necesitan-actividades-millonarias",
@@ -14,6 +15,10 @@
    "Iglesia"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/ALU9z2I9ssTOpasOUDziD/331e3168d3dcae542af7b0067b5c989b/no-se-necesitan-actividades-millonarias.jpg",
    "width": 1280,
@@ -272,10 +277,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

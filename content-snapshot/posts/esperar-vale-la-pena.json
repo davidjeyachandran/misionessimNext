@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:27.715Z\"},\"slug\":\"esperar-vale-la-pena\",\"title\":\"Esperar vale la pena\",\"publishDate\":\"2022-12-01T00:33:00.000Z\",\"description\":\"Se dice que el levantamiento de fondos es una de las partes más difíciles de las misiones, pero a la vez, es un proceso que deja grandes enseñanzas para una vid\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iLjmBq0K6ee0HVslMYQER/7b2c388d4eb309fc4ada1190ce6d0675/doc-33_3.jpg\",\"width\":301,\"height\":214,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:27.715Z\"},\"slug\":\"esperar-vale-la-pena\",\"title\":\"Esperar vale la pena\",\"publishDate\":\"2022-12-01T00:33:00.000Z\",\"description\":\"Se dice que el levantamiento de fondos es una de las partes más difíciles de las misiones, pero a la vez, es un proceso que deja grandes enseñanzas para una vid\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iLjmBq0K6ee0HVslMYQER/7b2c388d4eb309fc4ada1190ce6d0675/doc-33_3.jpg\",\"width\":301,\"height\":214,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7jYJDqs3hzqsL63KcbnTuv",
    "publishedAt": "2026-09-13T11:15:27.715Z"
   },
   "slug": "esperar-vale-la-pena",
@@ -10,6 +11,10 @@
   "description": "Se dice que el levantamiento de fondos es una de las partes más difíciles de las misiones, pero a la vez, es un proceso que deja grandes enseñanzas para una vid",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7iLjmBq0K6ee0HVslMYQER/7b2c388d4eb309fc4ada1190ce6d0675/doc-33_3.jpg",
    "width": 301,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

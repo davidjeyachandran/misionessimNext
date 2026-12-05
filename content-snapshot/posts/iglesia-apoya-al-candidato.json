@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:28.338Z\"},\"slug\":\"iglesia-apoya-al-candidato\",\"title\":\"Iglesia: Apoya al candidato\",\"publishDate\":\"2022-09-01T00:27:00.000Z\",\"description\":\"Algunos pastores consideran que el aprendizaje de la cultura e idioma local debe realizarse en un tiempo sumamente corto.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2rPeqHxHlgDr3CIeNxu7gC/ce5d62e92056ae8315e47d10f9669316/doc-27_4.jpg\",\"width\":292,\"height\":374,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:28.338Z\"},\"slug\":\"iglesia-apoya-al-candidato\",\"title\":\"Iglesia: Apoya al candidato\",\"publishDate\":\"2022-09-01T00:27:00.000Z\",\"description\":\"Algunos pastores consideran que el aprendizaje de la cultura e idioma local debe realizarse en un tiempo sumamente corto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2rPeqHxHlgDr3CIeNxu7gC/ce5d62e92056ae8315e47d10f9669316/doc-27_4.jpg\",\"width\":292,\"height\":374,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3maf4HnOBvHjVgEaugjQef",
    "publishedAt": "2026-09-05T21:17:28.338Z"
   },
   "slug": "iglesia-apoya-al-candidato",
@@ -10,6 +11,10 @@
   "description": "Algunos pastores consideran que el aprendizaje de la cultura e idioma local debe realizarse en un tiempo sumamente corto.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2rPeqHxHlgDr3CIeNxu7gC/ce5d62e92056ae8315e47d10f9669316/doc-27_4.jpg",
    "width": 292,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

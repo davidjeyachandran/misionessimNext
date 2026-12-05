@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:41.311Z\"},\"slug\":\"para-el-obrero-latino-es-un-paso-gigante\",\"title\":\"Para el obrero latino es un paso gigante\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"La clave para entender por qué es importante cuidar a los familiares de los misioneros tiene que ver con el concepto de familia, sobre todo en la cultura latina.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/hjihUTGVFPtguL4wwOhlz/c94d7a7998ada408eb3d0e1a779b0d1d/para_el_obrero_latino_es_un_paso_gigante.jpg\",\"width\":500,\"height\":358,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/para-el-obrero-latino-es-un-paso-gigante\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:41.311Z\"},\"slug\":\"para-el-obrero-latino-es-un-paso-gigante\",\"title\":\"Para el obrero latino es un paso gigante\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"La clave para entender por qué es importante cuidar a los familiares de los misioneros tiene que ver con el concepto de familia, sobre todo en la cultura latina.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/hjihUTGVFPtguL4wwOhlz/c94d7a7998ada408eb3d0e1a779b0d1d/para_el_obrero_latino_es_un_paso_gigante.jpg\",\"width\":500,\"height\":358,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/para-el-obrero-latino-es-un-paso-gigante\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "24qjsCZlxH2o2cn5NK9NQv",
    "publishedAt": "2025-08-08T23:20:41.311Z"
   },
   "slug": "para-el-obrero-latino-es-un-paso-gigante",
@@ -10,6 +11,10 @@
   "description": "La clave para entender por qué es importante cuidar a los familiares de los misioneros tiene que ver con el concepto de familia, sobre todo en la cultura latina.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/hjihUTGVFPtguL4wwOhlz/c94d7a7998ada408eb3d0e1a779b0d1d/para_el_obrero_latino_es_un_paso_gigante.jpg",
    "width": 500,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

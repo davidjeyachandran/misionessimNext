@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:38.930Z\"},\"slug\":\"peruanos-aprenden-sobre-el-agua-potable-y-el-agua-viva\",\"title\":\"Peruanos aprenden sobre el agua potable y el Agua Viva\",\"publishDate\":\"2021-03-22T17:20:15.000Z\",\"description\":\"Las enfermedades que amenazan la vida a través del agua, están siendo abordadas por una asociación donde están un ingeniero de agua, un dentista, una enfermera y un evangelista en partes remotas de Perú. Las enfermedades afectan a muchas personas en las aldeas de los Andes, pero los niños, y especialmente los niños más pequeños,\",\"categories\":[\"Capacitación\",\"Iglesia\",\"Pastor\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4CeB0s0DFsXGw98iB3hptw/77e369d3aab95a0e9fe25c2c8327c1b4/peruanos-aprenden-sobre-el-agua-potable-y-el-agua-viva.jpg\",\"width\":1280,\"height\":848,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4XGLb8riDltW2rIY8DRDc4",
    "publishedAt": "2026-08-15T07:18:38.930Z"
   },
   "slug": "peruanos-aprenden-sobre-el-agua-potable-y-el-agua-viva",
@@ -14,6 +15,10 @@
    "Pastor"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/misiones-en-tiempos-de-crisis",
+   "title": "Misiones en tiempos de crisis"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4CeB0s0DFsXGw98iB3hptw/77e369d3aab95a0e9fe25c2c8327c1b4/peruanos-aprenden-sobre-el-agua-potable-y-el-agua-viva.jpg",
    "width": 1280,
@@ -336,10 +341,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-en-tiempos-de-crisis",
-   "title": "Misiones en tiempos de crisis"
   }
  }
 }

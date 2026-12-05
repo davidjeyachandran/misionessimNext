@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:57:04.787Z\"},\"slug\":\"la-biblia-en-una-mano-y-el-periodico-en-la-otra\",\"title\":\"La Biblia en una mano y el periódico en la otra\",\"publishDate\":\"2017-07-03T00:00:00.000Z\",\"description\":\"Por muchos años la comunicación de las iglesias para con la sociedad fue con la absoluta predominancia de uno de los puntos, del emisor, actualmente podemos ver cómo la iglesia pasa a ser más relacional, enfocándose en características específicas que siempre fueron necesarias estudiarlas pero que ahora se hacen efecto bajo la búsqueda de una generación necesitada de respuestas, una generación que cuestiona.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5HorHJ9iZhSMnG4CuLsm2x\"},\"slug\":\"/misiones-urbanas\",\"title\":\"Misiones Urbanas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5R4sQXLDIK65I4hnPPOn7R/c0952810304131f3f0009f7cda5b98ed/man-wearing-brown-hoodie-2064826.jpg\",\"width\":1700,\"height\":1159,\"description\":\"Hero blog image for <a href=\\\"/blog/2017-07/la-biblia-en-una-mano-y-el-periodico-en-la-otra\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "2efr8HSsuw852tq0tZtNWh",
    "publishedAt": "2025-04-20T10:57:04.787Z"
   },
   "slug": "la-biblia-en-una-mano-y-el-periodico-en-la-otra",
@@ -10,6 +11,10 @@
   "description": "Por muchos años la comunicación de las iglesias para con la sociedad fue con la absoluta predominancia de uno de los puntos, del emisor, actualmente podemos ver cómo la iglesia pasa a ser más relacional, enfocándose en características específicas que siempre fueron necesarias estudiarlas pero que ahora se hacen efecto bajo la búsqueda de una generación necesitada de respuestas, una generación que cuestiona.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-urbanas",
+   "title": "Misiones Urbanas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5R4sQXLDIK65I4hnPPOn7R/c0952810304131f3f0009f7cda5b98ed/man-wearing-brown-hoodie-2064826.jpg",
    "width": 1700,
@@ -166,10 +171,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-urbanas",
-   "title": "Misiones Urbanas"
   }
  }
 }

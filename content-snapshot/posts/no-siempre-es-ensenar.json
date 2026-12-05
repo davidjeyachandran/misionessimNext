@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:53.982Z\"},\"slug\":\"no-siempre-es-ensenar\",\"title\":\"No siempre es enseñar\",\"publishDate\":\"2025-06-01T00:19:00.000Z\",\"description\":\"Dejar que ellos hagan su reflexión y muchas veces ellos mismos dicen, \\\"es que yo sé que no debí ir al brujo para llevar a mi enfermo, pero estoy presionado por \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/73ZE7N2oI28ulgjV43BH0N/998d71f7a4ffe38146a72676f146be19/doc-19_3.jpg\",\"width\":784,\"height\":543,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:53.982Z\"},\"slug\":\"no-siempre-es-ensenar\",\"title\":\"No siempre es enseñar\",\"publishDate\":\"2025-06-01T00:19:00.000Z\",\"description\":\"Dejar que ellos hagan su reflexión y muchas veces ellos mismos dicen, \\\"es que yo sé que no debí ir al brujo para llevar a mi enfermo, pero estoy presionado por \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/73ZE7N2oI28ulgjV43BH0N/998d71f7a4ffe38146a72676f146be19/doc-19_3.jpg\",\"width\":784,\"height\":543,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "67fz9LE92PJgaoufVH7k82",
    "publishedAt": "2026-09-26T11:38:53.982Z"
   },
   "slug": "no-siempre-es-ensenar",
@@ -10,6 +11,10 @@
   "description": "Dejar que ellos hagan su reflexión y muchas veces ellos mismos dicen, \"es que yo sé que no debí ir al brujo para llevar a mi enfermo, pero estoy presionado por ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/73ZE7N2oI28ulgjV43BH0N/998d71f7a4ffe38146a72676f146be19/doc-19_3.jpg",
    "width": 784,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
   }
  }
 }

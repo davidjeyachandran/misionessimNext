@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:17.017Z\"},\"slug\":\"uniendo-la-evangelizacion-y-apologetica\",\"title\":\"Uniendo la evangelización y apologética\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Tom Price, tutor académico en Oxford Centre for Christian Apologetics Extraído de lausanne\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4jQ7NrrIQBqQOkXzrjs8cW/f8c5b06bdcebd3e69f00f7a697976783/screenshot_2021-11-02_at_16-18-30_apolgeticavamosoct21_pdf.png\",\"width\":333,\"height\":336,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:17.017Z\"},\"slug\":\"uniendo-la-evangelizacion-y-apologetica\",\"title\":\"Uniendo la evangelización y apologética\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Tom Price, tutor académico en Oxford Centre for Christian Apologetics Extraído de lausanne\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4jQ7NrrIQBqQOkXzrjs8cW/f8c5b06bdcebd3e69f00f7a697976783/screenshot_2021-11-02_at_16-18-30_apolgeticavamosoct21_pdf.png\",\"width\":333,\"height\":336,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4wa5uCdR8SM5PTESDkEQL0",
    "publishedAt": "2025-08-08T23:29:17.017Z"
   },
   "slug": "uniendo-la-evangelizacion-y-apologetica",
@@ -10,6 +11,10 @@
   "description": "Tom Price, tutor académico en Oxford Centre for Christian Apologetics Extraído de lausanne",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4jQ7NrrIQBqQOkXzrjs8cW/f8c5b06bdcebd3e69f00f7a697976783/screenshot_2021-11-02_at_16-18-30_apolgeticavamosoct21_pdf.png",
    "width": 333,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

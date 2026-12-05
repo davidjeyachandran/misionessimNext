@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:23.242Z\"},\"slug\":\"tips-para-los-misioneros-solteros\",\"title\":\"Tips para los misioneros solteros\",\"publishDate\":\"2010-01-01T00:02:00.000Z\",\"description\":\"• Necesitas de “una familia”. Busca un equipo de apoyo en tu país y en el país donde quieres servir. • Necesitas de un equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OAELAtozbORf5xctbuRNv/0db12fe44e0bd587728ea651c675f781/doc-2_3.jpg\",\"width\":439,\"height\":428,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:23.242Z\"},\"slug\":\"tips-para-los-misioneros-solteros\",\"title\":\"Tips para los misioneros solteros\",\"publishDate\":\"2010-01-01T00:02:00.000Z\",\"description\":\"• Necesitas de “una familia”. Busca un equipo de apoyo en tu país y en el país donde quieres servir. • Necesitas de un equipo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4OAELAtozbORf5xctbuRNv/0db12fe44e0bd587728ea651c675f781/doc-2_3.jpg\",\"width\":439,\"height\":428,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4iVZ68xlCJNGH0vVsMRl1o",
    "publishedAt": "2026-11-09T10:08:23.242Z"
   },
   "slug": "tips-para-los-misioneros-solteros",
@@ -10,6 +11,10 @@
   "description": "• Necesitas de “una familia”. Busca un equipo de apoyo en tu país y en el país donde quieres servir. • Necesitas de un equipo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria",
+   "title": "La Solteria"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4OAELAtozbORf5xctbuRNv/0db12fe44e0bd587728ea651c675f781/doc-2_3.jpg",
    "width": 439,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria",
-   "title": "La Solteria"
   }
  }
 }

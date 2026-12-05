@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.219Z\"},\"slug\":\"adapta-a-sus-preferencias-de-aprendizaje\",\"title\":\"Adapta a sus preferencias de aprendizaje\",\"publishDate\":\"2013-09-01T00:13:00.000Z\",\"description\":\"Mary Hawthorne es misionera de la SIM Bolivia por 24 años, hace discipulado con mujeres jóvenes quechuas y enseñanza de niños.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iyKo1z36jBEFuHVjThoKN/13c71a990280902a328923434924e4d2/doc-13_2.jpg\",\"width\":661,\"height\":641,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.219Z\"},\"slug\":\"adapta-a-sus-preferencias-de-aprendizaje\",\"title\":\"Adapta a sus preferencias de aprendizaje\",\"publishDate\":\"2013-09-01T00:13:00.000Z\",\"description\":\"Mary Hawthorne es misionera de la SIM Bolivia por 24 años, hace discipulado con mujeres jóvenes quechuas y enseñanza de niños.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3g0ovimWIifpNfiXtMv5uR\"},\"slug\":\"/alcanzando-los-aprendices-de-orales\",\"title\":\"Alcanzando a los Aprendices de Orales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iyKo1z36jBEFuHVjThoKN/13c71a990280902a328923434924e4d2/doc-13_2.jpg\",\"width\":661,\"height\":641,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4GtZ9cyE9SrYU8Nwv36zkk",
    "publishedAt": "2026-11-21T07:59:46.219Z"
   },
   "slug": "adapta-a-sus-preferencias-de-aprendizaje",
@@ -10,6 +11,10 @@
   "description": "Mary Hawthorne es misionera de la SIM Bolivia por 24 años, hace discipulado con mujeres jóvenes quechuas y enseñanza de niños.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alcanzando-los-aprendices-de-orales",
+   "title": "Alcanzando a los Aprendices de Orales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3iyKo1z36jBEFuHVjThoKN/13c71a990280902a328923434924e4d2/doc-13_2.jpg",
    "width": 661,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alcanzando-los-aprendices-de-orales",
-   "title": "Alcanzando a los Aprendices de Orales"
   }
  }
 }

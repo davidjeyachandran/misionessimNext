@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:34.883Z\"},\"slug\":\"la-movilizacion-como-parte-del-envio\",\"title\":\"La movilización como parte del envío\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“El crecimiento espiritual se mide basado en su conocimiento tanto como en su obediencia; en su caminar con Cristo, tanto como en su compromiso con la\\nmisión de Dios.” David Ruíz, director de la Comisión de Misiones de la Alianza Evangélica Mundial\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h7TQZXedy9rLKyRNg2nhL/54a5cf8b08594a9b4e8b57c6806a217c/pexels-pixabay-41949.jpg\",\"width\":2400,\"height\":1200,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:34.883Z\"},\"slug\":\"la-movilizacion-como-parte-del-envio\",\"title\":\"La movilización como parte del envío\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“El crecimiento espiritual se mide basado en su conocimiento tanto como en su obediencia; en su caminar con Cristo, tanto como en su compromiso con la\\nmisión de Dios.” David Ruíz, director de la Comisión de Misiones de la Alianza Evangélica Mundial\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6h7TQZXedy9rLKyRNg2nhL/54a5cf8b08594a9b4e8b57c6806a217c/pexels-pixabay-41949.jpg\",\"width\":2400,\"height\":1200,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "58SE4VBjzWPy42GqCGAueW",
    "publishedAt": "2025-08-09T01:02:34.883Z"
   },
   "slug": "la-movilizacion-como-parte-del-envio",
@@ -10,6 +11,10 @@
   "description": "“El crecimiento espiritual se mide basado en su conocimiento tanto como en su obediencia; en su caminar con Cristo, tanto como en su compromiso con la\nmisión de Dios.” David Ruíz, director de la Comisión de Misiones de la Alianza Evangélica Mundial",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6h7TQZXedy9rLKyRNg2nhL/54a5cf8b08594a9b4e8b57c6806a217c/pexels-pixabay-41949.jpg",
    "width": 2400,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

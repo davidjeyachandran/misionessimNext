@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:19.107Z\"},\"slug\":\"el-movimiento-de-lausanne-habla-de-los-medios\",\"title\":\"El Movimiento de Lausanne habla de los medios\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"¿Por qué los medios de comunicación nos preocupan?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6bqWgKAcNZRC4tbmMVFJae/a0d8297750481637a5bd54e16cd27495/pexels-flo-dahm-699459.jpg\",\"width\":3024,\"height\":4032,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:19.107Z\"},\"slug\":\"el-movimiento-de-lausanne-habla-de-los-medios\",\"title\":\"El Movimiento de Lausanne habla de los medios\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"¿Por qué los medios de comunicación nos preocupan?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6bqWgKAcNZRC4tbmMVFJae/a0d8297750481637a5bd54e16cd27495/pexels-flo-dahm-699459.jpg\",\"width\":3024,\"height\":4032,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7AplYARQ9Kzk6QmmS9gDue",
    "publishedAt": "2025-08-09T01:02:19.107Z"
   },
   "slug": "el-movimiento-de-lausanne-habla-de-los-medios",
@@ -10,6 +11,10 @@
   "description": "¿Por qué los medios de comunicación nos preocupan?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6bqWgKAcNZRC4tbmMVFJae/a0d8297750481637a5bd54e16cd27495/pexels-flo-dahm-699459.jpg",
    "width": 3024,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/los-medios-en-mision",
-   "title": "Los Medios en Misión"
   }
  }
 }

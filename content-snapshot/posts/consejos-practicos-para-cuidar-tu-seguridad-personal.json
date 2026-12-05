@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:30.772Z\"},\"slug\":\"consejos-practicos-para-cuidar-tu-seguridad-personal\",\"title\":\"Consejos prácticos para cuidar tu seguridad personal\",\"publishDate\":\"2013-01-01T00:07:00.000Z\",\"description\":\"Antes de salir es importante que aprendas algunas cosas que te ayudarán a cuidar de tu seguridad en un país extranjero. Toma todas las precauciones posibles.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6xSDRc63c0WVTJxuPYwYuC/b44f072560161f1da2e2f01b66e87994/doc-7_2.jpg\",\"width\":424,\"height\":282,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:30.772Z\"},\"slug\":\"consejos-practicos-para-cuidar-tu-seguridad-personal\",\"title\":\"Consejos prácticos para cuidar tu seguridad personal\",\"publishDate\":\"2013-01-01T00:07:00.000Z\",\"description\":\"Antes de salir es importante que aprendas algunas cosas que te ayudarán a cuidar de tu seguridad en un país extranjero. Toma todas las precauciones posibles.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6xSDRc63c0WVTJxuPYwYuC/b44f072560161f1da2e2f01b66e87994/doc-7_2.jpg\",\"width\":424,\"height\":282,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5oqikpgw8xpdv589lIU5Ce",
    "publishedAt": "2026-11-09T10:11:30.772Z"
   },
   "slug": "consejos-practicos-para-cuidar-tu-seguridad-personal",
@@ -10,6 +11,10 @@
   "description": "Antes de salir es importante que aprendas algunas cosas que te ayudarán a cuidar de tu seguridad en un país extranjero. Toma todas las precauciones posibles.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6xSDRc63c0WVTJxuPYwYuC/b44f072560161f1da2e2f01b66e87994/doc-7_2.jpg",
    "width": 424,
@@ -256,10 +261,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/antes-de-ir",
-   "title": "Antes de Ir"
   }
  }
 }

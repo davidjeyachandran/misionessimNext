@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:45.698Z\"},\"slug\":\"de-regreso-a-casa-de-regreso-a-la-rutina\",\"title\":\"De Regreso a Casa, ¿De Regreso a la Rutina?\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"Un viaje de corto plazo te cambia la vida, al regresar a casa ya no eres el mismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ZvFCwymJG2L4QS4ZOW8YC/d71988a02d0a40277b633fcc4c83548f/2014-03-EquiposdeCortoplazoVAMOS-pdf.png\",\"width\":338,\"height\":271,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7zMXXqy1rbj1Xn65RCRTGR",
    "publishedAt": "2025-08-08T23:58:45.698Z"
   },
   "slug": "de-regreso-a-casa-de-regreso-a-la-rutina",
@@ -10,6 +11,10 @@
   "description": "Un viaje de corto plazo te cambia la vida, al regresar a casa ya no eres el mismo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3ZvFCwymJG2L4QS4ZOW8YC/d71988a02d0a40277b633fcc4c83548f/2014-03-EquiposdeCortoplazoVAMOS-pdf.png",
    "width": 338,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
   }
  }
 }

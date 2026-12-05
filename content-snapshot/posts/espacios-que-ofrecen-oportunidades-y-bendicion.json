@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:20.527Z\"},\"slug\":\"espacios-que-ofrecen-oportunidades-y-bendicion\",\"title\":\"Espacios que ofrecen oportunidades y bendición\",\"publishDate\":\"2017-07-03T16:03:19.000Z\",\"description\":\"Los libros sobre las ciudades muchas veces han tenido una idea equívoca y las han representado incorrectamente. Gran parte de la literatura cristiana sobre las ciudades se ha centrado básicamente en los aspectos más problemáticos (la delincuencia, los indigentes, etc.). Con o sin intención, las ciudades se han retratado como lugares problemáticos y no como\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4rgqzsHs8LnWuknKROCQdi/89e40ce97d600f95199390259ffb1ce7/espacios-que-ofrecen-oportunidades-y-bendicion.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5HorHJ9iZhSMnG4CuLsm2x\"},\"slug\":\"/misiones-urbanas\",\"title\":\"Misiones Urbanas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:20.527Z\"},\"slug\":\"espacios-que-ofrecen-oportunidades-y-bendicion\",\"title\":\"Espacios que ofrecen oportunidades y bendición\",\"publishDate\":\"2017-07-03T16:03:19.000Z\",\"description\":\"Los libros sobre las ciudades muchas veces han tenido una idea equívoca y las han representado incorrectamente. Gran parte de la literatura cristiana sobre las ciudades se ha centrado básicamente en los aspectos más problemáticos (la delincuencia, los indigentes, etc.). Con o sin intención, las ciudades se han retratado como lugares problemáticos y no como\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5HorHJ9iZhSMnG4CuLsm2x\"},\"slug\":\"/misiones-urbanas\",\"title\":\"Misiones Urbanas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4rgqzsHs8LnWuknKROCQdi/89e40ce97d600f95199390259ffb1ce7/espacios-que-ofrecen-oportunidades-y-bendicion.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "840M13XSYyqP77etkNYJJ",
    "publishedAt": "2026-08-15T07:16:20.527Z"
   },
   "slug": "espacios-que-ofrecen-oportunidades-y-bendicion",
@@ -14,6 +15,10 @@
    "Llamado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/misiones-urbanas",
+   "title": "Misiones Urbanas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4rgqzsHs8LnWuknKROCQdi/89e40ce97d600f95199390259ffb1ce7/espacios-que-ofrecen-oportunidades-y-bendicion.jpg",
    "width": 1280,
@@ -295,10 +300,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-urbanas",
-   "title": "Misiones Urbanas"
   }
  }
 }

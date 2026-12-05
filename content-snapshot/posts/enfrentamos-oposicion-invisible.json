@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:43.418Z\"},\"slug\":\"enfrentamos-oposicion-invisible\",\"title\":\"Enfrentamos oposición invisible\",\"publishDate\":\"2026-03-01T00:14:00.000Z\",\"description\":\"La obra misionera no solo enfrenta desafíos visibles; también se libra una batalla espiritual que busca frenar el avance del Reino.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/35gexkQtAEuMXbgTs4S3iR/0553e892ffbe1968ab576c1938e19b84/doc-14_5.jpg\",\"width\":802,\"height\":1058,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:43.418Z\"},\"slug\":\"enfrentamos-oposicion-invisible\",\"title\":\"Enfrentamos oposición invisible\",\"publishDate\":\"2026-03-01T00:14:00.000Z\",\"description\":\"La obra misionera no solo enfrenta desafíos visibles; también se libra una batalla espiritual que busca frenar el avance del Reino.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/35gexkQtAEuMXbgTs4S3iR/0553e892ffbe1968ab576c1938e19b84/doc-14_5.jpg\",\"width\":802,\"height\":1058,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1rzMax0qB3VmAWxN1DPwHq",
    "publishedAt": "2026-09-17T09:45:43.418Z"
   },
   "slug": "enfrentamos-oposicion-invisible",
@@ -10,6 +11,10 @@
   "description": "La obra misionera no solo enfrenta desafíos visibles; también se libra una batalla espiritual que busca frenar el avance del Reino.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/35gexkQtAEuMXbgTs4S3iR/0553e892ffbe1968ab576c1938e19b84/doc-14_5.jpg",
    "width": 802,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

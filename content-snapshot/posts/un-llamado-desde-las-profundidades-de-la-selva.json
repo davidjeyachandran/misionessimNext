@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:51.828Z\"},\"slug\":\"un-llamado-desde-las-profundidades-de-la-selva\",\"title\":\"Desde lo profundo de la selva: Un Llamado que no podemos ignorar\",\"publishDate\":\"2017-07-03T15:02:51.000Z\",\"description\":\"Por un buen tiempo, los pueblos indígenas y tribales han sido el rostro de las misiones, pero a medida que las puertas al evangelio se han ido abriendo en lugares más desafiantes; estos campos para la evangelización han sido descuidados.\",\"categories\":[\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5M0eJDGcvqASV2GQzgeXHq/db01ded1ec43f45a64eb86eb1fa2af85/un-llamado-desde-las-profundidades-de-la-selva.jpg\",\"width\":2000,\"height\":1333,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7ntpgZSqWNSYlWYKvxblLr\"},\"slug\":\"/trabajo-en-la-selva\",\"title\":\"Trabajo en la selva\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:51.828Z\"},\"slug\":\"un-llamado-desde-las-profundidades-de-la-selva\",\"title\":\"Desde lo profundo de la selva: Un Llamado que no podemos ignorar\",\"publishDate\":\"2017-07-03T15:02:51.000Z\",\"description\":\"Por un buen tiempo, los pueblos indígenas y tribales han sido el rostro de las misiones, pero a medida que las puertas al evangelio se han ido abriendo en lugares más desafiantes; estos campos para la evangelización han sido descuidados.\",\"categories\":[\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7ntpgZSqWNSYlWYKvxblLr\"},\"slug\":\"/trabajo-en-la-selva\",\"title\":\"Trabajo en la selva\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5M0eJDGcvqASV2GQzgeXHq/db01ded1ec43f45a64eb86eb1fa2af85/un-llamado-desde-las-profundidades-de-la-selva.jpg\",\"width\":2000,\"height\":1333,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5shxWh9xPK0SaHqOJTd1Ad",
    "publishedAt": "2026-08-15T07:19:51.828Z"
   },
   "slug": "un-llamado-desde-las-profundidades-de-la-selva",
@@ -12,6 +13,10 @@
    "Misiones transculturales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-la-selva",
+   "title": "Trabajo en la selva"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5M0eJDGcvqASV2GQzgeXHq/db01ded1ec43f45a64eb86eb1fa2af85/un-llamado-desde-las-profundidades-de-la-selva.jpg",
    "width": 2000,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-la-selva",
-   "title": "Trabajo en la selva"
   }
  }
 }

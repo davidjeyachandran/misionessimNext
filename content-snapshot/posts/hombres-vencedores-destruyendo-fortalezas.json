@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:20.151Z\"},\"slug\":\"hombres-vencedores-destruyendo-fortalezas\",\"title\":\"Hombres vencedores: destruyendo fortalezas\",\"publishDate\":\"2013-10-01T00:05:00.000Z\",\"description\":\"El Encuentro de Varones en el Espíritu de Cristo (EVEC) nació en el corazón de DIOS.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7oAiCuZB1r6kPsFZLTgnnl/e792bf84b44a8a9bfeee95b7f7a5aa25/doc-5_2.jpg\",\"width\":278,\"height\":341,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:20.151Z\"},\"slug\":\"hombres-vencedores-destruyendo-fortalezas\",\"title\":\"Hombres vencedores: destruyendo fortalezas\",\"publishDate\":\"2013-10-01T00:05:00.000Z\",\"description\":\"El Encuentro de Varones en el Espíritu de Cristo (EVEC) nació en el corazón de DIOS.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7oAiCuZB1r6kPsFZLTgnnl/e792bf84b44a8a9bfeee95b7f7a5aa25/doc-5_2.jpg\",\"width\":278,\"height\":341,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3Mk8ssxW5lvZi7RjKt2D1S",
    "publishedAt": "2026-11-09T10:12:20.151Z"
   },
   "slug": "hombres-vencedores-destruyendo-fortalezas",
@@ -10,6 +11,10 @@
   "description": "El Encuentro de Varones en el Espíritu de Cristo (EVEC) nació en el corazón de DIOS.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7oAiCuZB1r6kPsFZLTgnnl/e792bf84b44a8a9bfeee95b7f7a5aa25/doc-5_2.jpg",
    "width": 278,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
   }
  }
 }

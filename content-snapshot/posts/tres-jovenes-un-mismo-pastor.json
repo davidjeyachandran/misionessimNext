@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:44.053Z\"},\"slug\":\"tres-jovenes-un-mismo-pastor\",\"title\":\"Tres jóvenes, un mismo pastor\",\"publishDate\":\"2020-01-29T17:38:55.000Z\",\"description\":\"En muchas iglesias hay algo que se repite más de lo que quisiéramos admitir: jóvenes con potencial, con inquietudes espirituales, incluso con cierto interés por las misiones… pero sin rumbo claro. No todos los jóvenes están en el mismo punto. No todos necesitan lo mismo. Y ahí es donde muchas veces fallamos: tratamos a todos\",\"categories\":[\"Iglesia\",\"Niños, adolescentes y jóvenes\",\"Pastor\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5HRuol5tDKZQPtGMwxY3ra/c3f96186b5a9a50b9f1f8195d5b5d747/girlfriends-2213259_1920.jpg\",\"width\":1920,\"height\":1330,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/tres-jovenes-un-mismo-pastor\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:44.053Z\"},\"slug\":\"tres-jovenes-un-mismo-pastor\",\"title\":\"Tres jóvenes, un mismo pastor\",\"publishDate\":\"2020-01-29T17:38:55.000Z\",\"description\":\"En muchas iglesias hay algo que se repite más de lo que quisiéramos admitir: jóvenes con potencial, con inquietudes espirituales, incluso con cierto interés por las misiones… pero sin rumbo claro. No todos los jóvenes están en el mismo punto. No todos necesitan lo mismo. Y ahí es donde muchas veces fallamos: tratamos a todos\",\"categories\":[\"Iglesia\",\"Niños, adolescentes y jóvenes\",\"Pastor\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5HRuol5tDKZQPtGMwxY3ra/c3f96186b5a9a50b9f1f8195d5b5d747/girlfriends-2213259_1920.jpg\",\"width\":1920,\"height\":1330,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/tres-jovenes-un-mismo-pastor\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "7bB8r4XoGLvFmiEnm9i7Ny",
    "publishedAt": "2026-08-15T07:19:44.053Z"
   },
   "slug": "tres-jovenes-un-mismo-pastor",
@@ -14,6 +15,10 @@
    "Pastor"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5HRuol5tDKZQPtGMwxY3ra/c3f96186b5a9a50b9f1f8195d5b5d747/girlfriends-2213259_1920.jpg",
    "width": 1920,
@@ -784,10 +789,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
   }
  }
 }

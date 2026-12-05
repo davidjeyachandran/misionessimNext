@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:40.180Z\"},\"slug\":\"orando-por-el-mundo-hindu\",\"title\":\"Orando por el mundo hindú \",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"La obra misionera se lleva a cabo primero de rodillas, ora\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3F1GXDyZm8XTgulE7wl0Va/17f8966e332f812f89c9e833f32435b9/sin_titulo_54.png\",\"width\":521,\"height\":512,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "50Ly2Wz25WpBulWZHergFN",
    "publishedAt": "2025-08-08T23:30:40.180Z"
   },
   "slug": "orando-por-el-mundo-hindu",
@@ -10,6 +11,10 @@
   "description": "La obra misionera se lleva a cabo primero de rodillas, ora",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3F1GXDyZm8XTgulE7wl0Va/17f8966e332f812f89c9e833f32435b9/sin_titulo_54.png",
    "width": 521,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

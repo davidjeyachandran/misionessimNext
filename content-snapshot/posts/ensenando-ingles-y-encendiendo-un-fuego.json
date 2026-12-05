@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:53.202Z\"},\"slug\":\"ensenando-ingles-y-encendiendo-un-fuego\",\"title\":\"Enseñando inglés y encendiendo un fuego\",\"publishDate\":\"2010-08-01T00:04:00.000Z\",\"description\":\"David de Canadá comenzó a enseñar inglés como segunda lengua, con el deseo de ir para Asia Oriental como biocupacional.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lmMyouCkPS5Z4kq2Qr235/b2baa6cf020f737be28e2562b2ed9f5f/doc-4_3.jpg\",\"width\":557,\"height\":388,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:53.202Z\"},\"slug\":\"ensenando-ingles-y-encendiendo-un-fuego\",\"title\":\"Enseñando inglés y encendiendo un fuego\",\"publishDate\":\"2010-08-01T00:04:00.000Z\",\"description\":\"David de Canadá comenzó a enseñar inglés como segunda lengua, con el deseo de ir para Asia Oriental como biocupacional.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/lmMyouCkPS5Z4kq2Qr235/b2baa6cf020f737be28e2562b2ed9f5f/doc-4_3.jpg\",\"width\":557,\"height\":388,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7L5PmJBfdgIuW1gzZRYmyQ",
    "publishedAt": "2026-11-09T10:08:53.202Z"
   },
   "slug": "ensenando-ingles-y-encendiendo-un-fuego",

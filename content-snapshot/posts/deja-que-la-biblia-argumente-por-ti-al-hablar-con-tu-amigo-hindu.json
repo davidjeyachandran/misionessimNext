@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:40.220Z\"},\"slug\":\"deja-que-la-biblia-argumente-por-ti-al-hablar-con-tu-amigo-hindu\",\"title\":\"Deja que la Biblia argumente por ti al hablar con tu amigo hindú\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Al compartir el Evangelio con un hindú probablemente te dirá que, “Todas las religiones son caminos diferentes hacia el mismo Dios”. Pero no debemos apurarnos a quitar este pensamiento.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5t9lj2dfzw3da1vF16Vm8/a45040e0261e121fa7a6821e530458dc/pexels-sangeet-rao-6078899-b.png\",\"width\":800,\"height\":500,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:40.220Z\"},\"slug\":\"deja-que-la-biblia-argumente-por-ti-al-hablar-con-tu-amigo-hindu\",\"title\":\"Deja que la Biblia argumente por ti al hablar con tu amigo hindú\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"Al compartir el Evangelio con un hindú probablemente te dirá que, “Todas las religiones son caminos diferentes hacia el mismo Dios”. Pero no debemos apurarnos a quitar este pensamiento.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5t9lj2dfzw3da1vF16Vm8/a45040e0261e121fa7a6821e530458dc/pexels-sangeet-rao-6078899-b.png\",\"width\":800,\"height\":500,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5H01D0rZxjvnDrCxZhYudr",
    "publishedAt": "2025-08-08T23:29:40.220Z"
   },
   "slug": "deja-que-la-biblia-argumente-por-ti-al-hablar-con-tu-amigo-hindu",
@@ -10,6 +11,10 @@
   "description": "Al compartir el Evangelio con un hindú probablemente te dirá que, “Todas las religiones son caminos diferentes hacia el mismo Dios”. Pero no debemos apurarnos a quitar este pensamiento.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5t9lj2dfzw3da1vF16Vm8/a45040e0261e121fa7a6821e530458dc/pexels-sangeet-rao-6078899-b.png",
    "width": 800,
@@ -286,10 +291,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

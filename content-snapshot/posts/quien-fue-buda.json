@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:59.625Z\"},\"slug\":\"quien-fue-buda\",\"title\":\"¿Quien fue Buda?\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Siddhartha Gautama es conocido como Buda. La tradición budista se basa e inspira en sus enseñanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1USdZA3I845kai4k5v9gRn/e8b0a31c0ddbf1db123493d62edd0bd7/buda.jpg\",\"width\":1189,\"height\":801,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/quien-fue-buda\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:59.625Z\"},\"slug\":\"quien-fue-buda\",\"title\":\"¿Quien fue Buda?\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Siddhartha Gautama es conocido como Buda. La tradición budista se basa e inspira en sus enseñanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1USdZA3I845kai4k5v9gRn/e8b0a31c0ddbf1db123493d62edd0bd7/buda.jpg\",\"width\":1189,\"height\":801,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/quien-fue-buda\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "7Bk6uQgRjh0QSsFPGOdu3f",
    "publishedAt": "2025-04-20T10:55:59.625Z"
   },
   "slug": "quien-fue-buda",

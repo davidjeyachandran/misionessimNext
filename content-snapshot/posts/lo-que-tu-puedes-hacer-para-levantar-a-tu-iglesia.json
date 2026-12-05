@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:20.372Z\"},\"slug\":\"lo-que-tu-puedes-hacer-para-levantar-a-tu-iglesia\",\"title\":\"Lo que tú puedes hacer para levantar a tu iglesia\",\"publishDate\":\"2012-11-01T00:09:00.000Z\",\"description\":\"Es común encontrar candidatos llamados a las misiones que dicen: -Mi iglesia no me apoya, -no tiene ni siquiera un comité o ministerio misionero, -me han prohib\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/28I0W9G2eFSDcQ7RM8wqv8/56e48c1bc2176612cfd8f700713a7416/doc-9_2.png\",\"width\":408,\"height\":589,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:20.372Z\"},\"slug\":\"lo-que-tu-puedes-hacer-para-levantar-a-tu-iglesia\",\"title\":\"Lo que tú puedes hacer para levantar a tu iglesia\",\"publishDate\":\"2012-11-01T00:09:00.000Z\",\"description\":\"Es común encontrar candidatos llamados a las misiones que dicen: -Mi iglesia no me apoya, -no tiene ni siquiera un comité o ministerio misionero, -me han prohib\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/28I0W9G2eFSDcQ7RM8wqv8/56e48c1bc2176612cfd8f700713a7416/doc-9_2.png\",\"width\":408,\"height\":589,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1SzuhhFasA4NPEW3AmeMYT",
    "publishedAt": "2026-11-09T10:11:20.372Z"
   },
   "slug": "lo-que-tu-puedes-hacer-para-levantar-a-tu-iglesia",
@@ -10,6 +11,10 @@
   "description": "Es común encontrar candidatos llamados a las misiones que dicen: -Mi iglesia no me apoya, -no tiene ni siquiera un comité o ministerio misionero, -me han prohib",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/involucrar-tu-iglesia",
+   "title": "Involucrar a tu iglesia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/28I0W9G2eFSDcQ7RM8wqv8/56e48c1bc2176612cfd8f700713a7416/doc-9_2.png",
    "width": 408,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/involucrar-tu-iglesia",
-   "title": "Involucrar a tu iglesia"
   }
  }
 }

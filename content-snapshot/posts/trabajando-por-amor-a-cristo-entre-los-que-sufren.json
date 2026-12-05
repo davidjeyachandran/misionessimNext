@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:32.252Z\"},\"slug\":\"trabajando-por-amor-a-cristo-entre-los-que-sufren\",\"title\":\"Trabajando por amor a Cristo entre los que sufren\",\"publishDate\":\"2010-04-01T00:03:00.000Z\",\"description\":\"La misionera indonesa radicada en Brasil, Margaretha Adirwardana, es directora de la Misión AME (Asociación Misión Esperanza) y trabaja hace muchos años en zona\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gR9S7bPD4OxIE0BgFObsr/f37cc4aa9c03e8b721695540a127b438/doc-3_3.jpg\",\"width\":161,\"height\":144,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:32.252Z\"},\"slug\":\"trabajando-por-amor-a-cristo-entre-los-que-sufren\",\"title\":\"Trabajando por amor a Cristo entre los que sufren\",\"publishDate\":\"2010-04-01T00:03:00.000Z\",\"description\":\"La misionera indonesa radicada en Brasil, Margaretha Adirwardana, es directora de la Misión AME (Asociación Misión Esperanza) y trabaja hace muchos años en zona\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gR9S7bPD4OxIE0BgFObsr/f37cc4aa9c03e8b721695540a127b438/doc-3_3.jpg\",\"width\":161,\"height\":144,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5rn583VUsxkjSNL1IMkRer",
    "publishedAt": "2026-11-09T10:08:32.252Z"
   },
   "slug": "trabajando-por-amor-a-cristo-entre-los-que-sufren",
@@ -10,6 +11,10 @@
   "description": "La misionera indonesa radicada en Brasil, Margaretha Adirwardana, es directora de la Misión AME (Asociación Misión Esperanza) y trabaja hace muchos años en zona",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-en-zonas-de-conflicto",
+   "title": "Misiones en zonas de conflicto"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2gR9S7bPD4OxIE0BgFObsr/f37cc4aa9c03e8b721695540a127b438/doc-3_3.jpg",
    "width": 161,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-en-zonas-de-conflicto",
-   "title": "Misiones en zonas de conflicto"
   }
  }
 }

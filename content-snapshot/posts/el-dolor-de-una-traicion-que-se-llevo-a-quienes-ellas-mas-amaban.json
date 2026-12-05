@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:32.775Z\"},\"slug\":\"el-dolor-de-una-traicion-que-se-llevo-a-quienes-ellas-mas-amaban\",\"title\":\"El dolor de una traición que se llevó a quienes ellas más amaban\",\"publishDate\":\"2010-04-01T00:04:00.000Z\",\"description\":\"Miriam Días Rivera es doctora en el Hospital Evangélico de Nigeria, dijo: “Una turba atacó a los cristianos por toda la ciudad de Jos (Nigeria), muchos fueron b\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/16YAKY9s6SK8BBlzIADFEd/5e689cf8be938df20f563a386132bf48/doc-4_10.jpg\",\"width\":352,\"height\":204,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:32.775Z\"},\"slug\":\"el-dolor-de-una-traicion-que-se-llevo-a-quienes-ellas-mas-amaban\",\"title\":\"El dolor de una traición que se llevó a quienes ellas más amaban\",\"publishDate\":\"2010-04-01T00:04:00.000Z\",\"description\":\"Miriam Días Rivera es doctora en el Hospital Evangélico de Nigeria, dijo: “Una turba atacó a los cristianos por toda la ciudad de Jos (Nigeria), muchos fueron b\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1sITprKGaRBvFkKtiajiDH\"},\"slug\":\"/misiones-en-zonas-de-conflicto\",\"title\":\"Misiones en zonas de conflicto\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/16YAKY9s6SK8BBlzIADFEd/5e689cf8be938df20f563a386132bf48/doc-4_10.jpg\",\"width\":352,\"height\":204,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3JZWx4ioviVo7gn4b8Z83i",
    "publishedAt": "2026-11-09T10:08:32.775Z"
   },
   "slug": "el-dolor-de-una-traicion-que-se-llevo-a-quienes-ellas-mas-amaban",
@@ -10,6 +11,10 @@
   "description": "Miriam Días Rivera es doctora en el Hospital Evangélico de Nigeria, dijo: “Una turba atacó a los cristianos por toda la ciudad de Jos (Nigeria), muchos fueron b",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-en-zonas-de-conflicto",
+   "title": "Misiones en zonas de conflicto"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/16YAKY9s6SK8BBlzIADFEd/5e689cf8be938df20f563a386132bf48/doc-4_10.jpg",
    "width": 352,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-en-zonas-de-conflicto",
-   "title": "Misiones en zonas de conflicto"
   }
  }
 }

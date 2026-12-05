@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:48.891Z\"},\"slug\":\"corrientes-equipando-lideres-bivocacionales-para-un-ministerio-transcultural\",\"title\":\"CORRIENTES: Equipando líderes bivocacionales para un ministerio transcultural\",\"publishDate\":\"2015-04-01T00:00:00.000Z\",\"description\":\"Corrientes—un nombre que significa movimiento, esperanza y visión—es una coalición estratégica entre HCJB Global, iglesias locales, organizaciones misioneras y centros de entrenamiento\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"vo5RO3Euk7YCtUv6aRLLO\"},\"slug\":\"/usando-tu-ocupacion-para-el-reino\",\"title\":\"Usando tu ocupación para el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/w0CzSbdMRHBffH0GnaWzy/80f83f721cf18e50bd03b23d1b985917/2015-04-UsandoTuTrabajoVAMOS-pdf.png\",\"width\":395,\"height\":496,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7zNT3AmNIYE7d1oHkmcNSn",
    "publishedAt": "2025-08-09T00:54:48.891Z"
   },
   "slug": "corrientes-equipando-lideres-bivocacionales-para-un-ministerio-transcultural",
@@ -10,10 +11,6 @@
   "description": "Corrientes—un nombre que significa movimiento, esperanza y visión—es una coalición estratégica entre HCJB Global, iglesias locales, organizaciones misioneras y centros de entrenamiento",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/usando-tu-ocupacion-para-el-reino",
-   "title": "Usando tu ocupación para el Reino"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/w0CzSbdMRHBffH0GnaWzy/80f83f721cf18e50bd03b23d1b985917/2015-04-UsandoTuTrabajoVAMOS-pdf.png",
    "width": 395,
@@ -120,6 +117,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/usando-tu-ocupacion-para-el-reino",
+   "title": "Usando tu ocupación para el Reino"
   }
  }
 }

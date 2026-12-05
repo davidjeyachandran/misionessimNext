@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:50.040Z\"},\"slug\":\"abuso-sexual-responsabilidad-de-todos\",\"title\":\"Abuso sexual: responsabilidad de todos\",\"publishDate\":\"2013-04-01T00:10:00.000Z\",\"description\":\"El abuso sexual infantil es una realidad que puede pasar a nuestros hijos tal como a los niños con quien trabajamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Hijos de Misioneros: 2013 abril\"},\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:50.040Z\"},\"slug\":\"abuso-sexual-responsabilidad-de-todos\",\"title\":\"Abuso sexual: responsabilidad de todos\",\"publishDate\":\"2013-04-01T00:10:00.000Z\",\"description\":\"El abuso sexual infantil es una realidad que puede pasar a nuestros hijos tal como a los niños con quien trabajamos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B3FfOYjMcw6d7sOpIQulH\"},\"slug\":\"/hijos-de-misioneros\",\"title\":\"Hijos de Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Hijos de Misioneros: 2013 abril\"}}",
  "post": {
   "sys": {
+   "id": "4yvi9oD3giyaVdSnrrihmF",
    "publishedAt": "2026-11-09T10:11:50.040Z"
   },
   "slug": "abuso-sexual-responsabilidad-de-todos",
@@ -10,6 +11,10 @@
   "description": "El abuso sexual infantil es una realidad que puede pasar a nuestros hijos tal como a los niños con quien trabajamos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hijos-de-misioneros",
+   "title": "Hijos de Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/138jvUgANrcK1GGo9vDuPE/6dc1bf47039cde44ad703889cec5d08f/portadamk_large.jpg",
    "width": 763,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hijos-de-misioneros",
-   "title": "Hijos de Misioneros"
   }
  }
 }

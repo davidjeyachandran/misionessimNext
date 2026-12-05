@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:53:44.124Z\"},\"slug\":\"llamado-a-ser-comodo\",\"title\":\"¿Llamado a Ser “Cómodo”?\",\"publishDate\":\"2014-09-01T00:00:00.000Z\",\"description\":\"Por eso siempre oramos por ustedes, para que nuestro Dios los considere dignos de su llamamiento, y cumpla con su poder todo propósito de bondad y toda obra de fe… 2 Tesalonicenses 1:11\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/432WZD6aSScPkzNmTfzTOd/08db46d5b02541bd15e231853d7125f6/2014-09-LlamadoVAMOS-pdf.png\",\"width\":869,\"height\":517,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7JXZJdD5OGzWneAyYVzM7L",
    "publishedAt": "2025-08-09T00:53:44.124Z"
   },
   "slug": "llamado-a-ser-comodo",
@@ -10,6 +11,10 @@
   "description": "Por eso siempre oramos por ustedes, para que nuestro Dios los considere dignos de su llamamiento, y cumpla con su poder todo propósito de bondad y toda obra de fe… 2 Tesalonicenses 1:11",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/llamado-y-voluntad-de-dios",
+   "title": "Llamado y Voluntad de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/432WZD6aSScPkzNmTfzTOd/08db46d5b02541bd15e231853d7125f6/2014-09-LlamadoVAMOS-pdf.png",
    "width": 869,
@@ -206,10 +211,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/llamado-y-voluntad-de-dios",
-   "title": "Llamado y Voluntad de Dios"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.120Z\"},\"slug\":\"sin-duda-ni-murmuraciones\",\"title\":\"Sin duda, ni murmuraciones…\",\"publishDate\":\"2013-10-01T00:12:00.000Z\",\"description\":\"“Como soldados, debemos siempre tener presente nuestro propósito como cristianos”, dijo Owen Witbooi, un soldado cristiano sirviendo en Sudáfrica, miembro de la\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EeJPhyiD22YiqMV41VWJu/4e4cda90b6aa87c30f45c6ff7031b8e9/doc-12_3.jpg\",\"width\":417,\"height\":171,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.120Z\"},\"slug\":\"sin-duda-ni-murmuraciones\",\"title\":\"Sin duda, ni murmuraciones…\",\"publishDate\":\"2013-10-01T00:12:00.000Z\",\"description\":\"“Como soldados, debemos siempre tener presente nuestro propósito como cristianos”, dijo Owen Witbooi, un soldado cristiano sirviendo en Sudáfrica, miembro de la\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4EeJPhyiD22YiqMV41VWJu/4e4cda90b6aa87c30f45c6ff7031b8e9/doc-12_3.jpg\",\"width\":417,\"height\":171,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7kA9ZpCfuwKhEM7rraCXq0",
    "publishedAt": "2026-11-21T07:59:46.120Z"
   },
   "slug": "sin-duda-ni-murmuraciones",
@@ -10,6 +11,10 @@
   "description": "“Como soldados, debemos siempre tener presente nuestro propósito como cristianos”, dijo Owen Witbooi, un soldado cristiano sirviendo en Sudáfrica, miembro de la",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4EeJPhyiD22YiqMV41VWJu/4e4cda90b6aa87c30f45c6ff7031b8e9/doc-12_3.jpg",
    "width": 417,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
   }
  }
 }

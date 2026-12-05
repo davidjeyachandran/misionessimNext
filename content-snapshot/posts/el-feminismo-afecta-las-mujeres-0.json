@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:08.216Z\"},\"slug\":\"el-feminismo-afecta-las-mujeres-0\",\"title\":\"¿El feminismo afecta a las mujeres?\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"¿El feminismo afecta a las mujeres? \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1PVlaoOifB8Sgku6oJFMlG/76c83575bd9502841089e047dff3c159/imagen_8.jpg\",\"width\":227,\"height\":331,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-feminismo-afecta-las-mujeres-0\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:08.216Z\"},\"slug\":\"el-feminismo-afecta-las-mujeres-0\",\"title\":\"¿El feminismo afecta a las mujeres?\",\"publishDate\":\"2020-01-16T00:00:00.000Z\",\"description\":\"¿El feminismo afecta a las mujeres? \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1SArh4DZehBVdkPzpfDPz4\"},\"slug\":\"/mujeres-en-mision\",\"title\":\"Mujeres en misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1PVlaoOifB8Sgku6oJFMlG/76c83575bd9502841089e047dff3c159/imagen_8.jpg\",\"width\":227,\"height\":331,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/el-feminismo-afecta-las-mujeres-0\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1v0WBUCK9U7L7PV5QQ31nI",
    "publishedAt": "2025-08-08T23:22:08.216Z"
   },
   "slug": "el-feminismo-afecta-las-mujeres-0",
@@ -10,6 +11,10 @@
   "description": "¿El feminismo afecta a las mujeres? ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mujeres-en-mision",
+   "title": "Mujeres en misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1PVlaoOifB8Sgku6oJFMlG/76c83575bd9502841089e047dff3c159/imagen_8.jpg",
    "width": 227,
@@ -80,10 +85,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mujeres-en-mision",
-   "title": "Mujeres en misión"
   }
  }
 }

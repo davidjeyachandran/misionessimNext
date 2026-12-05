@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:12.310Z\"},\"slug\":\"historias-asombrosas\",\"title\":\"Historias asombrosas\",\"publishDate\":\"2010-12-01T00:05:00.000Z\",\"description\":\"El ministerio “Esperanza para el SIDA” está siendo de mucha bendición en los distintos lugares donde viene funcionando como una respuesta práctica a los problem\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FEakgiGeOAM7wzu0ujHux/af227848781d6146128b17912e856b75/doc-5_4.jpg\",\"width\":530,\"height\":350,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:12.310Z\"},\"slug\":\"historias-asombrosas\",\"title\":\"Historias asombrosas\",\"publishDate\":\"2010-12-01T00:05:00.000Z\",\"description\":\"El ministerio “Esperanza para el SIDA” está siendo de mucha bendición en los distintos lugares donde viene funcionando como una respuesta práctica a los problem\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FEakgiGeOAM7wzu0ujHux/af227848781d6146128b17912e856b75/doc-5_4.jpg\",\"width\":530,\"height\":350,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "27n6BvkFicnoYfMamOwAFx",
    "publishedAt": "2026-11-09T10:09:12.310Z"
   },
   "slug": "historias-asombrosas",
@@ -10,10 +11,6 @@
   "description": "El ministerio “Esperanza para el SIDA” está siendo de mucha bendición en los distintos lugares donde viene funcionando como una respuesta práctica a los problem",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/sida",
-   "title": "SIDA"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6FEakgiGeOAM7wzu0ujHux/af227848781d6146128b17912e856b75/doc-5_4.jpg",
    "width": 530,
@@ -80,6 +77,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/sida",
+   "title": "SIDA"
   }
  }
 }

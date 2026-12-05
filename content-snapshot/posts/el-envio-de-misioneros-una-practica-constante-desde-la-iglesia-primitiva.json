@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:46.435Z\"},\"slug\":\"el-envio-de-misioneros-una-practica-constante-desde-la-iglesia-primitiva\",\"title\":\"El envío de misioneros: Una práctica constante desde la iglesia primitiva\",\"publishDate\":\"2022-06-21T12:22:11.000Z\",\"description\":\"Dios es un Dios misionero. Debido a esto también el cristianismo es, en esencia, misionero. O, al menos, debe serlo si nos sustentamos en bases bíblicas (Mateo 20:19-20, Marcos 16:15, Lucas 24:47 y Hechos 1:8). Con esto quiero decir que, en caso de que un cristiano no esté involucrado de alguna manera en las misiones,\",\"categories\":[\"Iglesia\",\"Llamado\",\"Pastor\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Rqdp1Zu2dWrWH2D53qghJ/88206ae165f8f47ea0ef02f41721365f/25402165587_0f67c9d485_o.jpg\",\"width\":1920,\"height\":1280,\"description\":\"Hero blog image for <a href=\\\"/blog/2022-06/el-envio-de-misioneros-una-practica-constante-desde-la-iglesia-primitiva\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:46.435Z\"},\"slug\":\"el-envio-de-misioneros-una-practica-constante-desde-la-iglesia-primitiva\",\"title\":\"El envío de misioneros: Una práctica constante desde la iglesia primitiva\",\"publishDate\":\"2022-06-21T12:22:11.000Z\",\"description\":\"Dios es un Dios misionero. Debido a esto también el cristianismo es, en esencia, misionero. O, al menos, debe serlo si nos sustentamos en bases bíblicas (Mateo 20:19-20, Marcos 16:15, Lucas 24:47 y Hechos 1:8). Con esto quiero decir que, en caso de que un cristiano no esté involucrado de alguna manera en las misiones,\",\"categories\":[\"Iglesia\",\"Llamado\",\"Pastor\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Rqdp1Zu2dWrWH2D53qghJ/88206ae165f8f47ea0ef02f41721365f/25402165587_0f67c9d485_o.jpg\",\"width\":1920,\"height\":1280,\"description\":\"Hero blog image for <a href=\\\"/blog/2022-06/el-envio-de-misioneros-una-practica-constante-desde-la-iglesia-primitiva\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1bSWmEa87ckclFlgFza7ge",
    "publishedAt": "2026-08-15T07:15:46.435Z"
   },
   "slug": "el-envio-de-misioneros-una-practica-constante-desde-la-iglesia-primitiva",
@@ -14,6 +15,10 @@
    "Pastor"
   ],
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3Rqdp1Zu2dWrWH2D53qghJ/88206ae165f8f47ea0ef02f41721365f/25402165587_0f67c9d485_o.jpg",
    "width": 1920,
@@ -206,10 +211,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

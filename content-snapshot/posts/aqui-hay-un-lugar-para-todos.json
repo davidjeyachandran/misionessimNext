@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:02.218Z\"},\"slug\":\"aqui-hay-un-lugar-para-todos\",\"title\":\"Aquí hay un lugar para todos\",\"publishDate\":\"2020-09-26T00:19:48.000Z\",\"description\":\"Aunque uno de los principales requisitos para servir en el área de la salud es tener una profesión relacionada con ese campo, hay mucho trabajo que personas con distintas ocupaciones pueden hacer.“Todos los perfiles sirven”, mencionó Cristal Agudelo, socióloga y organizadora de brigadas médicas en Colombia. Para ser más efectivos en una brigada de salud,\",\"categories\":[\"En el campo\",\"Misiones transculturales\",\"Trabajo\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1kVLBkIPIXacICt8mqfrU3/1da18fb7020abbcaa8b7287caab5ffc7/aqui-hay-un-lugar-para-todos.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:02.218Z\"},\"slug\":\"aqui-hay-un-lugar-para-todos\",\"title\":\"Aquí hay un lugar para todos\",\"publishDate\":\"2020-09-26T00:19:48.000Z\",\"description\":\"Aunque uno de los principales requisitos para servir en el área de la salud es tener una profesión relacionada con ese campo, hay mucho trabajo que personas con distintas ocupaciones pueden hacer.“Todos los perfiles sirven”, mencionó Cristal Agudelo, socióloga y organizadora de brigadas médicas en Colombia. Para ser más efectivos en una brigada de salud,\",\"categories\":[\"En el campo\",\"Misiones transculturales\",\"Trabajo\",\"Voluntariado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1kVLBkIPIXacICt8mqfrU3/1da18fb7020abbcaa8b7287caab5ffc7/aqui-hay-un-lugar-para-todos.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4ihQ0OV5TwR7rGFvh9EG5a",
    "publishedAt": "2026-08-15T07:14:02.218Z"
   },
   "slug": "aqui-hay-un-lugar-para-todos",
@@ -15,6 +16,10 @@
    "Voluntariado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/misiones-medicas",
+   "title": "Misiones médicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1kVLBkIPIXacICt8mqfrU3/1da18fb7020abbcaa8b7287caab5ffc7/aqui-hay-un-lugar-para-todos.jpg",
    "width": 1279,
@@ -217,10 +222,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-medicas",
-   "title": "Misiones médicas"
   }
  }
 }

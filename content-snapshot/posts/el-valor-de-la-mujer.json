@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:42.667Z\"},\"slug\":\"el-valor-de-la-mujer\",\"title\":\"El valor de la mujer\",\"publishDate\":\"2013-03-01T00:11:00.000Z\",\"description\":\"A diferencia de los valores de la mayoría de las sociedades, la Biblia exalta a las mujeres, las protege del abuso, y establece varias directrices para asegurar\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7v8MIZAQjckywdLOEU1U7/53494cc559b204bc79c054c676cbcb07/doc-11_3.jpg\",\"width\":485,\"height\":310,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:42.667Z\"},\"slug\":\"el-valor-de-la-mujer\",\"title\":\"El valor de la mujer\",\"publishDate\":\"2013-03-01T00:11:00.000Z\",\"description\":\"A diferencia de los valores de la mayoría de las sociedades, la Biblia exalta a las mujeres, las protege del abuso, y establece varias directrices para asegurar\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7v8MIZAQjckywdLOEU1U7/53494cc559b204bc79c054c676cbcb07/doc-11_3.jpg\",\"width\":485,\"height\":310,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7iAgQyHWYWWCD3uXbIVMEl",
    "publishedAt": "2026-11-09T10:11:42.667Z"
   },
   "slug": "el-valor-de-la-mujer",
@@ -10,6 +11,10 @@
   "description": "A diferencia de los valores de la mayoría de las sociedades, la Biblia exalta a las mujeres, las protege del abuso, y establece varias directrices para asegurar",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7v8MIZAQjckywdLOEU1U7/53494cc559b204bc79c054c676cbcb07/doc-11_3.jpg",
    "width": 485,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/esperanza-para-las-mujeres-valiosas",
-   "title": "Esperanza para las Mujeres Valiosas"
   }
  }
 }

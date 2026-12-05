@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:31.041Z\"},\"slug\":\"aprendiendo-sobre-la-union-en-la-naturaleza\",\"title\":\"Aprendiendo sobre la unión en la naturaleza\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Cuando era joven acostumbraba a recorrer las colinas cercanas a nuestra casa en el sur de California. Uno de mis juegos imaginarios favoritos era luchar con las masas de cactus atrincheradas, usaba un palo como si fuera mi sable. Pero, sin importar cuántos golpes le daba, o cuantos pedazos arrancaba, sencillamente no podía acabar con esa planta.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SEATbmdRW4JO0p71J1aO4/0125e94d14659f4fe4403436c74f291e/mi21.png\",\"width\":305,\"height\":269,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/aprendiendo-sobre-la-union-en-la-naturaleza\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:31.041Z\"},\"slug\":\"aprendiendo-sobre-la-union-en-la-naturaleza\",\"title\":\"Aprendiendo sobre la unión en la naturaleza\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\"Cuando era joven acostumbraba a recorrer las colinas cercanas a nuestra casa en el sur de California. Uno de mis juegos imaginarios favoritos era luchar con las masas de cactus atrincheradas, usaba un palo como si fuera mi sable. Pero, sin importar cuántos golpes le daba, o cuantos pedazos arrancaba, sencillamente no podía acabar con esa planta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1SEATbmdRW4JO0p71J1aO4/0125e94d14659f4fe4403436c74f291e/mi21.png\",\"width\":305,\"height\":269,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/aprendiendo-sobre-la-union-en-la-naturaleza\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1HkNXDNpElZl1xGiW1Uirv",
    "publishedAt": "2025-08-08T23:20:31.041Z"
   },
   "slug": "aprendiendo-sobre-la-union-en-la-naturaleza",
@@ -10,6 +11,10 @@
   "description": "Cuando era joven acostumbraba a recorrer las colinas cercanas a nuestra casa en el sur de California. Uno de mis juegos imaginarios favoritos era luchar con las masas de cactus atrincheradas, usaba un palo como si fuera mi sable. Pero, sin importar cuántos golpes le daba, o cuantos pedazos arrancaba, sencillamente no podía acabar con esa planta.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1SEATbmdRW4JO0p71J1aO4/0125e94d14659f4fe4403436c74f291e/mi21.png",
    "width": 305,
@@ -442,10 +447,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

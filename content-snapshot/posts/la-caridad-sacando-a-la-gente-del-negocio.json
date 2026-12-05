@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:43:18.413Z\"},\"slug\":\"la-caridad-sacando-a-la-gente-del-negocio\",\"title\":\"La Caridad Sacando a la Gente del Negocio\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"“No le des un pescado a un hombre, enséñale a pescar.” – refrán de Lao Lzu\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RMhn1uPnxvHjAFffakIcn/532c2ac4ab9505bc113fad0cf556b3de/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":288,\"height\":268,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7uvEEaKTUTtBtkKyOJphmA",
    "publishedAt": "2025-08-08T23:43:18.413Z"
   },
   "slug": "la-caridad-sacando-a-la-gente-del-negocio",
@@ -10,6 +11,10 @@
   "description": "“No le des un pescado a un hombre, enséñale a pescar.” – refrán de Lao Lzu",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3RMhn1uPnxvHjAFffakIcn/532c2ac4ab9505bc113fad0cf556b3de/2014-02-DesarollocomunitarioVAMOS-pdf.png",
    "width": 288,
@@ -92,10 +97,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/desarrollo-comunitario",
-   "title": "Desarrollo Comunitario"
   }
  }
 }

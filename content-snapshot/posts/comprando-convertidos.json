@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:58.436Z\"},\"slug\":\"comprando-convertidos\",\"title\":\"Comprando convertidos\",\"publishDate\":\"2015-02-01T00:35:00.000Z\",\"description\":\"Mientras aprendo más y más sobre el Islam, a menudo me he preguntado por qué es que el Islam está creciendo rápidamente; en parte se debe a que muchas personas \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/507OWYCvuaNHuD7RMzpIlB/b71b55aa9181969ef2cdb6f724ff6c03/doc-35_2.png\",\"width\":427,\"height\":320,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3sObpjqpEaY2En0zXIP3b3",
    "publishedAt": "2026-11-09T10:12:58.436Z"
   },
   "slug": "comprando-convertidos",
@@ -10,10 +11,6 @@
   "description": "Mientras aprendo más y más sobre el Islam, a menudo me he preguntado por qué es que el Islam está creciendo rápidamente; en parte se debe a que muchas personas ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/507OWYCvuaNHuD7RMzpIlB/b71b55aa9181969ef2cdb6f724ff6c03/doc-35_2.png",
    "width": 427,
@@ -92,6 +89,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

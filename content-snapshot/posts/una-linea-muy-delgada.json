@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:51.673Z\"},\"slug\":\"una-linea-muy-delgada\",\"title\":\"Una línea muy delgada\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Hay líneas muy frágiles de cruzar, una de ellas es pasar del voluntariado al activismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BWXYmaq6OJInIXxNMSKbF/4541af3dcfd35fab03bc1d04cf95ae2c/tips.jpg\",\"width\":1253,\"height\":797,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/una-linea-muy-delgada\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-04-20T10:55:51.673Z\"},\"slug\":\"una-linea-muy-delgada\",\"title\":\"Una línea muy delgada\",\"publishDate\":\"2020-10-27T00:00:00.000Z\",\"description\":\"Hay líneas muy frágiles de cruzar, una de ellas es pasar del voluntariado al activismo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4OJtMN4DKjdl41EKPcGouU\"},\"slug\":\"/voluntariado\",\"title\":\"Voluntariado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7BWXYmaq6OJInIXxNMSKbF/4541af3dcfd35fab03bc1d04cf95ae2c/tips.jpg\",\"width\":1253,\"height\":797,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-10/una-linea-muy-delgada\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "5exTRSsOUd5e7qbcYQF3UW",
    "publishedAt": "2025-04-20T10:55:51.673Z"
   },
   "slug": "una-linea-muy-delgada",
@@ -10,6 +11,10 @@
   "description": "Hay líneas muy frágiles de cruzar, una de ellas es pasar del voluntariado al activismo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/voluntariado",
+   "title": "Voluntariado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7BWXYmaq6OJInIXxNMSKbF/4541af3dcfd35fab03bc1d04cf95ae2c/tips.jpg",
    "width": 1253,
@@ -248,10 +253,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/voluntariado",
-   "title": "Voluntariado"
   }
  }
 }

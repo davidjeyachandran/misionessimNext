@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:03.461Z\"},\"slug\":\"iniciando-una-estacion-de-radio-o-television\",\"title\":\"Iniciando una estación de radio o televisión\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"La mayoría de los países, ya tiene legislación y regulación del espectro radio electrónico en donde se propagan las ondas de radio y televisión.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4D4Dn4hflegh5t2MOwqV35/5e50a5bb3258dc59a2fbcba7ffdc7a3e/pexels-caleb-oquendo-2918590.jpg\",\"width\":3648,\"height\":5472,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:03.461Z\"},\"slug\":\"iniciando-una-estacion-de-radio-o-television\",\"title\":\"Iniciando una estación de radio o televisión\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"La mayoría de los países, ya tiene legislación y regulación del espectro radio electrónico en donde se propagan las ondas de radio y televisión.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4D4Dn4hflegh5t2MOwqV35/5e50a5bb3258dc59a2fbcba7ffdc7a3e/pexels-caleb-oquendo-2918590.jpg\",\"width\":3648,\"height\":5472,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3h4r63l0hNzwHtu4fIcPLD",
    "publishedAt": "2025-08-09T01:02:03.461Z"
   },
   "slug": "iniciando-una-estacion-de-radio-o-television",
@@ -10,6 +11,10 @@
   "description": "La mayoría de los países, ya tiene legislación y regulación del espectro radio electrónico en donde se propagan las ondas de radio y televisión.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/los-medios-en-mision",
+   "title": "Los Medios en Misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4D4Dn4hflegh5t2MOwqV35/5e50a5bb3258dc59a2fbcba7ffdc7a3e/pexels-caleb-oquendo-2918590.jpg",
    "width": 3648,
@@ -132,10 +137,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/los-medios-en-mision",
-   "title": "Los Medios en Misión"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:54.973Z\"},\"slug\":\"movilizar-a-los-adultos-mayores\",\"title\":\"Movilizar a los adultos mayores\",\"publishDate\":\"2023-03-01T00:31:00.000Z\",\"description\":\"Los adultos mayores son agentes preciosos de Dios que han de dejar un legado de fe, esperanza y amor.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1b5kJr2t0OtSEcQu3OMAz2/1779e77b308b92d39fd62496bef208de/doc-31_3.jpg\",\"width\":403,\"height\":271,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4qbzs4bTqjcGErsuQEsTUq",
    "publishedAt": "2026-09-13T11:15:54.973Z"
   },
   "slug": "movilizar-a-los-adultos-mayores",
@@ -10,10 +11,6 @@
   "description": "Los adultos mayores son agentes preciosos de Dios que han de dejar un legado de fe, esperanza y amor.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1b5kJr2t0OtSEcQu3OMAz2/1779e77b308b92d39fd62496bef208de/doc-31_3.jpg",
    "width": 403,
@@ -152,6 +149,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
   }
  }
 }

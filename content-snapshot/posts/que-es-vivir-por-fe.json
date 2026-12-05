@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:29.538Z\"},\"slug\":\"que-es-vivir-por-fe\",\"title\":\"¿Qué es vivir por fe?\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"“Así que mi Dios les proveerá de todo lo que necesitan, conforme a las gloriosas riquezas que tiene en Cristo Jesús”.\\nFilipenses 4:19\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1D9vIdazTJ1WdcFlQPclnq/aaf5bfeb60c295785817e88cbea9272c/2016-02-FondosVAMOS-pdf.png\",\"width\":498,\"height\":519,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2Iee6EzFQ6wW30lGFXspvk",
    "publishedAt": "2025-08-09T00:58:29.538Z"
   },
   "slug": "que-es-vivir-por-fe",
@@ -10,6 +11,10 @@
   "description": "“Así que mi Dios les proveerá de todo lo que necesitan, conforme a las gloriosas riquezas que tiene en Cristo Jesús”.\nFilipenses 4:19",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1D9vIdazTJ1WdcFlQPclnq/aaf5bfeb60c295785817e88cbea9272c/2016-02-FondosVAMOS-pdf.png",
    "width": 498,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/invirtiendo-en-la-eternidad",
-   "title": "Invirtiendo en la eternidad"
   }
  }
 }

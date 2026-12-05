@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:44.659Z\"},\"slug\":\"buscas-donde-dios-te-puede-usar\",\"title\":\"¿Buscas dónde Dios te puede usar? \",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Con frecuencia, escucho: “quiero servir a Dios de cualquier manera y en dónde Él quiera.”\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ymL16BCHPrJMCBwGZTsX7/22552ba762435408bcc5d15d7fe95135/map50.png\",\"width\":1000,\"height\":574,\"description\":\"Hero blog image for <a href=\\\"/content/buscas-donde-dios-te-puede-usar\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:44.659Z\"},\"slug\":\"buscas-donde-dios-te-puede-usar\",\"title\":\"¿Buscas dónde Dios te puede usar? \",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"Con frecuencia, escucho: “quiero servir a Dios de cualquier manera y en dónde Él quiera.”\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ymL16BCHPrJMCBwGZTsX7/22552ba762435408bcc5d15d7fe95135/map50.png\",\"width\":1000,\"height\":574,\"description\":\"Hero blog image for <a href=\\\"/content/buscas-donde-dios-te-puede-usar\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "4jzw7XrBQlXSLErtbkg0yg",
    "publishedAt": "2025-08-08T23:28:44.659Z"
   },
   "slug": "buscas-donde-dios-te-puede-usar",
@@ -10,6 +11,10 @@
   "description": "Con frecuencia, escucho: “quiero servir a Dios de cualquier manera y en dónde Él quiera.”",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ymL16BCHPrJMCBwGZTsX7/22552ba762435408bcc5d15d7fe95135/map50.png",
    "width": 1000,
@@ -226,10 +231,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
   }
  }
 }

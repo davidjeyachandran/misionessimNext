@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:52:40.097Z\"},\"slug\":\"nos-alivia-de-mucho-trabajo-extra\",\"title\":\"Nos Alivia de Mucho Trabajo Extra\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"La obra de nuestro Señor es tan amplia y somos insuficientes como para hacerla por nuestra propia cuenta, sólo será posible si nos unimos y nos conformamos como ALIANZAS, para poner todos nuestros RECURSOS de diferente naturaleza a disposición del Reino de Dios y Su misión. Como dice Mateo 10:8-b: … “de gracia recibisteis, DAD DE GRACIA”. Ps. Sergio Galaz Román, Director Ejecutivo de ProVisión\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7z1Oxn6hcSvFoiu6lduYPv/a91f4a8a3bf324c8de57b5e0cb9b20b5/2014-07-AlianzasVAMOS-pdf.png\",\"width\":585,\"height\":431,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4EAqF8fneXZsa7ADwXQJmO",
    "publishedAt": "2025-08-09T00:52:40.097Z"
   },
   "slug": "nos-alivia-de-mucho-trabajo-extra",
@@ -10,6 +11,10 @@
   "description": "La obra de nuestro Señor es tan amplia y somos insuficientes como para hacerla por nuestra propia cuenta, sólo será posible si nos unimos y nos conformamos como ALIANZAS, para poner todos nuestros RECURSOS de diferente naturaleza a disposición del Reino de Dios y Su misión. Como dice Mateo 10:8-b: … “de gracia recibisteis, DAD DE GRACIA”. Ps. Sergio Galaz Román, Director Ejecutivo de ProVisión",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7z1Oxn6hcSvFoiu6lduYPv/a91f4a8a3bf324c8de57b5e0cb9b20b5/2014-07-AlianzasVAMOS-pdf.png",
    "width": 585,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alianzas-estrategicas",
-   "title": "Alianzas Estratégicas"
   }
  }
 }

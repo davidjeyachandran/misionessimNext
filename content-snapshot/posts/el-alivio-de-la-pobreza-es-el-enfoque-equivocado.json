@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:33.811Z\"},\"slug\":\"el-alivio-de-la-pobreza-es-el-enfoque-equivocado\",\"title\":\"El Alivio de la Pobreza es el Enfoque Equivocado\",\"publishDate\":\"2014-02-01T00:00:00.000Z\",\"description\":\"Hay billones de dólares que se les están dando a organizaciones de alivio de la pobreza, así que ¿Por qué todavía hay gente viviendo con menos de dos dólares diarios? Quizás es debido a su enfoque en el alivio de la pobreza, es hacer las cosas para y por los pobres en lugar de hacerlo con ellos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4gU1A6r4bLQuG5X33thszz\"},\"slug\":\"/desarrollo-comunitario\",\"title\":\"Desarrollo Comunitario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/46jFbguRzu2xXNvcGGKkGf/fd0b6bdef5319d1d93f7fa4f09792d92/2014-02-DesarollocomunitarioVAMOS-pdf.png\",\"width\":493,\"height\":419,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1CWqJJXaqyKkKMWIVu0sYn",
    "publishedAt": "2025-08-08T23:58:33.811Z"
   },
   "slug": "el-alivio-de-la-pobreza-es-el-enfoque-equivocado",
@@ -10,6 +11,10 @@
   "description": "Hay billones de dólares que se les están dando a organizaciones de alivio de la pobreza, así que ¿Por qué todavía hay gente viviendo con menos de dos dólares diarios? Quizás es debido a su enfoque en el alivio de la pobreza, es hacer las cosas para y por los pobres en lugar de hacerlo con ellos.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/desarrollo-comunitario",
+   "title": "Desarrollo Comunitario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/46jFbguRzu2xXNvcGGKkGf/fd0b6bdef5319d1d93f7fa4f09792d92/2014-02-DesarollocomunitarioVAMOS-pdf.png",
    "width": 493,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/desarrollo-comunitario",
-   "title": "Desarrollo Comunitario"
   }
  }
 }

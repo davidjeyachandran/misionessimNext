@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:14:53.001Z\"},\"slug\":\"superar-la-tension-con-humildad\",\"title\":\"Superar la tensión con humildad\",\"publishDate\":\"2023-06-01T00:31:00.000Z\",\"description\":\"Los inconvenientes que dan paso a las tensiones en un grupo surgen especialmente por las diferentes perspectivas que tienen las personas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5c9g01KEKhZS3jpwUq9KX3/7e6f835a280ced0047c19a09059edd96/doc-31_4.jpg\",\"width\":1278,\"height\":829,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7iGeyboFh8sRH0AJBsV6df",
    "publishedAt": "2026-09-09T11:14:53.001Z"
   },
   "slug": "superar-la-tension-con-humildad",
@@ -10,6 +11,10 @@
   "description": "Los inconvenientes que dan paso a las tensiones en un grupo surgen especialmente por las diferentes perspectivas que tienen las personas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5c9g01KEKhZS3jpwUq9KX3/7e6f835a280ced0047c19a09059edd96/doc-31_4.jpg",
    "width": 1278,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

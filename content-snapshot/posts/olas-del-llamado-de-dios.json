@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:31.076Z\"},\"slug\":\"olas-del-llamado-de-dios\",\"title\":\"Surcando las olas del llamado de Dios: Fe, misión y obediencia\",\"publishDate\":\"2026-06-01T15:47:04.000Z\",\"description\":\"Era un día ventoso y de invierno, y yo caminaba con paso firme por una muralla de la ciudad que da al Mediterráneo. Con cierta resignación, admití que era un día para quedarse adentro: cálido, seguro, cómodo y acogedor. Mientras caminaba, noté en la bahía varios practicantes de kite-surf. Estas almas aventureras también desafiaban el\",\"categories\":[\"Llamado\"],\"tags\":[\"llamado\",\"llamado de Dios\",\"misioneros\",\"misiones\",\"misiones cristianas\"],\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/q4XXoT9rnFrX7mVQUZSrU/729fe2151009a05ecc3d51020054a96f/olas-del-llamado-de-dios.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2D5KnL4PQH9SxKJP9DLzbC",
    "publishedAt": "2026-08-15T07:18:31.076Z"
   },
   "slug": "olas-del-llamado-de-dios",
@@ -18,6 +19,10 @@
    "misiones",
    "misiones cristianas"
   ],
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/q4XXoT9rnFrX7mVQUZSrU/729fe2151009a05ecc3d51020054a96f/olas-del-llamado-de-dios.jpg",
    "width": 1279,
@@ -311,10 +316,6 @@
      ]
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

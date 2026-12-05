@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T00:13:13.578Z\"},\"slug\":\"que-puedes-hacer-en-solo-un-ano\",\"title\":\"¿Qué puedes hacer en solo un año?\",\"publishDate\":\"2026-12-01T00:08:00.000Z\",\"description\":\"Esta es la realidad en muchos países no alcanzados. La visa no se renueva, te mudas a otro país cercano y solo te dan un año.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5GrBFYuCZFXL3Agb7XGJ6X\"},\"slug\":\"expectativas-realidades\",\"title\":\"Expectativas y realidades en misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7uIn0nnQSUqH21euvfVbvc/4ab52040f18bc527897a25a93967507b/doc-8_3.jpg\",\"width\":520,\"height\":397,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6aTN5BnOvCX8Y0duRxID7M",
    "publishedAt": "2026-11-30T00:13:13.578Z"
   },
   "slug": "que-puedes-hacer-en-solo-un-ano",
@@ -10,6 +11,10 @@
   "description": "Esta es la realidad en muchos países no alcanzados. La visa no se renueva, te mudas a otro país cercano y solo te dan un año.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "expectativas-realidades",
+   "title": "Expectativas y realidades en misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7uIn0nnQSUqH21euvfVbvc/4ab52040f18bc527897a25a93967507b/doc-8_3.jpg",
    "width": 520,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "expectativas-realidades",
-   "title": "Expectativas y realidades en misiones"
   }
  }
 }

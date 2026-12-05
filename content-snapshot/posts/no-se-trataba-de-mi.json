@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:24.715Z\"},\"slug\":\"no-se-trataba-de-mi\",\"title\":\"No se trataba de mí\",\"publishDate\":\"2022-12-01T00:30:00.000Z\",\"description\":\"Elvira Lezameta es una peruana que salió en setiembre para servir en España con Latin Link.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RQsdPwyiOFpRNfKGaSxjr/7a7ed74b7b5e1d875725019f948623c3/doc-30_4.jpg\",\"width\":290,\"height\":384,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:24.715Z\"},\"slug\":\"no-se-trataba-de-mi\",\"title\":\"No se trataba de mí\",\"publishDate\":\"2022-12-01T00:30:00.000Z\",\"description\":\"Elvira Lezameta es una peruana que salió en setiembre para servir en España con Latin Link.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/RQsdPwyiOFpRNfKGaSxjr/7a7ed74b7b5e1d875725019f948623c3/doc-30_4.jpg\",\"width\":290,\"height\":384,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1lqCwPn5UEp1YiCJcJuJDl",
    "publishedAt": "2026-09-13T11:15:24.715Z"
   },
   "slug": "no-se-trataba-de-mi",

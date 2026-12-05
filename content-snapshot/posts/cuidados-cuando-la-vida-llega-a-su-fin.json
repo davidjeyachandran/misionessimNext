@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:26.173Z\"},\"slug\":\"cuidados-cuando-la-vida-llega-a-su-fin\",\"title\":\"Cuidados cuando la vida llega a su fin\",\"publishDate\":\"2024-09-01T00:29:00.000Z\",\"description\":\"Al ayudar a las personas a prepararse para la muerte, el personal del proyecto Chetna en un país en Asia ayuda a los pacientes a atender inquietudes prácticas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JYDxATG94ugrtmu8kp596/88678291fef64609b5bb49d1db220611/doc-29_4.png\",\"width\":766,\"height\":469,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:26.173Z\"},\"slug\":\"cuidados-cuando-la-vida-llega-a-su-fin\",\"title\":\"Cuidados cuando la vida llega a su fin\",\"publishDate\":\"2024-09-01T00:29:00.000Z\",\"description\":\"Al ayudar a las personas a prepararse para la muerte, el personal del proyecto Chetna en un país en Asia ayuda a los pacientes a atender inquietudes prácticas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2JYDxATG94ugrtmu8kp596/88678291fef64609b5bb49d1db220611/doc-29_4.png\",\"width\":766,\"height\":469,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "22jepV3jgyEgmA9md3N8yO",
    "publishedAt": "2026-10-06T07:32:26.173Z"
   },
   "slug": "cuidados-cuando-la-vida-llega-a-su-fin",
@@ -10,6 +11,10 @@
   "description": "Al ayudar a las personas a prepararse para la muerte, el personal del proyecto Chetna en un país en Asia ayuda a los pacientes a atender inquietudes prácticas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2JYDxATG94ugrtmu8kp596/88678291fef64609b5bb49d1db220611/doc-29_4.png",
    "width": 766,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

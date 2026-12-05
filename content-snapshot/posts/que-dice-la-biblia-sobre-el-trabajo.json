@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:03.503Z\"},\"slug\":\"que-dice-la-biblia-sobre-el-trabajo\",\"title\":\"¿Qué dice la Biblia sobre el trabajo?\",\"publishDate\":\"2022-06-04T19:31:11.000Z\",\"description\":\"El trabajo no es un castigo: Dios lo instituyó en Génesis 2:15 como servicio y mayordomía. Qué enseña la Biblia sobre el trabajo y cómo vivirlo con propósito.\",\"categories\":[\"Llamado\",\"Misión Urbana\",\"Trabajo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/g8ibHSAQwemd24707tnQK/1c50060a0db0aa0e29668d75e5beaef7/que-dice-la-biblia-sobre-el-trabajo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-16T03:19:03.503Z\"},\"slug\":\"que-dice-la-biblia-sobre-el-trabajo\",\"title\":\"¿Qué dice la Biblia sobre el trabajo?\",\"publishDate\":\"2022-06-04T19:31:11.000Z\",\"description\":\"El trabajo no es un castigo: Dios lo instituyó en Génesis 2:15 como servicio y mayordomía. Qué enseña la Biblia sobre el trabajo y cómo vivirlo con propósito.\",\"categories\":[\"Llamado\",\"Misión Urbana\",\"Trabajo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/g8ibHSAQwemd24707tnQK/1c50060a0db0aa0e29668d75e5beaef7/que-dice-la-biblia-sobre-el-trabajo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3busByjlASS4RzvkDoG0Us",
    "publishedAt": "2026-11-16T03:19:03.503Z"
   },
   "slug": "que-dice-la-biblia-sobre-el-trabajo",
@@ -14,6 +15,10 @@
    "Trabajo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/g8ibHSAQwemd24707tnQK/1c50060a0db0aa0e29668d75e5beaef7/que-dice-la-biblia-sobre-el-trabajo.jpg",
    "width": 1280,
@@ -134,10 +139,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:27.370Z\"},\"slug\":\"aventura-misionera-infantil\",\"title\":\"Aventura misionera infantil\",\"publishDate\":\"2024-06-01T00:22:00.000Z\",\"description\":\"A través de eventos propios para niños, nuestro anhelo es que los pequeños sepan que todavía hay mucha gente en el mundo que no conoce de Jesús y que viven en l\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2yi7ANX2ymcr3v51Wcio2H/21472baa95915c561ab4112d47741243/doc-22_4.jpg\",\"width\":381,\"height\":381,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2mQPdbG3NntoP9S8NypldC",
    "publishedAt": "2026-09-22T11:10:27.370Z"
   },
   "slug": "aventura-misionera-infantil",
@@ -10,6 +11,10 @@
   "description": "A través de eventos propios para niños, nuestro anhelo es que los pequeños sepan que todavía hay mucha gente en el mundo que no conoce de Jesús y que viven en l",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2yi7ANX2ymcr3v51Wcio2H/21472baa95915c561ab4112d47741243/doc-22_4.jpg",
    "width": 381,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.526Z\"},\"slug\":\"cuatro-meses-quince-creyentes-un-nuevo-templo\",\"title\":\"Cuatro meses, quince creyentes, un nuevo templo\",\"publishDate\":\"2026-09-01T00:17:00.000Z\",\"description\":\"Viví por un corto tiempo en un pueblo de unos 500 habitantes en una zona muy fría de Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ZnZqu8O8LwvTPFTMzPWm9/022c855416f323c2a6f2e78683e2c9a3/doc-17_3.jpg\",\"width\":711,\"height\":584,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "78HuxStDrKoRGKbbeFiOLg",
    "publishedAt": "2026-09-01T00:17:27.526Z"
   },
   "slug": "cuatro-meses-quince-creyentes-un-nuevo-templo",
@@ -10,6 +11,10 @@
   "description": "Viví por un corto tiempo en un pueblo de unos 500 habitantes en una zona muy fría de Perú.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ZnZqu8O8LwvTPFTMzPWm9/022c855416f323c2a6f2e78683e2c9a3/doc-17_3.jpg",
    "width": 711,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

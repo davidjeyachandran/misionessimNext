@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:46.071Z\"},\"slug\":\"que-dice-la-biblia-sobre-aquellos-que-se-quedan\",\"title\":\"¿Qué dice la Biblia sobre aquellos que se quedan?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\" ¿Qué dice la Biblia sobre aquellos que se quedan? \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/22LzkHttVXYnuysTtWqRu5/821b0671a597e1c1098566e5cac9a5ec/que_dice_la_biblia_sobre_aquellos_que_se_quedan.jpg\",\"width\":750,\"height\":500,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-dice-la-biblia-sobre-aquellos-que-se-quedan\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:46.071Z\"},\"slug\":\"que-dice-la-biblia-sobre-aquellos-que-se-quedan\",\"title\":\"¿Qué dice la Biblia sobre aquellos que se quedan?\",\"publishDate\":\"2020-01-27T00:00:00.000Z\",\"description\":\" ¿Qué dice la Biblia sobre aquellos que se quedan? \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/22LzkHttVXYnuysTtWqRu5/821b0671a597e1c1098566e5cac9a5ec/que_dice_la_biblia_sobre_aquellos_que_se_quedan.jpg\",\"width\":750,\"height\":500,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/que-dice-la-biblia-sobre-aquellos-que-se-quedan\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "48T652RE0ZrGm6p8Nmp79B",
    "publishedAt": "2025-08-08T23:25:46.071Z"
   },
   "slug": "que-dice-la-biblia-sobre-aquellos-que-se-quedan",
@@ -10,6 +11,10 @@
   "description": " ¿Qué dice la Biblia sobre aquellos que se quedan? ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/22LzkHttVXYnuysTtWqRu5/821b0671a597e1c1098566e5cac9a5ec/que_dice_la_biblia_sobre_aquellos_que_se_quedan.jpg",
    "width": 750,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

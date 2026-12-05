@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:15.446Z\"},\"slug\":\"los-estilos-de-liderazgo-varian\",\"title\":\"Los estilos de liderazgo varían\",\"publishDate\":\"2023-06-05T00:00:00.000Z\",\"description\":\"Las culturas difieren en cuanto a la manera en que los líderes se conducen a sí mismos y en la relación que el personal tiene con ellos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7umLrhIAcDgVeVnBuZTWvX/dffcd009178a3b63bf73caa018fd83ff/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":823,\"height\":413,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6TvONx4RSh9VeGDyAtV6wo",
    "publishedAt": "2025-08-08T23:42:15.446Z"
   },
   "slug": "los-estilos-de-liderazgo-varian",
@@ -10,10 +11,6 @@
   "description": "Las culturas difieren en cuanto a la manera en que los líderes se conducen a sí mismos y en la relación que el personal tiene con ellos.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7umLrhIAcDgVeVnBuZTWvX/dffcd009178a3b63bf73caa018fd83ff/equiposmulticulturalesvamosjun23-pdf.png",
    "width": 823,
@@ -132,6 +129,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
   }
  }
 }

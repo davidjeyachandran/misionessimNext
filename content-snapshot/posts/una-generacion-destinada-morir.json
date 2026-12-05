@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:35.460Z\"},\"slug\":\"una-generacion-destinada-morir\",\"title\":\"Una generación destinada a morir\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Más de la mitad de la población del mundo tiene menos de 30 años de edad.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71usu2U5B50QOCp4JVR0yt/e7c826265a2f574ab4311f85c76f2eb9/una_generacion_destinada_a_morir.jpg\",\"width\":659,\"height\":515,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-generacion-destinada-morir\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:25:35.460Z\"},\"slug\":\"una-generacion-destinada-morir\",\"title\":\"Una generación destinada a morir\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Más de la mitad de la población del mundo tiene menos de 30 años de edad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/71usu2U5B50QOCp4JVR0yt/e7c826265a2f574ab4311f85c76f2eb9/una_generacion_destinada_a_morir.jpg\",\"width\":659,\"height\":515,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-generacion-destinada-morir\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "5fKDkGQ5IUIGlwNsTei1Sb",
    "publishedAt": "2025-08-08T23:25:35.460Z"
   },
   "slug": "una-generacion-destinada-morir",

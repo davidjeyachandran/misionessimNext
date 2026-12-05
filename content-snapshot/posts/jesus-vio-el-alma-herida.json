@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:46.350Z\"},\"slug\":\"jesus-vio-el-alma-herida\",\"title\":\"Jesús vio el alma herida\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"Detrás de cada cuerpo postrado por la enfermedad, hay un alma herida. Jesús vio ambos aspectos de la condición humana cuando caminaba en la tierra, predicando las Buenas Noticias mientras sanaba al leproso y restauraba la vista al ciego.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5kbr4w58ccxmeI0L1Z91it/1a6d5e00025272094f462f5e4dfe700a/doctor.jpg\",\"width\":519,\"height\":303,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesus-vio-el-alma-herida\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:46.350Z\"},\"slug\":\"jesus-vio-el-alma-herida\",\"title\":\"Jesús vio el alma herida\",\"publishDate\":\"2020-09-26T00:00:00.000Z\",\"description\":\"Detrás de cada cuerpo postrado por la enfermedad, hay un alma herida. Jesús vio ambos aspectos de la condición humana cuando caminaba en la tierra, predicando las Buenas Noticias mientras sanaba al leproso y restauraba la vista al ciego.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7BwEhOKgurhn8vuj4oyCtZ\"},\"slug\":\"/grandes-necesidades\",\"title\":\"Grandes Necesidades\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5kbr4w58ccxmeI0L1Z91it/1a6d5e00025272094f462f5e4dfe700a/doctor.jpg\",\"width\":519,\"height\":303,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/jesus-vio-el-alma-herida\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "2cjpcEdAghniRjHMZRVjg7",
    "publishedAt": "2025-08-08T23:17:46.350Z"
   },
   "slug": "jesus-vio-el-alma-herida",
@@ -10,6 +11,10 @@
   "description": "Detrás de cada cuerpo postrado por la enfermedad, hay un alma herida. Jesús vio ambos aspectos de la condición humana cuando caminaba en la tierra, predicando las Buenas Noticias mientras sanaba al leproso y restauraba la vista al ciego.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/grandes-necesidades",
+   "title": "Grandes Necesidades"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5kbr4w58ccxmeI0L1Z91it/1a6d5e00025272094f462f5e4dfe700a/doctor.jpg",
    "width": 519,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/grandes-necesidades",
-   "title": "Grandes Necesidades"
   }
  }
 }

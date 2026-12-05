@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:43.518Z\"},\"slug\":\"seamos-agentes-de-dios\",\"title\":\"Seamos agentes de Dios\",\"publishDate\":\"2010-06-01T00:04:00.000Z\",\"description\":\"La iglesia que no ora, no está consciente de la presencia de Dios. Se podría decir que “Dios está en el cielo y aquí en la tierra no sentimos Su presencia”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1qrQvPupTwPEsFsSOTAGnY/34d28682b026888c8caf0edf11ab91a9/doc-4_11.jpg\",\"width\":283,\"height\":238,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:43.518Z\"},\"slug\":\"seamos-agentes-de-dios\",\"title\":\"Seamos agentes de Dios\",\"publishDate\":\"2010-06-01T00:04:00.000Z\",\"description\":\"La iglesia que no ora, no está consciente de la presencia de Dios. Se podría decir que “Dios está en el cielo y aquí en la tierra no sentimos Su presencia”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T27XGNJEAtv23G8YkMwQr\"},\"slug\":\"/la-oracion\",\"title\":\"La Oracion\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1qrQvPupTwPEsFsSOTAGnY/34d28682b026888c8caf0edf11ab91a9/doc-4_11.jpg\",\"width\":283,\"height\":238,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7jAfPitE4qfkjccWWOrEz",
    "publishedAt": "2026-11-09T10:08:43.518Z"
   },
   "slug": "seamos-agentes-de-dios",
@@ -10,6 +11,10 @@
   "description": "La iglesia que no ora, no está consciente de la presencia de Dios. Se podría decir que “Dios está en el cielo y aquí en la tierra no sentimos Su presencia”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oracion"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1qrQvPupTwPEsFsSOTAGnY/34d28682b026888c8caf0edf11ab91a9/doc-4_11.jpg",
    "width": 283,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-oracion",
-   "title": "La Oracion"
   }
  }
 }

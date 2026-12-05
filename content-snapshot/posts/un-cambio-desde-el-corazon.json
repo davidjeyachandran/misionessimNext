@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:22.360Z\"},\"slug\":\"un-cambio-desde-el-corazon\",\"title\":\"Un cambio desde el corazón\",\"publishDate\":\"2022-12-01T00:26:00.000Z\",\"description\":\"El apoyo a los misioneros no es un tema nuevo, pero sí existe el reto de hacerlo de una mejor manera: eficiente, sana, bíblica y enfocada en la misión global.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3V9dLArx8X1TxCs2MC5U47/133d0725de94d86c60cc102452e7fff6/doc-26_3.jpg\",\"width\":370,\"height\":412,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:22.360Z\"},\"slug\":\"un-cambio-desde-el-corazon\",\"title\":\"Un cambio desde el corazón\",\"publishDate\":\"2022-12-01T00:26:00.000Z\",\"description\":\"El apoyo a los misioneros no es un tema nuevo, pero sí existe el reto de hacerlo de una mejor manera: eficiente, sana, bíblica y enfocada en la misión global.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3V9dLArx8X1TxCs2MC5U47/133d0725de94d86c60cc102452e7fff6/doc-26_3.jpg\",\"width\":370,\"height\":412,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2p9nWAN9L6apzZaQLVbLCV",
    "publishedAt": "2026-09-13T11:15:22.360Z"
   },
   "slug": "un-cambio-desde-el-corazon",
@@ -10,6 +11,10 @@
   "description": "El apoyo a los misioneros no es un tema nuevo, pero sí existe el reto de hacerlo de una mejor manera: eficiente, sana, bíblica y enfocada en la misión global.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3V9dLArx8X1TxCs2MC5U47/133d0725de94d86c60cc102452e7fff6/doc-26_3.jpg",
    "width": 370,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

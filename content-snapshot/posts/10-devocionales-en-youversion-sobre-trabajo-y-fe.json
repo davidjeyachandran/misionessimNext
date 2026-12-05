@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:14.921Z\"},\"slug\":\"10-devocionales-en-youversion-sobre-trabajo-y-fe\",\"title\":\"10 Devocionales en YouVersion sobre Trabajo y Fe\",\"publishDate\":\"2022-06-14T05:17:58.000Z\",\"description\":\"Si sobre crear disciplinas se trata, hacer un devocional nos puede ayudar a reflexionar a la luz de la palabra desde la importancia del trabajo hasta cómo caminar en medio de nuestras profesiones o negocios día a día honrando, adorando a Dios y cumpliendo su misión también en esa esfera.\",\"categories\":[\"Trabajo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/b6gjapWHsnianozefFimW/6b526c4c2ab88930961afec79226e030/10-devocionales-en-youversion-sobre-trabajo-y-fe.jpg\",\"width\":2000,\"height\":1333,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:14.921Z\"},\"slug\":\"10-devocionales-en-youversion-sobre-trabajo-y-fe\",\"title\":\"10 Devocionales en YouVersion sobre Trabajo y Fe\",\"publishDate\":\"2022-06-14T05:17:58.000Z\",\"description\":\"Si sobre crear disciplinas se trata, hacer un devocional nos puede ayudar a reflexionar a la luz de la palabra desde la importancia del trabajo hasta cómo caminar en medio de nuestras profesiones o negocios día a día honrando, adorando a Dios y cumpliendo su misión también en esa esfera.\",\"categories\":[\"Trabajo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/b6gjapWHsnianozefFimW/6b526c4c2ab88930961afec79226e030/10-devocionales-en-youversion-sobre-trabajo-y-fe.jpg\",\"width\":2000,\"height\":1333,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7qri9cwdDNNhbbxG32L2p6",
    "publishedAt": "2026-08-15T07:13:14.921Z"
   },
   "slug": "10-devocionales-en-youversion-sobre-trabajo-y-fe",
@@ -12,6 +13,10 @@
    "Trabajo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/b6gjapWHsnianozefFimW/6b526c4c2ab88930961afec79226e030/10-devocionales-en-youversion-sobre-trabajo-y-fe.jpg",
    "width": 2000,
@@ -992,10 +997,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

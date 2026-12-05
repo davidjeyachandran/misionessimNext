@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:33.150Z\"},\"slug\":\"los-latinos-y-bam\",\"title\":\"Los latinos y BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Hay negocios de BAM en América Latina, por medio de microcréditos para crear microempresas en lugares muy pobres de algunos países.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4N6OXNgBSn9gW9SidhOOVU/a472ba5dcb35171b9f196dfc13c8a648/doc-4_4.jpg\",\"width\":265,\"height\":196,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:33.150Z\"},\"slug\":\"los-latinos-y-bam\",\"title\":\"Los latinos y BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Hay negocios de BAM en América Latina, por medio de microcréditos para crear microempresas en lugares muy pobres de algunos países.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4N6OXNgBSn9gW9SidhOOVU/a472ba5dcb35171b9f196dfc13c8a648/doc-4_4.jpg\",\"width\":265,\"height\":196,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4c13FUbjaq8RpJ6i8RUXTE",
    "publishedAt": "2026-11-09T10:09:33.150Z"
   },
   "slug": "los-latinos-y-bam",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:00.043Z\"},\"slug\":\"sincretismo\",\"title\":\"Sincretismo\",\"publishDate\":\"2013-07-01T00:03:00.000Z\",\"description\":\"La religión africana es muy prevalente y está profundamente arraigada en los africanos incluso aunque en la superficie o en lo cotidiano ellos puedan proclamar \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QwAjdV2sKLFzkevgHfAjd/aec86ca17e2e5afa46718448f33e0930/doc-3_3.jpg\",\"width\":474,\"height\":306,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:00.043Z\"},\"slug\":\"sincretismo\",\"title\":\"Sincretismo\",\"publishDate\":\"2013-07-01T00:03:00.000Z\",\"description\":\"La religión africana es muy prevalente y está profundamente arraigada en los africanos incluso aunque en la superficie o en lo cotidiano ellos puedan proclamar \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6QwAjdV2sKLFzkevgHfAjd/aec86ca17e2e5afa46718448f33e0930/doc-3_3.jpg\",\"width\":474,\"height\":306,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6b41guOgLdE9jwY5J9C4RE",
    "publishedAt": "2026-11-09T10:12:00.043Z"
   },
   "slug": "sincretismo",

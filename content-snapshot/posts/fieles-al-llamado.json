@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:58.815Z\"},\"slug\":\"fieles-al-llamado\",\"title\":\"Fieles al llamado\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El Dr. Kent Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/16sySl3MUG5yvQC75eb6Xf/5d327c798ef74ffb572da5ddde31f38c/dr._nancy.png\",\"width\":450,\"height\":420,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/fieles-al-llamado\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:17:58.815Z\"},\"slug\":\"fieles-al-llamado\",\"title\":\"Fieles al llamado\",\"publishDate\":\"2020-09-25T00:00:00.000Z\",\"description\":\"El Dr. Kent Brantly estuvo sirviendo como director médico en el hospital ELWA hasta que se le detectó el virus del Ébola, gracias a Dios el día de hoy se encuentra estable, junto a Nancy Writebol.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"soH9m4hpMOm87PiallS8m\"},\"slug\":\"/misiones-medicas\",\"title\":\"Misiones médicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/16sySl3MUG5yvQC75eb6Xf/5d327c798ef74ffb572da5ddde31f38c/dr._nancy.png\",\"width\":450,\"height\":420,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-09/fieles-al-llamado\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "5oDJ5eWGEXUBbC9g2fDl9B",
    "publishedAt": "2025-08-08T23:17:58.815Z"
   },
   "slug": "fieles-al-llamado",

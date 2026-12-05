@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:22.675Z\"},\"slug\":\"dios-me-llamo-para-servir-a-la-comunidad-sorda-del-peru\",\"title\":\"«Dios me llamó para servir a la comunidad sorda del Perú»\",\"publishDate\":\"2024-09-01T00:23:00.000Z\",\"description\":\"En un inicio mi mamá no podía concebir, gracias a Dios mi mamá luchó ante esta situación, mantuvo la fe y al final ella quedó embarazada.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ONNNPyw7OcYgDl4eppuug/0c2adaa44d8b7844bec9b5d3e981ff67/doc-23_4.jpg\",\"width\":283,\"height\":326,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:22.675Z\"},\"slug\":\"dios-me-llamo-para-servir-a-la-comunidad-sorda-del-peru\",\"title\":\"«Dios me llamó para servir a la comunidad sorda del Perú»\",\"publishDate\":\"2024-09-01T00:23:00.000Z\",\"description\":\"En un inicio mi mamá no podía concebir, gracias a Dios mi mamá luchó ante esta situación, mantuvo la fe y al final ella quedó embarazada.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ONNNPyw7OcYgDl4eppuug/0c2adaa44d8b7844bec9b5d3e981ff67/doc-23_4.jpg\",\"width\":283,\"height\":326,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4wJqxLLymrqiIRgIOLGvEU",
    "publishedAt": "2026-10-06T07:32:22.675Z"
   },
   "slug": "dios-me-llamo-para-servir-a-la-comunidad-sorda-del-peru",
@@ -10,6 +11,10 @@
   "description": "En un inicio mi mamá no podía concebir, gracias a Dios mi mamá luchó ante esta situación, mantuvo la fe y al final ella quedó embarazada.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3ONNNPyw7OcYgDl4eppuug/0c2adaa44d8b7844bec9b5d3e981ff67/doc-23_4.jpg",
    "width": 283,
@@ -292,10 +297,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

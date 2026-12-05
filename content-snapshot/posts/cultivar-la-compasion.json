@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:26.669Z\"},\"slug\":\"cultivar-la-compasion\",\"title\":\"Cultivar la compasión\",\"publishDate\":\"2024-09-01T00:30:00.000Z\",\"description\":\"¿Cómo podemos desarrollar la cualidad bíblica de la compasión en nuestras propias vidas? Aquí hay algunos consejos:\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wrc4cicdABic8SHIxQAE0/4a9e1881c44edd105354166715ed69bf/doc-30_3.jpg\",\"width\":544,\"height\":497,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:26.669Z\"},\"slug\":\"cultivar-la-compasion\",\"title\":\"Cultivar la compasión\",\"publishDate\":\"2024-09-01T00:30:00.000Z\",\"description\":\"¿Cómo podemos desarrollar la cualidad bíblica de la compasión en nuestras propias vidas? Aquí hay algunos consejos:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wrc4cicdABic8SHIxQAE0/4a9e1881c44edd105354166715ed69bf/doc-30_3.jpg\",\"width\":544,\"height\":497,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5SxwQic4jqBb0KVaYFqcQ4",
    "publishedAt": "2026-10-06T07:32:26.669Z"
   },
   "slug": "cultivar-la-compasion",
@@ -10,6 +11,10 @@
   "description": "¿Cómo podemos desarrollar la cualidad bíblica de la compasión en nuestras propias vidas? Aquí hay algunos consejos:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2wrc4cicdABic8SHIxQAE0/4a9e1881c44edd105354166715ed69bf/doc-30_3.jpg",
    "width": 544,
@@ -256,10 +261,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

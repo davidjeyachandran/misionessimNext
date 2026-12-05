@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:58:54.189Z\"},\"slug\":\"que-hacer-durante-el-viaje-misionero\",\"title\":\"Qué Hacer Durante El Viaje Misionero\",\"publishDate\":\"2014-03-01T00:00:00.000Z\",\"description\":\"Qué Hacer Durante El Viaje Misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6mgQJiCxbLzK0xUBfYr3Oc\"},\"slug\":\"/equipos-de-corto-plazo\",\"title\":\"Equipos de Corto Plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3vLai0CnvwGgsrYLtyC417/f0602857d06a0c11acb8ead5da5d61ba/pexels-marcel-k_hler-10425471.jpg\",\"width\":3891,\"height\":4863,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6gGxO0vVPYdrUlPQmjK3Dv",
    "publishedAt": "2025-08-08T23:58:54.189Z"
   },
   "slug": "que-hacer-durante-el-viaje-misionero",
@@ -10,6 +11,10 @@
   "description": "Qué Hacer Durante El Viaje Misionero",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-de-corto-plazo",
+   "title": "Equipos de Corto Plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3vLai0CnvwGgsrYLtyC417/f0602857d06a0c11acb8ead5da5d61ba/pexels-marcel-k_hler-10425471.jpg",
    "width": 3891,
@@ -412,10 +417,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-de-corto-plazo",
-   "title": "Equipos de Corto Plazo"
   }
  }
 }

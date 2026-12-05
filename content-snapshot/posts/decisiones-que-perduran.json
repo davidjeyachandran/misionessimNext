@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:59:48.311Z\"},\"slug\":\"decisiones-que-perduran\",\"title\":\"Decisiones que Perduran\",\"publishDate\":\"2014-04-01T00:00:00.000Z\",\"description\":\"No importa cuando lo hagas o el tiempo que inviertas en enseñar a los niños, ellos nunca olvidarán lo que aprendieron. Si lo hacemos, habremos formado una profunda compasión y mentalidad por las misiones que se quedaran con ellos hasta la edad adulta.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1GjqnRcvxNJ7cF2hZ2Ho8h\"},\"slug\":\"/movilizando-la-juventud\",\"title\":\"Movilizando a la Juventud\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5hORTq9e9rNrqVhVOT8slZ/f96c427df4091de279576dfb7645fdfd/2014-04-MovilJuventudVAMOS-pdf.png\",\"width\":431,\"height\":577,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5rZazhuV5NZMKkteZKq171",
    "publishedAt": "2025-08-08T23:59:48.311Z"
   },
   "slug": "decisiones-que-perduran",
@@ -10,6 +11,10 @@
   "description": "No importa cuando lo hagas o el tiempo que inviertas en enseñar a los niños, ellos nunca olvidarán lo que aprendieron. Si lo hacemos, habremos formado una profunda compasión y mentalidad por las misiones que se quedaran con ellos hasta la edad adulta.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/movilizando-la-juventud",
+   "title": "Movilizando a la Juventud"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5hORTq9e9rNrqVhVOT8slZ/f96c427df4091de279576dfb7645fdfd/2014-04-MovilJuventudVAMOS-pdf.png",
    "width": 431,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/movilizando-la-juventud",
-   "title": "Movilizando a la Juventud"
   }
  }
 }

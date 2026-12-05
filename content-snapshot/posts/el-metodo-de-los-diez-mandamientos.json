@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:45.448Z\"},\"slug\":\"el-metodo-de-los-diez-mandamientos\",\"title\":\"El método de los Diez Mandamientos\",\"publishDate\":\"2016-08-01T00:00:00.000Z\",\"description\":\"Este método es el método que Jesús usó y va directo a la conciencia de la persona, donde se decide entre lo correcto y lo incorrecto.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"MwpPAS1vAdEOHW4kKduA4\"},\"slug\":\"/evangelismo-eficaz\",\"title\":\"Evangelismo eficaz\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6whfTgjx0LdZvz4ROBSLb8/c487a3a9dc10bdaff8634129598dce46/2016-08-EvangelismoVAMOS-pdf.png\",\"width\":612,\"height\":525,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6Is1Duon6tqPopsBU6UwHw",
    "publishedAt": "2025-08-09T00:59:45.448Z"
   },
   "slug": "el-metodo-de-los-diez-mandamientos",
@@ -10,6 +11,10 @@
   "description": "Este método es el método que Jesús usó y va directo a la conciencia de la persona, donde se decide entre lo correcto y lo incorrecto.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/evangelismo-eficaz",
+   "title": "Evangelismo eficaz"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6whfTgjx0LdZvz4ROBSLb8/c487a3a9dc10bdaff8634129598dce46/2016-08-EvangelismoVAMOS-pdf.png",
    "width": 612,
@@ -410,10 +415,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/evangelismo-eficaz",
-   "title": "Evangelismo eficaz"
   }
  }
 }

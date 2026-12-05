@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:27.564Z\"},\"slug\":\"si-yo-no-lo-hago-nada-sale-bien\",\"title\":\"Si yo no lo hago, nada sale bien\",\"publishDate\":\"2013-11-01T00:07:00.000Z\",\"description\":\"Si queremos lograr que el trabajo de la evangelización sea efectivo, tendremos que dejar de ser autosuficientes y empezar a preparar hombres y mujeres temerosos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13XUfBYFFqxOiMUhdquSrg/4bae2fef7da7def5e7608e6243cef3e4/doc-7_4.jpg\",\"width\":118,\"height\":148,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:27.564Z\"},\"slug\":\"si-yo-no-lo-hago-nada-sale-bien\",\"title\":\"Si yo no lo hago, nada sale bien\",\"publishDate\":\"2013-11-01T00:07:00.000Z\",\"description\":\"Si queremos lograr que el trabajo de la evangelización sea efectivo, tendremos que dejar de ser autosuficientes y empezar a preparar hombres y mujeres temerosos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13XUfBYFFqxOiMUhdquSrg/4bae2fef7da7def5e7608e6243cef3e4/doc-7_4.jpg\",\"width\":118,\"height\":148,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "40DTWcJHAmlPSOQUcUIWep",
    "publishedAt": "2026-11-09T10:12:27.564Z"
   },
   "slug": "si-yo-no-lo-hago-nada-sale-bien",
@@ -10,6 +11,10 @@
   "description": "Si queremos lograr que el trabajo de la evangelización sea efectivo, tendremos que dejar de ser autosuficientes y empezar a preparar hombres y mujeres temerosos",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/13XUfBYFFqxOiMUhdquSrg/4bae2fef7da7def5e7608e6243cef3e4/doc-7_4.jpg",
    "width": 118,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/liderazgo-y-capacitacion-de-lideres",
-   "title": "Liderazgo Y Capacitación De Líderes"
   }
  }
 }

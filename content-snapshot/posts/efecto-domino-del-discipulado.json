@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:48.640Z\"},\"slug\":\"efecto-domino-del-discipulado\",\"title\":\"Efecto dominó del discipulado\",\"publishDate\":\"2025-06-01T00:07:00.000Z\",\"description\":\"Jesús es nuestro ejemplo como Discipulador, fue informal y relacional. Nunca los llevó a una clase, Él llamó a Sus discípulos, los capacitó y los comisionó.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6bMTgdWCl1uJqUDThRI8sR/bd696b390822b257cf50547aba692fe8/doc-7_6.jpg\",\"width\":465,\"height\":563,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:48.640Z\"},\"slug\":\"efecto-domino-del-discipulado\",\"title\":\"Efecto dominó del discipulado\",\"publishDate\":\"2025-06-01T00:07:00.000Z\",\"description\":\"Jesús es nuestro ejemplo como Discipulador, fue informal y relacional. Nunca los llevó a una clase, Él llamó a Sus discípulos, los capacitó y los comisionó.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6bMTgdWCl1uJqUDThRI8sR/bd696b390822b257cf50547aba692fe8/doc-7_6.jpg\",\"width\":465,\"height\":563,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6uoKzJSVwoa9L9ERqe4qoU",
    "publishedAt": "2026-09-26T11:38:48.640Z"
   },
   "slug": "efecto-domino-del-discipulado",
@@ -10,6 +11,10 @@
   "description": "Jesús es nuestro ejemplo como Discipulador, fue informal y relacional. Nunca los llevó a una clase, Él llamó a Sus discípulos, los capacitó y los comisionó.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "discipulos-que-hacen-discipulos",
+   "title": "Discípulos que hacen discípulos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6bMTgdWCl1uJqUDThRI8sR/bd696b390822b257cf50547aba692fe8/doc-7_6.jpg",
    "width": 465,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "discipulos-que-hacen-discipulos",
-   "title": "Discípulos que hacen discípulos"
   }
  }
 }

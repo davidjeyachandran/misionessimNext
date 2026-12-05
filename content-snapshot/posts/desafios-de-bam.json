@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:03.065Z\"},\"slug\":\"desafios-de-bam\",\"title\":\"Desafíos de BAM\",\"publishDate\":\"2015-10-01T00:00:00.000Z\",\"description\":\"El propósito principal de BAM es glorificar a Dios. Sin embargo, es necesario considerar los desafíos para evitar problemas en el futuro:\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2IDvj4jbDnOUKXML4ufPQW\"},\"slug\":\"/negocios-como-mision\",\"title\":\"Negocios Como Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2Wnh2nwd7FgddjV2bUmuBH/962a0b59bbcf60f3b2de91d7b5b4cdc5/2015-10-BAMVAMOS-pdf.png\",\"width\":1210,\"height\":449,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4iyFSJSp5vZKpqt0rlOcAu",
    "publishedAt": "2025-08-09T00:57:03.065Z"
   },
   "slug": "desafios-de-bam",
@@ -10,6 +11,10 @@
   "description": "El propósito principal de BAM es glorificar a Dios. Sin embargo, es necesario considerar los desafíos para evitar problemas en el futuro:",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocios-como-mision",
+   "title": "Negocios Como Misión"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2Wnh2nwd7FgddjV2bUmuBH/962a0b59bbcf60f3b2de91d7b5b4cdc5/2015-10-BAMVAMOS-pdf.png",
    "width": 1210,
@@ -252,10 +257,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocios-como-mision",
-   "title": "Negocios Como Misión"
   }
  }
 }

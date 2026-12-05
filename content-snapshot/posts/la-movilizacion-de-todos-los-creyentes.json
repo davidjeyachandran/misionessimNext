@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:35.621Z\"},\"slug\":\"la-movilizacion-de-todos-los-creyentes\",\"title\":\"La movilización de todos los creyentes\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Otro aspecto de lo que SIM Latinoamérica tiene es la creencia firme que la Iglesia, o mejor dicho, todos los creyentes deben participar activamente en la misión de Dios, en lo Dios ya está haciendo en el mundo para que el nombre de Jesús sea conocido. \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Pd5RuBmvwVR52aw1l0L4D/4de57c469b98989d7c37d6d79fdf49f0/imagen_2_0.jpg\",\"width\":480,\"height\":195,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-movilizacion-de-todos-los-creyentes\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:35.621Z\"},\"slug\":\"la-movilizacion-de-todos-los-creyentes\",\"title\":\"La movilización de todos los creyentes\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Otro aspecto de lo que SIM Latinoamérica tiene es la creencia firme que la Iglesia, o mejor dicho, todos los creyentes deben participar activamente en la misión de Dios, en lo Dios ya está haciendo en el mundo para que el nombre de Jesús sea conocido. \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6Pd5RuBmvwVR52aw1l0L4D/4de57c469b98989d7c37d6d79fdf49f0/imagen_2_0.jpg\",\"width\":480,\"height\":195,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/la-movilizacion-de-todos-los-creyentes\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "mWUmUEOorntDoMCtH45v5",
    "publishedAt": "2025-08-08T23:26:35.621Z"
   },
   "slug": "la-movilizacion-de-todos-los-creyentes",
@@ -10,6 +11,10 @@
   "description": "Otro aspecto de lo que SIM Latinoamérica tiene es la creencia firme que la Iglesia, o mejor dicho, todos los creyentes deben participar activamente en la misión de Dios, en lo Dios ya está haciendo en el mundo para que el nombre de Jesús sea conocido. ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/aniversario-de-sim",
+   "title": "Aniversario de SIM"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6Pd5RuBmvwVR52aw1l0L4D/4de57c469b98989d7c37d6d79fdf49f0/imagen_2_0.jpg",
    "width": 480,
@@ -150,10 +155,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/aniversario-de-sim",
-   "title": "Aniversario de SIM"
   }
  }
 }

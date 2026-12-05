@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:12.032Z\"},\"slug\":\"iglesias-unidas-levantando-fondos\",\"title\":\"Iglesias unidas levantando fondos\",\"publishDate\":\"2016-02-01T00:00:00.000Z\",\"description\":\"No es solo una iglesia. Misioneros normalmente tienen 3 a 10 iglesias, más 30-50 individuos que dan para su apoyo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6f7JAlrduK8ALX0B45YfTZ\"},\"slug\":\"/invirtiendo-en-la-eternidad\",\"title\":\"Invirtiendo en la eternidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/73ASsPrJHlCrYbnpF8LQJo/1afeee832cbb72934d2cfe764860df1b/2016-02-FondosVAMOS-pdf.png\",\"width\":693,\"height\":490,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1IEvwn4Q6Rj58ywJxqGYWZ",
    "publishedAt": "2025-08-09T00:58:12.032Z"
   },
   "slug": "iglesias-unidas-levantando-fondos",
@@ -10,6 +11,10 @@
   "description": "No es solo una iglesia. Misioneros normalmente tienen 3 a 10 iglesias, más 30-50 individuos que dan para su apoyo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/invirtiendo-en-la-eternidad",
+   "title": "Invirtiendo en la eternidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/73ASsPrJHlCrYbnpF8LQJo/1afeee832cbb72934d2cfe764860df1b/2016-02-FondosVAMOS-pdf.png",
    "width": 693,
@@ -104,10 +109,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/invirtiendo-en-la-eternidad",
-   "title": "Invirtiendo en la eternidad"
   }
  }
 }

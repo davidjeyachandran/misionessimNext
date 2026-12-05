@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:55.554Z\"},\"slug\":\"los-pies-y-las-manos-del-maestro\",\"title\":\"Los pies y las manos del Maestro\",\"publishDate\":\"2010-09-01T00:01:00.000Z\",\"description\":\"El viento comienza a soplar y golpea la hierba en el campo, el sol está cayendo y se comienza a sentir el frío de la tarde.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6qQiJwMguaLQX44czTCmBm/2dd58a4946182d69209176acf4b52ff3/doc-1_3.jpg\",\"width\":646,\"height\":705,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:55.554Z\"},\"slug\":\"los-pies-y-las-manos-del-maestro\",\"title\":\"Los pies y las manos del Maestro\",\"publishDate\":\"2010-09-01T00:01:00.000Z\",\"description\":\"El viento comienza a soplar y golpea la hierba en el campo, el sol está cayendo y se comienza a sentir el frío de la tarde.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6qQiJwMguaLQX44czTCmBm/2dd58a4946182d69209176acf4b52ff3/doc-1_3.jpg\",\"width\":646,\"height\":705,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2rTdFr0wDXdGXmqaGiCldY",
    "publishedAt": "2026-11-09T10:08:55.554Z"
   },
   "slug": "los-pies-y-las-manos-del-maestro",

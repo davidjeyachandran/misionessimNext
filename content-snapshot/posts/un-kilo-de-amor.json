@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:18.831Z\"},\"slug\":\"un-kilo-de-amor\",\"title\":\"Un kilo de amor\",\"publishDate\":\"2024-09-01T00:17:00.000Z\",\"description\":\"El kilo de amor es una misión para la iglesia porque invita a los miembros, en capacidad de ayudar, a llevar 1 kilo de algún alimento no perecedero para los más\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UKnxnJ6dGrgEaRBi5Z9Nq/89f6eb486e089b66d6948db685c7c90f/doc-17_3.png\",\"width\":263,\"height\":192,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:18.831Z\"},\"slug\":\"un-kilo-de-amor\",\"title\":\"Un kilo de amor\",\"publishDate\":\"2024-09-01T00:17:00.000Z\",\"description\":\"El kilo de amor es una misión para la iglesia porque invita a los miembros, en capacidad de ayudar, a llevar 1 kilo de algún alimento no perecedero para los más\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4UKnxnJ6dGrgEaRBi5Z9Nq/89f6eb486e089b66d6948db685c7c90f/doc-17_3.png\",\"width\":263,\"height\":192,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "qTuQgG3M8m63cw7Hoobat",
    "publishedAt": "2026-10-06T07:32:18.831Z"
   },
   "slug": "un-kilo-de-amor",

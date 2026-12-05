@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:17.980Z\"},\"slug\":\"retando\",\"title\":\"Retando\",\"publishDate\":\"2012-11-01T00:03:00.000Z\",\"description\":\"A la iglesia de Cristo le fue encargada la tarea de hacer resplandecer la gloria de Jesucristo a las naciones, para que muchos ocupen sus lugares en el Reino de\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/79aDIkDhGiDsRYOvscOq1i/d9e31704efa86c7303786d991298a8a3/doc-3_4.jpg\",\"width\":538,\"height\":389,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:17.980Z\"},\"slug\":\"retando\",\"title\":\"Retando\",\"publishDate\":\"2012-11-01T00:03:00.000Z\",\"description\":\"A la iglesia de Cristo le fue encargada la tarea de hacer resplandecer la gloria de Jesucristo a las naciones, para que muchos ocupen sus lugares en el Reino de\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/79aDIkDhGiDsRYOvscOq1i/d9e31704efa86c7303786d991298a8a3/doc-3_4.jpg\",\"width\":538,\"height\":389,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3PZiWke5TbVjk5r9AFi5J3",
    "publishedAt": "2026-11-09T10:11:17.980Z"
   },
   "slug": "retando",
@@ -10,6 +11,10 @@
   "description": "A la iglesia de Cristo le fue encargada la tarea de hacer resplandecer la gloria de Jesucristo a las naciones, para que muchos ocupen sus lugares en el Reino de",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/involucrar-tu-iglesia",
+   "title": "Involucrar a tu iglesia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/79aDIkDhGiDsRYOvscOq1i/d9e31704efa86c7303786d991298a8a3/doc-3_4.jpg",
    "width": 538,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/involucrar-tu-iglesia",
-   "title": "Involucrar a tu iglesia"
   }
  }
 }

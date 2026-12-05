@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:36.958Z\"},\"slug\":\"ten-en-cuenta\",\"title\":\"Ten en cuenta\",\"publishDate\":\"2010-05-01T00:02:00.000Z\",\"description\":\"El llamado misionero es un emocionante desafío pero hay que considerarlo detenidamente\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iq6F8nITL8XrBo2B78WZw/4a48199b920b1486aa55783c67ade7a8/doc-2_5.jpg\",\"width\":430,\"height\":271,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:36.958Z\"},\"slug\":\"ten-en-cuenta\",\"title\":\"Ten en cuenta\",\"publishDate\":\"2010-05-01T00:02:00.000Z\",\"description\":\"El llamado misionero es un emocionante desafío pero hay que considerarlo detenidamente\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iq6F8nITL8XrBo2B78WZw/4a48199b920b1486aa55783c67ade7a8/doc-2_5.jpg\",\"width\":430,\"height\":271,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1pr5jlF5FvVi6GnLBod8RU",
    "publishedAt": "2026-11-09T10:08:36.958Z"
   },
   "slug": "ten-en-cuenta",

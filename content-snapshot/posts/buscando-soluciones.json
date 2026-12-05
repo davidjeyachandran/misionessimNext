@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:09.766Z\"},\"slug\":\"buscando-soluciones\",\"title\":\"Buscando soluciones\",\"publishDate\":\"2022-12-01T00:02:00.000Z\",\"description\":\"Nuestro lema este año con la movilización y comunicación de SIM es buscar soluciones a los mayores obstáculos que hemos encontrado: el idioma y las finanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7uCuBQqFyIBgNr5GJJ8hoj/32546e1d72ce5caab8d7b0a912bcc1c9/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:09.766Z\"},\"slug\":\"buscando-soluciones\",\"title\":\"Buscando soluciones\",\"publishDate\":\"2022-12-01T00:02:00.000Z\",\"description\":\"Nuestro lema este año con la movilización y comunicación de SIM es buscar soluciones a los mayores obstáculos que hemos encontrado: el idioma y las finanzas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7uCuBQqFyIBgNr5GJJ8hoj/32546e1d72ce5caab8d7b0a912bcc1c9/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1StGZ9HtQvLAIzh51v7aMC",
    "publishedAt": "2026-09-13T11:15:09.766Z"
   },
   "slug": "buscando-soluciones",
@@ -10,6 +11,10 @@
   "description": "Nuestro lema este año con la movilización y comunicación de SIM es buscar soluciones a los mayores obstáculos que hemos encontrado: el idioma y las finanzas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7uCuBQqFyIBgNr5GJJ8hoj/32546e1d72ce5caab8d7b0a912bcc1c9/doc-2_7.jpg",
    "width": 166,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

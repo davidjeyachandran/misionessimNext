@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:55.813Z\"},\"slug\":\"aprendiendo-el-idioma\",\"title\":\"Aprendiendo el idioma\",\"publishDate\":\"2013-06-01T00:12:00.000Z\",\"description\":\"El aprender un lenguaje extranjero ha demostrado ser muy humillante para mí aquí en Nepal.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iSQBFOEzaqMclYafj98b2/1de7b0bf88ae53175126b3acea3821ba/doc-12_3.jpg\",\"width\":298,\"height\":382,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:55.813Z\"},\"slug\":\"aprendiendo-el-idioma\",\"title\":\"Aprendiendo el idioma\",\"publishDate\":\"2013-06-01T00:12:00.000Z\",\"description\":\"El aprender un lenguaje extranjero ha demostrado ser muy humillante para mí aquí en Nepal.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7iSQBFOEzaqMclYafj98b2/1de7b0bf88ae53175126b3acea3821ba/doc-12_3.jpg\",\"width\":298,\"height\":382,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "lL4KgbSOmY6ZuxLlbtRGg",
    "publishedAt": "2026-11-09T10:11:55.813Z"
   },
   "slug": "aprendiendo-el-idioma",

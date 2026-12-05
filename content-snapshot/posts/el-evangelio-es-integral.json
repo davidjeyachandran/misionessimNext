@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.480Z\"},\"slug\":\"el-evangelio-es-integral\",\"title\":\"El Evangelio es integral\",\"publishDate\":\"2026-09-01T00:19:00.000Z\",\"description\":\"Como grupo de jóvenes, Dios habló a nuestras vidas y nos guio a comenzar un trabajo de evangelización en un sector vulnerable.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3vX298QnT4MTJ1ZCPMZdtt/4595db19d77490084631c7c181d29eaa/doc-19_3.jpg\",\"width\":776,\"height\":494,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "461Kes5elkUfV3KSKPYyVN",
    "publishedAt": "2026-09-01T00:17:27.480Z"
   },
   "slug": "el-evangelio-es-integral",
@@ -10,6 +11,10 @@
   "description": "Como grupo de jóvenes, Dios habló a nuestras vidas y nos guio a comenzar un trabajo de evangelización en un sector vulnerable.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3vX298QnT4MTJ1ZCPMZdtt/4595db19d77490084631c7c181d29eaa/doc-19_3.jpg",
    "width": 776,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

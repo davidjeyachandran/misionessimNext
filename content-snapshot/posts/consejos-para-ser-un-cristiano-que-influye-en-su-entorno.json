@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:13.819Z\"},\"slug\":\"consejos-para-ser-un-cristiano-que-influye-en-su-entorno\",\"title\":\"Consejos para ser un cristiano que influye en su entorno\",\"publishDate\":\"2024-03-01T00:40:00.000Z\",\"description\":\"Invierte en conversaciones profundas: Los nuevos medios digitales presentan gloriosas oportunidades para conectar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ShkbF9vYL8wbp4J5vAQVt/064bccbce8eb680054914b46e70183b3/SoyInfluencerVAMOSportada1__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:13.819Z\"},\"slug\":\"consejos-para-ser-un-cristiano-que-influye-en-su-entorno\",\"title\":\"Consejos para ser un cristiano que influye en su entorno\",\"publishDate\":\"2024-03-01T00:40:00.000Z\",\"description\":\"Invierte en conversaciones profundas: Los nuevos medios digitales presentan gloriosas oportunidades para conectar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4ShkbF9vYL8wbp4J5vAQVt/064bccbce8eb680054914b46e70183b3/SoyInfluencerVAMOSportada1__Medium_.jpg\",\"width\":543,\"height\":768,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4yFQmYpsJCkFToYqlQbain",
    "publishedAt": "2026-09-09T11:15:13.819Z"
   },
   "slug": "consejos-para-ser-un-cristiano-que-influye-en-su-entorno",
@@ -10,6 +11,10 @@
   "description": "Invierte en conversaciones profundas: Los nuevos medios digitales presentan gloriosas oportunidades para conectar.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4ShkbF9vYL8wbp4J5vAQVt/064bccbce8eb680054914b46e70183b3/SoyInfluencerVAMOSportada1__Medium_.jpg",
    "width": 543,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

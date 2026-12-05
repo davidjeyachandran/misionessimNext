@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:01:10.320Z\"},\"slug\":\"relaciones-con-agencias-misioneras-internacionales\",\"title\":\"Relaciones con Agencias Misioneras Internacionales\",\"publishDate\":\"2014-07-01T00:00:00.000Z\",\"description\":\"“A mi parecer es la única forma de trabajar efectivamente en un mundo globalizado, sino siempre llegaremos tarde o en forma inadecuada, porque los cambios son rápidos en este mundo y la adaptación demanda mucho tiempo y recursos . No es efectivo, si cada uno “tiene que encontrar y rehacer la rueda de nuevo” en vez de usar lo que ya existe, funciona y beneficia a todos.” Hans Ziefle, Director y fundador de SalGlobal (www.salglobal.org)\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"33NyPpSHx7BlJy2vbQkvEX\"},\"slug\":\"/alianzas-estrategicas\",\"title\":\"Alianzas Estratégicas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FJj2ZPVqSiBcmZPLEYWRQ/fbbcd7de90fc96f24b5c25a342a47983/2014-07-AlianzasVAMOS-pdf.png\",\"width\":631,\"height\":460,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "65Q8sejd8y6HilHQZLaIaX",
    "publishedAt": "2025-08-09T00:01:10.320Z"
   },
   "slug": "relaciones-con-agencias-misioneras-internacionales",
@@ -10,6 +11,10 @@
   "description": "“A mi parecer es la única forma de trabajar efectivamente en un mundo globalizado, sino siempre llegaremos tarde o en forma inadecuada, porque los cambios son rápidos en este mundo y la adaptación demanda mucho tiempo y recursos . No es efectivo, si cada uno “tiene que encontrar y rehacer la rueda de nuevo” en vez de usar lo que ya existe, funciona y beneficia a todos.” Hans Ziefle, Director y fundador de SalGlobal (www.salglobal.org)",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/alianzas-estrategicas",
+   "title": "Alianzas Estratégicas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6FJj2ZPVqSiBcmZPLEYWRQ/fbbcd7de90fc96f24b5c25a342a47983/2014-07-AlianzasVAMOS-pdf.png",
    "width": 631,
@@ -202,10 +207,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/alianzas-estrategicas",
-   "title": "Alianzas Estratégicas"
   }
  }
 }

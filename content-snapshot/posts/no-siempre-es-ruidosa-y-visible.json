@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:45.728Z\"},\"slug\":\"no-siempre-es-ruidosa-y-visible\",\"title\":\"No siempre es ruidosa y visible\",\"publishDate\":\"2026-03-01T00:19:00.000Z\",\"description\":\"Muchas personas tienden a imaginar la batalla espiritual como algo dramático porque el lenguaje de batalla es inherentemente intenso: términos como \\\"guerra\\\", \\\"a\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7elInh41l3NeTHYojpRglS/f3ea88af4c61365ed4b835ef47c53b13/doc-19_3.jpg\",\"width\":760,\"height\":556,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:45.728Z\"},\"slug\":\"no-siempre-es-ruidosa-y-visible\",\"title\":\"No siempre es ruidosa y visible\",\"publishDate\":\"2026-03-01T00:19:00.000Z\",\"description\":\"Muchas personas tienden a imaginar la batalla espiritual como algo dramático porque el lenguaje de batalla es inherentemente intenso: términos como \\\"guerra\\\", \\\"a\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7elInh41l3NeTHYojpRglS/f3ea88af4c61365ed4b835ef47c53b13/doc-19_3.jpg\",\"width\":760,\"height\":556,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4MlJYbex7bAN75uAPDr5j4",
    "publishedAt": "2026-09-17T09:45:45.728Z"
   },
   "slug": "no-siempre-es-ruidosa-y-visible",
@@ -10,6 +11,10 @@
   "description": "Muchas personas tienden a imaginar la batalla espiritual como algo dramático porque el lenguaje de batalla es inherentemente intenso: términos como \"guerra\", \"a",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7elInh41l3NeTHYojpRglS/f3ea88af4c61365ed4b835ef47c53b13/doc-19_3.jpg",
    "width": 760,
@@ -340,10 +345,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

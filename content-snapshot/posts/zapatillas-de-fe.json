@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:00:19.743Z\"},\"slug\":\"zapatillas-de-fe\",\"title\":\"Zapatillas de Fe\",\"publishDate\":\"2014-06-01T00:00:00.000Z\",\"description\":\"Orando para Cubrir los Pies con Calzados y los Corazones con la Palabra\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5aeASA47TVmn5aGlxCuY1m\"},\"slug\":\"/la-oracion\",\"title\":\"La Oración\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3AMuAZsXypUl61QNAvXJ0r/3a16f1e9f079986fc68286c76233e73a/2014-06-OracionVAMOS-pdf.png\",\"width\":759,\"height\":530,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7Lj2JZHWLPV0q1ZIg7HcW3",
    "publishedAt": "2025-08-09T00:00:19.743Z"
   },
   "slug": "zapatillas-de-fe",
@@ -10,6 +11,10 @@
   "description": "Orando para Cubrir los Pies con Calzados y los Corazones con la Palabra",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-oracion",
+   "title": "La Oración"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3AMuAZsXypUl61QNAvXJ0r/3a16f1e9f079986fc68286c76233e73a/2014-06-OracionVAMOS-pdf.png",
    "width": 759,
@@ -128,10 +133,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-oracion",
-   "title": "La Oración"
   }
  }
 }

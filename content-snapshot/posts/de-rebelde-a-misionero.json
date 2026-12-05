@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:21.939Z\"},\"slug\":\"de-rebelde-a-misionero\",\"title\":\"De rebelde a misionero\",\"publishDate\":\"2013-10-01T00:09:00.000Z\",\"description\":\"Me alejé de la iglesia a los 13 años, mi familia era cristiana y mi papá pastor. No tenía ningún amigo cristiano, así que empecé a tomar y fumar.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1u5jv8ec0wsOD9Z6Mn6j2a/75da611b560db7bc5d094e41a243d51a/doc-9_2.jpg\",\"width\":397,\"height\":411,\"description\":null},\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:21.939Z\"},\"slug\":\"de-rebelde-a-misionero\",\"title\":\"De rebelde a misionero\",\"publishDate\":\"2013-10-01T00:09:00.000Z\",\"description\":\"Me alejé de la iglesia a los 13 años, mi familia era cristiana y mi papá pastor. No tenía ningún amigo cristiano, así que empecé a tomar y fumar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"27PTU3FUUPcomz0gfRCSMm\"},\"slug\":\"/caballeros-de-dios\",\"title\":\"Caballeros de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1u5jv8ec0wsOD9Z6Mn6j2a/75da611b560db7bc5d094e41a243d51a/doc-9_2.jpg\",\"width\":397,\"height\":411,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3A7fTmlISV35EXp5qcM3tt",
    "publishedAt": "2026-11-09T10:12:21.939Z"
   },
   "slug": "de-rebelde-a-misionero",
@@ -10,6 +11,10 @@
   "description": "Me alejé de la iglesia a los 13 años, mi familia era cristiana y mi papá pastor. No tenía ningún amigo cristiano, así que empecé a tomar y fumar.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/caballeros-de-dios",
+   "title": "Caballeros de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1u5jv8ec0wsOD9Z6Mn6j2a/75da611b560db7bc5d094e41a243d51a/doc-9_2.jpg",
    "width": 397,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/caballeros-de-dios",
-   "title": "Caballeros de Dios"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:45.743Z\"},\"slug\":\"desde-la-iglesia-local-hasta-lo-ultimo-de-la-tierra\",\"title\":\"Desde la Iglesia Local Hasta lo Último de la Tierra\",\"publishDate\":\"2014-12-01T00:00:00.000Z\",\"description\":\"Cada iglesia debe tener una visión local y global.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2txb0lJU8SMSJSIRZmCzEn\"},\"slug\":\"/mision-local-y-global\",\"title\":\"Misión Local y Global\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/51ElDr3eOREX4BEETyaZ9W/faef0d2272de01e24fa9027e936461b2/2014-12-GlocalVAMOS-pdf.png\",\"width\":973,\"height\":407,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4q2J7N0vhcTI34OXdZdfee",
    "publishedAt": "2025-08-09T00:54:45.743Z"
   },
   "slug": "desde-la-iglesia-local-hasta-lo-ultimo-de-la-tierra",
@@ -10,6 +11,10 @@
   "description": "Cada iglesia debe tener una visión local y global.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mision-local-y-global",
+   "title": "Misión Local y Global"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/51ElDr3eOREX4BEETyaZ9W/faef0d2272de01e24fa9027e936461b2/2014-12-GlocalVAMOS-pdf.png",
    "width": 973,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mision-local-y-global",
-   "title": "Misión Local y Global"
   }
  }
 }

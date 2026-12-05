@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:10.561Z\"},\"slug\":\"vidas-transformadas\",\"title\":\"Vidas transformadas\",\"publishDate\":\"2013-08-01T00:12:00.000Z\",\"description\":\"“Nací en una familia hindú, sin embargo, de niño nunca hubo paz en mi mente, ni a través de la lectura e ir a templo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2bdXmsL9KMNsdObQmLDCiG/bf4469cd41a41b36b19e440064881744/doc-12_3.jpg\",\"width\":221,\"height\":224,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:10.561Z\"},\"slug\":\"vidas-transformadas\",\"title\":\"Vidas transformadas\",\"publishDate\":\"2013-08-01T00:12:00.000Z\",\"description\":\"“Nací en una familia hindú, sin embargo, de niño nunca hubo paz en mi mente, ni a través de la lectura e ir a templo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2bdXmsL9KMNsdObQmLDCiG/bf4469cd41a41b36b19e440064881744/doc-12_3.jpg\",\"width\":221,\"height\":224,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1WBecaAO0NHXnzHoEOMu3C",
    "publishedAt": "2026-11-09T10:12:10.561Z"
   },
   "slug": "vidas-transformadas",
@@ -10,6 +11,10 @@
   "description": "“Nací en una familia hindú, sin embargo, de niño nunca hubo paz en mi mente, ni a través de la lectura e ir a templo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2bdXmsL9KMNsdObQmLDCiG/bf4469cd41a41b36b19e440064881744/doc-12_3.jpg",
    "width": 221,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:55.048Z\"},\"slug\":\"la-meta-es-ver-fruto\",\"title\":\"La meta es ver fruto\",\"publishDate\":\"2025-12-01T00:05:00.000Z\",\"description\":\"SIM Latinoamérica es una entidad reconocida de SIM Internacional que trabaja en cooperación con el movimiento misionero latino para llevar el evangelio a los me\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2CdvQti9rFsvCdn0QL4Pgd/751db4e4a5423cd0adabbe6d88ec3cc9/doc-5_5.jpg\",\"width\":883,\"height\":589,\"description\":null},\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:55.048Z\"},\"slug\":\"la-meta-es-ver-fruto\",\"title\":\"La meta es ver fruto\",\"publishDate\":\"2025-12-01T00:05:00.000Z\",\"description\":\"SIM Latinoamérica es una entidad reconocida de SIM Internacional que trabaja en cooperación con el movimiento misionero latino para llevar el evangelio a los me\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2CdvQti9rFsvCdn0QL4Pgd/751db4e4a5423cd0adabbe6d88ec3cc9/doc-5_5.jpg\",\"width\":883,\"height\":589,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "UBSHZTw4A7pZinzq6np6W",
    "publishedAt": "2026-09-17T09:45:55.048Z"
   },
   "slug": "la-meta-es-ver-fruto",
@@ -10,6 +11,10 @@
   "description": "SIM Latinoamérica es una entidad reconocida de SIM Internacional que trabaja en cooperación con el movimiento misionero latino para llevar el evangelio a los me",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2CdvQti9rFsvCdn0QL4Pgd/751db4e4a5423cd0adabbe6d88ec3cc9/doc-5_5.jpg",
    "width": 883,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

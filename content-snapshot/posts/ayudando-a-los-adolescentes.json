@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:15.099Z\"},\"slug\":\"ayudando-a-los-adolescentes\",\"title\":\"Ayudando a los adolescentes\",\"publishDate\":\"2023-12-01T00:36:00.000Z\",\"description\":\"Debes intentar de ver el regreso a través de los ojos de tu adolescente.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5TOTrt4Umz1Xcfo2JA4Sqr/410d85799484d4695367606d8dd3e0fe/doc-36_5.jpg\",\"width\":748,\"height\":404,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:15.099Z\"},\"slug\":\"ayudando-a-los-adolescentes\",\"title\":\"Ayudando a los adolescentes\",\"publishDate\":\"2023-12-01T00:36:00.000Z\",\"description\":\"Debes intentar de ver el regreso a través de los ojos de tu adolescente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5TOTrt4Umz1Xcfo2JA4Sqr/410d85799484d4695367606d8dd3e0fe/doc-36_5.jpg\",\"width\":748,\"height\":404,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1PhVOlJzeklmrq3hN6QMox",
    "publishedAt": "2026-09-22T11:10:15.099Z"
   },
   "slug": "ayudando-a-los-adolescentes",

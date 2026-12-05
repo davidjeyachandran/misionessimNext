@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:52.942Z\"},\"slug\":\"preguntas-acerca-de-tu-llamado\",\"title\":\"Preguntas acerca de tu llamado\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"¿Cómo saber si tengo llamado a las misiones?\\n\\n¿cómo saber si mi llamado es del todo genuino?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1HnRBPg7aQFr1duddSlITS/487384011f9c92e8168b8c4425791f3c/decision.jpg\",\"width\":800,\"height\":533,\"description\":\"Hero blog image for <a href=\\\"/content/preguntas-acerca-de-tu-llamado\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:52.942Z\"},\"slug\":\"preguntas-acerca-de-tu-llamado\",\"title\":\"Preguntas acerca de tu llamado\",\"publishDate\":\"2019-10-11T00:00:00.000Z\",\"description\":\"¿Cómo saber si tengo llamado a las misiones?\\n\\n¿cómo saber si mi llamado es del todo genuino?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2B6A89eAtpeBTgCwAQKyf0\"},\"slug\":\"/llamado-y-voluntad-de-dios\",\"title\":\"Llamado y Voluntad de Dios\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1HnRBPg7aQFr1duddSlITS/487384011f9c92e8168b8c4425791f3c/decision.jpg\",\"width\":800,\"height\":533,\"description\":\"Hero blog image for <a href=\\\"/content/preguntas-acerca-de-tu-llamado\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "7J9B8Kj0nfho4JMrMLedtB",
    "publishedAt": "2025-08-08T23:28:52.942Z"
   },
   "slug": "preguntas-acerca-de-tu-llamado",
@@ -10,6 +11,10 @@
   "description": "¿Cómo saber si tengo llamado a las misiones?\n\n¿cómo saber si mi llamado es del todo genuino?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/llamado-y-voluntad-de-dios",
+   "title": "Llamado y Voluntad de Dios"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1HnRBPg7aQFr1duddSlITS/487384011f9c92e8168b8c4425791f3c/decision.jpg",
    "width": 800,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/llamado-y-voluntad-de-dios",
-   "title": "Llamado y Voluntad de Dios"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:33.283Z\"},\"slug\":\"un-compromiso-a-largo-plazo\",\"title\":\"Un compromiso a largo plazo\",\"publishDate\":\"2013-01-01T00:10:00.000Z\",\"description\":\"Si observas cómo se está desarrollando todo en nuestro mundo, podrás darte cuenta que las cosas duran menos, las tecnologías cambian constantemente, los modelos\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Antes de Ir: 2013 enero\"},\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:33.283Z\"},\"slug\":\"un-compromiso-a-largo-plazo\",\"title\":\"Un compromiso a largo plazo\",\"publishDate\":\"2013-01-01T00:10:00.000Z\",\"description\":\"Si observas cómo se está desarrollando todo en nuestro mundo, podrás darte cuenta que las cosas duran menos, las tecnologías cambian constantemente, los modelos\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4GMfhIQpZAAMrBtOcuLMZv/b7ae01e62f6f03e661cc017c2602d36a/portadaantesdeir_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Antes de Ir: 2013 enero\"}}",
  "post": {
   "sys": {
+   "id": "lfXJX1CSGsvECHXZa7r1I",
    "publishedAt": "2026-11-09T10:11:33.283Z"
   },
   "slug": "un-compromiso-a-largo-plazo",

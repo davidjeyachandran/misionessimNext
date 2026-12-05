@@ -1,15 +1,20 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:36:37.489Z\"},\"slug\":\"la-navidad-hindu\",\"title\":\"La “Navidad” hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"La gente viste ropa nueva, las casas están iluminadas por lámparas de aceite y cadenas de luces brillantes, el olor de comida deliciosa, los dulces y los petardos empieza a esparcirse por el ambiente.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13MeAjX7Zpr2IWZlLLh4ap/dd49987bb8dd061501de58e8ba623c4e/sin_titulo_44.png\",\"width\":764,\"height\":586,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-12-03T03:59:47.769Z\"},\"slug\":\"la-navidad-hindu\",\"title\":\"¿Los hindúes celebran la Navidad? Diwali, la «Navidad» hindú\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"Diwali, el Festival de las Luces, es la gran fiesta hindú y muchos la comparan con la Navidad. Qué se celebra, cuándo y qué puertas abre al Evangelio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/13MeAjX7Zpr2IWZlLLh4ap/dd49987bb8dd061501de58e8ba623c4e/sin_titulo_44.png\",\"width\":764,\"height\":586,\"description\":\"\"}}",
  "post": {
   "sys": {
-   "publishedAt": "2025-08-08T23:36:37.489Z"
+   "id": "5dHJVKaqPsmLyTY2lBi1Db",
+   "publishedAt": "2026-12-03T03:59:47.769Z"
   },
   "slug": "la-navidad-hindu",
-  "title": "La “Navidad” hindú",
+  "title": "¿Los hindúes celebran la Navidad? Diwali, la «Navidad» hindú",
   "publishDate": "2021-06-01T00:00:00.000Z",
-  "description": "La gente viste ropa nueva, las casas están iluminadas por lámparas de aceite y cadenas de luces brillantes, el olor de comida deliciosa, los dulces y los petardos empieza a esparcirse por el ambiente.",
+  "description": "Diwali, el Festival de las Luces, es la gran fiesta hindú y muchos la comparan con la Navidad. Qué se celebra, cuándo y qué puertas abre al Evangelio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/13MeAjX7Zpr2IWZlLLh4ap/dd49987bb8dd061501de58e8ba623c4e/sin_titulo_44.png",
    "width": 764,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

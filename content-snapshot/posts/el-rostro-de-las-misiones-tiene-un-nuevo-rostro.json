@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:08.750Z\"},\"slug\":\"el-rostro-de-las-misiones-tiene-un-nuevo-rostro\",\"title\":\"El rostro de las misiones tiene un nuevo rostro\",\"publishDate\":\"2024-05-14T21:57:07.000Z\",\"description\":\"Paraguayos mudándose al Medio Oriente para servir entre musulmanes, argentinos usando sus profesiones para alcanzar a los hombres de negocios en Asia, peruanos en Zoom capacitando pastores en África. Esto y más son ejemplos del movimiento misionero latino. Las misiones ya no se limitan a enviar a un misionero occidental de aquí para allá; sino\",\"categories\":[\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/67cZ1YMTx40SuKbcq9eHGj/823d2643344b238526cd06974f9d13fe/el-rostro-de-las-misiones-tiene-un-nuevo-rostro.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:16:08.750Z\"},\"slug\":\"el-rostro-de-las-misiones-tiene-un-nuevo-rostro\",\"title\":\"El rostro de las misiones tiene un nuevo rostro\",\"publishDate\":\"2024-05-14T21:57:07.000Z\",\"description\":\"Paraguayos mudándose al Medio Oriente para servir entre musulmanes, argentinos usando sus profesiones para alcanzar a los hombres de negocios en Asia, peruanos en Zoom capacitando pastores en África. Esto y más son ejemplos del movimiento misionero latino. Las misiones ya no se limitan a enviar a un misionero occidental de aquí para allá; sino\",\"categories\":[\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/67cZ1YMTx40SuKbcq9eHGj/823d2643344b238526cd06974f9d13fe/el-rostro-de-las-misiones-tiene-un-nuevo-rostro.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3szYir4Ip83XrE3I1KaPA4",
    "publishedAt": "2026-08-15T07:16:08.750Z"
   },
   "slug": "el-rostro-de-las-misiones-tiene-un-nuevo-rostro",
@@ -13,6 +14,10 @@
    "Llamado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/67cZ1YMTx40SuKbcq9eHGj/823d2643344b238526cd06974f9d13fe/el-rostro-de-las-misiones-tiene-un-nuevo-rostro.jpg",
    "width": 1280,
@@ -187,10 +192,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

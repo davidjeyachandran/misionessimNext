@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:00.274Z\"},\"slug\":\"transmision-en-vivo\",\"title\":\"Transmisión en vivo\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Buenas nuevas a través de facebook live\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gjVjgZzdueCPIj2T11YXY/735e498c6480279f4efa247485f62fb3/pexels-pixabay-147413.jpg\",\"width\":3000,\"height\":2000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:00.274Z\"},\"slug\":\"transmision-en-vivo\",\"title\":\"Transmisión en vivo\",\"publishDate\":\"2017-08-01T00:00:00.000Z\",\"description\":\"Buenas nuevas a través de facebook live\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2KH8OtmWxkdbJJV5eCEU3l\"},\"slug\":\"/los-medios-en-mision\",\"title\":\"Los Medios en Misión\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2gjVjgZzdueCPIj2T11YXY/735e498c6480279f4efa247485f62fb3/pexels-pixabay-147413.jpg\",\"width\":3000,\"height\":2000,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6RQXBidRRzyX7Bs8TNdlWR",
    "publishedAt": "2025-08-09T01:02:00.274Z"
   },
   "slug": "transmision-en-vivo",

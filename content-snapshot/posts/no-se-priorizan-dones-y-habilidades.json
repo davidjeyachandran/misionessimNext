@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-22T10:28:09.979Z\"},\"slug\":\"no-se-priorizan-dones-y-habilidades\",\"title\":\"No se priorizan dones y habilidades\",\"publishDate\":\"2026-06-01T00:27:00.000Z\",\"description\":\"Por favor, no priorices únicamente dones y habilidades al considerar la idoneidad.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"209B68PvjZddgXDI5KNbG3\"},\"slug\":\"el-clamor-macedonio\",\"title\":\"El clamor macedonio\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Mlqz75SOXawU2E8hwg6IO/8b961f468dc2ddf98fc56413907c38ba/doc-27_4.jpg\",\"width\":586,\"height\":586,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1gP6SSuNTjCaYXMjP638QJ",
    "publishedAt": "2026-08-22T10:28:09.979Z"
   },
   "slug": "no-se-priorizan-dones-y-habilidades",
@@ -10,6 +11,10 @@
   "description": "Por favor, no priorices únicamente dones y habilidades al considerar la idoneidad.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "el-clamor-macedonio",
+   "title": "El clamor macedonio"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3Mlqz75SOXawU2E8hwg6IO/8b961f468dc2ddf98fc56413907c38ba/doc-27_4.jpg",
    "width": 586,
@@ -172,10 +177,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "el-clamor-macedonio",
-   "title": "El clamor macedonio"
   }
  }
 }

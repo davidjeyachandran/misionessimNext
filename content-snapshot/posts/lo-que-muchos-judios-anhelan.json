@@ -1,8 +1,9 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:29:00.979Z\"},\"slug\":\"lo-que-muchos-judios-anhelan\",\"title\":\"Lo que muchos judíos anhelan\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Rut creció en un hogar judío, asistió a una escuela judía y vivió en un mundo predominantemente judío. Pero incluso con toda esta atención a su fe, no se sentía cerca de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LBv5ufGjmSUJ7sfB86QVJ/9428ea4d2180549d172203c1ff7481f2/violin_0.png\",\"width\":184,\"height\":213,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/lo-que-muchos-judios-anhelan\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T22:46:01.917Z\"},\"slug\":\"lo-que-muchos-judios-anhelan\",\"title\":\"Lo que muchos judíos anhelan\",\"publishDate\":\"2020-01-29T00:00:00.000Z\",\"description\":\"Rut creció en un hogar judío, asistió a una escuela judía y vivió en un mundo predominantemente judío. Pero incluso con toda esta atención a su fe, no se sentía cerca de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1kfUwK40Odz4lji8XDNjQV\"},\"slug\":\"/judaismo\",\"title\":\"Judaísmo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LBv5ufGjmSUJ7sfB86QVJ/9428ea4d2180549d172203c1ff7481f2/violin_0.png\",\"width\":184,\"height\":213,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/lo-que-muchos-judios-anhelan\\\">vista</a>\"}}",
  "post": {
   "sys": {
-   "publishedAt": "2025-08-08T23:29:00.979Z"
+   "id": "200yhtrnKco6oo5EF7nH58",
+   "publishedAt": "2026-11-30T22:46:01.917Z"
   },
   "slug": "lo-que-muchos-judios-anhelan",
   "title": "Lo que muchos judíos anhelan",
@@ -99,7 +100,7 @@
        },
        {
         "data": {
-         "uri": "https://misionessim.org/la-revista/la-contextualizacion"
+         "uri": "https://misionessim.org/revistavamos/la-contextualizacion/"
         },
         "content": [
          {

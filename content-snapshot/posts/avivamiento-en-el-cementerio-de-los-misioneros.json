@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:19.745Z\"},\"slug\":\"avivamiento-en-el-cementerio-de-los-misioneros\",\"title\":\"Avivamiento en el cementerio de los misioneros\",\"publishDate\":\"2024-09-01T00:18:00.000Z\",\"description\":\"Níger (África Occidental) es conocido como el cementerio de los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/58zrq86XdYbWhgXywgmAQC/581bbc9c190ba9f1f404fbbda0cdc58f/doc-18_3.jpg\",\"width\":344,\"height\":512,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:19.745Z\"},\"slug\":\"avivamiento-en-el-cementerio-de-los-misioneros\",\"title\":\"Avivamiento en el cementerio de los misioneros\",\"publishDate\":\"2024-09-01T00:18:00.000Z\",\"description\":\"Níger (África Occidental) es conocido como el cementerio de los misioneros.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6oeh4InYoC0A9zCYGaBtWu\"},\"slug\":\"la-gente-que-no-vemos\",\"title\":\"La gente que no vemos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/58zrq86XdYbWhgXywgmAQC/581bbc9c190ba9f1f404fbbda0cdc58f/doc-18_3.jpg\",\"width\":344,\"height\":512,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7lITAW53gCn8qjXB0Ur3wE",
    "publishedAt": "2026-10-06T07:32:19.745Z"
   },
   "slug": "avivamiento-en-el-cementerio-de-los-misioneros",
@@ -10,6 +11,10 @@
   "description": "Níger (África Occidental) es conocido como el cementerio de los misioneros.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "la-gente-que-no-vemos",
+   "title": "La gente que no vemos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/58zrq86XdYbWhgXywgmAQC/581bbc9c190ba9f1f404fbbda0cdc58f/doc-18_3.jpg",
    "width": 344,
@@ -280,10 +285,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "la-gente-que-no-vemos",
-   "title": "La gente que no vemos"
   }
  }
 }

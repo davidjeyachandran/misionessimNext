@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:18.908Z\"},\"slug\":\"mision-en-el-campo-militar\",\"title\":\"Misión en el campo militar\",\"publishDate\":\"2022-06-02T00:20:00.000Z\",\"description\":\"Un trabajo como el militar presenta retos poco usuales y oportunidades laborales en un ambiente de alta demanda y estrés, pero hay oportunidades de evangelizar \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3485DewKF4BZ6xNPGA0Ixv/309949b27a8157eb1ee768a0bd578a78/doc-20_3.jpg\",\"width\":173,\"height\":228,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:18.908Z\"},\"slug\":\"mision-en-el-campo-militar\",\"title\":\"Misión en el campo militar\",\"publishDate\":\"2022-06-02T00:20:00.000Z\",\"description\":\"Un trabajo como el militar presenta retos poco usuales y oportunidades laborales en un ambiente de alta demanda y estrés, pero hay oportunidades de evangelizar \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3485DewKF4BZ6xNPGA0Ixv/309949b27a8157eb1ee768a0bd578a78/doc-20_3.jpg\",\"width\":173,\"height\":228,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2S4vJb2vMmhzHsqEOi9exV",
    "publishedAt": "2026-09-03T02:32:18.908Z"
   },
   "slug": "mision-en-el-campo-militar",

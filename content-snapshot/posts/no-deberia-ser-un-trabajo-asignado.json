@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:08.359Z\"},\"slug\":\"no-deberia-ser-un-trabajo-asignado\",\"title\":\"No debería ser un trabajo asignado\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"No debería ser un trabajo asignado, sino uno consciente\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5G52cZPz3lkvFDMwOr6OXe/c41e468a43e153903b8ff36ef57ae574/familia.png\",\"width\":669,\"height\":683,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/no-deberia-ser-un-trabajo-asignado\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:08.359Z\"},\"slug\":\"no-deberia-ser-un-trabajo-asignado\",\"title\":\"No debería ser un trabajo asignado\",\"publishDate\":\"2020-01-23T00:00:00.000Z\",\"description\":\"No debería ser un trabajo asignado, sino uno consciente\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5G52cZPz3lkvFDMwOr6OXe/c41e468a43e153903b8ff36ef57ae574/familia.png\",\"width\":669,\"height\":683,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/no-deberia-ser-un-trabajo-asignado\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "1SXymxSnyRRx5impoItd1S",
    "publishedAt": "2025-08-08T23:28:08.359Z"
   },
   "slug": "no-deberia-ser-un-trabajo-asignado",

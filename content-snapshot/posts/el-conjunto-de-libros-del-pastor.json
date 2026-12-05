@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.026Z\"},\"slug\":\"el-conjunto-de-libros-del-pastor\",\"title\":\"El conjunto de libros del pastor\",\"publishDate\":\"2013-07-01T00:10:00.000Z\",\"description\":\"Había viajado la mayor parte del día a bordo de un pequeño ómnibus en Namibia, eran casi las nueve de la noche.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Xppldz4z6Glfm94nntma2/a918d6120a15ac1667ee6c20ef7fa0d0/doc-10_3.png\",\"width\":285,\"height\":224,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.026Z\"},\"slug\":\"el-conjunto-de-libros-del-pastor\",\"title\":\"El conjunto de libros del pastor\",\"publishDate\":\"2013-07-01T00:10:00.000Z\",\"description\":\"Había viajado la mayor parte del día a bordo de un pequeño ómnibus en Namibia, eran casi las nueve de la noche.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Xppldz4z6Glfm94nntma2/a918d6120a15ac1667ee6c20ef7fa0d0/doc-10_3.png\",\"width\":285,\"height\":224,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5CSW93mPyQ4EzoQJCMOO7a",
    "publishedAt": "2026-11-21T07:52:26.026Z"
   },
   "slug": "el-conjunto-de-libros-del-pastor",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:44.399Z\"},\"slug\":\"discernimiento-en-la-batalla-espiritual\",\"title\":\"Discernimiento en la batalla espiritual\",\"publishDate\":\"2026-03-01T00:16:00.000Z\",\"description\":\"La iglesia de hoy aún no ha comprendido plenamente el poder del Espíritu Santo dice el Pastor Alejandro Taboada del Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4xKG6TsKQpxfi1T88RuY3B/b27b0398f4105838e21e8ed560676163/doc-16_8.jpg\",\"width\":439,\"height\":224,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:44.399Z\"},\"slug\":\"discernimiento-en-la-batalla-espiritual\",\"title\":\"Discernimiento en la batalla espiritual\",\"publishDate\":\"2026-03-01T00:16:00.000Z\",\"description\":\"La iglesia de hoy aún no ha comprendido plenamente el poder del Espíritu Santo dice el Pastor Alejandro Taboada del Perú.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4xKG6TsKQpxfi1T88RuY3B/b27b0398f4105838e21e8ed560676163/doc-16_8.jpg\",\"width\":439,\"height\":224,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1HTiWZwUhy2EjmRqTFOkfW",
    "publishedAt": "2026-09-17T09:45:44.399Z"
   },
   "slug": "discernimiento-en-la-batalla-espiritual",
@@ -10,6 +11,10 @@
   "description": "La iglesia de hoy aún no ha comprendido plenamente el poder del Espíritu Santo dice el Pastor Alejandro Taboada del Perú.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4xKG6TsKQpxfi1T88RuY3B/b27b0398f4105838e21e8ed560676163/doc-16_8.jpg",
    "width": 439,
@@ -160,10 +165,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

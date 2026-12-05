@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:45.091Z\"},\"slug\":\"el-devocional-es-el-que-se-vive-cada-dia\",\"title\":\"Preparación Integral para tu Llamado Misionero\",\"publishDate\":\"2024-07-23T17:25:49.000Z\",\"description\":\"ESPIRITUALMENTE: Enfrentarás guerras espirituales en el campo. Necesitas estar listo. Además, debes pedir apoyo en oración. Forma un “grupo general”: un grupo grande de personas que oren por ti mensualmente. Y un “grupo de confianza”: amigos que escojas para que oren por cosas específicas y estén disponibles en cualquier momento para llamarlos. TEOLÓGICAMENTE: Un misionero va a\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5XF2X75pC1VyKX058TSIgS/82e4c1b3a2d45bbe93c5721123150a39/el-devocional-es-el-que-se-vive-cada-dia.jpg\",\"width\":2000,\"height\":1333,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4nFPMA3T6Y0JRzBZze0U7d",
    "publishedAt": "2026-08-15T07:15:45.091Z"
   },
   "slug": "el-devocional-es-el-que-se-vive-cada-dia",
@@ -14,6 +15,10 @@
    "Misiones transculturales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5XF2X75pC1VyKX058TSIgS/82e4c1b3a2d45bbe93c5721123150a39/el-devocional-es-el-que-se-vive-cada-dia.jpg",
    "width": 2000,
@@ -372,10 +377,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }

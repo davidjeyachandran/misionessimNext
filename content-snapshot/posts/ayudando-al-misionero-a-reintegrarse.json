@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:08.417Z\"},\"slug\":\"ayudando-al-misionero-a-reintegrarse\",\"title\":\"Ayudando al misionero a reintegrarse\",\"publishDate\":\"2024-06-18T00:29:57.000Z\",\"description\":\"Mientras estabas lejos; las cosas cambiaron en casa e incluso tú cambiaste. Al volver, pudiste sentirte algo desubicado y sin que alguien te entienda. Esto, es tan sólo un poco de lo que experimentan los misioneros cuando regresan a su país de origen. ¿Te imaginabas que estos hombres y mujeres que sirven con pasión y\",\"categories\":[\"Cuidado integral\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7ngugISG51FsMo78syYizf/0d46f2774d7de51f8469ff80a47f83e2/ayudando-al-misionero-a-reintegrarse.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7ETmEV0SzktqEEsE7wO942",
    "publishedAt": "2026-08-15T07:14:08.417Z"
   },
   "slug": "ayudando-al-misionero-a-reintegrarse",
@@ -13,6 +14,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7ngugISG51FsMo78syYizf/0d46f2774d7de51f8469ff80a47f83e2/ayudando-al-misionero-a-reintegrarse.jpg",
    "width": 1280,
@@ -253,10 +258,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

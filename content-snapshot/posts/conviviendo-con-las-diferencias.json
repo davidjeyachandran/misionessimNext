@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:18.136Z\"},\"slug\":\"conviviendo-con-las-diferencias\",\"title\":\"Conviviendo con las diferencias\",\"publishDate\":\"2012-01-01T00:07:00.000Z\",\"description\":\"Si quieres llevarte bien con un Sanguíneo comunícate siendo entusiasta. Recuerda que son motivados por la gente y el reconocimiento.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6H115Zsgy0jwre3zMpFB6Q\"},\"slug\":\"/resolucion-de-conflictos\",\"title\":\"Resolución de Conflictos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4mTd4Hyvp8bh07Gzp7UQwv/7f0da53367322cfcd6d56d73102a1996/doc-7_4.jpg\",\"width\":1024,\"height\":819,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1YtWsjcDCCtiFaRk5CCaeQ",
    "publishedAt": "2026-11-09T10:10:18.136Z"
   },
   "slug": "conviviendo-con-las-diferencias",
@@ -10,6 +11,10 @@
   "description": "Si quieres llevarte bien con un Sanguíneo comunícate siendo entusiasta. Recuerda que son motivados por la gente y el reconocimiento.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/resolucion-de-conflictos",
+   "title": "Resolución de Conflictos"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4mTd4Hyvp8bh07Gzp7UQwv/7f0da53367322cfcd6d56d73102a1996/doc-7_4.jpg",
    "width": 1024,
@@ -232,10 +237,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/resolucion-de-conflictos",
-   "title": "Resolución de Conflictos"
   }
  }
 }

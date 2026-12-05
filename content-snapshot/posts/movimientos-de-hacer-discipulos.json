@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:59.297Z\"},\"slug\":\"movimientos-de-hacer-discipulos\",\"title\":\"Movimientos de hacer discípulos\",\"publishDate\":\"2025-06-01T00:31:00.000Z\",\"description\":\"Este modelo está asociado con los Movimientos de Hacer Discípulos (DMM) y los Movimientos de Discipulado Multiplicador (MDX), que se centran en la expansión del\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/EUQvVkKZhiZ31f76wjW0h/5b106d5a16a6a99166ac8782410b7973/doc-31_3.jpg\",\"width\":1280,\"height\":720,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:59.297Z\"},\"slug\":\"movimientos-de-hacer-discipulos\",\"title\":\"Movimientos de hacer discípulos\",\"publishDate\":\"2025-06-01T00:31:00.000Z\",\"description\":\"Este modelo está asociado con los Movimientos de Hacer Discípulos (DMM) y los Movimientos de Discipulado Multiplicador (MDX), que se centran en la expansión del\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6t7oK2Z8dpL1DyuvgDiNlf\"},\"slug\":\"discipulos-que-hacen-discipulos\",\"title\":\"Discípulos que hacen discípulos\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/EUQvVkKZhiZ31f76wjW0h/5b106d5a16a6a99166ac8782410b7973/doc-31_3.jpg\",\"width\":1280,\"height\":720,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4ldANsbsvMX2ZMNzfKZY2d",
    "publishedAt": "2026-09-26T11:38:59.297Z"
   },
   "slug": "movimientos-de-hacer-discipulos",

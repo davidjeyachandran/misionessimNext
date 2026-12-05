@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:42:31.567Z\"},\"slug\":\"como-nos-afectan-las-diferencias\",\"title\":\"Cómo nos afectan las diferencias\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"“Todas las culturas tienen cosas buenas y malas, entonces no se puede adoptar todo lo de otras culturas, sino aquellas que son buenas, que nos llenan, que nos ayudan a crecer como personas, inclusive las cosas que son utilizadas para compartir de Dios a las personas que no conocen de Él”. Luis Gonzales, misionero en Asia\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DRJSmhlrX3BYeMiJPdXoP\"},\"slug\":\"equipos-multiculturales-2024\",\"title\":\"Equipos multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5YNSgf0bt6y2o2r4Jrb7m0/461253033291f4b22d17f3ba54f725f0/equiposmulticulturalesvamosjun23-pdf.png\",\"width\":771,\"height\":554,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "C4s5Hjqtqlei9EyXRYkjl",
    "publishedAt": "2025-08-08T23:42:31.567Z"
   },
   "slug": "como-nos-afectan-las-diferencias",
@@ -10,6 +11,10 @@
   "description": "“Todas las culturas tienen cosas buenas y malas, entonces no se puede adoptar todo lo de otras culturas, sino aquellas que son buenas, que nos llenan, que nos ayudan a crecer como personas, inclusive las cosas que son utilizadas para compartir de Dios a las personas que no conocen de Él”. Luis Gonzales, misionero en Asia",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "equipos-multiculturales-2024",
+   "title": "Equipos multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5YNSgf0bt6y2o2r4Jrb7m0/461253033291f4b22d17f3ba54f725f0/equiposmulticulturalesvamosjun23-pdf.png",
    "width": 771,
@@ -466,10 +471,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "equipos-multiculturales-2024",
-   "title": "Equipos multiculturales"
   }
  }
 }

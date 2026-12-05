@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:12.166Z\"},\"slug\":\"como-se-sienten\",\"title\":\"¿CÓMO SE SIENTEN?\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Carla Williams, sirviendo con el Equipo de Expansión\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LZIvJFu6dKlgSY8ppEPr2/77eb5f5562955387d8905d1e869eb3e7/regresoacasavamosdic23-pdf.png\",\"width\":714,\"height\":506,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:12.166Z\"},\"slug\":\"como-se-sienten\",\"title\":\"¿CÓMO SE SIENTEN?\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Carla Williams, sirviendo con el Equipo de Expansión\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4LZIvJFu6dKlgSY8ppEPr2/77eb5f5562955387d8905d1e869eb3e7/regresoacasavamosdic23-pdf.png\",\"width\":714,\"height\":506,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3Hf6cWipYY0IZ154QQ49aI",
    "publishedAt": "2025-08-08T23:40:12.166Z"
   },
   "slug": "como-se-sienten",
@@ -10,6 +11,10 @@
   "description": "Carla Williams, sirviendo con el Equipo de Expansión",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4LZIvJFu6dKlgSY8ppEPr2/77eb5f5562955387d8905d1e869eb3e7/regresoacasavamosdic23-pdf.png",
    "width": 714,
@@ -270,10 +275,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

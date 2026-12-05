@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:33.848Z\"},\"slug\":\"ner-negocios-en-la-extension-del-reino\",\"title\":\"NER: Negocios en la Extensión del Reino\",\"publishDate\":\"2022-06-02T00:43:00.000Z\",\"description\":\"El ministerio NER tiene por objetivo servir a la iglesia del Señor y a sus organizaciones especialistas en la misión transcultural (agencias misioneras y centro\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27ZSIJdBvFXo9sJv2v9tX6/86684f89523cedbbb1123acf3808ecac/doc-43_5.jpg\",\"width\":282,\"height\":195,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:33.848Z\"},\"slug\":\"ner-negocios-en-la-extension-del-reino\",\"title\":\"NER: Negocios en la Extensión del Reino\",\"publishDate\":\"2022-06-02T00:43:00.000Z\",\"description\":\"El ministerio NER tiene por objetivo servir a la iglesia del Señor y a sus organizaciones especialistas en la misión transcultural (agencias misioneras y centro\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/27ZSIJdBvFXo9sJv2v9tX6/86684f89523cedbbb1123acf3808ecac/doc-43_5.jpg\",\"width\":282,\"height\":195,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "71vrpSAG4dSOnotjAD6FRN",
    "publishedAt": "2026-09-03T02:32:33.848Z"
   },
   "slug": "ner-negocios-en-la-extension-del-reino",
@@ -10,6 +11,10 @@
   "description": "El ministerio NER tiene por objetivo servir a la iglesia del Señor y a sus organizaciones especialistas en la misión transcultural (agencias misioneras y centro",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/27ZSIJdBvFXo9sJv2v9tX6/86684f89523cedbbb1123acf3808ecac/doc-43_5.jpg",
    "width": 282,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:07.385Z\"},\"slug\":\"no-esperes-hacer-en-el-campo-lo-que-puedes-hacer\",\"title\":\"No esperes hacer en el campo lo que puedes hacer\",\"publishDate\":\"2012-09-01T00:08:00.000Z\",\"description\":\"Muchas veces, los llamados a misiones hablan de servir a Dios, pero no están dispuestos a empezar a servirle en su propia casa.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/c1oV7kaV1ZpRrRquhyECK/2a2d8b8be19c9e704256e108c3c7442a/doc-8_3.jpg\",\"width\":481,\"height\":254,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:07.385Z\"},\"slug\":\"no-esperes-hacer-en-el-campo-lo-que-puedes-hacer\",\"title\":\"No esperes hacer en el campo lo que puedes hacer\",\"publishDate\":\"2012-09-01T00:08:00.000Z\",\"description\":\"Muchas veces, los llamados a misiones hablan de servir a Dios, pero no están dispuestos a empezar a servirle en su propia casa.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4T4XjKO1MfMIyffdqotth8\"},\"slug\":\"/obstaculos-y-perseverancia\",\"title\":\"Obstáculos y Perseverancia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/c1oV7kaV1ZpRrRquhyECK/2a2d8b8be19c9e704256e108c3c7442a/doc-8_3.jpg\",\"width\":481,\"height\":254,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3lC79iCBdcZ9LsPJoROYJF",
    "publishedAt": "2026-11-09T10:11:07.385Z"
   },
   "slug": "no-esperes-hacer-en-el-campo-lo-que-puedes-hacer",
@@ -10,10 +11,6 @@
   "description": "Muchas veces, los llamados a misiones hablan de servir a Dios, pero no están dispuestos a empezar a servirle en su propia casa.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/obstaculos-y-perseverancia",
-   "title": "Obstáculos y Perseverancia"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/c1oV7kaV1ZpRrRquhyECK/2a2d8b8be19c9e704256e108c3c7442a/doc-8_3.jpg",
    "width": 481,
@@ -176,6 +173,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/obstaculos-y-perseverancia",
+   "title": "Obstáculos y Perseverancia"
   }
  }
 }

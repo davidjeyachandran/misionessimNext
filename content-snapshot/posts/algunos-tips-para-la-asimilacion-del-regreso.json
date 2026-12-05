@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:23.424Z\"},\"slug\":\"algunos-tips-para-la-asimilacion-del-regreso\",\"title\":\"Algunos tips para la asimilación del regreso\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Algunos tips para la asimilación del regreso\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41PdogJUgAlkC5FniXwkUa/5b416f3f6f188f0b94dbc8f70b451aaf/pexels-alex-green-5699456.jpg\",\"width\":6000,\"height\":4000,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "38aon0i95GmE2uxmR6Mf4P",
    "publishedAt": "2025-08-09T00:57:23.424Z"
   },
   "slug": "algunos-tips-para-la-asimilacion-del-regreso",
@@ -10,6 +11,10 @@
   "description": "Algunos tips para la asimilación del regreso",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/41PdogJUgAlkC5FniXwkUa/5b416f3f6f188f0b94dbc8f70b451aaf/pexels-alex-green-5699456.jpg",
    "width": 6000,
@@ -182,10 +187,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidado-integral-del-misionero",
-   "title": "Cuidado integral del misionero"
   }
  }
 }

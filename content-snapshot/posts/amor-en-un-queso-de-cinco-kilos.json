@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:57:31.393Z\"},\"slug\":\"amor-en-un-queso-de-cinco-kilos\",\"title\":\"Amor en un queso de cinco kilos\",\"publishDate\":\"2015-12-01T00:00:00.000Z\",\"description\":\"Siete mujeres, un hombre y seis ciudades en caminatas de oración: Pune, Bombay, Varanasi, Calcuta, Darjeeling, Kalimpong. En todas ellas visitamos obreros, llevamos valijas de regalos y algunos pedidos puntuales que nos hicieron. También incluía regalos y atenciones para obreros nacionales.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6nmgKQowmnj4awm2aBBDCi\"},\"slug\":\"/cuidado-integral-del-misionero\",\"title\":\"Cuidado integral del misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5KelTjiNfAUgZ2V92m3Oix/a9880f2f4cead7bf8b4d1aef6c746224/2015-12-CuidadoIntegralVAMOS-pdf.png\",\"width\":517,\"height\":380,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1pU1brCBLNOcAGYelZV97e",
    "publishedAt": "2025-08-09T00:57:31.393Z"
   },
   "slug": "amor-en-un-queso-de-cinco-kilos",
@@ -10,6 +11,10 @@
   "description": "Siete mujeres, un hombre y seis ciudades en caminatas de oración: Pune, Bombay, Varanasi, Calcuta, Darjeeling, Kalimpong. En todas ellas visitamos obreros, llevamos valijas de regalos y algunos pedidos puntuales que nos hicieron. También incluía regalos y atenciones para obreros nacionales.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidado-integral-del-misionero",
+   "title": "Cuidado integral del misionero"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5KelTjiNfAUgZ2V92m3Oix/a9880f2f4cead7bf8b4d1aef6c746224/2015-12-CuidadoIntegralVAMOS-pdf.png",
    "width": 517,
@@ -140,10 +145,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidado-integral-del-misionero",
-   "title": "Cuidado integral del misionero"
   }
  }
 }

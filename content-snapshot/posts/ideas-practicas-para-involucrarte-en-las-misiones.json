@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:22.484Z\"},\"slug\":\"ideas-practicas-para-involucrarte-en-las-misiones\",\"title\":\"Ideas prácticas para involucrarte en las misiones\",\"publishDate\":\"2011-02-01T00:06:00.000Z\",\"description\":\"• Puedes orar usando el libro Operación Mundo, un libro con diferentes motivos de oración alrededor del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ech9mThIHI0OTjJO3HBBX/3c8de75c03b702c2989bd6cd5fe0c01e/doc-6_8.jpg\",\"width\":352,\"height\":235,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:22.484Z\"},\"slug\":\"ideas-practicas-para-involucrarte-en-las-misiones\",\"title\":\"Ideas prácticas para involucrarte en las misiones\",\"publishDate\":\"2011-02-01T00:06:00.000Z\",\"description\":\"• Puedes orar usando el libro Operación Mundo, un libro con diferentes motivos de oración alrededor del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2ech9mThIHI0OTjJO3HBBX/3c8de75c03b702c2989bd6cd5fe0c01e/doc-6_8.jpg\",\"width\":352,\"height\":235,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4kheWmVuxR3egXEd7awVV2",
    "publishedAt": "2026-11-09T10:09:22.484Z"
   },
   "slug": "ideas-practicas-para-involucrarte-en-las-misiones",
@@ -10,6 +11,10 @@
   "description": "• Puedes orar usando el libro Operación Mundo, un libro con diferentes motivos de oración alrededor del mundo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/misiones-de-corto-plazo",
+   "title": "Misiones de corto plazo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2ech9mThIHI0OTjJO3HBBX/3c8de75c03b702c2989bd6cd5fe0c01e/doc-6_8.jpg",
    "width": 352,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-de-corto-plazo",
-   "title": "Misiones de corto plazo"
   }
  }
 }

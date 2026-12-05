@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-29T09:08:37.957Z\"},\"slug\":\"vives-lo-que-lees\",\"title\":\"¿Vives lo que lees?\",\"publishDate\":\"2014-05-01T00:09:00.000Z\",\"description\":\"Hoy en día, en nuestra Iberoamérica, contamos con libre acceso a la Palabra de Dios, ya sea de forma escrita o en audio e incluso en diferentes versiones.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3M6ABJ9nKraeU3tifPZNdU\"},\"slug\":\"persecucion\",\"title\":\"Persecución\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bgsRUdV2KTE10w2LKPEUi/1ed2d375e171678bed3ff6ae0b0e28f9/doc-9_3.jpg\",\"width\":253,\"height\":350,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1YrJW30N4WzB0WcryWZgwm",
    "publishedAt": "2026-10-29T09:08:37.957Z"
   },
   "slug": "vives-lo-que-lees",
@@ -10,6 +11,10 @@
   "description": "Hoy en día, en nuestra Iberoamérica, contamos con libre acceso a la Palabra de Dios, ya sea de forma escrita o en audio e incluso en diferentes versiones.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "persecucion",
+   "title": "Persecución"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/bgsRUdV2KTE10w2LKPEUi/1ed2d375e171678bed3ff6ae0b0e28f9/doc-9_3.jpg",
    "width": 253,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "persecucion",
-   "title": "Persecución"
   }
  }
 }

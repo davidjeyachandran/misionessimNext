@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:27.178Z\"},\"slug\":\"listos-para-la-cancha\",\"title\":\"Listos para la cancha\",\"publishDate\":\"2024-12-01T00:14:00.000Z\",\"description\":\"En los deportes, hay que tener un buen carácter y saber trabajar en equipo para ser el mejor en la cancha.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41B6OHJA08hWqy8W3WZMXa/1e3565fdb133bb428211ba52b292dba1/doc-14_3.jpg\",\"width\":1197,\"height\":832,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:27.178Z\"},\"slug\":\"listos-para-la-cancha\",\"title\":\"Listos para la cancha\",\"publishDate\":\"2024-12-01T00:14:00.000Z\",\"description\":\"En los deportes, hay que tener un buen carácter y saber trabajar en equipo para ser el mejor en la cancha.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41B6OHJA08hWqy8W3WZMXa/1e3565fdb133bb428211ba52b292dba1/doc-14_3.jpg\",\"width\":1197,\"height\":832,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "X6wWA085olnSu6waB9AVv",
    "publishedAt": "2026-09-09T11:15:27.178Z"
   },
   "slug": "listos-para-la-cancha",

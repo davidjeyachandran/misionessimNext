@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:16.592Z\"},\"slug\":\"todos-tenemos-algo-para-dar\",\"title\":\"Todos tenemos algo para dar\",\"publishDate\":\"2022-12-01T00:14:00.000Z\",\"description\":\"Aunque se piense que no hay nada para dar, hay mucho por hacer, tal como se aprende por el video “Un puñado de arroz”.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2EQAWI9eb1tX7NVWOUeLLY/29deeba54411276c63221f9e4d5e6853/doc-14_4.jpg\",\"width\":308,\"height\":320,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:16.592Z\"},\"slug\":\"todos-tenemos-algo-para-dar\",\"title\":\"Todos tenemos algo para dar\",\"publishDate\":\"2022-12-01T00:14:00.000Z\",\"description\":\"Aunque se piense que no hay nada para dar, hay mucho por hacer, tal como se aprende por el video “Un puñado de arroz”.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2EQAWI9eb1tX7NVWOUeLLY/29deeba54411276c63221f9e4d5e6853/doc-14_4.jpg\",\"width\":308,\"height\":320,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7EBlcmib6JxsplAFb1IH7d",
    "publishedAt": "2026-09-13T11:15:16.592Z"
   },
   "slug": "todos-tenemos-algo-para-dar",
@@ -10,6 +11,10 @@
   "description": "Aunque se piense que no hay nada para dar, hay mucho por hacer, tal como se aprende por el video “Un puñado de arroz”.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2EQAWI9eb1tX7NVWOUeLLY/29deeba54411276c63221f9e4d5e6853/doc-14_4.jpg",
    "width": 308,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:16.153Z\"},\"slug\":\"el-aprendizaje-de-idiomas-no-es-intravenoso\",\"title\":\"El aprendizaje de idiomas no es intravenoso\",\"publishDate\":\"2022-09-01T00:10:00.000Z\",\"description\":\"El aprendizaje de idiomas no se realiza por vía intravenosa, ni podemos simplemente, abrir nuestro cerebro y verterlo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aDuVqAHpgepOi6QQC7M51/ae6087c101041716a727dafcc11b28e4/doc-10_5.jpg\",\"width\":612,\"height\":465,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:16.153Z\"},\"slug\":\"el-aprendizaje-de-idiomas-no-es-intravenoso\",\"title\":\"El aprendizaje de idiomas no es intravenoso\",\"publishDate\":\"2022-09-01T00:10:00.000Z\",\"description\":\"El aprendizaje de idiomas no se realiza por vía intravenosa, ni podemos simplemente, abrir nuestro cerebro y verterlo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aDuVqAHpgepOi6QQC7M51/ae6087c101041716a727dafcc11b28e4/doc-10_5.jpg\",\"width\":612,\"height\":465,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7hViRwq6TgRoxhpQo2iv6M",
    "publishedAt": "2026-09-05T21:17:16.153Z"
   },
   "slug": "el-aprendizaje-de-idiomas-no-es-intravenoso",
@@ -10,6 +11,10 @@
   "description": "El aprendizaje de idiomas no se realiza por vía intravenosa, ni podemos simplemente, abrir nuestro cerebro y verterlo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1aDuVqAHpgepOi6QQC7M51/ae6087c101041716a727dafcc11b28e4/doc-10_5.jpg",
    "width": 612,
@@ -172,10 +177,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

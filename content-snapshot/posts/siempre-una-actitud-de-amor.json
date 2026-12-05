@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:59:00.180Z\"},\"slug\":\"siempre-una-actitud-de-amor\",\"title\":\"Siempre una actitud de amor\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"¿Cuál es la actitud que debe tomar la iglesia ante los adultos solteros que están entre ellos y que expresan su deseo de salir al campo?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6utEgB9xRH5udzMPzplpzz/29a28350e8648b23aa4e6876e08a4bdb/2016-04-SolteriaVAMOS-pdf.png\",\"width\":720,\"height\":513,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3O7q6qlS0WV2o5p31nnCXO",
    "publishedAt": "2025-08-09T00:59:00.180Z"
   },
   "slug": "siempre-una-actitud-de-amor",
@@ -10,6 +11,10 @@
   "description": "¿Cuál es la actitud que debe tomar la iglesia ante los adultos solteros que están entre ellos y que expresan su deseo de salir al campo?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria-un-regalo",
+   "title": "La soltería, un regalo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6utEgB9xRH5udzMPzplpzz/29a28350e8648b23aa4e6876e08a4bdb/2016-04-SolteriaVAMOS-pdf.png",
    "width": 720,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria-un-regalo",
-   "title": "La soltería, un regalo"
   }
  }
 }

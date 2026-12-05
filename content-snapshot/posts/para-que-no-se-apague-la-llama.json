@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:31.056Z\"},\"slug\":\"para-que-no-se-apague-la-llama\",\"title\":\"Para que no se apague la llama\",\"publishDate\":\"2024-06-01T00:30:00.000Z\",\"description\":\"En la conferencia misionera hubo testimonios misioneros impactantes. Se emocionaron con las fotos e historias.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"PSzJaFIl6YXsXXJ5DmUqP\"},\"slug\":\"conferencias-misioneras\",\"title\":\"Conferencias misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5lrrTuZKMDjNHkCooZlaAN/dbe35141755c258b58c6443f6ae57268/doc-30_3.jpg\",\"width\":859,\"height\":641,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7fg348xa1Yg12IIGEiExkw",
    "publishedAt": "2026-09-22T11:10:31.056Z"
   },
   "slug": "para-que-no-se-apague-la-llama",
@@ -10,6 +11,10 @@
   "description": "En la conferencia misionera hubo testimonios misioneros impactantes. Se emocionaron con las fotos e historias.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conferencias-misioneras",
+   "title": "Conferencias misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5lrrTuZKMDjNHkCooZlaAN/dbe35141755c258b58c6443f6ae57268/doc-30_3.jpg",
    "width": 859,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conferencias-misioneras",
-   "title": "Conferencias misioneras"
   }
  }
 }

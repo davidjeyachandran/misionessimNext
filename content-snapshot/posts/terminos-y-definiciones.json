@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:33.942Z\"},\"slug\":\"terminos-y-definiciones\",\"title\":\"Términos y definiciones\",\"publishDate\":\"2023-09-01T00:05:00.000Z\",\"description\":\"La Ventana 10/40 comprende una vasta región de países en donde el cristianismo aún no puede penetrar.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/BhZ3ddllT7XvlEpNPXH2k/bf75e74d4c51154675cb6548e782825c/doc-5_3.jpg\",\"width\":690,\"height\":460,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6r11NCx7QdLPaqanpbg7Zo",
    "publishedAt": "2026-09-13T11:15:33.942Z"
   },
   "slug": "terminos-y-definiciones",
@@ -10,6 +11,10 @@
   "description": "La Ventana 10/40 comprende una vasta región de países en donde el cristianismo aún no puede penetrar.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/BhZ3ddllT7XvlEpNPXH2k/bf75e74d4c51154675cb6548e782825c/doc-5_3.jpg",
    "width": 690,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

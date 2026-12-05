@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:58:49.196Z\"},\"slug\":\"las-luchas-para-los-misioneros-solteros-en-el-campo\",\"title\":\"Las luchas para los misioneros solteros en el campo\",\"publishDate\":\"2016-04-01T00:00:00.000Z\",\"description\":\"A continuación una lista de cuestiones que deben ser reconocidas y manejadas por todos o casi todos los solteros en el servicio misionero\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4bGNConK7CsqGwaFWiUwj\"},\"slug\":\"/la-solteria-un-regalo\",\"title\":\"La soltería, un regalo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3BdNKr68VX95wq6zA1ZQvC/de3fa7648e66b067882d40f196006ee5/pexels-tatiana-syrikova-3932702.jpg\",\"width\":5294,\"height\":3529,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "PlYSbdTMTQGZoixghQ9vJ",
    "publishedAt": "2025-08-09T00:58:49.196Z"
   },
   "slug": "las-luchas-para-los-misioneros-solteros-en-el-campo",
@@ -10,6 +11,10 @@
   "description": "A continuación una lista de cuestiones que deben ser reconocidas y manejadas por todos o casi todos los solteros en el servicio misionero",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria-un-regalo",
+   "title": "La soltería, un regalo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3BdNKr68VX95wq6zA1ZQvC/de3fa7648e66b067882d40f196006ee5/pexels-tatiana-syrikova-3932702.jpg",
    "width": 5294,
@@ -422,10 +427,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria-un-regalo",
-   "title": "La soltería, un regalo"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:35.786Z\"},\"slug\":\"un-desafio-por-cumplir\",\"title\":\"Un desafío por cumplir\",\"publishDate\":\"2010-05-01T00:01:00.000Z\",\"description\":\"En el año 1995 viajaron a Cochabamba, Bolivia como parte de su formación misionera en el seminario bíblico.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3gkthRDRgy5ZcMScDsskmp/246363040398e31866ffba5a8f6001ae/doc-1_4.jpg\",\"width\":222,\"height\":169,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:35.786Z\"},\"slug\":\"un-desafio-por-cumplir\",\"title\":\"Un desafío por cumplir\",\"publishDate\":\"2010-05-01T00:01:00.000Z\",\"description\":\"En el año 1995 viajaron a Cochabamba, Bolivia como parte de su formación misionera en el seminario bíblico.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3gkthRDRgy5ZcMScDsskmp/246363040398e31866ffba5a8f6001ae/doc-1_4.jpg\",\"width\":222,\"height\":169,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1lsuc6SVvYacTB3y66ZItZ",
    "publishedAt": "2026-11-09T10:08:35.786Z"
   },
   "slug": "un-desafio-por-cumplir",
@@ -10,6 +11,10 @@
   "description": "En el año 1995 viajaron a Cochabamba, Bolivia como parte de su formación misionera en el seminario bíblico.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3gkthRDRgy5ZcMScDsskmp/246363040398e31866ffba5a8f6001ae/doc-1_4.jpg",
    "width": 222,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-llamado",
-   "title": "El Llamado"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:52:54.330Z\"},\"slug\":\"una-taza-de-cafe-un-mensaje-y-algo-mas\",\"title\":\"Una taza de café, un mensaje y algo más…\",\"publishDate\":\"2014-08-01T00:00:00.000Z\",\"description\":\"Hace cinco años, el misionero mexicano Mauricio Salazar y su equipo, abrieron las puertas de “El Faro”, una cafetería que cada mes atrae a miles de personas a escuchar de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3qPPHok45zLqqTyww61KE4\"},\"slug\":\"/evangelismo-creativo\",\"title\":\"Evangelismo Creativo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54BKBYFoJeefgGNVMAOnwf/61dcdc8e24a3c0baeb381558f54a0400/2014-08-CreatividadVAMOS-pdf.png\",\"width\":669,\"height\":435,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5JnlBiNlZYDJh6jQZ1fInV",
    "publishedAt": "2025-08-09T00:52:54.330Z"
   },
   "slug": "una-taza-de-cafe-un-mensaje-y-algo-mas",
@@ -10,6 +11,10 @@
   "description": "Hace cinco años, el misionero mexicano Mauricio Salazar y su equipo, abrieron las puertas de “El Faro”, una cafetería que cada mes atrae a miles de personas a escuchar de Cristo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/evangelismo-creativo",
+   "title": "Evangelismo Creativo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/54BKBYFoJeefgGNVMAOnwf/61dcdc8e24a3c0baeb381558f54a0400/2014-08-CreatividadVAMOS-pdf.png",
    "width": 669,
@@ -140,10 +145,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/evangelismo-creativo",
-   "title": "Evangelismo Creativo"
   }
  }
 }

@@ -1,8 +1,9 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:59.447Z\"},\"revista\":null,\"slug\":\"el-nuevo-obrero-iberoamericano\",\"title\":\"El “nuevo obrero” iberoamericano\",\"publishDate\":\"2024-06-25T16:20:20.000Z\",\"description\":\"¿Cuál es el perfil del misionero iberoamericano que se necesita hoy, para llevar el Evangelio a los no alcanzados? En general, nuestros candidatos/ misioneros deben: Usar el idioma local: Muchos de los obreros no se comunican adecuadamente en el lenguaje de la gente local. Como resultado, se quedan cortos por su dificultad de comunicarse en\",\"categories\":[\"Capacitación\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1O87Pa8L5zW6nB1Sliv6WS/4b5fcfa7b4fb7c7350ee3d8e36139eeb/el-nuevo-obrero-iberoamericano.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-30T22:46:06.424Z\"},\"revista\":null,\"slug\":\"el-nuevo-obrero-iberoamericano\",\"title\":\"El “nuevo obrero” iberoamericano\",\"publishDate\":\"2024-06-25T16:20:20.000Z\",\"description\":\"¿Cuál es el perfil del misionero iberoamericano que se necesita hoy, para llevar el Evangelio a los no alcanzados? En general, nuestros candidatos/ misioneros deben: Usar el idioma local: Muchos de los obreros no se comunican adecuadamente en el lenguaje de la gente local. Como resultado, se quedan cortos por su dificultad de comunicarse en\",\"categories\":[\"Capacitación\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1O87Pa8L5zW6nB1Sliv6WS/4b5fcfa7b4fb7c7350ee3d8e36139eeb/el-nuevo-obrero-iberoamericano.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
-   "publishedAt": "2026-08-15T07:15:59.447Z"
+   "id": "8knHLWhne9jfxja5n06Jt",
+   "publishedAt": "2026-11-30T22:46:06.424Z"
   },
   "revista": null,
   "slug": "el-nuevo-obrero-iberoamericano",
@@ -352,13 +353,13 @@
        {
         "nodeType": "hyperlink",
         "data": {
-         "uri": "/sites/default/files/magazinefiles/nuevo_obrero_v8_.pd"
+         "uri": "/sites/default/files/magazinefiles/nuevo_obrero_v8_.pdf"
         },
         "content": [
          {
           "nodeType": "text",
           "data": {},
-          "value": "https://misionessim.org/sites/default/files/magazinefiles/nuevo_obrero_v8_.pd",
+          "value": "https://misionessim.org/sites/default/files/magazinefiles/nuevo_obrero_v8_.pdf",
           "marks": []
          }
         ]

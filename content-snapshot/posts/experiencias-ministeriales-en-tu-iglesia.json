@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:29.854Z\"},\"slug\":\"experiencias-ministeriales-en-tu-iglesia\",\"title\":\"Experiencias ministeriales en tu iglesia\",\"publishDate\":\"2013-01-01T00:05:00.000Z\",\"description\":\"El misionero Eldon Porter que trabaja en alianzas para varias organizaciones como COMIBAM, Misio Nexus, dice que es un error pensar que recién cuando llegues al\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11kVcuD79a43WQzcNRu7bo/8da41a31137e44aca3f497e7f8868f12/doc-5_3.jpg\",\"width\":640,\"height\":480,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:29.854Z\"},\"slug\":\"experiencias-ministeriales-en-tu-iglesia\",\"title\":\"Experiencias ministeriales en tu iglesia\",\"publishDate\":\"2013-01-01T00:05:00.000Z\",\"description\":\"El misionero Eldon Porter que trabaja en alianzas para varias organizaciones como COMIBAM, Misio Nexus, dice que es un error pensar que recién cuando llegues al\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/11kVcuD79a43WQzcNRu7bo/8da41a31137e44aca3f497e7f8868f12/doc-5_3.jpg\",\"width\":640,\"height\":480,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4gVJLnUMAt7atzSjrxHUgE",
    "publishedAt": "2026-11-09T10:11:29.854Z"
   },
   "slug": "experiencias-ministeriales-en-tu-iglesia",
@@ -10,6 +11,10 @@
   "description": "El misionero Eldon Porter que trabaja en alianzas para varias organizaciones como COMIBAM, Misio Nexus, dice que es un error pensar que recién cuando llegues al",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/antes-de-ir",
+   "title": "Antes de Ir"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/11kVcuD79a43WQzcNRu7bo/8da41a31137e44aca3f497e7f8868f12/doc-5_3.jpg",
    "width": 640,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/antes-de-ir",
-   "title": "Antes de Ir"
   }
  }
 }

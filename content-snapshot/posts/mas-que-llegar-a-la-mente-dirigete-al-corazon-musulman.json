@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:36.193Z\"},\"slug\":\"mas-que-llegar-a-la-mente-dirigete-al-corazon-musulman\",\"title\":\"Más que llegar a la mente, dirígete al corazón musulmán\",\"publishDate\":\"2021-10-28T00:00:00.000Z\",\"description\":\"Nací en una familia con 2 culturas, mi mamá era católica y mi papá, musulmán. En mi vida siempre hubo conflicto de creencias, tenía 10 años y a esa edad sabía que la religión no era la solución, conocía muy poco de Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/115whtNE3KmU5YPAOlLUcC/31e0c838aab0f0e3536fd0ae8e607560/screenshot_2021-10-28_at_15-41-36_apolgeticavamosoct21_pdf.png\",\"width\":224,\"height\":259,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:36.193Z\"},\"slug\":\"mas-que-llegar-a-la-mente-dirigete-al-corazon-musulman\",\"title\":\"Más que llegar a la mente, dirígete al corazón musulmán\",\"publishDate\":\"2021-10-28T00:00:00.000Z\",\"description\":\"Nací en una familia con 2 culturas, mi mamá era católica y mi papá, musulmán. En mi vida siempre hubo conflicto de creencias, tenía 10 años y a esa edad sabía que la religión no era la solución, conocía muy poco de Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/115whtNE3KmU5YPAOlLUcC/31e0c838aab0f0e3536fd0ae8e607560/screenshot_2021-10-28_at_15-41-36_apolgeticavamosoct21_pdf.png\",\"width\":224,\"height\":259,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "9ol6luAYTClchq1zTdQQz",
    "publishedAt": "2025-08-08T23:37:36.193Z"
   },
   "slug": "mas-que-llegar-a-la-mente-dirigete-al-corazon-musulman",
@@ -10,6 +11,10 @@
   "description": "Nací en una familia con 2 culturas, mi mamá era católica y mi papá, musulmán. En mi vida siempre hubo conflicto de creencias, tenía 10 años y a esa edad sabía que la religión no era la solución, conocía muy poco de Jesús.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/115whtNE3KmU5YPAOlLUcC/31e0c838aab0f0e3536fd0ae8e607560/screenshot_2021-10-28_at_15-41-36_apolgeticavamosoct21_pdf.png",
    "width": 224,
@@ -104,10 +109,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

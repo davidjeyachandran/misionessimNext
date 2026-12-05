@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:51.074Z\"},\"slug\":\"latinos-musulmanes\",\"title\":\"Latinos musulmanes\",\"publishDate\":\"2015-02-01T00:20:00.000Z\",\"description\":\"• Son todos aquellos latinos convertidos al Islam, ya sean en los Estados Unidos, Europa, América Central o América del Sur.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3gEIks52pc6W1iaxentdVO\"},\"slug\":\"/conociendo-el-mundo-musulman\",\"title\":\"Conociendo el Mundo Musulmán\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7hTvHihvfjuMjEOYDL9foY/563873aecb4e0e257b54675139f8ace0/doc-20_2.png\",\"width\":468,\"height\":318,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4GxeA0zVZGddleDVeKXnY4",
    "publishedAt": "2026-11-09T10:12:51.074Z"
   },
   "slug": "latinos-musulmanes",
@@ -10,6 +11,10 @@
   "description": "• Son todos aquellos latinos convertidos al Islam, ya sean en los Estados Unidos, Europa, América Central o América del Sur.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conociendo-el-mundo-musulman",
+   "title": "Conociendo el Mundo Musulmán"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7hTvHihvfjuMjEOYDL9foY/563873aecb4e0e257b54675139f8ace0/doc-20_2.png",
    "width": 468,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conociendo-el-mundo-musulman",
-   "title": "Conociendo el Mundo Musulmán"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:23.583Z\"},\"slug\":\"como-descubrir-el-adn-de-un-equipo\",\"title\":\"¿Cómo descubrir el ADN de un equipo?\",\"publishDate\":\"2020-01-28T16:54:36.000Z\",\"description\":\"¿Qué necesitamos para sacar el máximo potencial que hay en el ADN del equipo que reside dentro de un grupo particular de personas? Aquí hay tres rasgos que continuamente debemos animar, examinar y desarrollar para extraer lo mejor que un equipo tiene para ofrecer. 1.Una profunda confianza: Los equipos colaboran La confianza quizá sea el\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"En el campo\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7kRWREpp4Qwh1X3A5YEXvc/dcff07af11ffb2bd64911b7a3151bbce/como-descubrir-el-adn-de-un-equipo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:23.583Z\"},\"slug\":\"como-descubrir-el-adn-de-un-equipo\",\"title\":\"¿Cómo descubrir el ADN de un equipo?\",\"publishDate\":\"2020-01-28T16:54:36.000Z\",\"description\":\"¿Qué necesitamos para sacar el máximo potencial que hay en el ADN del equipo que reside dentro de un grupo particular de personas? Aquí hay tres rasgos que continuamente debemos animar, examinar y desarrollar para extraer lo mejor que un equipo tiene para ofrecer. 1.Una profunda confianza: Los equipos colaboran La confianza quizá sea el\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"En el campo\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7kRWREpp4Qwh1X3A5YEXvc/dcff07af11ffb2bd64911b7a3151bbce/como-descubrir-el-adn-de-un-equipo.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6453cqaeqzul6m97OSrynI",
    "publishedAt": "2026-08-15T07:14:23.583Z"
   },
   "slug": "como-descubrir-el-adn-de-un-equipo",
@@ -15,6 +16,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7kRWREpp4Qwh1X3A5YEXvc/dcff07af11ffb2bd64911b7a3151bbce/como-descubrir-el-adn-de-un-equipo.jpg",
    "width": 1280,
@@ -527,10 +532,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

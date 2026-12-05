@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:11.916Z\"},\"slug\":\"la-generosidad-nos-destaca\",\"title\":\"La generosidad nos destaca\",\"publishDate\":\"2022-12-01T00:06:00.000Z\",\"description\":\"La primera parte de Éxodo 35 hace una referencia a la generosidad de corazón, algo que desde el discipulado debería transmitirse en la congregación.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6qDL9wmBdLP30a86VG8q9M/d2463003a19b57f85449002e0ee165e1/doc-6_4.jpg\",\"width\":480,\"height\":396,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:11.916Z\"},\"slug\":\"la-generosidad-nos-destaca\",\"title\":\"La generosidad nos destaca\",\"publishDate\":\"2022-12-01T00:06:00.000Z\",\"description\":\"La primera parte de Éxodo 35 hace una referencia a la generosidad de corazón, algo que desde el discipulado debería transmitirse en la congregación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6qDL9wmBdLP30a86VG8q9M/d2463003a19b57f85449002e0ee165e1/doc-6_4.jpg\",\"width\":480,\"height\":396,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2HxAekiRSNEzDhVdEy2OFZ",
    "publishedAt": "2026-09-13T11:15:11.916Z"
   },
   "slug": "la-generosidad-nos-destaca",
@@ -10,6 +11,10 @@
   "description": "La primera parte de Éxodo 35 hace una referencia a la generosidad de corazón, algo que desde el discipulado debería transmitirse en la congregación.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6qDL9wmBdLP30a86VG8q9M/d2463003a19b57f85449002e0ee165e1/doc-6_4.jpg",
    "width": 480,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

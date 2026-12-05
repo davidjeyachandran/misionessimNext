@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:20.349Z\"},\"slug\":\"seamos-uno-para-que-el-mundo-crea\",\"title\":\"Seamos uno para que el mundo crea\",\"publishDate\":\"2020-01-28T17:04:18.000Z\",\"description\":\"Parte del trabajo en equipo no solo sucede en el campo misionero, sino también de manera local con las iglesias y los pastores que los envían. “En la oración intercesora de Cristo en Juan 17:21, vemos los deseos de Su corazón en relación a la unidad visible de Su pueblo y el efecto que producirá\",\"categories\":[\"conferencia misionera\",\"Cuidado integral\",\"Iglesia, pastores y líderes\",\"Llamado\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2fitv5OuAOFQIprobyAYK1/ac67bb5441d823d6d8f544b1c4034cd5/seamos-uno-para-que-el-mundo-crea.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:20.349Z\"},\"slug\":\"seamos-uno-para-que-el-mundo-crea\",\"title\":\"Seamos uno para que el mundo crea\",\"publishDate\":\"2020-01-28T17:04:18.000Z\",\"description\":\"Parte del trabajo en equipo no solo sucede en el campo misionero, sino también de manera local con las iglesias y los pastores que los envían. “En la oración intercesora de Cristo en Juan 17:21, vemos los deseos de Su corazón en relación a la unidad visible de Su pueblo y el efecto que producirá\",\"categories\":[\"conferencia misionera\",\"Cuidado integral\",\"Iglesia, pastores y líderes\",\"Llamado\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2fitv5OuAOFQIprobyAYK1/ac67bb5441d823d6d8f544b1c4034cd5/seamos-uno-para-que-el-mundo-crea.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2akxrfcnqe0oF3dGHqryOt",
    "publishedAt": "2026-08-15T07:19:20.349Z"
   },
   "slug": "seamos-uno-para-que-el-mundo-crea",
@@ -16,6 +17,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2fitv5OuAOFQIprobyAYK1/ac67bb5441d823d6d8f544b1c4034cd5/seamos-uno-para-que-el-mundo-crea.jpg",
    "width": 1280,
@@ -138,10 +143,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:18.319Z\"},\"slug\":\"no-siempre-la-oracion-de-un-pecador\",\"title\":\"No siempre la oración de un pecador\",\"publishDate\":\"2022-06-02T00:19:00.000Z\",\"description\":\"En muchos casos, caminas junto a ellos y están llegando a la fe. Comienzan a creer en su corazón, y los estamos discipulado en el pleno conocimiento de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MRzyVP9CMvX18ZXSLOIMB/eff6b8f753f5a494aab793064b521195/doc-19_6.jpg\",\"width\":406,\"height\":271,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:18.319Z\"},\"slug\":\"no-siempre-la-oracion-de-un-pecador\",\"title\":\"No siempre la oración de un pecador\",\"publishDate\":\"2022-06-02T00:19:00.000Z\",\"description\":\"En muchos casos, caminas junto a ellos y están llegando a la fe. Comienzan a creer en su corazón, y los estamos discipulado en el pleno conocimiento de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/MRzyVP9CMvX18ZXSLOIMB/eff6b8f753f5a494aab793064b521195/doc-19_6.jpg\",\"width\":406,\"height\":271,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3aTe2AA197n2W8T25DZ6KU",
    "publishedAt": "2026-09-03T02:32:18.319Z"
   },
   "slug": "no-siempre-la-oracion-de-un-pecador",
@@ -10,6 +11,10 @@
   "description": "En muchos casos, caminas junto a ellos y están llegando a la fe. Comienzan a creer en su corazón, y los estamos discipulado en el pleno conocimiento de Cristo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/MRzyVP9CMvX18ZXSLOIMB/eff6b8f753f5a494aab793064b521195/doc-19_6.jpg",
    "width": 406,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

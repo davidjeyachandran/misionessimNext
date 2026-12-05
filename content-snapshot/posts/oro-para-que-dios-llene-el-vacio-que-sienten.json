@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:33.689Z\"},\"slug\":\"oro-para-que-dios-llene-el-vacio-que-sienten\",\"title\":\"Oro para que Dios llene el vacío que sienten\",\"publishDate\":\"2020-01-27T17:24:28.000Z\",\"description\":\"Siento nostalgia por dejarlos. No es fácil despegarse de la familia. Por ahora me voy un mes, pero sé que vendrá el momento en que partiré por largo tiempo y será más fuerte separarnos. Oro y pido al Señor que los cuide, que se encargue de ellos, de su salud, de llenar el vacío que\",\"categories\":[\"Familia\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1nKGlnwujhHAq0oqWMIQov/acc99bc79a4c7827d6d1ba77b3d9234d/oro-para-que-dios-llene-el-vacio-que-sienten.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:33.689Z\"},\"slug\":\"oro-para-que-dios-llene-el-vacio-que-sienten\",\"title\":\"Oro para que Dios llene el vacío que sienten\",\"publishDate\":\"2020-01-27T17:24:28.000Z\",\"description\":\"Siento nostalgia por dejarlos. No es fácil despegarse de la familia. Por ahora me voy un mes, pero sé que vendrá el momento en que partiré por largo tiempo y será más fuerte separarnos. Oro y pido al Señor que los cuide, que se encargue de ellos, de su salud, de llenar el vacío que\",\"categories\":[\"Familia\",\"Vida espiritual\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1nKGlnwujhHAq0oqWMIQov/acc99bc79a4c7827d6d1ba77b3d9234d/oro-para-que-dios-llene-el-vacio-que-sienten.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4mYiifiI5R3bmqyoTJoNSQ",
    "publishedAt": "2026-08-15T07:18:33.689Z"
   },
   "slug": "oro-para-que-dios-llene-el-vacio-que-sienten",
@@ -13,6 +14,10 @@
    "Vida espiritual"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1nKGlnwujhHAq0oqWMIQov/acc99bc79a4c7827d6d1ba77b3d9234d/oro-para-que-dios-llene-el-vacio-que-sienten.jpg",
    "width": 1279,
@@ -143,10 +148,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

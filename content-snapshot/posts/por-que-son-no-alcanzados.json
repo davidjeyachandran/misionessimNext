@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:41:32.140Z\"},\"slug\":\"por-que-son-no-alcanzados\",\"title\":\"¿Por qué son No alcanzados?\",\"publishDate\":\"2023-06-01T00:00:00.000Z\",\"description\":\"¿Alguna vez has pensado por qué los no alcanzados son llamados así?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/12bzCAJiWstXazzGOg2C9k/c5d7f38b17d4a0a66d66e55da5d3a390/noalcanzadosvamossep23-pdf.png\",\"width\":514,\"height\":541,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5WeFqZq4UTJpOOCU5t4qPy",
    "publishedAt": "2025-08-08T23:41:32.140Z"
   },
   "slug": "por-que-son-no-alcanzados",
@@ -10,6 +11,10 @@
   "description": "¿Alguna vez has pensado por qué los no alcanzados son llamados así?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/12bzCAJiWstXazzGOg2C9k/c5d7f38b17d4a0a66d66e55da5d3a390/noalcanzadosvamossep23-pdf.png",
    "width": 514,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

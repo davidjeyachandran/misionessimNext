@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:56.179Z\"},\"slug\":\"las-3-cs-para-seguir-su-voluntad\",\"title\":\"Las 3 Cs para seguir Su voluntad\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Las 3 Cs para seguir Su voluntad\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6eaBMcSxBz4NeZNKaxCyUQ/0a2bd9fa0b4a0784072dfe758f175d81/praying-2179326_1920.jpg\",\"width\":1920,\"height\":1281,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/las-3-cs-para-seguir-su-voluntad\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:26:56.179Z\"},\"slug\":\"las-3-cs-para-seguir-su-voluntad\",\"title\":\"Las 3 Cs para seguir Su voluntad\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Las 3 Cs para seguir Su voluntad\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6eaBMcSxBz4NeZNKaxCyUQ/0a2bd9fa0b4a0784072dfe758f175d81/praying-2179326_1920.jpg\",\"width\":1920,\"height\":1281,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/las-3-cs-para-seguir-su-voluntad\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "4T1I3F6v63je4fvXiySfUG",
    "publishedAt": "2025-08-08T23:26:56.179Z"
   },
   "slug": "las-3-cs-para-seguir-su-voluntad",
@@ -10,6 +11,10 @@
   "description": "Las 3 Cs para seguir Su voluntad",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6eaBMcSxBz4NeZNKaxCyUQ/0a2bd9fa0b4a0784072dfe758f175d81/praying-2179326_1920.jpg",
    "width": 1920,
@@ -125,10 +130,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
   }
  }
 }

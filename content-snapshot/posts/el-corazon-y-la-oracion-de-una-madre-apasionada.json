@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:39.927Z\"},\"slug\":\"el-corazon-y-la-oracion-de-una-madre-apasionada\",\"title\":\"El corazón y la oración de una madre apasionada\",\"publishDate\":\"2020-01-28T17:06:20.000Z\",\"description\":\"Convencida y convincente. La vida de Margaret Gowans, una fiel mujer que fue llevada por el amor de Cristo hacia los no alcanzados, es el prefacio de la historia de SIM. Rowland Bingham oraba por el lugar a dónde Dios lo llevaría a servir, y en una conversación con Margaret, escuchó la respuesta a sus\",\"categories\":[\"Capacitación\",\"Llamado\",\"Oración\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4B1YjnGnkepzizTQNt36ex/202b55016a0431e508108dd8c96acb07/el-corazon-y-la-oracion-de-una-madre-apasionada.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:39.927Z\"},\"slug\":\"el-corazon-y-la-oracion-de-una-madre-apasionada\",\"title\":\"El corazón y la oración de una madre apasionada\",\"publishDate\":\"2020-01-28T17:06:20.000Z\",\"description\":\"Convencida y convincente. La vida de Margaret Gowans, una fiel mujer que fue llevada por el amor de Cristo hacia los no alcanzados, es el prefacio de la historia de SIM. Rowland Bingham oraba por el lugar a dónde Dios lo llevaría a servir, y en una conversación con Margaret, escuchó la respuesta a sus\",\"categories\":[\"Capacitación\",\"Llamado\",\"Oración\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5EVvfUnmZU38kzdvobANb3\"},\"slug\":\"/aniversario-de-sim\",\"title\":\"Aniversario de SIM\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4B1YjnGnkepzizTQNt36ex/202b55016a0431e508108dd8c96acb07/el-corazon-y-la-oracion-de-una-madre-apasionada.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "F9r0HfCHhPDV06ixqbBnN",
    "publishedAt": "2026-08-15T07:15:39.927Z"
   },
   "slug": "el-corazon-y-la-oracion-de-una-madre-apasionada",
@@ -14,6 +15,10 @@
    "Oración"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/aniversario-de-sim",
+   "title": "Aniversario de SIM"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4B1YjnGnkepzizTQNt36ex/202b55016a0431e508108dd8c96acb07/el-corazon-y-la-oracion-de-una-madre-apasionada.jpg",
    "width": 1279,
@@ -402,10 +407,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/aniversario-de-sim",
-   "title": "Aniversario de SIM"
   }
  }
 }

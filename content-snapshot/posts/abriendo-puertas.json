@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:30.946Z\"},\"slug\":\"abriendo-puertas\",\"title\":\"Abriendo puertas\",\"publishDate\":\"2011-05-01T00:02:00.000Z\",\"description\":\"David Bronkema, Director del Programa Internacional de Desarrollo de la Universidad de Eastern.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MkENV7RVnqhwocOBqYBug/f0624a64aecb3e6de555e2bea8e36f0b/doc-2_5.jpg\",\"width\":203,\"height\":135,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:30.946Z\"},\"slug\":\"abriendo-puertas\",\"title\":\"Abriendo puertas\",\"publishDate\":\"2011-05-01T00:02:00.000Z\",\"description\":\"David Bronkema, Director del Programa Internacional de Desarrollo de la Universidad de Eastern.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4MkENV7RVnqhwocOBqYBug/f0624a64aecb3e6de555e2bea8e36f0b/doc-2_5.jpg\",\"width\":203,\"height\":135,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3WnbfwUuxKvTHgDo8sfRse",
    "publishedAt": "2026-11-09T10:09:30.946Z"
   },
   "slug": "abriendo-puertas",
@@ -10,6 +11,10 @@
   "description": "David Bronkema, Director del Programa Internacional de Desarrollo de la Universidad de Eastern.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4MkENV7RVnqhwocOBqYBug/f0624a64aecb3e6de555e2bea8e36f0b/doc-2_5.jpg",
    "width": 203,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocio-como-mision",
-   "title": "Negocio como mision"
   }
  }
 }

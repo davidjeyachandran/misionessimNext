@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.404Z\"},\"slug\":\"tienes-un-plan\",\"title\":\"¿Tienes un plan?\",\"publishDate\":\"2013-02-01T00:06:00.000Z\",\"description\":\"Planifica y conversa cómo manejarás situaciones de emergencia, si habrá un presupuesto en estos casos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1r70sfPbobIgrgY0DbAnC4/45aa00b69f1f76033798b4ce95afce0b/doc-6_2.jpg\",\"width\":256,\"height\":386,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.404Z\"},\"slug\":\"tienes-un-plan\",\"title\":\"¿Tienes un plan?\",\"publishDate\":\"2013-02-01T00:06:00.000Z\",\"description\":\"Planifica y conversa cómo manejarás situaciones de emergencia, si habrá un presupuesto en estos casos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1r70sfPbobIgrgY0DbAnC4/45aa00b69f1f76033798b4ce95afce0b/doc-6_2.jpg\",\"width\":256,\"height\":386,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2RGrnqRS1fJgxz74h3oJdb",
    "publishedAt": "2026-11-21T07:52:25.404Z"
   },
   "slug": "tienes-un-plan",

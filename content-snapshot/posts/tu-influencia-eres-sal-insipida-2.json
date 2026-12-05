@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:45.498Z\"},\"slug\":\"tu-influencia-eres-sal-insipida-2\",\"title\":\"Tu Influencia en el Mundo: ¿Sal que Transforma o Insípida?\",\"publishDate\":\"2024-06-19T20:49:37.000Z\",\"description\":\"Los cristianos somos la luz del mundo, la sal de la tierra (Mt 5:13-16) no podemos hacernos insípidos, no podemos dejarnos pisotear por la distorsión de la desinformación.\",\"categories\":[\"Iglesia\",\"Medios digitales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6RCXXpmVyUgVXxU5iEuM63/35bee074101300202327c007197c196b/tu-influencia-eres-sal-insipida-2.jpg\",\"width\":2000,\"height\":1333,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7aBOnaqRMdtZF0BCHo4aju",
    "publishedAt": "2026-08-15T07:19:45.498Z"
   },
   "slug": "tu-influencia-eres-sal-insipida-2",
@@ -13,6 +14,10 @@
    "Medios digitales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6RCXXpmVyUgVXxU5iEuM63/35bee074101300202327c007197c196b/tu-influencia-eres-sal-insipida-2.jpg",
    "width": 2000,
@@ -120,10 +125,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

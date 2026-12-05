@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:17.514Z\"},\"slug\":\"todos-somos-parte-de-la-tarea\",\"title\":\"Todos somos parte de la tarea\",\"publishDate\":\"2012-11-01T00:02:00.000Z\",\"description\":\"Nosotros, la iglesia, somos llamados a cumplir la gran tarea misionera en toda la tierra y es un enorme privilegio ser considerados por el mismo Señor, y ser pa\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3w1gkm58aUaDRbGR38yKGJ/aa605fdea61b3f1ad3e41c9452e91b46/doc-2_4.jpg\",\"width\":563,\"height\":382,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:17.514Z\"},\"slug\":\"todos-somos-parte-de-la-tarea\",\"title\":\"Todos somos parte de la tarea\",\"publishDate\":\"2012-11-01T00:02:00.000Z\",\"description\":\"Nosotros, la iglesia, somos llamados a cumplir la gran tarea misionera en toda la tierra y es un enorme privilegio ser considerados por el mismo Señor, y ser pa\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6yvR4x2y6CP63FmwUksno5\"},\"slug\":\"/involucrar-tu-iglesia\",\"title\":\"Involucrar a tu iglesia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3w1gkm58aUaDRbGR38yKGJ/aa605fdea61b3f1ad3e41c9452e91b46/doc-2_4.jpg\",\"width\":563,\"height\":382,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6XVEsRyD5IymWyVS8nEVn4",
    "publishedAt": "2026-11-09T10:11:17.514Z"
   },
   "slug": "todos-somos-parte-de-la-tarea",
@@ -10,6 +11,10 @@
   "description": "Nosotros, la iglesia, somos llamados a cumplir la gran tarea misionera en toda la tierra y es un enorme privilegio ser considerados por el mismo Señor, y ser pa",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/involucrar-tu-iglesia",
+   "title": "Involucrar a tu iglesia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3w1gkm58aUaDRbGR38yKGJ/aa605fdea61b3f1ad3e41c9452e91b46/doc-2_4.jpg",
    "width": 563,
@@ -52,10 +57,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/involucrar-tu-iglesia",
-   "title": "Involucrar a tu iglesia"
   }
  }
 }

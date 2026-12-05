@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:27.256Z\"},\"slug\":\"no-hay-limitacion-para-servir-al-senor\",\"title\":\"No hay limitación para servir al Señor\",\"publishDate\":\"2010-03-01T00:03:00.000Z\",\"description\":\"La Familia Arrunátegui sirve en la sierra del Perú, en Quillabamba. Vienen trabajando junto a una naciente iglesia con la misión Alianza.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1LSYoRRBMFH9zqMSEvsbdf/08b3c5b26aa1c09bff5bbfdadcc7c4d7/doc-3_3.jpg\",\"width\":171,\"height\":235,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:27.256Z\"},\"slug\":\"no-hay-limitacion-para-servir-al-senor\",\"title\":\"No hay limitación para servir al Señor\",\"publishDate\":\"2010-03-01T00:03:00.000Z\",\"description\":\"La Familia Arrunátegui sirve en la sierra del Perú, en Quillabamba. Vienen trabajando junto a una naciente iglesia con la misión Alianza.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1LSYoRRBMFH9zqMSEvsbdf/08b3c5b26aa1c09bff5bbfdadcc7c4d7/doc-3_3.jpg\",\"width\":171,\"height\":235,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4LQB3HNgxiDJgTMFPlNmuZ",
    "publishedAt": "2026-11-09T10:08:27.256Z"
   },
   "slug": "no-hay-limitacion-para-servir-al-senor",
@@ -10,6 +11,10 @@
   "description": "La Familia Arrunátegui sirve en la sierra del Perú, en Quillabamba. Vienen trabajando junto a una naciente iglesia con la misión Alianza.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1LSYoRRBMFH9zqMSEvsbdf/08b3c5b26aa1c09bff5bbfdadcc7c4d7/doc-3_3.jpg",
    "width": 171,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familia-en-misiones",
-   "title": "Familia en Misiones"
   }
  }
 }

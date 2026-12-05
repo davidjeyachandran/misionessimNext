@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:54.920Z\"},\"slug\":\"reconciliacion-para-myanmar\",\"title\":\"Reconciliación para Myanmar\",\"publishDate\":\"2013-06-01T00:08:00.000Z\",\"description\":\"La facilitación de leyes de importación ha inundado a Yangon con nuevos carros y más tráfico.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2iTgnGKaWR7tlKIhyw2JYZ/1a79b8f9ea2ddefe45de363da5f06471/doc-8_3.jpg\",\"width\":541,\"height\":290,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:54.920Z\"},\"slug\":\"reconciliacion-para-myanmar\",\"title\":\"Reconciliación para Myanmar\",\"publishDate\":\"2013-06-01T00:08:00.000Z\",\"description\":\"La facilitación de leyes de importación ha inundado a Yangon con nuevos carros y más tráfico.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2iTgnGKaWR7tlKIhyw2JYZ/1a79b8f9ea2ddefe45de363da5f06471/doc-8_3.jpg\",\"width\":541,\"height\":290,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7in0GxJuaXDWRzSYv66tuR",
    "publishedAt": "2026-11-09T10:11:54.920Z"
   },
   "slug": "reconciliacion-para-myanmar",
@@ -10,6 +11,10 @@
   "description": "La facilitación de leyes de importación ha inundado a Yangon con nuevos carros y más tráfico.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2iTgnGKaWR7tlKIhyw2JYZ/1a79b8f9ea2ddefe45de363da5f06471/doc-8_3.jpg",
    "width": 541,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
   }
  }
 }

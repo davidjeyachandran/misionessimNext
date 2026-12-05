@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:26.274Z\"},\"slug\":\"a-traves-de-las-ondas-radiales\",\"title\":\"A través de las ondas radiales\",\"publishDate\":\"2010-03-01T00:01:00.000Z\",\"description\":\"Todos los sábados una vocecita se apodera de los micrófonos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/29rn2Am2YZ1PTq074zUS7G/1777d98a4cd72724a7005473f94d88ba/doc-1_2.jpg\",\"width\":441,\"height\":301,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:26.274Z\"},\"slug\":\"a-traves-de-las-ondas-radiales\",\"title\":\"A través de las ondas radiales\",\"publishDate\":\"2010-03-01T00:01:00.000Z\",\"description\":\"Todos los sábados una vocecita se apodera de los micrófonos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/29rn2Am2YZ1PTq074zUS7G/1777d98a4cd72724a7005473f94d88ba/doc-1_2.jpg\",\"width\":441,\"height\":301,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7rztAEW9CjJGe03apM8ZnI",
    "publishedAt": "2026-11-09T10:08:26.274Z"
   },
   "slug": "a-traves-de-las-ondas-radiales",

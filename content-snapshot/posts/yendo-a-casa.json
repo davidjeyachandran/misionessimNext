@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:08.501Z\"},\"slug\":\"yendo-a-casa\",\"title\":\"Yendo a «casa»\",\"publishDate\":\"2023-12-01T00:21:00.000Z\",\"description\":\"Después de haber vivido y servido en otra cultura, tu regreso a casa debe ser alegre, pero como con cualquier transición, lo mejor es estar preparado para ello.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41NjXicphKyZIRgujKwVC1/46ac6048bba1da6c625b1477e5ac910c/doc-21_5.jpg\",\"width\":416,\"height\":680,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:08.501Z\"},\"slug\":\"yendo-a-casa\",\"title\":\"Yendo a «casa»\",\"publishDate\":\"2023-12-01T00:21:00.000Z\",\"description\":\"Después de haber vivido y servido en otra cultura, tu regreso a casa debe ser alegre, pero como con cualquier transición, lo mejor es estar preparado para ello.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/41NjXicphKyZIRgujKwVC1/46ac6048bba1da6c625b1477e5ac910c/doc-21_5.jpg\",\"width\":416,\"height\":680,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3b7o1IBdpgc5Yxb0jEEdk3",
    "publishedAt": "2026-09-22T11:10:08.501Z"
   },
   "slug": "yendo-a-casa",

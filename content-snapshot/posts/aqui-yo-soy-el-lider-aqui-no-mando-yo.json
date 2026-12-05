@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:31.986Z\"},\"slug\":\"aqui-yo-soy-el-lider-aqui-no-mando-yo\",\"title\":\"Aquí, yo soy el líder. Aquí, (no) mando yo\",\"publishDate\":\"2013-11-01T00:14:00.000Z\",\"description\":\"“Obedeced a vuestros pastores y sujetaos a ellos”. Hebreos 13:17a\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/59yNiciHMK7kMquj4ayjz1/07e2d45913f25a1afb514f347e11504e/doc-14_5.jpg\",\"width\":273,\"height\":273,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:31.986Z\"},\"slug\":\"aqui-yo-soy-el-lider-aqui-no-mando-yo\",\"title\":\"Aquí, yo soy el líder. Aquí, (no) mando yo\",\"publishDate\":\"2013-11-01T00:14:00.000Z\",\"description\":\"“Obedeced a vuestros pastores y sujetaos a ellos”. Hebreos 13:17a\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1C8t9wk5VELONgPVh98sOp\"},\"slug\":\"/liderazgo-y-capacitacion-de-lideres\",\"title\":\"Liderazgo Y Capacitación De Líderes\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/59yNiciHMK7kMquj4ayjz1/07e2d45913f25a1afb514f347e11504e/doc-14_5.jpg\",\"width\":273,\"height\":273,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6MKATqYehjG4WBiVhT6mTs",
    "publishedAt": "2026-11-09T10:12:31.986Z"
   },
   "slug": "aqui-yo-soy-el-lider-aqui-no-mando-yo",
@@ -10,6 +11,10 @@
   "description": "“Obedeced a vuestros pastores y sujetaos a ellos”. Hebreos 13:17a",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/liderazgo-y-capacitacion-de-lideres",
+   "title": "Liderazgo Y Capacitación De Líderes"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/59yNiciHMK7kMquj4ayjz1/07e2d45913f25a1afb514f347e11504e/doc-14_5.jpg",
    "width": 273,
@@ -220,10 +225,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/liderazgo-y-capacitacion-de-lideres",
-   "title": "Liderazgo Y Capacitación De Líderes"
   }
  }
 }

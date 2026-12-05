@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:33.694Z\"},\"slug\":\"lo-que-esta-haciendo-sim-con-bam\",\"title\":\"Lo que está haciendo SIM con BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Muchas (probablemente la mayoría) de las actividades de BAM, con SIM se están haciendo relativamente en pequeña escala.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Ixwk4TdhZFMfxfovAri11/d29f85fc875114fea3caafeaf2717bb2/doc-4_6.jpg\",\"width\":425,\"height\":270,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:33.694Z\"},\"slug\":\"lo-que-esta-haciendo-sim-con-bam\",\"title\":\"Lo que está haciendo SIM con BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Muchas (probablemente la mayoría) de las actividades de BAM, con SIM se están haciendo relativamente en pequeña escala.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/Ixwk4TdhZFMfxfovAri11/d29f85fc875114fea3caafeaf2717bb2/doc-4_6.jpg\",\"width\":425,\"height\":270,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "yuxvRLl66F4s6wTEkteen",
    "publishedAt": "2026-11-09T10:09:33.694Z"
   },
   "slug": "lo-que-esta-haciendo-sim-con-bam",
@@ -10,10 +11,6 @@
   "description": "Muchas (probablemente la mayoría) de las actividades de BAM, con SIM se están haciendo relativamente en pequeña escala.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/negocio-como-mision",
-   "title": "Negocio como mision"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/Ixwk4TdhZFMfxfovAri11/d29f85fc875114fea3caafeaf2717bb2/doc-4_6.jpg",
    "width": 425,
@@ -56,6 +53,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:23.827Z\"},\"slug\":\"aprendamos-a-vivir-disfrutando-las-ventajas-de-la-solteria\",\"title\":\"Aprendamos a vivir disfrutando las ventajas de la soltería\",\"publishDate\":\"2010-01-01T00:03:00.000Z\",\"description\":\"Andrés Vergara, misionero chileno, trabajó por 2 años con una organización en Sudamérica (www.elcec.org).\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RyNkZuz9eBvlHalrXU539/0f43d889e08cd53a6d618a69fce06439/doc-3_2.jpg\",\"width\":268,\"height\":225,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:23.827Z\"},\"slug\":\"aprendamos-a-vivir-disfrutando-las-ventajas-de-la-solteria\",\"title\":\"Aprendamos a vivir disfrutando las ventajas de la soltería\",\"publishDate\":\"2010-01-01T00:03:00.000Z\",\"description\":\"Andrés Vergara, misionero chileno, trabajó por 2 años con una organización en Sudamérica (www.elcec.org).\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3RyNkZuz9eBvlHalrXU539/0f43d889e08cd53a6d618a69fce06439/doc-3_2.jpg\",\"width\":268,\"height\":225,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2QXKCSwIN38OnqKIiYavmC",
    "publishedAt": "2026-11-09T10:08:23.827Z"
   },
   "slug": "aprendamos-a-vivir-disfrutando-las-ventajas-de-la-solteria",

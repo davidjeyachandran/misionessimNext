@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:23.839Z\"},\"slug\":\"lo-que-nos-hubiera-gustado-saber\",\"title\":\"Lo que nos hubiera gustado saber\",\"publishDate\":\"2022-12-01T00:29:00.000Z\",\"description\":\"Todo candidato a misiones se encontrará en algún punto de su proceso con el levantamiento de fondos. Vale la pena preguntarse: ¿Por dónde debemos empezar?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2O1LZl42LuMVKQ0jeFL24e/b8419bc1e4bdd575801b8a3f8054db46/doc-29_4.jpg\",\"width\":277,\"height\":257,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:23.839Z\"},\"slug\":\"lo-que-nos-hubiera-gustado-saber\",\"title\":\"Lo que nos hubiera gustado saber\",\"publishDate\":\"2022-12-01T00:29:00.000Z\",\"description\":\"Todo candidato a misiones se encontrará en algún punto de su proceso con el levantamiento de fondos. Vale la pena preguntarse: ¿Por dónde debemos empezar?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6DZPuxoeSBw2rnUvhAhdTY\"},\"slug\":\"/fondos-misioneros-2022\",\"title\":\"Fondos Misioneros\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2O1LZl42LuMVKQ0jeFL24e/b8419bc1e4bdd575801b8a3f8054db46/doc-29_4.jpg\",\"width\":277,\"height\":257,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2pci19la2IwaU8lJV0xsN4",
    "publishedAt": "2026-09-13T11:15:23.839Z"
   },
   "slug": "lo-que-nos-hubiera-gustado-saber",
@@ -10,6 +11,10 @@
   "description": "Todo candidato a misiones se encontrará en algún punto de su proceso con el levantamiento de fondos. Vale la pena preguntarse: ¿Por dónde debemos empezar?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-misioneros-2022",
+   "title": "Fondos Misioneros"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2O1LZl42LuMVKQ0jeFL24e/b8419bc1e4bdd575801b8a3f8054db46/doc-29_4.jpg",
    "width": 277,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-misioneros-2022",
-   "title": "Fondos Misioneros"
   }
  }
 }

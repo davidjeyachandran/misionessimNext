@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.588Z\"},\"slug\":\"llegar-a-millares-de-personas-desde-la-computadora\",\"title\":\"Llegar a millares de personas desde la computadora\",\"publishDate\":\"2013-08-01T00:16:00.000Z\",\"description\":\"Por experiencia propia he descubierto que un mensaje escrito o un aviso pueden llegar a millares de personas en cuestión de horas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bqhFCjemRIWoTfZEasIKG/48c12b8820914cb7f2f0348ae540a013/doc-16_3.png\",\"width\":474,\"height\":320,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:59:46.588Z\"},\"slug\":\"llegar-a-millares-de-personas-desde-la-computadora\",\"title\":\"Llegar a millares de personas desde la computadora\",\"publishDate\":\"2013-08-01T00:16:00.000Z\",\"description\":\"Por experiencia propia he descubierto que un mensaje escrito o un aviso pueden llegar a millares de personas en cuestión de horas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/bqhFCjemRIWoTfZEasIKG/48c12b8820914cb7f2f0348ae540a013/doc-16_3.png\",\"width\":474,\"height\":320,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6lJpJ9PFOw8ZFbqgqgYH7B",
    "publishedAt": "2026-11-21T07:59:46.588Z"
   },
   "slug": "llegar-a-millares-de-personas-desde-la-computadora",
@@ -10,6 +11,10 @@
   "description": "Por experiencia propia he descubierto que un mensaje escrito o un aviso pueden llegar a millares de personas en cuestión de horas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/bqhFCjemRIWoTfZEasIKG/48c12b8820914cb7f2f0348ae540a013/doc-16_3.png",
    "width": 474,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

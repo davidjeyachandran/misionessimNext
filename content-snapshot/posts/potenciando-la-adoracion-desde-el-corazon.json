@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.708Z\"},\"slug\":\"potenciando-la-adoracion-desde-el-corazon\",\"title\":\"Potenciando la adoración desde el corazón\",\"publishDate\":\"2013-06-01T00:11:00.000Z\",\"description\":\"Una entrevista con María, una etnomusicóloga que ayuda a los filipinos a adorar a Dios de maneras culturales únicas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4WDlufm250pL1xHTquRqDl/9e7ab29b5d3c18f4e076b0a99f310d2b/doc-11_2.jpg\",\"width\":514,\"height\":659,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.708Z\"},\"slug\":\"potenciando-la-adoracion-desde-el-corazon\",\"title\":\"Potenciando la adoración desde el corazón\",\"publishDate\":\"2013-06-01T00:11:00.000Z\",\"description\":\"Una entrevista con María, una etnomusicóloga que ayuda a los filipinos a adorar a Dios de maneras culturales únicas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Ux5vJta9yNr8trVjYHIso\"},\"slug\":\"/oscuridad-en-los-colores-vibrantes-asia\",\"title\":\"Asia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4WDlufm250pL1xHTquRqDl/9e7ab29b5d3c18f4e076b0a99f310d2b/doc-11_2.jpg\",\"width\":514,\"height\":659,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "M2FHEqDbbHW7hNQc5Q60Z",
    "publishedAt": "2026-11-21T07:52:25.708Z"
   },
   "slug": "potenciando-la-adoracion-desde-el-corazon",
@@ -10,6 +11,10 @@
   "description": "Una entrevista con María, una etnomusicóloga que ayuda a los filipinos a adorar a Dios de maneras culturales únicas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
+   "title": "Asia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4WDlufm250pL1xHTquRqDl/9e7ab29b5d3c18f4e076b0a99f310d2b/doc-11_2.jpg",
    "width": 514,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/oscuridad-en-los-colores-vibrantes-asia",
-   "title": "Asia"
   }
  }
 }

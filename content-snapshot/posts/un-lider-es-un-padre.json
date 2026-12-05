@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:48.574Z\"},\"slug\":\"un-lider-es-un-padre\",\"title\":\"Un líder es un padre\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Un líder es un padre\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7bmMU5C6c9Sh6x0WPJV3Ai/2dc16b45f913413aeac097c1583fdd5f/mi9.png\",\"width\":875,\"height\":588,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/un-lider-es-un-padre\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:21:48.574Z\"},\"slug\":\"un-lider-es-un-padre\",\"title\":\"Un líder es un padre\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Un líder es un padre\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7bmMU5C6c9Sh6x0WPJV3Ai/2dc16b45f913413aeac097c1583fdd5f/mi9.png\",\"width\":875,\"height\":588,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/un-lider-es-un-padre\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "59TaZb1aS3nD8InFFFN1cX",
    "publishedAt": "2025-08-08T23:21:48.574Z"
   },
   "slug": "un-lider-es-un-padre",

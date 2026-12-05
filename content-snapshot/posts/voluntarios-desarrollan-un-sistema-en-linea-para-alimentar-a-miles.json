@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:20:45.828Z\"},\"slug\":\"voluntarios-desarrollan-un-sistema-en-linea-para-alimentar-a-miles\",\"title\":\"Voluntarios desarrollan un sistema en línea para alimentar a miles\",\"publishDate\":\"2021-07-12T09:59:14.000Z\",\"description\":\"¿Cuánto tiempo te lleva escribir un mensaje de texto? Probablemente un minuto como máximo. Pero imagina enviar más de 1.000. En la remota posibilidad de que su círculo social fuera tan grande, el ritmo sería imposible para una persona. Con cuatro empleados y 15 voluntarios, el equipo de SIM Perú en Arequipa tuvo una oportunidad\",\"categories\":[\"Iglesia\",\"Misión Urbana\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2HuDnipqLj4wzfSgzA56EH\"},\"slug\":\"/misiones-en-tiempos-de-crisis\",\"title\":\"Misiones en tiempos de crisis\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4VlunhUM7t0DcRFtMHbUBk/e49c3bfb9e8f8eec5f45e14272cc56f4/voluntarios-desarrollan-un-sistema-en-linea-para-alimentar-a-miles.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "476mvLaAuedVeI1VSLhqsj",
    "publishedAt": "2026-08-15T07:20:45.828Z"
   },
   "slug": "voluntarios-desarrollan-un-sistema-en-linea-para-alimentar-a-miles",
@@ -14,6 +15,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/misiones-en-tiempos-de-crisis",
+   "title": "Misiones en tiempos de crisis"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4VlunhUM7t0DcRFtMHbUBk/e49c3bfb9e8f8eec5f45e14272cc56f4/voluntarios-desarrollan-un-sistema-en-linea-para-alimentar-a-miles.jpg",
    "width": 1280,
@@ -234,10 +239,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/misiones-en-tiempos-de-crisis",
-   "title": "Misiones en tiempos de crisis"
   }
  }
 }

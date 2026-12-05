@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:41.712Z\"},\"slug\":\"por-medio-de-la-oracion-somos-colaboradores-de-la-obra-redentora\",\"title\":\"Por medio de la oración somos colaboradores de la obra redentora\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“La oración es el motor poderoso para mover el trabajo misionero.” Alberto Simpson, fundador de la Alianza Cristiana y Misionera\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4oKM7IkcVm3YCN7uB6aB8r/38b2204d89ff79a391bf96f2ba923693/pexels-tima-miroshnichenko-5813816.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T01:02:41.712Z\"},\"slug\":\"por-medio-de-la-oracion-somos-colaboradores-de-la-obra-redentora\",\"title\":\"Por medio de la oración somos colaboradores de la obra redentora\",\"publishDate\":\"2021-12-01T00:00:00.000Z\",\"description\":\"“La oración es el motor poderoso para mover el trabajo misionero.” Alberto Simpson, fundador de la Alianza Cristiana y Misionera\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4oKM7IkcVm3YCN7uB6aB8r/38b2204d89ff79a391bf96f2ba923693/pexels-tima-miroshnichenko-5813816.jpg\",\"width\":4000,\"height\":6000,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "56vrnhIoGZXJ00CVL83qOq",
    "publishedAt": "2025-08-09T01:02:41.712Z"
   },
   "slug": "por-medio-de-la-oracion-somos-colaboradores-de-la-obra-redentora",
@@ -10,6 +11,10 @@
   "description": "“La oración es el motor poderoso para mover el trabajo misionero.” Alberto Simpson, fundador de la Alianza Cristiana y Misionera",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4oKM7IkcVm3YCN7uB6aB8r/38b2204d89ff79a391bf96f2ba923693/pexels-tima-miroshnichenko-5813816.jpg",
    "width": 4000,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:58.076Z\"},\"slug\":\"pasos-para-ser-un-influencer-cristiano\",\"title\":\"Pasos para ser un influencer cristiano\",\"publishDate\":\"2024-03-13T00:00:00.000Z\",\"description\":\"Intencionalmente enchufado “Creemos que el Internet es la última frontera, el último campo misionero a conquistar...y la herramienta a través de la cual millones de personas podrán recibir el mensaje del Evangelio.” Samuel de Jesús, es Presidente, fundador del Ministerio de Web Evangelismo, Inc. www.webevangelismo.com\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/FQE3JhRSdzlfPOXltJ52E/f8a3cd61be7e9de30deaedcd1db29956/influencersvamosmar24-pdf.png\",\"width\":520,\"height\":557,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:58.076Z\"},\"slug\":\"pasos-para-ser-un-influencer-cristiano\",\"title\":\"Pasos para ser un influencer cristiano\",\"publishDate\":\"2024-03-13T00:00:00.000Z\",\"description\":\"Intencionalmente enchufado “Creemos que el Internet es la última frontera, el último campo misionero a conquistar...y la herramienta a través de la cual millones de personas podrán recibir el mensaje del Evangelio.” Samuel de Jesús, es Presidente, fundador del Ministerio de Web Evangelismo, Inc. www.webevangelismo.com\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/FQE3JhRSdzlfPOXltJ52E/f8a3cd61be7e9de30deaedcd1db29956/influencersvamosmar24-pdf.png\",\"width\":520,\"height\":557,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "355OmIop6fqEI9GjomlhP2",
    "publishedAt": "2025-03-15T05:13:58.076Z"
   },
   "slug": "pasos-para-ser-un-influencer-cristiano",
@@ -10,6 +11,10 @@
   "description": "Intencionalmente enchufado “Creemos que el Internet es la última frontera, el último campo misionero a conquistar...y la herramienta a través de la cual millones de personas podrán recibir el mensaje del Evangelio.” Samuel de Jesús, es Presidente, fundador del Ministerio de Web Evangelismo, Inc. www.webevangelismo.com",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/FQE3JhRSdzlfPOXltJ52E/f8a3cd61be7e9de30deaedcd1db29956/influencersvamosmar24-pdf.png",
    "width": 520,
@@ -284,10 +289,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

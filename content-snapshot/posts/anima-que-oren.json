@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.529Z\"},\"slug\":\"anima-que-oren\",\"title\":\"Anima que oren\",\"publishDate\":\"2013-03-01T00:13:00.000Z\",\"description\":\"El precioso don de Dios de la oración nos permite tocar las vidas de las mujeres musulmanas que viven en nuestra propia calle o alrededor del mundo, para la glo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Rzjt0horTFLU9LZYRSvl/07db2a8f94b83561cae35b6ddb532dfb/doc-13_8.jpg\",\"width\":438,\"height\":500,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:25.529Z\"},\"slug\":\"anima-que-oren\",\"title\":\"Anima que oren\",\"publishDate\":\"2013-03-01T00:13:00.000Z\",\"description\":\"El precioso don de Dios de la oración nos permite tocar las vidas de las mujeres musulmanas que viven en nuestra propia calle o alrededor del mundo, para la glo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1Y2GXbfVw4pmZ5o3cxJIQV\"},\"slug\":\"/esperanza-para-las-mujeres-valiosas\",\"title\":\"Esperanza para las Mujeres Valiosas\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5Rzjt0horTFLU9LZYRSvl/07db2a8f94b83561cae35b6ddb532dfb/doc-13_8.jpg\",\"width\":438,\"height\":500,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5skvXZNmjAfWv9zjJAwNRr",
    "publishedAt": "2026-11-21T07:52:25.529Z"
   },
   "slug": "anima-que-oren",
@@ -10,6 +11,10 @@
   "description": "El precioso don de Dios de la oración nos permite tocar las vidas de las mujeres musulmanas que viven en nuestra propia calle o alrededor del mundo, para la glo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/esperanza-para-las-mujeres-valiosas",
+   "title": "Esperanza para las Mujeres Valiosas"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5Rzjt0horTFLU9LZYRSvl/07db2a8f94b83561cae35b6ddb532dfb/doc-13_8.jpg",
    "width": 438,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/esperanza-para-las-mujeres-valiosas",
-   "title": "Esperanza para las Mujeres Valiosas"
   }
  }
 }

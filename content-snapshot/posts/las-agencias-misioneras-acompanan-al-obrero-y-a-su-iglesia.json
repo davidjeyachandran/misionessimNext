@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:08.801Z\"},\"slug\":\"las-agencias-misioneras-acompanan-al-obrero-y-a-su-iglesia\",\"title\":\"Las agencias misioneras acompañan al obrero y a su iglesia\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Estas son las formas como las agencias pueden ayudar a los misioneros retornados.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lif9gixpXAhzEM6FMfTuK/2c28822d3edac0b07743985ea9785cde/regresoacasavamosdic23-pdf.png\",\"width\":814,\"height\":543,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:08.801Z\"},\"slug\":\"las-agencias-misioneras-acompanan-al-obrero-y-a-su-iglesia\",\"title\":\"Las agencias misioneras acompañan al obrero y a su iglesia\",\"publishDate\":\"2023-12-01T00:00:00.000Z\",\"description\":\"Estas son las formas como las agencias pueden ayudar a los misioneros retornados.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lif9gixpXAhzEM6FMfTuK/2c28822d3edac0b07743985ea9785cde/regresoacasavamosdic23-pdf.png\",\"width\":814,\"height\":543,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1FdUG7Fr5HF4MS3GRvrppd",
    "publishedAt": "2025-08-08T23:40:08.801Z"
   },
   "slug": "las-agencias-misioneras-acompanan-al-obrero-y-a-su-iglesia",
@@ -10,6 +11,10 @@
   "description": "Estas son las formas como las agencias pueden ayudar a los misioneros retornados.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3lif9gixpXAhzEM6FMfTuK/2c28822d3edac0b07743985ea9785cde/regresoacasavamosdic23-pdf.png",
    "width": 814,
@@ -182,10 +187,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

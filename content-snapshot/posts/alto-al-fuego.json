@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:16.293Z\"},\"slug\":\"alto-al-fuego\",\"title\":\"Alto al fuego\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Se espera que los papás misioneros hagan solo “el ministerio”, pero la mamá misionera es juzgada por cómo se comportan sus hijos, qué tanto sus hijos se adaptan al campo, cuán bien educados son, qué tan saludable es su matrimonio, qué tan bien conoce el idioma local, además por cómo va su ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GF2aXLjMAwe2gVOdvQUJB/4d32abec1aae2fadde74533deec99bd7/alto_al_fuego.jpg\",\"width\":345,\"height\":224,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/alto-al-fuego\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:16.293Z\"},\"slug\":\"alto-al-fuego\",\"title\":\"Alto al fuego\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Se espera que los papás misioneros hagan solo “el ministerio”, pero la mamá misionera es juzgada por cómo se comportan sus hijos, qué tanto sus hijos se adaptan al campo, cuán bien educados son, qué tan saludable es su matrimonio, qué tan bien conoce el idioma local, además por cómo va su ministerio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2GF2aXLjMAwe2gVOdvQUJB/4d32abec1aae2fadde74533deec99bd7/alto_al_fuego.jpg\",\"width\":345,\"height\":224,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/alto-al-fuego\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "3OnhLt3GEDmdTNYY0OOlc",
    "publishedAt": "2025-08-08T23:22:16.293Z"
   },
   "slug": "alto-al-fuego",
@@ -10,6 +11,10 @@
   "description": "Se espera que los papás misioneros hagan solo “el ministerio”, pero la mamá misionera es juzgada por cómo se comportan sus hijos, qué tanto sus hijos se adaptan al campo, cuán bien educados son, qué tan saludable es su matrimonio, qué tan bien conoce el idioma local, además por cómo va su ministerio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2GF2aXLjMAwe2gVOdvQUJB/4d32abec1aae2fadde74533deec99bd7/alto_al_fuego.jpg",
    "width": 345,
@@ -104,10 +109,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familias-misioneras",
-   "title": "Familias Misioneras"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:08.143Z\"},\"slug\":\"cada-dia-vive-la-palabra\",\"title\":\"Cada día vive la Palabra\",\"publishDate\":\"2024-03-01T00:22:00.000Z\",\"description\":\"Juana de la Cruz es una mujer que quiere ver cambios en los niños a través del mensaje de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6MgS73H2m4bTpH4kYlCeDn/2627ba318e650528e1ada2b9b8093a58/doc-22_6.jpg\",\"width\":702,\"height\":494,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:08.143Z\"},\"slug\":\"cada-dia-vive-la-palabra\",\"title\":\"Cada día vive la Palabra\",\"publishDate\":\"2024-03-01T00:22:00.000Z\",\"description\":\"Juana de la Cruz es una mujer que quiere ver cambios en los niños a través del mensaje de Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6MgS73H2m4bTpH4kYlCeDn/2627ba318e650528e1ada2b9b8093a58/doc-22_6.jpg\",\"width\":702,\"height\":494,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6hYLwBRrF2xfAhquuNII0P",
    "publishedAt": "2026-09-09T11:15:08.143Z"
   },
   "slug": "cada-dia-vive-la-palabra",

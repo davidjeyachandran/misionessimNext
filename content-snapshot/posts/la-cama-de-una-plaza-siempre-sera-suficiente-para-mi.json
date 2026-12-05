@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:22.732Z\"},\"slug\":\"la-cama-de-una-plaza-siempre-sera-suficiente-para-mi\",\"title\":\"La cama de una plaza siempre será suficiente para mí\",\"publishDate\":\"2010-01-01T00:02:00.000Z\",\"description\":\"Rocío Silva, es chilena y trabaja en un orfanato para JuCUM en Bamenda, Camerún, África.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4eGSBVfsNuD9JBtlpA5mKW/94fd6f3c6b4e7cdc23924618f4ca8b15/doc-2_4.jpg\",\"width\":268,\"height\":203,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:22.732Z\"},\"slug\":\"la-cama-de-una-plaza-siempre-sera-suficiente-para-mi\",\"title\":\"La cama de una plaza siempre será suficiente para mí\",\"publishDate\":\"2010-01-01T00:02:00.000Z\",\"description\":\"Rocío Silva, es chilena y trabaja en un orfanato para JuCUM en Bamenda, Camerún, África.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4eGSBVfsNuD9JBtlpA5mKW/94fd6f3c6b4e7cdc23924618f4ca8b15/doc-2_4.jpg\",\"width\":268,\"height\":203,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "0N8ViDKbt8aDPiB4K5vrC",
    "publishedAt": "2026-11-09T10:08:22.732Z"
   },
   "slug": "la-cama-de-una-plaza-siempre-sera-suficiente-para-mi",
@@ -10,6 +11,10 @@
   "description": "Rocío Silva, es chilena y trabaja en un orfanato para JuCUM en Bamenda, Camerún, África.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria",
+   "title": "La Solteria"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4eGSBVfsNuD9JBtlpA5mKW/94fd6f3c6b4e7cdc23924618f4ca8b15/doc-2_4.jpg",
    "width": 268,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria",
-   "title": "La Solteria"
   }
  }
 }

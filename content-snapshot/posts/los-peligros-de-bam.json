@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:32.674Z\"},\"slug\":\"los-peligros-de-bam\",\"title\":\"Los peligros de BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Que no se dedique tiempo suficiente para evangelizar y dar testimonio de vida en la práctica del negocio.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4vcLJsZ9bOsbGhs9YP6Vqn/d2f88c65fbaac2e6b367faaf0837cd19/doc-4_8.jpg\",\"width\":282,\"height\":167,\"description\":null},\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:32.674Z\"},\"slug\":\"los-peligros-de-bam\",\"title\":\"Los peligros de BAM\",\"publishDate\":\"2011-05-01T00:04:00.000Z\",\"description\":\"Que no se dedique tiempo suficiente para evangelizar y dar testimonio de vida en la práctica del negocio.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"m1m0OdKqYKXAWKWEnnO96\"},\"slug\":\"/negocio-como-mision\",\"title\":\"Negocio como mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4vcLJsZ9bOsbGhs9YP6Vqn/d2f88c65fbaac2e6b367faaf0837cd19/doc-4_8.jpg\",\"width\":282,\"height\":167,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "EaTaeQSU4b1EBpMLJ7ePw",
    "publishedAt": "2026-11-09T10:09:32.674Z"
   },
   "slug": "los-peligros-de-bam",
@@ -10,6 +11,10 @@
   "description": "Que no se dedique tiempo suficiente para evangelizar y dar testimonio de vida en la práctica del negocio.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/negocio-como-mision",
+   "title": "Negocio como mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4vcLJsZ9bOsbGhs9YP6Vqn/d2f88c65fbaac2e6b367faaf0837cd19/doc-4_8.jpg",
    "width": 282,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/negocio-como-mision",
-   "title": "Negocio como mision"
   }
  }
 }

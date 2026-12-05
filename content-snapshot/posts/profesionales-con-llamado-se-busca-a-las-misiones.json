@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:51.125Z\"},\"slug\":\"profesionales-con-llamado-se-busca-a-las-misiones\",\"title\":\"Profesionales con llamado se busca a las misiones\",\"publishDate\":\"2010-08-01T00:01:00.000Z\",\"description\":\"Yerko Clavero es un skater chileno quien trabaja con OM (Operación Movilización), se dedica al ministerio de entrenamiento de jóvenes extranjeros de países como\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6nrPAx4e60IJCgKk4l2D2S/f46c24e83af85a7473638169974371ad/doc-1_2.jpg\",\"width\":402,\"height\":312,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:51.125Z\"},\"slug\":\"profesionales-con-llamado-se-busca-a-las-misiones\",\"title\":\"Profesionales con llamado se busca a las misiones\",\"publishDate\":\"2010-08-01T00:01:00.000Z\",\"description\":\"Yerko Clavero es un skater chileno quien trabaja con OM (Operación Movilización), se dedica al ministerio de entrenamiento de jóvenes extranjeros de países como\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6nrPAx4e60IJCgKk4l2D2S/f46c24e83af85a7473638169974371ad/doc-1_2.jpg\",\"width\":402,\"height\":312,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2jU3vazUaNOIF5bRVzt0HJ",
    "publishedAt": "2026-11-09T10:08:51.125Z"
   },
   "slug": "profesionales-con-llamado-se-busca-a-las-misiones",
@@ -10,6 +11,10 @@
   "description": "Yerko Clavero es un skater chileno quien trabaja con OM (Operación Movilización), se dedica al ministerio de entrenamiento de jóvenes extranjeros de países como",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/biocupacionales",
+   "title": "Biocupacionales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6nrPAx4e60IJCgKk4l2D2S/f46c24e83af85a7473638169974371ad/doc-1_2.jpg",
    "width": 402,
@@ -196,10 +201,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/biocupacionales",
-   "title": "Biocupacionales"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:12.064Z\"},\"slug\":\"10-cosas-valiosas-que-aprendemos-de-la-plantacion-de-iglesias\",\"title\":\"10 cosas valiosas que aprendemos de la plantación de iglesias\",\"publishDate\":\"2020-02-03T17:22:27.000Z\",\"description\":\"Por David Garrison, autor y misionero ¿Cuál sería el aporte de una nueva iglesia? Pastor Roy Soto, en Costa Rica dijo que es importante hacernos preguntas antes de pensar en la plantación de una iglesia, como: ¿qué tipo de iglesia quiero plantar? ¿Cuál sería el aporte que beneficiaría a la comunidad la presencia de una\",\"categories\":[\"En el campo\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5mZGXCXwRwgTQzvKBFdGRN/7ea39bd26c818d7994ddee0b1d1d1ad6/10-cosas-valiosas-que-aprendemos-de-la-plantacion-de-iglesias.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:12.064Z\"},\"slug\":\"10-cosas-valiosas-que-aprendemos-de-la-plantacion-de-iglesias\",\"title\":\"10 cosas valiosas que aprendemos de la plantación de iglesias\",\"publishDate\":\"2020-02-03T17:22:27.000Z\",\"description\":\"Por David Garrison, autor y misionero ¿Cuál sería el aporte de una nueva iglesia? Pastor Roy Soto, en Costa Rica dijo que es importante hacernos preguntas antes de pensar en la plantación de una iglesia, como: ¿qué tipo de iglesia quiero plantar? ¿Cuál sería el aporte que beneficiaría a la comunidad la presencia de una\",\"categories\":[\"En el campo\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"48frT4ap3XTo8DRKqgPyD1\"},\"slug\":\"/plantacion-de-iglesias\",\"title\":\"Plantación de Iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5mZGXCXwRwgTQzvKBFdGRN/7ea39bd26c818d7994ddee0b1d1d1ad6/10-cosas-valiosas-que-aprendemos-de-la-plantacion-de-iglesias.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7JvLK0syzMjUce4vGTXoVV",
    "publishedAt": "2026-08-15T07:13:12.064Z"
   },
   "slug": "10-cosas-valiosas-que-aprendemos-de-la-plantacion-de-iglesias",
@@ -13,6 +14,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/plantacion-de-iglesias",
+   "title": "Plantación de Iglesias"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5mZGXCXwRwgTQzvKBFdGRN/7ea39bd26c818d7994ddee0b1d1d1ad6/10-cosas-valiosas-que-aprendemos-de-la-plantacion-de-iglesias.jpg",
    "width": 1280,
@@ -341,10 +346,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/plantacion-de-iglesias",
-   "title": "Plantación de Iglesias"
   }
  }
 }

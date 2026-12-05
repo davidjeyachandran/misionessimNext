@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:19.431Z\"},\"slug\":\"incomodo-con-la-comodidad-de-la-iglesia\",\"title\":\"Incómodo con la comodidad de la iglesia\",\"publishDate\":\"2009-12-01T00:03:00.000Z\",\"description\":\"Llegué al campo misionero luego de un proceso de servicio dentro de mi iglesia local y muchos años de formación como profesor de escuela dominical, haciendo est\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vMt6qpiu6mQ7jmLp3Y6ay/875afbf09fc2611342f83e2ab8d33f1c/doc-3_2.png\",\"width\":654,\"height\":407,\"description\":null},\"revista\":{\"sys\":{\"id\":\"34xtrme3zYlnKQjSGMKD4S\"},\"slug\":\"/iglesia-y-misiones\",\"title\":\"Iglesia y Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:19.431Z\"},\"slug\":\"incomodo-con-la-comodidad-de-la-iglesia\",\"title\":\"Incómodo con la comodidad de la iglesia\",\"publishDate\":\"2009-12-01T00:03:00.000Z\",\"description\":\"Llegué al campo misionero luego de un proceso de servicio dentro de mi iglesia local y muchos años de formación como profesor de escuela dominical, haciendo est\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"34xtrme3zYlnKQjSGMKD4S\"},\"slug\":\"/iglesia-y-misiones\",\"title\":\"Iglesia y Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6vMt6qpiu6mQ7jmLp3Y6ay/875afbf09fc2611342f83e2ab8d33f1c/doc-3_2.png\",\"width\":654,\"height\":407,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5D0Dx8jbg6U3D5XC26i17v",
    "publishedAt": "2026-11-09T10:08:19.431Z"
   },
   "slug": "incomodo-con-la-comodidad-de-la-iglesia",
@@ -10,6 +11,10 @@
   "description": "Llegué al campo misionero luego de un proceso de servicio dentro de mi iglesia local y muchos años de formación como profesor de escuela dominical, haciendo est",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/iglesia-y-misiones",
+   "title": "Iglesia y Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6vMt6qpiu6mQ7jmLp3Y6ay/875afbf09fc2611342f83e2ab8d33f1c/doc-3_2.png",
    "width": 654,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/iglesia-y-misiones",
-   "title": "Iglesia y Misiones"
   }
  }
 }

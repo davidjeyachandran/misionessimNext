@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:17.443Z\"},\"slug\":\"no-tienes-por-que-caminar-solo\",\"title\":\"Cuando la soledad pesa, la comunidad sostiene\",\"publishDate\":\"2020-01-27T17:01:56.000Z\",\"description\":\"Si vas al campo misionero como soltero, hay posibilidades de que conozcas a la persona idónea, pero mientras llega el momento indicado no tienes por qué caminar solo. El error que a veces cometen los misioneros solteros es de caminar solos, ya que no quieren interferir o ser carga a las familias misioneras o los\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Llamado\",\"Soltería\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FCZSQsztaz7VSHBBaCwqo/7e185f87816298d5bf28d5c0b3e44b4b/no-tienes-por-que-caminar-solo.jpg\",\"width\":1280,\"height\":720,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:17.443Z\"},\"slug\":\"no-tienes-por-que-caminar-solo\",\"title\":\"Cuando la soledad pesa, la comunidad sostiene\",\"publishDate\":\"2020-01-27T17:01:56.000Z\",\"description\":\"Si vas al campo misionero como soltero, hay posibilidades de que conozcas a la persona idónea, pero mientras llega el momento indicado no tienes por qué caminar solo. El error que a veces cometen los misioneros solteros es de caminar solos, ya que no quieren interferir o ser carga a las familias misioneras o los\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Llamado\",\"Soltería\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6sTVTcHjj5LHmsX2wCzzr\"},\"slug\":\"/jovenes-en-mision\",\"title\":\"Jóvenes en mision\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2FCZSQsztaz7VSHBBaCwqo/7e185f87816298d5bf28d5c0b3e44b4b/no-tienes-por-que-caminar-solo.jpg\",\"width\":1280,\"height\":720,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "14JKbYMDKIx5eUS9EKx4wK",
    "publishedAt": "2026-08-15T07:18:17.443Z"
   },
   "slug": "no-tienes-por-que-caminar-solo",
@@ -15,6 +16,10 @@
    "Soltería"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/jovenes-en-mision",
+   "title": "Jóvenes en mision"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2FCZSQsztaz7VSHBBaCwqo/7e185f87816298d5bf28d5c0b3e44b4b/no-tienes-por-que-caminar-solo.jpg",
    "width": 1280,
@@ -333,10 +338,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/jovenes-en-mision",
-   "title": "Jóvenes en mision"
   }
  }
 }

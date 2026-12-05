@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:44.855Z\"},\"slug\":\"lucas-10-nuestro-manual-para-caminatas-de-oracion\",\"title\":\"Lucas 10: nuestro manual para caminatas de oración\",\"publishDate\":\"2026-03-01T00:17:00.000Z\",\"description\":\"Basados en Lucas 10 como un manual de trabajo, nos esforzábamos por practicar la oración, la fe y el amor al ser amigos de no creyentes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/33vc8wUG37Vxdxs6JY3ShW/d6ed11908e7cc94b79655c1760530d34/doc-17_4.jpg\",\"width\":646,\"height\":756,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-17T09:45:44.855Z\"},\"slug\":\"lucas-10-nuestro-manual-para-caminatas-de-oracion\",\"title\":\"Lucas 10: nuestro manual para caminatas de oración\",\"publishDate\":\"2026-03-01T00:17:00.000Z\",\"description\":\"Basados en Lucas 10 como un manual de trabajo, nos esforzábamos por practicar la oración, la fe y el amor al ser amigos de no creyentes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7xd0QkXDyTnZcSkhiiLw1Y\"},\"slug\":\"lucha-espiritual\",\"title\":\"Lucha espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/33vc8wUG37Vxdxs6JY3ShW/d6ed11908e7cc94b79655c1760530d34/doc-17_4.jpg\",\"width\":646,\"height\":756,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "NIs0cwODNJC4w6DBGCnBb",
    "publishedAt": "2026-09-17T09:45:44.855Z"
   },
   "slug": "lucas-10-nuestro-manual-para-caminatas-de-oracion",
@@ -10,6 +11,10 @@
   "description": "Basados en Lucas 10 como un manual de trabajo, nos esforzábamos por practicar la oración, la fe y el amor al ser amigos de no creyentes.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "lucha-espiritual",
+   "title": "Lucha espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/33vc8wUG37Vxdxs6JY3ShW/d6ed11908e7cc94b79655c1760530d34/doc-17_4.jpg",
    "width": 646,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "lucha-espiritual",
-   "title": "Lucha espiritual"
   }
  }
 }

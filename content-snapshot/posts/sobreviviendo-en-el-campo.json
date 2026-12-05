@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:36.720Z\"},\"slug\":\"sobreviviendo-en-el-campo\",\"title\":\"Sobreviviendo en el campo\",\"publishDate\":\"2013-02-01T00:02:00.000Z\",\"description\":\"Vemos una película de acción y nos sorprendemos con las aventuras del protagonista.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3W817oUIkIt153QsaljM0X/4788029e50c83490cadcd9f4af71e38a/doc-2_3.jpg\",\"width\":349,\"height\":407,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:36.720Z\"},\"slug\":\"sobreviviendo-en-el-campo\",\"title\":\"Sobreviviendo en el campo\",\"publishDate\":\"2013-02-01T00:02:00.000Z\",\"description\":\"Vemos una película de acción y nos sorprendemos con las aventuras del protagonista.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3QVGZsQ3u5iIGo8OHuQrYD\"},\"slug\":\"/seguridad-en-el-campo\",\"title\":\"Seguridad en el campo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3W817oUIkIt153QsaljM0X/4788029e50c83490cadcd9f4af71e38a/doc-2_3.jpg\",\"width\":349,\"height\":407,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5ab6iIMWTFYOg69coFpYfE",
    "publishedAt": "2026-11-09T10:11:36.720Z"
   },
   "slug": "sobreviviendo-en-el-campo",

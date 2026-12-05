@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:56.042Z\"},\"slug\":\"buscando-el-equilibrio\",\"title\":\"Buscando el equilibrio\",\"publishDate\":\"2010-09-01T00:02:00.000Z\",\"description\":\"Nos resulta sencillo ir con una sonrisa al necesitado para entregarles ropa, atención médica o alimentos y pensar, que van a adivinar que lo hacemos porque somo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/J83EAFHFT9D3FROpWQEhm/751b46a4bbb1eb6a88e2f1d4890eb9c8/doc-2_4.jpg\",\"width\":952,\"height\":730,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:56.042Z\"},\"slug\":\"buscando-el-equilibrio\",\"title\":\"Buscando el equilibrio\",\"publishDate\":\"2010-09-01T00:02:00.000Z\",\"description\":\"Nos resulta sencillo ir con una sonrisa al necesitado para entregarles ropa, atención médica o alimentos y pensar, que van a adivinar que lo hacemos porque somo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/J83EAFHFT9D3FROpWQEhm/751b46a4bbb1eb6a88e2f1d4890eb9c8/doc-2_4.jpg\",\"width\":952,\"height\":730,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4pBsdjlaZxdEf4FP8zxwL8",
    "publishedAt": "2026-11-09T10:08:56.042Z"
   },
   "slug": "buscando-el-equilibrio",
@@ -10,6 +11,10 @@
   "description": "Nos resulta sencillo ir con una sonrisa al necesitado para entregarles ropa, atención médica o alimentos y pensar, que van a adivinar que lo hacemos porque somo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/fondos-y-misiones",
+   "title": "Mision Integral"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/J83EAFHFT9D3FROpWQEhm/751b46a4bbb1eb6a88e2f1d4890eb9c8/doc-2_4.jpg",
    "width": 952,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/fondos-y-misiones",
-   "title": "Mision Integral"
   }
  }
 }

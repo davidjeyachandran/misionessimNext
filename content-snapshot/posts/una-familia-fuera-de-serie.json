@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:52.191Z\"},\"slug\":\"una-familia-fuera-de-serie\",\"title\":\"Una familia fuera de serie\",\"publishDate\":\"2010-08-01T00:02:00.000Z\",\"description\":\"Jim y Beth han sido biocupacionales en Japón por cerca de 15 años. Jim trabaja como ingeniero contratado por una corporación de la Fuerza Aérea.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2c1ma87jgk93bqV7lwdniq/038982bcd0d7b0511454d1be7b5f54a1/doc-2_5.jpg\",\"width\":443,\"height\":650,\"description\":null},\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:52.191Z\"},\"slug\":\"una-familia-fuera-de-serie\",\"title\":\"Una familia fuera de serie\",\"publishDate\":\"2010-08-01T00:02:00.000Z\",\"description\":\"Jim y Beth han sido biocupacionales en Japón por cerca de 15 años. Jim trabaja como ingeniero contratado por una corporación de la Fuerza Aérea.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1AkwZt0quakbx6U8m6TSGq\"},\"slug\":\"/biocupacionales\",\"title\":\"Biocupacionales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2c1ma87jgk93bqV7lwdniq/038982bcd0d7b0511454d1be7b5f54a1/doc-2_5.jpg\",\"width\":443,\"height\":650,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2yI0mAG46U6sjON9RIn4fP",
    "publishedAt": "2026-11-09T10:08:52.191Z"
   },
   "slug": "una-familia-fuera-de-serie",

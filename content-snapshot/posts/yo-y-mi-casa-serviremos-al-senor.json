@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:27.732Z\"},\"slug\":\"yo-y-mi-casa-serviremos-al-senor\",\"title\":\"Yo y mi casa serviremos al Señor\",\"publishDate\":\"2010-03-01T00:03:00.000Z\",\"description\":\"A los 8 años de edad, Marko, hijo de misioneros, fue junto a su familia a la India.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3h4xK2qqTtl3ZziqQUkVhT/a7fe835c38b87dbe7752feff0aaa88f7/doc-3_4.jpg\",\"width\":305,\"height\":203,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:27.732Z\"},\"slug\":\"yo-y-mi-casa-serviremos-al-senor\",\"title\":\"Yo y mi casa serviremos al Señor\",\"publishDate\":\"2010-03-01T00:03:00.000Z\",\"description\":\"A los 8 años de edad, Marko, hijo de misioneros, fue junto a su familia a la India.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3h4xK2qqTtl3ZziqQUkVhT/a7fe835c38b87dbe7752feff0aaa88f7/doc-3_4.jpg\",\"width\":305,\"height\":203,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "mZhLFl8THIxQhdMBUxIa6",
    "publishedAt": "2026-11-09T10:08:27.732Z"
   },
   "slug": "yo-y-mi-casa-serviremos-al-senor",
@@ -10,6 +11,10 @@
   "description": "A los 8 años de edad, Marko, hijo de misioneros, fue junto a su familia a la India.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3h4xK2qqTtl3ZziqQUkVhT/a7fe835c38b87dbe7752feff0aaa88f7/doc-3_4.jpg",
    "width": 305,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familia-en-misiones",
-   "title": "Familia en Misiones"
   }
  }
 }

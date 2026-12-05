@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.721Z\"},\"slug\":\"llevando-paz-a-nuestra-comunidad\",\"title\":\"Llevando paz a nuestra comunidad\",\"publishDate\":\"2024-04-17T00:00:00.000Z\",\"description\":\"Tenemos un impacto en la comunidad\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62d959LbcjT2ASFIEhhG3q/6ea5854e6c81db8910d3352d0bd1a84a/influencersvamosmar24-pdf.png\",\"width\":939,\"height\":563,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-03-15T05:13:57.721Z\"},\"slug\":\"llevando-paz-a-nuestra-comunidad\",\"title\":\"Llevando paz a nuestra comunidad\",\"publishDate\":\"2024-04-17T00:00:00.000Z\",\"description\":\"Tenemos un impacto en la comunidad\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5a0GS4NP4NL3TTR7quEjVt\"},\"slug\":\"soy-influencer\",\"title\":\"Soy influencer\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/62d959LbcjT2ASFIEhhG3q/6ea5854e6c81db8910d3352d0bd1a84a/influencersvamosmar24-pdf.png\",\"width\":939,\"height\":563,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2Ub0RU7HuBlOpumSqamMzg",
    "publishedAt": "2025-03-15T05:13:57.721Z"
   },
   "slug": "llevando-paz-a-nuestra-comunidad",
@@ -10,6 +11,10 @@
   "description": "Tenemos un impacto en la comunidad",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "soy-influencer",
+   "title": "Soy influencer"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/62d959LbcjT2ASFIEhhG3q/6ea5854e6c81db8910d3352d0bd1a84a/influencersvamosmar24-pdf.png",
    "width": 939,
@@ -86,10 +91,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "soy-influencer",
-   "title": "Soy influencer"
   }
  }
 }

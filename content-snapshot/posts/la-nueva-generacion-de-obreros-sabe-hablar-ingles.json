@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:17.294Z\"},\"slug\":\"la-nueva-generacion-de-obreros-sabe-hablar-ingles\",\"title\":\"La nueva generación de obreros sabe hablar inglés\",\"publishDate\":\"2022-09-01T00:11:00.000Z\",\"description\":\"Quiero compartir con ustedes sobre la importancia de invertir en los obreros, en su aprendizaje del idioma que necesitan para el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/01soRDh50fBRrxkgBUq07M/7e3d39d25e9cca1e1c3233ff2685530b/doc-11_5.jpg\",\"width\":290,\"height\":377,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:17.294Z\"},\"slug\":\"la-nueva-generacion-de-obreros-sabe-hablar-ingles\",\"title\":\"La nueva generación de obreros sabe hablar inglés\",\"publishDate\":\"2022-09-01T00:11:00.000Z\",\"description\":\"Quiero compartir con ustedes sobre la importancia de invertir en los obreros, en su aprendizaje del idioma que necesitan para el campo misionero.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/01soRDh50fBRrxkgBUq07M/7e3d39d25e9cca1e1c3233ff2685530b/doc-11_5.jpg\",\"width\":290,\"height\":377,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5rjXC9IWXOrzyTjfZCMwrk",
    "publishedAt": "2026-09-05T21:17:17.294Z"
   },
   "slug": "la-nueva-generacion-de-obreros-sabe-hablar-ingles",
@@ -10,6 +11,10 @@
   "description": "Quiero compartir con ustedes sobre la importancia de invertir en los obreros, en su aprendizaje del idioma que necesitan para el campo misionero.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/01soRDh50fBRrxkgBUq07M/7e3d39d25e9cca1e1c3233ff2685530b/doc-11_5.jpg",
    "width": 290,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

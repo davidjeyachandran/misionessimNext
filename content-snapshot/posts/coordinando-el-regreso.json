@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:41.846Z\"},\"slug\":\"coordinando-el-regreso\",\"title\":\"Coordinando el regreso\",\"publishDate\":\"2024-06-18T00:46:41.000Z\",\"description\":\"Tu tiempo en casa no tiene que estar completamente planeado, pero será de ayuda tener algunas ideas de cómo pasarás el tiempo, incluso las expectativas de tu iglesia, etc Informar a tus líderes, tanto de la agencia como de la iglesia y pedir su ayuda. Escribir a tus ofrendantes y pedirles que oren durante esta\",\"categories\":[\"Cuidado integral\",\"Iglesia\",\"Iglesia, pastores y líderes\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4mviCLhYlpn1CCPQWxQ2B1/752f2f23f67dd7e02d9254823b3f16dc/coordinando-el-regreso.jpg\",\"width\":1279,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "gB2db4sO51t60rnqlN6bQ",
    "publishedAt": "2026-08-15T07:14:41.846Z"
   },
   "slug": "coordinando-el-regreso",
@@ -14,6 +15,10 @@
    "Iglesia, pastores y líderes"
   ],
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4mviCLhYlpn1CCPQWxQ2B1/752f2f23f67dd7e02d9254823b3f16dc/coordinando-el-regreso.jpg",
    "width": 1279,
@@ -208,10 +213,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:04.193Z\"},\"slug\":\"terminos-importantes\",\"title\":\"Términos importantes\",\"publishDate\":\"2023-12-01T00:05:00.000Z\",\"description\":\"¿Qué término usan las agencias para el tiempo de regreso de un misionero?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4BTYeiIT2KXfrGgo1QRL2F/4ebb62c54361ee2cfe1f2796d2c4f09f/doc-5_4.jpg\",\"width\":910,\"height\":607,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:04.193Z\"},\"slug\":\"terminos-importantes\",\"title\":\"Términos importantes\",\"publishDate\":\"2023-12-01T00:05:00.000Z\",\"description\":\"¿Qué término usan las agencias para el tiempo de regreso de un misionero?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4BTYeiIT2KXfrGgo1QRL2F/4ebb62c54361ee2cfe1f2796d2c4f09f/doc-5_4.jpg\",\"width\":910,\"height\":607,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3K4x3PTcSS5j9mKk9VJkm4",
    "publishedAt": "2026-09-22T11:10:04.193Z"
   },
   "slug": "terminos-importantes",
@@ -10,6 +11,10 @@
   "description": "¿Qué término usan las agencias para el tiempo de regreso de un misionero?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4BTYeiIT2KXfrGgo1QRL2F/4ebb62c54361ee2cfe1f2796d2c4f09f/doc-5_4.jpg",
    "width": 910,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

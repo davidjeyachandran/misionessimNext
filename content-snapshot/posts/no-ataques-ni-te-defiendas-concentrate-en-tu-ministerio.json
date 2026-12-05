@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:02.819Z\"},\"slug\":\"no-ataques-ni-te-defiendas-concentrate-en-tu-ministerio\",\"title\":\"No ataques ni te defiendas, concéntrate en tu ministerio\",\"publishDate\":\"2021-11-02T21:13:12.000Z\",\"description\":\"Este filtro para tomar buenas decisiones se trata de una idea que escuché de Billy Graham, quien llegó a ser uno de los grandes hombres de integridad del evangelio en el último siglo. Él tenía como norma en su vida este dicho: “No ataco, no me defiendo”. ¿Puedes imaginarte cuántos ataques habrá recibido Billy Graham\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7LaBBxV9lF1r5xIol5Ux3V/fd1a21916f2df0d2b5daa247258b7096/pexels-cottonbro-5302817.jpg\",\"width\":6240,\"height\":4160,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:02.819Z\"},\"slug\":\"no-ataques-ni-te-defiendas-concentrate-en-tu-ministerio\",\"title\":\"No ataques ni te defiendas, concéntrate en tu ministerio\",\"publishDate\":\"2021-11-02T21:13:12.000Z\",\"description\":\"Este filtro para tomar buenas decisiones se trata de una idea que escuché de Billy Graham, quien llegó a ser uno de los grandes hombres de integridad del evangelio en el último siglo. Él tenía como norma en su vida este dicho: “No ataco, no me defiendo”. ¿Puedes imaginarte cuántos ataques habrá recibido Billy Graham\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia, pastores y líderes\",\"Misión Urbana\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7LaBBxV9lF1r5xIol5Ux3V/fd1a21916f2df0d2b5daa247258b7096/pexels-cottonbro-5302817.jpg\",\"width\":6240,\"height\":4160,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5L82OROw9v3uqd0M5QYcxc",
    "publishedAt": "2026-08-15T07:18:02.819Z"
   },
   "slug": "no-ataques-ni-te-defiendas-concentrate-en-tu-ministerio",
@@ -14,10 +15,6 @@
    "Misión Urbana"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/7LaBBxV9lF1r5xIol5Ux3V/fd1a21916f2df0d2b5daa247258b7096/pexels-cottonbro-5302817.jpg",
    "width": 6240,
@@ -148,6 +145,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
   }
  }
 }

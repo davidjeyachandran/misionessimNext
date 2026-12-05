@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:50.688Z\"},\"slug\":\"practicas-para-recibir-a-tu-misionero\",\"title\":\"Prácticas para recibir a tu misionero\",\"publishDate\":\"2023-12-04T04:35:12.000Z\",\"description\":\"Viaje de Reingreso: La expectativa que genera el regreso de un ser querido es bastante alta, por tanto, deben estar listos para hacer de su reingreso un gran momento. La multitud mostró dos actitudes fundamentales: gozo y expectativa. Con ellas manifestadas para su misionero, su reingreso será una exitosa fiesta.   Descanso: Si Jesús ordenó a\",\"categories\":[\"Iglesia\",\"Pastor\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/66cwG1S9QiSU66try4yjXk/9dfa2bf0cb6c88895a440908228804c3/practicas-para-recibir-a-tu-misionero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:50.688Z\"},\"slug\":\"practicas-para-recibir-a-tu-misionero\",\"title\":\"Prácticas para recibir a tu misionero\",\"publishDate\":\"2023-12-04T04:35:12.000Z\",\"description\":\"Viaje de Reingreso: La expectativa que genera el regreso de un ser querido es bastante alta, por tanto, deben estar listos para hacer de su reingreso un gran momento. La multitud mostró dos actitudes fundamentales: gozo y expectativa. Con ellas manifestadas para su misionero, su reingreso será una exitosa fiesta.   Descanso: Si Jesús ordenó a\",\"categories\":[\"Iglesia\",\"Pastor\",\"Trabajo en equipo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/66cwG1S9QiSU66try4yjXk/9dfa2bf0cb6c88895a440908228804c3/practicas-para-recibir-a-tu-misionero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "4iZpOnJuGlv0xexMJYNYSC",
    "publishedAt": "2026-08-15T07:18:50.688Z"
   },
   "slug": "practicas-para-recibir-a-tu-misionero",
@@ -14,6 +15,10 @@
    "Trabajo en equipo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/66cwG1S9QiSU66try4yjXk/9dfa2bf0cb6c88895a440908228804c3/practicas-para-recibir-a-tu-misionero.jpg",
    "width": 1280,
@@ -186,10 +191,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

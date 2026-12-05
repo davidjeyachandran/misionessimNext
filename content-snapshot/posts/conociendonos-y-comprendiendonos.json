@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:44.233Z\"},\"slug\":\"conociendonos-y-comprendiendonos\",\"title\":\"Conociéndonos y comprendiéndonos\",\"publishDate\":\"2011-07-01T00:04:00.000Z\",\"description\":\"Es la hora del almuerzo y en la casa que comparten los misioneros puede sentirse un fuerte olor a especias y condimentos.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ARX0dq1P19B2arKAmSGca/9108e3e4a0d8a776af1cb91efedbe76d/doc-4_3.jpg\",\"width\":406,\"height\":657,\"description\":null},\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:44.233Z\"},\"slug\":\"conociendonos-y-comprendiendonos\",\"title\":\"Conociéndonos y comprendiéndonos\",\"publishDate\":\"2011-07-01T00:04:00.000Z\",\"description\":\"Es la hora del almuerzo y en la casa que comparten los misioneros puede sentirse un fuerte olor a especias y condimentos.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3ARX0dq1P19B2arKAmSGca/9108e3e4a0d8a776af1cb91efedbe76d/doc-4_3.jpg\",\"width\":406,\"height\":657,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "77ntrY1xvmAyx70dC2zhXB",
    "publishedAt": "2026-11-09T10:09:44.233Z"
   },
   "slug": "conociendonos-y-comprendiendonos",

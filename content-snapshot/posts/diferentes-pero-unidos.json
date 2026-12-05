@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:43.218Z\"},\"slug\":\"diferentes-pero-unidos\",\"title\":\"Diferentes pero unidos\",\"publishDate\":\"2011-07-01T00:02:00.000Z\",\"description\":\"No es la primera vez que los latinos e indios llegan tarde a la reunión y eso les produce mucha molestia a las europeas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P7yXvJXAwyDCfvVDm6N8u/3201e4a52825e512ef438d0a15c68550/doc-2_4.jpg\",\"width\":601,\"height\":480,\"description\":null},\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:43.218Z\"},\"slug\":\"diferentes-pero-unidos\",\"title\":\"Diferentes pero unidos\",\"publishDate\":\"2011-07-01T00:02:00.000Z\",\"description\":\"No es la primera vez que los latinos e indios llegan tarde a la reunión y eso les produce mucha molestia a las europeas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5P7yXvJXAwyDCfvVDm6N8u/3201e4a52825e512ef438d0a15c68550/doc-2_4.jpg\",\"width\":601,\"height\":480,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5Ef4Db4yRWazOK1xHUNZOz",
    "publishedAt": "2026-11-09T10:09:43.218Z"
   },
   "slug": "diferentes-pero-unidos",
@@ -10,6 +11,10 @@
   "description": "No es la primera vez que los latinos e indios llegan tarde a la reunión y eso les produce mucha molestia a las europeas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-multiculturales",
+   "title": "Equipos Multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5P7yXvJXAwyDCfvVDm6N8u/3201e4a52825e512ef438d0a15c68550/doc-2_4.jpg",
    "width": 601,
@@ -160,10 +165,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-multiculturales",
-   "title": "Equipos Multiculturales"
   }
  }
 }

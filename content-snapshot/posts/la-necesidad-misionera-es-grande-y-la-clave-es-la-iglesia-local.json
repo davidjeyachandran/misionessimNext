@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:11.129Z\"},\"slug\":\"la-necesidad-misionera-es-grande-y-la-clave-es-la-iglesia-local\",\"title\":\"La necesidad misionera es grande y la clave es la iglesia local\",\"publishDate\":\"2024-05-14T22:44:57.000Z\",\"description\":\"Como misionera y movilizadora, me emociona ver a la Iglesia en Latinoamérica tomando más su rol en la Gran Comisión. Cada vez hay más involucramiento de parte de los pastores y sus iglesias. Más iglesias están regresando al as raíces de la fe, al ser discípulos que hacen discípulos. Más creyentes ahora entienden que la\",\"categories\":[\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/BEVnAPWOC2zeGorXKg1MC/a0de241d2db3a97f8015242dc5c24577/pexels-ingo-joseph-9816.jpg\",\"width\":4912,\"height\":2028,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:17:11.129Z\"},\"slug\":\"la-necesidad-misionera-es-grande-y-la-clave-es-la-iglesia-local\",\"title\":\"La necesidad misionera es grande y la clave es la iglesia local\",\"publishDate\":\"2024-05-14T22:44:57.000Z\",\"description\":\"Como misionera y movilizadora, me emociona ver a la Iglesia en Latinoamérica tomando más su rol en la Gran Comisión. Cada vez hay más involucramiento de parte de los pastores y sus iglesias. Más iglesias están regresando al as raíces de la fe, al ser discípulos que hacen discípulos. Más creyentes ahora entienden que la\",\"categories\":[\"Iglesia\",\"Llamado\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2D2Tcv4xYeRjUNxpyxRZ0U\"},\"slug\":\"/latinos-al-100\",\"title\":\"Latinos al 100\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/BEVnAPWOC2zeGorXKg1MC/a0de241d2db3a97f8015242dc5c24577/pexels-ingo-joseph-9816.jpg\",\"width\":4912,\"height\":2028,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7JxeOK11zJ6PcL9MnZG4n7",
    "publishedAt": "2026-08-15T07:17:11.129Z"
   },
   "slug": "la-necesidad-misionera-es-grande-y-la-clave-es-la-iglesia-local",
@@ -13,6 +14,10 @@
    "Llamado"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/latinos-al-100",
+   "title": "Latinos al 100"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/BEVnAPWOC2zeGorXKg1MC/a0de241d2db3a97f8015242dc5c24577/pexels-ingo-joseph-9816.jpg",
    "width": 4912,
@@ -423,10 +428,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/latinos-al-100",
-   "title": "Latinos al 100"
   }
  }
 }

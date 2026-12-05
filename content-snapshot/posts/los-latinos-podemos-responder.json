@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:13.423Z\"},\"slug\":\"los-latinos-podemos-responder\",\"title\":\"Los latinos podemos responder\",\"publishDate\":\"2010-12-01T00:06:00.000Z\",\"description\":\"Myriam y David Trott, son una pareja de esposos que trabajan en el ministerio de VIH y SIDA en Angola, África. Ella es argentina y él norteamericano.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png\",\"width\":454,\"height\":642,\"description\":\"SIDA: 2010 diciembre\"},\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:13.423Z\"},\"slug\":\"los-latinos-podemos-responder\",\"title\":\"Los latinos podemos responder\",\"publishDate\":\"2010-12-01T00:06:00.000Z\",\"description\":\"Myriam y David Trott, son una pareja de esposos que trabajan en el ministerio de VIH y SIDA en Angola, África. Ella es argentina y él norteamericano.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3OZwXURGTehPEfUQYxyrfa\"},\"slug\":\"/sida\",\"title\":\"SIDA\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7M9HgEXl4K0L3niAxb7e5Y/d85053420788493f44bce9cd49ce8e71/2010-12.png\",\"width\":454,\"height\":642,\"description\":\"SIDA: 2010 diciembre\"}}",
  "post": {
   "sys": {
+   "id": "7DIMQ0Pctz57FGomnUcftJ",
    "publishedAt": "2026-11-09T10:09:13.423Z"
   },
   "slug": "los-latinos-podemos-responder",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:12.619Z\"},\"slug\":\"una-mirada-al-budismo\",\"title\":\"Una mirada al budismo\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"El budismo es una religión oriental, originaría de la India, que se concentra principalmente en el sufrimiento.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1NMa9cFCy0qfYlB4QaURL1/62b4e4e5d6f51e98ef12de208e69869b/b3.png\",\"width\":345,\"height\":360,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-mirada-al-budismo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:24:12.619Z\"},\"slug\":\"una-mirada-al-budismo\",\"title\":\"Una mirada al budismo\",\"publishDate\":\"2020-01-30T00:00:00.000Z\",\"description\":\"El budismo es una religión oriental, originaría de la India, que se concentra principalmente en el sufrimiento.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1NMa9cFCy0qfYlB4QaURL1/62b4e4e5d6f51e98ef12de208e69869b/b3.png\",\"width\":345,\"height\":360,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/una-mirada-al-budismo\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "6nLXJ5GxtI05KdmjtBfgZL",
    "publishedAt": "2025-08-08T23:24:12.619Z"
   },
   "slug": "una-mirada-al-budismo",
@@ -10,6 +11,10 @@
   "description": "El budismo es una religión oriental, originaría de la India, que se concentra principalmente en el sufrimiento.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1NMa9cFCy0qfYlB4QaURL1/62b4e4e5d6f51e98ef12de208e69869b/b3.png",
    "width": 345,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-budismo",
-   "title": "El Budismo"
   }
  }
 }

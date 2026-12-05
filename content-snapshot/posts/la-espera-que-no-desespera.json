@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:22.224Z\"},\"slug\":\"la-espera-que-no-desespera\",\"title\":\"La espera que no desespera\",\"publishDate\":\"2010-01-01T00:01:00.000Z\",\"description\":\"A veces los casados miran a los solteros con indiferencia, antipatía o con pena por verlos solos; pero, ser soltero es una gran ventaja y a lo largo de la histo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2UT4eP6qPq5Ot0p9jXBBT3/302552e74d0204463040bda44571c191/doc-1_2.jpg\",\"width\":663,\"height\":561,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:22.224Z\"},\"slug\":\"la-espera-que-no-desespera\",\"title\":\"La espera que no desespera\",\"publishDate\":\"2010-01-01T00:01:00.000Z\",\"description\":\"A veces los casados miran a los solteros con indiferencia, antipatía o con pena por verlos solos; pero, ser soltero es una gran ventaja y a lo largo de la histo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3005VXTft5KIhyNUF8yk81\"},\"slug\":\"/la-solteria\",\"title\":\"La Solteria\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2UT4eP6qPq5Ot0p9jXBBT3/302552e74d0204463040bda44571c191/doc-1_2.jpg\",\"width\":663,\"height\":561,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7FslbU7ek99gFVSEgfmisU",
    "publishedAt": "2026-11-09T10:08:22.224Z"
   },
   "slug": "la-espera-que-no-desespera",
@@ -10,6 +11,10 @@
   "description": "A veces los casados miran a los solteros con indiferencia, antipatía o con pena por verlos solos; pero, ser soltero es una gran ventaja y a lo largo de la histo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-solteria",
+   "title": "La Solteria"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2UT4eP6qPq5Ot0p9jXBBT3/302552e74d0204463040bda44571c191/doc-1_2.jpg",
    "width": 663,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-solteria",
-   "title": "La Solteria"
   }
  }
 }

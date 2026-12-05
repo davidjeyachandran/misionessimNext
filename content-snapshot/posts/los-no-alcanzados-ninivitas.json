@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-13T11:15:36.069Z\"},\"slug\":\"los-no-alcanzados-ninivitas\",\"title\":\"Los no alcanzados ninivitas\",\"publishDate\":\"2023-09-01T00:19:00.000Z\",\"description\":\"La historia del profeta Jonás es un claro ejemplo de la preocupación de Dios por los no alcanzados, aquellos que no lo conocen. Jonás era un profeta de Israel.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/54OMAE6mL2EHvfSqs62Lg5/d48f45e563ec9d5aceb7a0a45bf0fc6e/doc-19_3.jpg\",\"width\":409,\"height\":348,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6jFJSm8YYA5D87AM8dqr7N",
    "publishedAt": "2026-09-13T11:15:36.069Z"
   },
   "slug": "los-no-alcanzados-ninivitas",
@@ -10,6 +11,10 @@
   "description": "La historia del profeta Jonás es un claro ejemplo de la preocupación de Dios por los no alcanzados, aquellos que no lo conocen. Jonás era un profeta de Israel.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/54OMAE6mL2EHvfSqs62Lg5/d48f45e563ec9d5aceb7a0a45bf0fc6e/doc-19_3.jpg",
    "width": 409,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

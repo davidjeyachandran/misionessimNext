@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:18.707Z\"},\"slug\":\"nos-llamaron-locos\",\"title\":\"¡Nos llamaron locos!\",\"publishDate\":\"2020-02-03T17:00:34.000Z\",\"description\":\"¿Cómo puedo encontrar el camino al cielo? Esta era la pregunta crucial que movió a una pareja de ancianos, Aníbal y Josefina durante todas sus vidas, dejándoles con una sensación de desasosiego espiritual. La aldea donde viven está profundamente comprometida con las tradiciones romano católicas, las cuales a su vez están mezcladas con gran cantidad\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lZFGCgCp52kqUWlv2nJZ0/ac5f78066730563f8668a3f84fa7718f/nos-llamaron-locos.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:18.707Z\"},\"slug\":\"nos-llamaron-locos\",\"title\":\"¡Nos llamaron locos!\",\"publishDate\":\"2020-02-03T17:00:34.000Z\",\"description\":\"¿Cómo puedo encontrar el camino al cielo? Esta era la pregunta crucial que movió a una pareja de ancianos, Aníbal y Josefina durante todas sus vidas, dejándoles con una sensación de desasosiego espiritual. La aldea donde viven está profundamente comprometida con las tradiciones romano católicas, las cuales a su vez están mezcladas con gran cantidad\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4WvCm6sWhzjEruTBBA239i\"},\"slug\":\"/plantacion-de-iglesias-0\",\"title\":\"Plantación de iglesias\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3lZFGCgCp52kqUWlv2nJZ0/ac5f78066730563f8668a3f84fa7718f/nos-llamaron-locos.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "KjZH72D921V0yX9gqvKSY",
    "publishedAt": "2026-08-15T07:18:18.707Z"
   },
   "slug": "nos-llamaron-locos",
@@ -13,10 +14,6 @@
    "Iglesia"
   ],
   "tags": null,
-  "revista": {
-   "slug": "/plantacion-de-iglesias-0",
-   "title": "Plantación de iglesias"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3lZFGCgCp52kqUWlv2nJZ0/ac5f78066730563f8668a3f84fa7718f/nos-llamaron-locos.jpg",
    "width": 1280,
@@ -211,6 +208,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/plantacion-de-iglesias-0",
+   "title": "Plantación de iglesias"
   }
  }
 }

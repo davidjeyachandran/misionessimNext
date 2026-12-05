@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:14.352Z\"},\"slug\":\"la-apologetica-y-el-discipulado\",\"title\":\"La apologética y el discipulado\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"El discipulado es mucho más que separar un tiempo dentro de nuestra agenda semanal para reunirnos con personas, estos discípulos seguramente estarán llenos de preguntas, lo cual exigirá de ti un estudio mucho más profundo de la Palabra de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3gTIY53ld2a0ck49Ar5z9V/ba4b36d217da95a1d40cb0c8f6fab401/screenshot_2021-10-28_at_15-35-04_apolgeticavamosoct21_pdf.png\",\"width\":441,\"height\":229,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:37:14.352Z\"},\"slug\":\"la-apologetica-y-el-discipulado\",\"title\":\"La apologética y el discipulado\",\"publishDate\":\"2021-10-01T00:00:00.000Z\",\"description\":\"El discipulado es mucho más que separar un tiempo dentro de nuestra agenda semanal para reunirnos con personas, estos discípulos seguramente estarán llenos de preguntas, lo cual exigirá de ti un estudio mucho más profundo de la Palabra de Dios.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3gTIY53ld2a0ck49Ar5z9V/ba4b36d217da95a1d40cb0c8f6fab401/screenshot_2021-10-28_at_15-35-04_apolgeticavamosoct21_pdf.png\",\"width\":441,\"height\":229,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "2k8AELfXgUyMezokRz8ltW",
    "publishedAt": "2025-08-08T23:37:14.352Z"
   },
   "slug": "la-apologetica-y-el-discipulado",
@@ -10,6 +11,10 @@
   "description": "El discipulado es mucho más que separar un tiempo dentro de nuestra agenda semanal para reunirnos con personas, estos discípulos seguramente estarán llenos de preguntas, lo cual exigirá de ti un estudio mucho más profundo de la Palabra de Dios.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3gTIY53ld2a0ck49Ar5z9V/ba4b36d217da95a1d40cb0c8f6fab401/screenshot_2021-10-28_at_15-35-04_apolgeticavamosoct21_pdf.png",
    "width": 441,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

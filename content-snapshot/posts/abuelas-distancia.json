@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:13.785Z\"},\"slug\":\"abuelas-distancia\",\"title\":\"Abuelas a distancia\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"¿Cómo involucrarse en el cuidado de sus nietos misioneros?\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UQxDoSc1KXPwjMXayN7Yq/94a823112ea7494b7a717350f5a124ac/abuelos-distancia.png\",\"width\":1098,\"height\":690,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/abuelas-distancia\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:28:13.785Z\"},\"slug\":\"abuelas-distancia\",\"title\":\"Abuelas a distancia\",\"publishDate\":\"2020-01-21T00:00:00.000Z\",\"description\":\"¿Cómo involucrarse en el cuidado de sus nietos misioneros?\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4jU6VwH6FNVYShWMlRqUT9\"},\"slug\":\"/cuidando-de-los-que-se-quedan\",\"title\":\"Cuidando de los que se quedan\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1UQxDoSc1KXPwjMXayN7Yq/94a823112ea7494b7a717350f5a124ac/abuelos-distancia.png\",\"width\":1098,\"height\":690,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/abuelas-distancia\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "4IJAic2NePgOhekm7iPvHY",
    "publishedAt": "2025-08-08T23:28:13.785Z"
   },
   "slug": "abuelas-distancia",
@@ -10,6 +11,10 @@
   "description": "¿Cómo involucrarse en el cuidado de sus nietos misioneros?",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/cuidando-de-los-que-se-quedan",
+   "title": "Cuidando de los que se quedan"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1UQxDoSc1KXPwjMXayN7Yq/94a823112ea7494b7a717350f5a124ac/abuelos-distancia.png",
    "width": 1098,
@@ -202,10 +207,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/cuidando-de-los-que-se-quedan",
-   "title": "Cuidando de los que se quedan"
   }
  }
 }

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:30:52.343Z\"},\"slug\":\"enviando-responsablemente\",\"title\":\"Enviando responsablemente\",\"publishDate\":\"2021-06-01T00:00:00.000Z\",\"description\":\"La labor de la Iglesia no acaba cuando el obrero despega en el avión, sino está en el caminar con ellos como lo hizo Jesús.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2DwqnQTIjQfdIFd5O2BNQG\"},\"slug\":\"/hinduismo\",\"title\":\"Hinduismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6C9qetOR8j2Bnp3kf20VbB/83bd79bc2f422c4a17c9367d717cfed1/sin_titulo_51.png\",\"width\":631,\"height\":581,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5zqVn9hsTK5uqybhRmKVWd",
    "publishedAt": "2025-08-08T23:30:52.343Z"
   },
   "slug": "enviando-responsablemente",
@@ -10,6 +11,10 @@
   "description": "La labor de la Iglesia no acaba cuando el obrero despega en el avión, sino está en el caminar con ellos como lo hizo Jesús.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/hinduismo",
+   "title": "Hinduismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6C9qetOR8j2Bnp3kf20VbB/83bd79bc2f422c4a17c9367d717cfed1/sin_titulo_51.png",
    "width": 631,
@@ -184,10 +189,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/hinduismo",
-   "title": "Hinduismo"
   }
  }
 }

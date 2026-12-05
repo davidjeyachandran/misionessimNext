@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:21.630Z\"},\"slug\":\"nuestra-identidad-no-esta-en-nuestro-ministerio\",\"title\":\"Nuestra identidad NO está en nuestro ministerio\",\"publishDate\":\"2024-05-27T16:45:19.000Z\",\"description\":\"Los líderes cristianos a menudo conectan erróneamente su ministerio con su identidad en Cristo, dijo Wally Cassellius, misionero en México. Esto hace que dejar su ministerio sea difícil porque sienten que es lo que son.“El ministerio no es tu relación con Jesucristo. Muchas personas en el ministerio tienen la idea de que son pastores o\",\"categories\":[\"Cuidado integral\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2X331PI3mg1Pfe1mQVUGYe\"},\"slug\":\"termina-bien\",\"title\":\"Termina Bien\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6EuxnFmegvaGnj0TmnF7ag/817ac35c50dc9f2dc99d1f2b3358dc34/nuestra-identidad-no-esta-en-nuestro-ministerio.jpg\",\"width\":1280,\"height\":914,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "3a1zbcxSwYN7C1abejbgDC",
    "publishedAt": "2026-08-15T07:18:21.630Z"
   },
   "slug": "nuestra-identidad-no-esta-en-nuestro-ministerio",
@@ -12,6 +13,10 @@
    "Cuidado integral"
   ],
   "tags": null,
+  "revista": {
+   "slug": "termina-bien",
+   "title": "Termina Bien"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6EuxnFmegvaGnj0TmnF7ag/817ac35c50dc9f2dc99d1f2b3358dc34/nuestra-identidad-no-esta-en-nuestro-ministerio.jpg",
    "width": 1280,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "termina-bien",
-   "title": "Termina Bien"
   }
  }
 }

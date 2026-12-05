@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:37.558Z\"},\"slug\":\"visa-para-una-mision\",\"title\":\"Visa para una misión\",\"publishDate\":\"2010-05-01T00:03:00.000Z\",\"description\":\"Doris estaba involucrada en su iglesia local en Ecuador sirviendo entre niños y jóvenes.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/8qhYTT2rC5qZSCpxfYaTs/2f04a1fe809dffbfbe4767284833a0b0/doc-3_4.jpg\",\"width\":432,\"height\":288,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:37.558Z\"},\"slug\":\"visa-para-una-mision\",\"title\":\"Visa para una misión\",\"publishDate\":\"2010-05-01T00:03:00.000Z\",\"description\":\"Doris estaba involucrada en su iglesia local en Ecuador sirviendo entre niños y jóvenes.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/8qhYTT2rC5qZSCpxfYaTs/2f04a1fe809dffbfbe4767284833a0b0/doc-3_4.jpg\",\"width\":432,\"height\":288,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5sIqe9uTFUH9eLfCLJ0UhG",
    "publishedAt": "2026-11-09T10:08:37.558Z"
   },
   "slug": "visa-para-una-mision",
@@ -10,6 +11,10 @@
   "description": "Doris estaba involucrada en su iglesia local en Ecuador sirviendo entre niños y jóvenes.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/el-llamado",
+   "title": "El Llamado"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/8qhYTT2rC5qZSCpxfYaTs/2f04a1fe809dffbfbe4767284833a0b0/doc-3_4.jpg",
    "width": 432,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-llamado",
-   "title": "El Llamado"
   }
  }
 }

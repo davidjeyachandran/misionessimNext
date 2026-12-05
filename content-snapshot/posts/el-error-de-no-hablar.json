@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:15:50.318Z\"},\"slug\":\"el-error-de-no-hablar\",\"title\":\"El error de no hablar\",\"publishDate\":\"2021-02-19T00:50:12.000Z\",\"description\":\"Una misionera notó en sus viajes misioneros por Europa y Medio Oriente, que una de las cosas que sufren más los obreros en el campo, es el no atreverse a compartir la realidad del campo, no compartir sus emociones, sus luchas internas por temor a ser juzgados por la iglesia como poco espirituales, o sentirse\",\"categories\":[\"Capacitación\",\"Cuidado integral\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2UHe6lLgFZg9oYsqZxon4p/97b3aefb6dc17fcec720ca9cde300f1e/el-error-de-no-hablar.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1ZL8CD0GlkB3UQwQWV3cEY",
    "publishedAt": "2026-08-15T07:15:50.318Z"
   },
   "slug": "el-error-de-no-hablar",
@@ -14,6 +15,10 @@
    "Misiones transculturales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2UHe6lLgFZg9oYsqZxon4p/97b3aefb6dc17fcec720ca9cde300f1e/el-error-de-no-hablar.jpg",
    "width": 1280,
@@ -404,10 +409,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
   }
  }
 }

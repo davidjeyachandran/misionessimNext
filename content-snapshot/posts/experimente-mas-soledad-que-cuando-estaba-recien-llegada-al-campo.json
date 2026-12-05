@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:11.264Z\"},\"slug\":\"experimente-mas-soledad-que-cuando-estaba-recien-llegada-al-campo\",\"title\":\"«Experimenté más soledad que cuando estaba recién llegada al campo»\",\"publishDate\":\"2023-12-01T00:29:00.000Z\",\"description\":\"Soy una persona que ha estado trabajando por unos años en África, por motivos de pandemia y que ya era tiempo de mi regreso, a finales del año 2020 volví a mi p\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NC4yzlgS0zOAdDX2VDYHQ/4566bc74fe699ddbe60e64ceed0024c6/doc-29_5.jpg\",\"width\":768,\"height\":1152,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:11.264Z\"},\"slug\":\"experimente-mas-soledad-que-cuando-estaba-recien-llegada-al-campo\",\"title\":\"«Experimenté más soledad que cuando estaba recién llegada al campo»\",\"publishDate\":\"2023-12-01T00:29:00.000Z\",\"description\":\"Soy una persona que ha estado trabajando por unos años en África, por motivos de pandemia y que ya era tiempo de mi regreso, a finales del año 2020 volví a mi p\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5NC4yzlgS0zOAdDX2VDYHQ/4566bc74fe699ddbe60e64ceed0024c6/doc-29_5.jpg\",\"width\":768,\"height\":1152,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1emlB1CgoTkE7Dra5WTeYY",
    "publishedAt": "2026-09-22T11:10:11.264Z"
   },
   "slug": "experimente-mas-soledad-que-cuando-estaba-recien-llegada-al-campo",
@@ -10,6 +11,10 @@
   "description": "Soy una persona que ha estado trabajando por unos años en África, por motivos de pandemia y que ya era tiempo de mi regreso, a finales del año 2020 volví a mi p",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "regresando-a-casa",
+   "title": "Regresando a casa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5NC4yzlgS0zOAdDX2VDYHQ/4566bc74fe699ddbe60e64ceed0024c6/doc-29_5.jpg",
    "width": 768,
@@ -136,10 +141,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "regresando-a-casa",
-   "title": "Regresando a casa"
   }
  }
 }

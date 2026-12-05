@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:10.008Z\"},\"slug\":\"comisionando-a-toda-la-congregacion\",\"title\":\"Comisionando a toda la congregación\",\"publishDate\":\"2022-06-02T00:02:00.000Z\",\"description\":\"Los ministros profesionales a menudo ven el domingo como \\\"lo principal\\\", mientras que, para la mayoría de su congregación, de lunes a sábado es \\\"lo principal\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4jJzxaQMaHyKH3riiZnJ1s/70948903f1641b3f14f9330df38249c8/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:10.008Z\"},\"slug\":\"comisionando-a-toda-la-congregacion\",\"title\":\"Comisionando a toda la congregación\",\"publishDate\":\"2022-06-02T00:02:00.000Z\",\"description\":\"Los ministros profesionales a menudo ven el domingo como \\\"lo principal\\\", mientras que, para la mayoría de su congregación, de lunes a sábado es \\\"lo principal\\\".\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4jJzxaQMaHyKH3riiZnJ1s/70948903f1641b3f14f9330df38249c8/doc-2_7.jpg\",\"width\":166,\"height\":234,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "4Ttomqkpj7xAWqkI6ePItX",
    "publishedAt": "2026-09-03T02:32:10.008Z"
   },
   "slug": "comisionando-a-toda-la-congregacion",
@@ -10,6 +11,10 @@
   "description": "Los ministros profesionales a menudo ven el domingo como \"lo principal\", mientras que, para la mayoría de su congregación, de lunes a sábado es \"lo principal\".",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4jJzxaQMaHyKH3riiZnJ1s/70948903f1641b3f14f9330df38249c8/doc-2_7.jpg",
    "width": 166,
@@ -160,10 +165,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:43.687Z\"},\"slug\":\"mostrando-el-cuerpo-de-cristo\",\"title\":\"Mostrando el cuerpo de Cristo\",\"publishDate\":\"2011-07-01T00:03:00.000Z\",\"description\":\"Un equipo multicultural ejemplifica mejor la diversidad del cuerpo de Cristo y la gente puede ver personas de diferentes trasfondos, personalidades e incluso pr\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FZI83XlKGv9hm4ZtnvyuL/b3a1dcf1a43860ea2fc4389c65a6fd59/doc-3_3.jpg\",\"width\":375,\"height\":284,\"description\":null},\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:43.687Z\"},\"slug\":\"mostrando-el-cuerpo-de-cristo\",\"title\":\"Mostrando el cuerpo de Cristo\",\"publishDate\":\"2011-07-01T00:03:00.000Z\",\"description\":\"Un equipo multicultural ejemplifica mejor la diversidad del cuerpo de Cristo y la gente puede ver personas de diferentes trasfondos, personalidades e incluso pr\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"66HJUsEfap4VJzU0ZtTFjx\"},\"slug\":\"/equipos-multiculturales\",\"title\":\"Equipos Multiculturales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FZI83XlKGv9hm4ZtnvyuL/b3a1dcf1a43860ea2fc4389c65a6fd59/doc-3_3.jpg\",\"width\":375,\"height\":284,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5GLp6UJng9B7UFhiaPC3MZ",
    "publishedAt": "2026-11-09T10:09:43.687Z"
   },
   "slug": "mostrando-el-cuerpo-de-cristo",
@@ -10,6 +11,10 @@
   "description": "Un equipo multicultural ejemplifica mejor la diversidad del cuerpo de Cristo y la gente puede ver personas de diferentes trasfondos, personalidades e incluso pr",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/equipos-multiculturales",
+   "title": "Equipos Multiculturales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6FZI83XlKGv9hm4ZtnvyuL/b3a1dcf1a43860ea2fc4389c65a6fd59/doc-3_3.jpg",
    "width": 375,
@@ -88,10 +93,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/equipos-multiculturales",
-   "title": "Equipos Multiculturales"
   }
  }
 }

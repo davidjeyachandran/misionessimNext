@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:26.774Z\"},\"slug\":\"no-olviden-que-los-hijos-son-parte-de-las-misiones\",\"title\":\"No olviden que los hijos son parte de las misiones\",\"publishDate\":\"2010-03-01T00:02:00.000Z\",\"description\":\"Si fuiste llamado para ir al campo misionero con tu familia o estás en el proceso, acá tenemos algunas pautas que te ayudarán a involucrar a tu familia en esta \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wWwVJ2qoNxBJtfjPsnPtD/a3ff5ea0f2284b6d2d45cdbd4b21f5e9/doc-2_3.jpg\",\"width\":249,\"height\":249,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:26.774Z\"},\"slug\":\"no-olviden-que-los-hijos-son-parte-de-las-misiones\",\"title\":\"No olviden que los hijos son parte de las misiones\",\"publishDate\":\"2010-03-01T00:02:00.000Z\",\"description\":\"Si fuiste llamado para ir al campo misionero con tu familia o estás en el proceso, acá tenemos algunas pautas que te ayudarán a involucrar a tu familia en esta \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4Ya6HvDD30Ob6XGVCESFM6\"},\"slug\":\"/familia-en-misiones\",\"title\":\"Familia en Misiones\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3wWwVJ2qoNxBJtfjPsnPtD/a3ff5ea0f2284b6d2d45cdbd4b21f5e9/doc-2_3.jpg\",\"width\":249,\"height\":249,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2w9CaIAo90TiPv13hzsA4T",
    "publishedAt": "2026-11-09T10:08:26.774Z"
   },
   "slug": "no-olviden-que-los-hijos-son-parte-de-las-misiones",
@@ -10,10 +11,6 @@
   "description": "Si fuiste llamado para ir al campo misionero con tu familia o estás en el proceso, acá tenemos algunas pautas que te ayudarán a involucrar a tu familia en esta ",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/familia-en-misiones",
-   "title": "Familia en Misiones"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3wWwVJ2qoNxBJtfjPsnPtD/a3ff5ea0f2284b6d2d45cdbd4b21f5e9/doc-2_3.jpg",
    "width": 249,
@@ -308,6 +305,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/familia-en-misiones",
+   "title": "Familia en Misiones"
   }
  }
 }

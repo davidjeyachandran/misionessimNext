@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:27.467Z\"},\"slug\":\"cualquier-profesion-se-presta-para-servir\",\"title\":\"Cualquier profesión se presta para servir\",\"publishDate\":\"2022-06-02T00:32:00.000Z\",\"description\":\"Muchos piensan que solo se puede servir a Dios si estudian en un seminario y son pastores o evangelistas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4pT7t6ENFQorToz9qCqssK/cb49b9c5b044d97c6fa6cf225219c019/doc-32_3.jpg\",\"width\":424,\"height\":265,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:27.467Z\"},\"slug\":\"cualquier-profesion-se-presta-para-servir\",\"title\":\"Cualquier profesión se presta para servir\",\"publishDate\":\"2022-06-02T00:32:00.000Z\",\"description\":\"Muchos piensan que solo se puede servir a Dios si estudian en un seminario y son pastores o evangelistas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4pT7t6ENFQorToz9qCqssK/cb49b9c5b044d97c6fa6cf225219c019/doc-32_3.jpg\",\"width\":424,\"height\":265,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3e5tCIctGecTU88awSS6Nb",
    "publishedAt": "2026-09-03T02:32:27.467Z"
   },
   "slug": "cualquier-profesion-se-presta-para-servir",
@@ -10,6 +11,10 @@
   "description": "Muchos piensan que solo se puede servir a Dios si estudian en un seminario y son pastores o evangelistas.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "tu-trabajo-en-el-reino",
+   "title": "Tu trabajo en el Reino"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4pT7t6ENFQorToz9qCqssK/cb49b9c5b044d97c6fa6cf225219c019/doc-32_3.jpg",
    "width": 424,
@@ -124,10 +129,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "tu-trabajo-en-el-reino",
-   "title": "Tu trabajo en el Reino"
   }
  }
 }

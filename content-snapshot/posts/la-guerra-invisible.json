@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:36.969Z\"},\"slug\":\"la-guerra-invisible\",\"title\":\"La guerra invisible\",\"publishDate\":\"2011-06-01T00:01:00.000Z\",\"description\":\"Frente a la casa de Roberto y Rosita, misioneros latinos de SIM, vive una familia musulmana de abogados muy reconocida.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3M4YeEJldOOgE9tshCSQX3/582a2c960760e3a794be5414b7cfa8b5/doc-1_2.jpg\",\"width\":723,\"height\":600,\"description\":null},\"revista\":{\"sys\":{\"id\":\"26LBHQe8w8JAaYfDVUkIfb\"},\"slug\":\"/guerra-espiritual\",\"title\":\"Guerra Espiritual\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:36.969Z\"},\"slug\":\"la-guerra-invisible\",\"title\":\"La guerra invisible\",\"publishDate\":\"2011-06-01T00:01:00.000Z\",\"description\":\"Frente a la casa de Roberto y Rosita, misioneros latinos de SIM, vive una familia musulmana de abogados muy reconocida.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"26LBHQe8w8JAaYfDVUkIfb\"},\"slug\":\"/guerra-espiritual\",\"title\":\"Guerra Espiritual\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3M4YeEJldOOgE9tshCSQX3/582a2c960760e3a794be5414b7cfa8b5/doc-1_2.jpg\",\"width\":723,\"height\":600,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "6sovW3CUt3FztRnZS2PkW3",
    "publishedAt": "2026-11-09T10:09:36.969Z"
   },
   "slug": "la-guerra-invisible",
@@ -10,6 +11,10 @@
   "description": "Frente a la casa de Roberto y Rosita, misioneros latinos de SIM, vive una familia musulmana de abogados muy reconocida.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/guerra-espiritual",
+   "title": "Guerra Espiritual"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3M4YeEJldOOgE9tshCSQX3/582a2c960760e3a794be5414b7cfa8b5/doc-1_2.jpg",
    "width": 723,
@@ -232,10 +237,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/guerra-espiritual",
-   "title": "Guerra Espiritual"
   }
  }
 }

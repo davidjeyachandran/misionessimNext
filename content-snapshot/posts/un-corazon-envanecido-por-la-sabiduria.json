@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:47.857Z\"},\"slug\":\"un-corazon-envanecido-por-la-sabiduria\",\"title\":\"¿Un corazón envanecido por la sabiduría?\",\"publishDate\":\"2021-11-02T20:58:30.000Z\",\"description\":\"Jesús a lo largo de su ministerio develó lo peligroso del orgullo para nuestras vidas y lo mucho que Dios mismo aborrece este pecado y cuando hablamos sobre ministerios como Apologética es importante ser conscientes que ninguno es inmune al orgullo. Salomón mismo nos recuerda en Proverbios 6:17 sobre los “ojos soberbios”, lo que lo\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iwSeRgLc56HM6wYrNkZCq/90cafe4df43eee8ea50d616126064844/un-corazon-envanecido-por-la-sabiduria.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:19:47.857Z\"},\"slug\":\"un-corazon-envanecido-por-la-sabiduria\",\"title\":\"¿Un corazón envanecido por la sabiduría?\",\"publishDate\":\"2021-11-02T20:58:30.000Z\",\"description\":\"Jesús a lo largo de su ministerio develó lo peligroso del orgullo para nuestras vidas y lo mucho que Dios mismo aborrece este pecado y cuando hablamos sobre ministerios como Apologética es importante ser conscientes que ninguno es inmune al orgullo. Salomón mismo nos recuerda en Proverbios 6:17 sobre los “ojos soberbios”, lo que lo\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"Iglesia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1BGJoeOwiZro8ghZlxscTY\"},\"slug\":\"/apologetica\",\"title\":\"Apologética\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3iwSeRgLc56HM6wYrNkZCq/90cafe4df43eee8ea50d616126064844/un-corazon-envanecido-por-la-sabiduria.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5oqESSGHJRQFA7UfgTKeCL",
    "publishedAt": "2026-08-15T07:19:47.857Z"
   },
   "slug": "un-corazon-envanecido-por-la-sabiduria",
@@ -13,6 +14,10 @@
    "Iglesia"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/apologetica",
+   "title": "Apologética"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3iwSeRgLc56HM6wYrNkZCq/90cafe4df43eee8ea50d616126064844/un-corazon-envanecido-por-la-sabiduria.jpg",
    "width": 1280,
@@ -209,10 +214,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/apologetica",
-   "title": "Apologética"
   }
  }
 }

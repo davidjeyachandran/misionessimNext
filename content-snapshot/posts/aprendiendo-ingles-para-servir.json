@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:14.438Z\"},\"slug\":\"aprendiendo-ingles-para-servir\",\"title\":\"Aprendiendo inglés para servir\",\"publishDate\":\"2022-09-01T00:05:00.000Z\",\"description\":\"Esforcémonos por dar lo mejor de nosotros al aprender un nuevo idioma, no nos desanimemos al creer que no estamos aprendiendo o mejorando.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/38zFs0iG4ORwbaGNMMFw77/15d4c4d58a2f6a4c383e39707aa86bab/doc-5_4.jpg\",\"width\":530,\"height\":502,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:14.438Z\"},\"slug\":\"aprendiendo-ingles-para-servir\",\"title\":\"Aprendiendo inglés para servir\",\"publishDate\":\"2022-09-01T00:05:00.000Z\",\"description\":\"Esforcémonos por dar lo mejor de nosotros al aprender un nuevo idioma, no nos desanimemos al creer que no estamos aprendiendo o mejorando.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/38zFs0iG4ORwbaGNMMFw77/15d4c4d58a2f6a4c383e39707aa86bab/doc-5_4.jpg\",\"width\":530,\"height\":502,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "fHZDiykBPr6wZzQsNBaEF",
    "publishedAt": "2026-09-05T21:17:14.438Z"
   },
   "slug": "aprendiendo-ingles-para-servir",

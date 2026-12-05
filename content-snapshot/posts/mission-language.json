@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:21.257Z\"},\"slug\":\"mission-language\",\"title\":\"Mission Language\",\"publishDate\":\"2022-09-01T00:17:00.000Z\",\"description\":\"La inspiración es expandir el Reino de Dios usando el idioma inglés como herramienta, esto ayuda a la necesidad de muchos misioneros que se ven en la necesidad \",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3l1T4YkATcCWU5B9SBH386/eb49b1f4e20024fc0ca7287f8e0035e9/doc-17_4.jpg\",\"width\":887,\"height\":318,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:21.257Z\"},\"slug\":\"mission-language\",\"title\":\"Mission Language\",\"publishDate\":\"2022-09-01T00:17:00.000Z\",\"description\":\"La inspiración es expandir el Reino de Dios usando el idioma inglés como herramienta, esto ayuda a la necesidad de muchos misioneros que se ven en la necesidad \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3l1T4YkATcCWU5B9SBH386/eb49b1f4e20024fc0ca7287f8e0035e9/doc-17_4.jpg\",\"width\":887,\"height\":318,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3colknbBtnLIRXamkMiXDZ",
    "publishedAt": "2026-09-05T21:17:21.257Z"
   },
   "slug": "mission-language",
@@ -10,6 +11,10 @@
   "description": "La inspiración es expandir el Reino de Dios usando el idioma inglés como herramienta, esto ayuda a la necesidad de muchos misioneros que se ven en la necesidad ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3l1T4YkATcCWU5B9SBH386/eb49b1f4e20024fc0ca7287f8e0035e9/doc-17_4.jpg",
    "width": 887,
@@ -160,10 +165,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

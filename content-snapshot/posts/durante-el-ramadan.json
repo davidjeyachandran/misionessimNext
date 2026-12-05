@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:08.748Z\"},\"slug\":\"durante-el-ramadan\",\"title\":\"Durante el Ramadán\",\"publishDate\":\"2013-08-01T00:08:00.000Z\",\"description\":\"Los musulmanes son muy activos en el uso de las redes sociales, pero como Facebook y Twitter no se menciona en el Corán, muchos musulmanes evitan su uso es esto\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2SsLp5iHYhCCkQ1tzTqyod/96cace0e789566b2c3eff55547570b88/doc-8_3.png\",\"width\":523,\"height\":393,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:08.748Z\"},\"slug\":\"durante-el-ramadan\",\"title\":\"Durante el Ramadán\",\"publishDate\":\"2013-08-01T00:08:00.000Z\",\"description\":\"Los musulmanes son muy activos en el uso de las redes sociales, pero como Facebook y Twitter no se menciona en el Corán, muchos musulmanes evitan su uso es esto\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3ki3RqLFRYAjJlrPvXPgE3\"},\"slug\":\"/redes-sociales\",\"title\":\"Redes Sociales\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2SsLp5iHYhCCkQ1tzTqyod/96cace0e789566b2c3eff55547570b88/doc-8_3.png\",\"width\":523,\"height\":393,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5vDq6E4CkzLcnZ784UcdEx",
    "publishedAt": "2026-11-09T10:12:08.748Z"
   },
   "slug": "durante-el-ramadan",
@@ -10,6 +11,10 @@
   "description": "Los musulmanes son muy activos en el uso de las redes sociales, pero como Facebook y Twitter no se menciona en el Corán, muchos musulmanes evitan su uso es esto",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/redes-sociales",
+   "title": "Redes Sociales"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2SsLp5iHYhCCkQ1tzTqyod/96cace0e789566b2c3eff55547570b88/doc-8_3.png",
    "width": 523,
@@ -64,10 +69,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/redes-sociales",
-   "title": "Redes Sociales"
   }
  }
 }

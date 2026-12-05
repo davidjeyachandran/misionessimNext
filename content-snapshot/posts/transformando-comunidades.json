@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:54:26.397Z\"},\"slug\":\"transformando-comunidades\",\"title\":\"Transformando Comunidades\",\"publishDate\":\"2014-12-01T00:00:00.000Z\",\"description\":\"Transformamos comunidades cuando seguimos las pisadas del Maestro, cuando llevamos a las personas y sus comunidades hacia un encuentro con Cristo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2txb0lJU8SMSJSIRZmCzEn\"},\"slug\":\"/mision-local-y-global\",\"title\":\"Misión Local y Global\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5adppfjERS6IPEgddY8Z76/d279c224a9519b595d08812730e82da9/2014-12-GlocalVAMOS-pdf.png\",\"width\":376,\"height\":472,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "7cAUG5EeZGOST3BXVUkuE1",
    "publishedAt": "2025-08-09T00:54:26.397Z"
   },
   "slug": "transformando-comunidades",
@@ -10,6 +11,10 @@
   "description": "Transformamos comunidades cuando seguimos las pisadas del Maestro, cuando llevamos a las personas y sus comunidades hacia un encuentro con Cristo.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/mision-local-y-global",
+   "title": "Misión Local y Global"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5adppfjERS6IPEgddY8Z76/d279c224a9519b595d08812730e82da9/2014-12-GlocalVAMOS-pdf.png",
    "width": 376,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/mision-local-y-global",
-   "title": "Misión Local y Global"
   }
  }
 }

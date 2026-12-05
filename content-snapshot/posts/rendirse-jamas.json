@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:38.021Z\"},\"slug\":\"rendirse-jamas\",\"title\":\"Rendirse jamás\",\"publishDate\":\"2010-05-01T00:03:00.000Z\",\"description\":\"Si estás seguro(a) de tu llamado misionero pero aún no has salido al campo. ¡No te desanimes!\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ptjFTYK1lzYXyjfhRMTZv/c5c639db164887970a21974c9ba92cf5/doc-3_3.jpg\",\"width\":285,\"height\":241,\"description\":null},\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:38.021Z\"},\"slug\":\"rendirse-jamas\",\"title\":\"Rendirse jamás\",\"publishDate\":\"2010-05-01T00:03:00.000Z\",\"description\":\"Si estás seguro(a) de tu llamado misionero pero aún no has salido al campo. ¡No te desanimes!\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79KtPcPONxwNj9QqbBulDN\"},\"slug\":\"/el-llamado\",\"title\":\"El Llamado\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/ptjFTYK1lzYXyjfhRMTZv/c5c639db164887970a21974c9ba92cf5/doc-3_3.jpg\",\"width\":285,\"height\":241,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "pKHT7Bx9KGV4MC0nbSPFi",
    "publishedAt": "2026-11-09T10:08:38.021Z"
   },
   "slug": "rendirse-jamas",

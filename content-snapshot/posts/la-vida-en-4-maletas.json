@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:42.522Z\"},\"slug\":\"la-vida-en-4-maletas\",\"title\":\"La vida en 4 maletas\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Anoche soñé que nuestro papeleo de visa llegó y cuando desperté por la mañana, el pánico también llegó.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6HD6xcnyrEYXdpLuKJqTIY/7bf58a29e739a7a07c45e4d89c57350f/la_vida_en_4_maletas.jpg\",\"width\":545,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/la-vida-en-4-maletas\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:22:42.522Z\"},\"slug\":\"la-vida-en-4-maletas\",\"title\":\"La vida en 4 maletas\",\"publishDate\":\"2020-02-03T00:00:00.000Z\",\"description\":\"Anoche soñé que nuestro papeleo de visa llegó y cuando desperté por la mañana, el pánico también llegó.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6HD6xcnyrEYXdpLuKJqTIY/7bf58a29e739a7a07c45e4d89c57350f/la_vida_en_4_maletas.jpg\",\"width\":545,\"height\":450,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-02/la-vida-en-4-maletas\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "5uhqqA0303Xb3mtsZgAraM",
    "publishedAt": "2025-08-08T23:22:42.522Z"
   },
   "slug": "la-vida-en-4-maletas",
@@ -10,6 +11,10 @@
   "description": "Anoche soñé que nuestro papeleo de visa llegó y cuando desperté por la mañana, el pánico también llegó.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6HD6xcnyrEYXdpLuKJqTIY/7bf58a29e739a7a07c45e4d89c57350f/la_vida_en_4_maletas.jpg",
    "width": 545,
@@ -104,10 +109,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familias-misioneras",
-   "title": "Familias Misioneras"
   }
  }
 }

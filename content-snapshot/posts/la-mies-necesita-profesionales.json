@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.005Z\"},\"slug\":\"la-mies-necesita-profesionales\",\"title\":\"La mies necesita profesionales\",\"publishDate\":\"2013-07-01T00:09:00.000Z\",\"description\":\"Los doctores Juan Emilio y Adriana Palacios son misioneros médicos argentinos en Luena, Angola.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FL2SuOrR9aCJvzDjwCLkd/a5bd3ecb56d80415bf5efb9f3f509617/doc-9_2.jpg\",\"width\":350,\"height\":432,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-21T07:52:26.005Z\"},\"slug\":\"la-mies-necesita-profesionales\",\"title\":\"La mies necesita profesionales\",\"publishDate\":\"2013-07-01T00:09:00.000Z\",\"description\":\"Los doctores Juan Emilio y Adriana Palacios son misioneros médicos argentinos en Luena, Angola.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5PCPY0u4ZpzQ96Mqsf7pUD\"},\"slug\":\"/africa\",\"title\":\"Africa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6FL2SuOrR9aCJvzDjwCLkd/a5bd3ecb56d80415bf5efb9f3f509617/doc-9_2.jpg\",\"width\":350,\"height\":432,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5iDUX0hjlxAyRljxMn5WqN",
    "publishedAt": "2026-11-21T07:52:26.005Z"
   },
   "slug": "la-mies-necesita-profesionales",
@@ -10,6 +11,10 @@
   "description": "Los doctores Juan Emilio y Adriana Palacios son misioneros médicos argentinos en Luena, Angola.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/africa",
+   "title": "Africa"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/6FL2SuOrR9aCJvzDjwCLkd/a5bd3ecb56d80415bf5efb9f3f509617/doc-9_2.jpg",
    "width": 350,
@@ -244,10 +249,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/africa",
-   "title": "Africa"
   }
  }
 }

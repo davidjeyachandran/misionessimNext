@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:58.291Z\"},\"slug\":\"la-casa-debora\",\"title\":\"La Casa Débora\",\"publishDate\":\"2010-09-01T00:04:00.000Z\",\"description\":\"Este programa de la misión SIM, llega a las niñas que viven en las calles de Addis Abeba, África ofreciéndoles refugio, atención y oportunidades para una vida n\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2m9Gmx7YWnvVn9XgcInSt2/b3233c47036bfd33ac30e0fffc92654f/2010-09.png\",\"width\":451,\"height\":640,\"description\":\"Mision Integral: 2010 septiembre\"},\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:08:58.291Z\"},\"slug\":\"la-casa-debora\",\"title\":\"La Casa Débora\",\"publishDate\":\"2010-09-01T00:04:00.000Z\",\"description\":\"Este programa de la misión SIM, llega a las niñas que viven en las calles de Addis Abeba, África ofreciéndoles refugio, atención y oportunidades para una vida n\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6cbrma4382anEIyLPeR4b2\"},\"slug\":\"/fondos-y-misiones\",\"title\":\"Mision Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2m9Gmx7YWnvVn9XgcInSt2/b3233c47036bfd33ac30e0fffc92654f/2010-09.png\",\"width\":451,\"height\":640,\"description\":\"Mision Integral: 2010 septiembre\"}}",
  "post": {
   "sys": {
+   "id": "5ih4qntocmghq0pKUjUX85",
    "publishedAt": "2026-11-09T10:08:58.291Z"
   },
   "slug": "la-casa-debora",

@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:14:37.788Z\"},\"slug\":\"consejos-si-no-quieres-ser-misionero\",\"title\":\"Consejos si NO quieres ser misionero\",\"publishDate\":\"2024-06-25T16:15:18.000Z\",\"description\":\"Mantente siempre ocupado. Déjate llevar por lo urgente, así no te quedará tiempo para pensar y meditar. Concéntrate en las metas que te reconozcan en la sociedad como, por ejemplo: Tener una buena carrera, una casa más grande, un auto más moderno, un mejor sueldo, tener pasatiempos caros y de élite, etc. Ten compromisos a\",\"categories\":[\"Capacitación\",\"Iglesia, pastores y líderes\",\"Llamado\",\"Misiones transculturales\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"31pz1xEkQ5jfmUhAo9vZew\"},\"slug\":\"envio-responsable-2\",\"title\":\"Envío responsable\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5ZUBcbfEwSJ8zJQTirj8Bk/c5880bca78f5f987c274c3c4126e4c25/consejos-si-no-quieres-ser-misionero.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "6CAFe9aqInseRoK2tAWant",
    "publishedAt": "2026-08-15T07:14:37.788Z"
   },
   "slug": "consejos-si-no-quieres-ser-misionero",
@@ -15,6 +16,10 @@
    "Misiones transculturales"
   ],
   "tags": null,
+  "revista": {
+   "slug": "envio-responsable-2",
+   "title": "Envío responsable"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5ZUBcbfEwSJ8zJQTirj8Bk/c5880bca78f5f987c274c3c4126e4c25/consejos-si-no-quieres-ser-misionero.jpg",
    "width": 1280,
@@ -305,10 +310,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "envio-responsable-2",
-   "title": "Envío responsable"
   }
  }
 }

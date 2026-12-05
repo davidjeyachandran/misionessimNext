@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:18:53.612Z\"},\"slug\":\"principios-para-compartir-el-evangelio\",\"title\":\"Principios para compartir el evangelio\",\"publishDate\":\"2020-10-30T03:26:29.000Z\",\"description\":\"Las personas en Asia Oriental tienen más libertad, más ingresos y cosas que las generaciones pasadas. Sin embargo, detrás de estos factores hay una mezcla compleja de creencias basada en rituales, mérito y antepasados. Saber dónde comenzar a explicar el evangelio a alguien tan influenciado por variadas ideas seculares y religiosas puede ser desconcertante. Aquí\",\"categories\":[\"Evangelismo, movilización y discipulado\",\"No alcanzados\",\"Religiones del mundo\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"e4IFenjjpNVDet14JtlIF\"},\"slug\":\"/el-budismo\",\"title\":\"El Budismo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3TE151JhMIE6jWepyr8cCi/a6236f18fd1897946ac00bfc9eaf1036/principios-para-compartir-el-evangelio.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1PucyXgOCVZVbSMpqimtnS",
    "publishedAt": "2026-08-15T07:18:53.612Z"
   },
   "slug": "principios-para-compartir-el-evangelio",
@@ -14,6 +15,10 @@
    "Religiones del mundo"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/el-budismo",
+   "title": "El Budismo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3TE151JhMIE6jWepyr8cCi/a6236f18fd1897946ac00bfc9eaf1036/principios-para-compartir-el-evangelio.jpg",
    "width": 1280,
@@ -198,10 +203,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/el-budismo",
-   "title": "El Budismo"
   }
  }
 }

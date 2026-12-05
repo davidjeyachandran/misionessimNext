@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:19.975Z\"},\"slug\":\"una-gran-experiencia\",\"title\":\"Una gran experiencia\",\"publishDate\":\"2011-02-01T00:03:00.000Z\",\"description\":\"David Sassman, de Northeast Bible Church (EFC) es un profesor de matemática en Texas.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2sJBkwMvFrc8Hc73sSCAGT/c32dffd818d6a0c66fc5630324c4613a/doc-3_3.jpg\",\"width\":284,\"height\":203,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:19.975Z\"},\"slug\":\"una-gran-experiencia\",\"title\":\"Una gran experiencia\",\"publishDate\":\"2011-02-01T00:03:00.000Z\",\"description\":\"David Sassman, de Northeast Bible Church (EFC) es un profesor de matemática en Texas.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4QCQTgu86dTypWh62DvkBk\"},\"slug\":\"/misiones-de-corto-plazo\",\"title\":\"Misiones de corto plazo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2sJBkwMvFrc8Hc73sSCAGT/c32dffd818d6a0c66fc5630324c4613a/doc-3_3.jpg\",\"width\":284,\"height\":203,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "2X2W1fvCfLSy4T80SrV81J",
    "publishedAt": "2026-11-09T10:09:19.975Z"
   },
   "slug": "una-gran-experiencia",

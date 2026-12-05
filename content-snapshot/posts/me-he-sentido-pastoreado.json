@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:24.062Z\"},\"slug\":\"me-he-sentido-pastoreado\",\"title\":\"Me he sentido pastoreado\",\"publishDate\":\"2022-06-02T00:27:00.000Z\",\"description\":\"En mi caso, gracias a Dios, yo me he sentido pastoreado y acompañado por mis pastores. Incluso, mi pastor me acompañó en mi primer viaje exploratorio a África.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1w9GByhVF8ME1u46mn6pJ4/fe31129b58a2fdb508f42ced6dc26849/doc-27_3.jpg\",\"width\":210,\"height\":190,\"description\":null},\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-03T02:32:24.062Z\"},\"slug\":\"me-he-sentido-pastoreado\",\"title\":\"Me he sentido pastoreado\",\"publishDate\":\"2022-06-02T00:27:00.000Z\",\"description\":\"En mi caso, gracias a Dios, yo me he sentido pastoreado y acompañado por mis pastores. Incluso, mi pastor me acompañó en mi primer viaje exploratorio a África.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7jsU0ch5SDyXzAycENshGy\"},\"slug\":\"tu-trabajo-en-el-reino\",\"title\":\"Tu trabajo en el Reino\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1w9GByhVF8ME1u46mn6pJ4/fe31129b58a2fdb508f42ced6dc26849/doc-27_3.jpg\",\"width\":210,\"height\":190,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3hFymCtu8esqZl6gtnBGXZ",
    "publishedAt": "2026-09-03T02:32:24.062Z"
   },
   "slug": "me-he-sentido-pastoreado",

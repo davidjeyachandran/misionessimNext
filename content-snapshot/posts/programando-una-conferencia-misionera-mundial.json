@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:23.105Z\"},\"slug\":\"programando-una-conferencia-misionera-mundial\",\"title\":\"Programando una conferencia misionera mundial\",\"publishDate\":\"2012-02-01T00:06:00.000Z\",\"description\":\"Luego de haber realizado los puntos anteriores en la planificación de la conferencia misionera, es necesario el desarrollo de las actividades y del programa de \",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"79EZ2WBP7IundSdVrpfDFp\"},\"slug\":\"/conferencia-misionera\",\"title\":\"Conferencia Misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1aDiFY5VeJ27aHUvigrzMy/7574fece40a90ab1da6310fa018d87a8/doc-6_4.jpg\",\"width\":500,\"height\":232,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3v97cMBqYeC1kx6lVUIl7A",
    "publishedAt": "2026-11-09T10:10:23.105Z"
   },
   "slug": "programando-una-conferencia-misionera-mundial",
@@ -10,6 +11,10 @@
   "description": "Luego de haber realizado los puntos anteriores en la planificación de la conferencia misionera, es necesario el desarrollo de las actividades y del programa de ",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/conferencia-misionera",
+   "title": "Conferencia Misionera"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1aDiFY5VeJ27aHUvigrzMy/7574fece40a90ab1da6310fa018d87a8/doc-6_4.jpg",
    "width": 500,
@@ -232,10 +237,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/conferencia-misionera",
-   "title": "Conferencia Misionera"
   }
  }
 }

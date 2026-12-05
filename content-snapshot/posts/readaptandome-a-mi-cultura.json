@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:16.926Z\"},\"slug\":\"readaptandome-a-mi-cultura\",\"title\":\"Readaptándome a mi cultura\",\"publishDate\":\"2011-01-01T00:01:00.000Z\",\"description\":\"Jorge Aguirre, misionero de la Alianza de Perú, nos cuenta un poco de su experiencia cuando regresó a su país después de trabajar seis largos años en India.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7JOCD9lZgky79WBhUyU7Oh/309a78db4f62b1e2ed48ce13aa213f5c/doc-1_3.jpg\",\"width\":135,\"height\":152,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3lgdtxsbgeUosZzrlQQDmu\"},\"slug\":\"/volviendo-casa\",\"title\":\"Volviendo a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:09:16.926Z\"},\"slug\":\"readaptandome-a-mi-cultura\",\"title\":\"Readaptándome a mi cultura\",\"publishDate\":\"2011-01-01T00:01:00.000Z\",\"description\":\"Jorge Aguirre, misionero de la Alianza de Perú, nos cuenta un poco de su experiencia cuando regresó a su país después de trabajar seis largos años en India.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3lgdtxsbgeUosZzrlQQDmu\"},\"slug\":\"/volviendo-casa\",\"title\":\"Volviendo a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/7JOCD9lZgky79WBhUyU7Oh/309a78db4f62b1e2ed48ce13aa213f5c/doc-1_3.jpg\",\"width\":135,\"height\":152,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "3eYkmFznvlPUDmjEl8yO2s",
    "publishedAt": "2026-11-09T10:09:16.926Z"
   },
   "slug": "readaptandome-a-mi-cultura",

@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:38.859Z\"},\"slug\":\"requiere-tiempo\",\"title\":\"Requiere tiempo\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Requiere tiempo\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/JA3pyeADU3bDjvlt7rweI/d4f3fdc69a61766c3d8bf8d0d26b6e94/mi19.png\",\"width\":692,\"height\":496,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/requiere-tiempo\\\">vista</a>\"},\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:20:38.859Z\"},\"slug\":\"requiere-tiempo\",\"title\":\"Requiere tiempo\",\"publishDate\":\"2020-01-28T00:00:00.000Z\",\"description\":\"Requiere tiempo\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5B8owc3okYCk16cLVrjBFM\"},\"slug\":\"/trabajo-en-equipo\",\"title\":\"Trabajo en Equipo\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/JA3pyeADU3bDjvlt7rweI/d4f3fdc69a61766c3d8bf8d0d26b6e94/mi19.png\",\"width\":692,\"height\":496,\"description\":\"Hero blog image for <a href=\\\"/blog/2020-01/requiere-tiempo\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "15hXHpyrvzUmfTDM8eJyTG",
    "publishedAt": "2025-08-08T23:20:38.859Z"
   },
   "slug": "requiere-tiempo",
@@ -10,6 +11,10 @@
   "description": "Requiere tiempo",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/trabajo-en-equipo",
+   "title": "Trabajo en Equipo"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/JA3pyeADU3bDjvlt7rweI/d4f3fdc69a61766c3d8bf8d0d26b6e94/mi19.png",
    "width": 692,
@@ -56,10 +61,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/trabajo-en-equipo",
-   "title": "Trabajo en Equipo"
   }
  }
 }

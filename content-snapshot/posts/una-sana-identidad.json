@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:11.872Z\"},\"slug\":\"una-sana-identidad\",\"title\":\"Una sana identidad\",\"publishDate\":\"2012-10-01T00:05:00.000Z\",\"description\":\"Cada cierto tiempo, Mayra lucha en su interior al recibir grupos misioneros de corto plazo de diferentes lugares del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6e4BnLomTGGqesLKz0dZHK/ae0102ea8b48eafca528aa8aebf676ec/doc-5_2.jpg\",\"width\":1454,\"height\":620,\"description\":null},\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:11.872Z\"},\"slug\":\"una-sana-identidad\",\"title\":\"Una sana identidad\",\"publishDate\":\"2012-10-01T00:05:00.000Z\",\"description\":\"Cada cierto tiempo, Mayra lucha en su interior al recibir grupos misioneros de corto plazo de diferentes lugares del mundo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6UD1JuNegwcISwZVgQ0ROQ\"},\"slug\":\"/emocionalmente-libres\",\"title\":\"Emocionalmente Libres\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/6e4BnLomTGGqesLKz0dZHK/ae0102ea8b48eafca528aa8aebf676ec/doc-5_2.jpg\",\"width\":1454,\"height\":620,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "7l7UUhOXihQF7LpWawNBY8",
    "publishedAt": "2026-11-09T10:11:11.872Z"
   },
   "slug": "una-sana-identidad",

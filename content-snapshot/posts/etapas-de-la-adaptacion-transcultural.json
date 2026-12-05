@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:23.890Z\"},\"slug\":\"etapas-de-la-adaptacion-transcultural\",\"title\":\"Etapas de la adaptación transcultural\",\"publishDate\":\"2024-12-01T00:06:00.000Z\",\"description\":\"Adaptarse al campo significa estar preparados para aprender.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Z1W2hfBl0LX3STUmjJ7Qe/f99f624f160607bb5a772a91dbde437f/doc-6_3.jpg\",\"width\":765,\"height\":531,\"description\":null},\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-09T11:15:23.890Z\"},\"slug\":\"etapas-de-la-adaptacion-transcultural\",\"title\":\"Etapas de la adaptación transcultural\",\"publishDate\":\"2024-12-01T00:06:00.000Z\",\"description\":\"Adaptarse al campo significa estar preparados para aprender.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"3Lvakq672aT0Ur3HM5Fydg\"},\"slug\":\"latinos-en-adaptacion\",\"title\":\"Latinos en adaptación, sus retos y resilencia\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4Z1W2hfBl0LX3STUmjJ7Qe/f99f624f160607bb5a772a91dbde437f/doc-6_3.jpg\",\"width\":765,\"height\":531,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "t0pvqd3ZnVCF9pzzq4DRc",
    "publishedAt": "2026-09-09T11:15:23.890Z"
   },
   "slug": "etapas-de-la-adaptacion-transcultural",
@@ -10,6 +11,10 @@
   "description": "Adaptarse al campo significa estar preparados para aprender.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "latinos-en-adaptacion",
+   "title": "Latinos en adaptación, sus retos y resilencia"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4Z1W2hfBl0LX3STUmjJ7Qe/f99f624f160607bb5a772a91dbde437f/doc-6_3.jpg",
    "width": 765,
@@ -148,10 +153,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "latinos-en-adaptacion",
-   "title": "Latinos en adaptación, sus retos y resilencia"
   }
  }
 }

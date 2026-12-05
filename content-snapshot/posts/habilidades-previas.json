@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:29.409Z\"},\"slug\":\"habilidades-previas\",\"title\":\"Habilidades previas\",\"publishDate\":\"2013-01-01T00:04:00.000Z\",\"description\":\"Es importante que desarrolles algunas habilidades y tengas ciertas experiencias en la iglesia antes de salir al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Uo7zlvXAi4BAfnkIYIIdO/98e7d3088a26f7cbb2b743ead56ac512/doc-4_4.jpg\",\"width\":346,\"height\":231,\"description\":null},\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:11:29.409Z\"},\"slug\":\"habilidades-previas\",\"title\":\"Habilidades previas\",\"publishDate\":\"2013-01-01T00:04:00.000Z\",\"description\":\"Es importante que desarrolles algunas habilidades y tengas ciertas experiencias en la iglesia antes de salir al campo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"4cPPJCbzIpOptczI2DJprG\"},\"slug\":\"/antes-de-ir\",\"title\":\"Antes de Ir\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3Uo7zlvXAi4BAfnkIYIIdO/98e7d3088a26f7cbb2b743ead56ac512/doc-4_4.jpg\",\"width\":346,\"height\":231,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "wvV4FerGJ7zxJhjXyLO6E",
    "publishedAt": "2026-11-09T10:11:29.409Z"
   },
   "slug": "habilidades-previas",

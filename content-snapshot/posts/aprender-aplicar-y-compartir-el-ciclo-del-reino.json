@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-01T00:17:27.405Z\"},\"slug\":\"aprender-aplicar-y-compartir-el-ciclo-del-reino\",\"title\":\"Aprender, aplicar y compartir: el ciclo del Reino\",\"publishDate\":\"2026-09-01T00:23:00.000Z\",\"description\":\"En mi aprendizaje del idioma farsi siempre dedicaba los primeros cinco minutos a orar con mi maestra por su familia y su nación.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"1oU4fcJfoJPnX4isTlYKZj\"},\"slug\":\"conectando-con-la-comunidad\",\"title\":\"Conectando con la comunidad\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3CPKJX1vmNgyuv0ilaxZmi/c9a4edc35a30716748a856063678b202/doc-23_3.jpg\",\"width\":859,\"height\":568,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "1W2LXmCh24WKH2nvgk3a6Y",
    "publishedAt": "2026-09-01T00:17:27.405Z"
   },
   "slug": "aprender-aplicar-y-compartir-el-ciclo-del-reino",
@@ -10,6 +11,10 @@
   "description": "En mi aprendizaje del idioma farsi siempre dedicaba los primeros cinco minutos a orar con mi maestra por su familia y su nación.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "conectando-con-la-comunidad",
+   "title": "Conectando con la comunidad"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3CPKJX1vmNgyuv0ilaxZmi/c9a4edc35a30716748a856063678b202/doc-23_3.jpg",
    "width": 859,
@@ -100,10 +105,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "conectando-con-la-comunidad",
-   "title": "Conectando con la comunidad"
   }
  }
 }

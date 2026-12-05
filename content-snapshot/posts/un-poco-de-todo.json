@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:10:09.445Z\"},\"slug\":\"un-poco-de-todo\",\"title\":\"Un poco de todo\",\"publishDate\":\"2011-12-01T00:02:00.000Z\",\"description\":\"Siempre me asombra ver que los misioneros necesitamos saber de tantas áreas diferentes para servir bien.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5KoifDv4jG62shd3UTU9Lv\"},\"slug\":\"/comunicacion-integral\",\"title\":\"Comunicación Integral\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3HSduxaAITVyN8zBpxaFX/88603f53fbde4bffd42cc8b20c3126ad/portadacomunicacion_large.jpg\",\"width\":763,\"height\":1080,\"description\":\"Comunicación Integral: 2011 diciembre\"}}",
  "post": {
   "sys": {
+   "id": "21oRNODa4xW4RGWyfsf4Eh",
    "publishedAt": "2026-11-09T10:10:09.445Z"
   },
   "slug": "un-poco-de-todo",
@@ -10,10 +11,6 @@
   "description": "Siempre me asombra ver que los misioneros necesitamos saber de tantas áreas diferentes para servir bien.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/comunicacion-integral",
-   "title": "Comunicación Integral"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3HSduxaAITVyN8zBpxaFX/88603f53fbde4bffd42cc8b20c3126ad/portadacomunicacion_large.jpg",
    "width": 763,
@@ -80,6 +77,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/comunicacion-integral",
+   "title": "Comunicación Integral"
   }
  }
 }

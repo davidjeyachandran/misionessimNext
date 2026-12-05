@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:16.191Z\"},\"slug\":\"10-hijos-30-anos-en-mision\",\"title\":\"10 hijos, 30 años en misión\",\"publishDate\":\"2020-02-03T17:08:26.000Z\",\"description\":\"Cecilia Gómez, es una argentina que lleva más de un cuarto de siglo sirviendo en Japón junto a su esposo Fernando, quien murió en 2004, y sus diez hijos. Después de perder a su esposo, Cecilia decidió quedarse en el país asiático para testificar entre los japoneses. Los japoneses consideran que se vive mejor en\",\"categories\":[\"Cuidado integral\",\"En el campo\",\"Familia\"],\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wq67O2ceacMOUER490AkO/f5d162fe2ff67f24f45516c6a48e8eff/10-hijos-30-anos-en-mision.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"},\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-08-15T07:13:16.191Z\"},\"slug\":\"10-hijos-30-anos-en-mision\",\"title\":\"10 hijos, 30 años en misión\",\"publishDate\":\"2020-02-03T17:08:26.000Z\",\"description\":\"Cecilia Gómez, es una argentina que lleva más de un cuarto de siglo sirviendo en Japón junto a su esposo Fernando, quien murió en 2004, y sus diez hijos. Después de perder a su esposo, Cecilia decidió quedarse en el país asiático para testificar entre los japoneses. Los japoneses consideran que se vive mejor en\",\"categories\":[\"Cuidado integral\",\"En el campo\",\"Familia\"],\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"7qNXWt1b0s43jqaaTjfpUF\"},\"slug\":\"/familias-misioneras\",\"title\":\"Familias Misioneras\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/2wq67O2ceacMOUER490AkO/f5d162fe2ff67f24f45516c6a48e8eff/10-hijos-30-anos-en-mision.jpg\",\"width\":1280,\"height\":853,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "5e9dypiVjAsu2uqGLerMyF",
    "publishedAt": "2026-08-15T07:13:16.191Z"
   },
   "slug": "10-hijos-30-anos-en-mision",
@@ -14,6 +15,10 @@
    "Familia"
   ],
   "tags": null,
+  "revista": {
+   "slug": "/familias-misioneras",
+   "title": "Familias Misioneras"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/2wq67O2ceacMOUER490AkO/f5d162fe2ff67f24f45516c6a48e8eff/10-hijos-30-anos-en-mision.jpg",
    "width": 1280,
@@ -328,10 +333,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/familias-misioneras",
-   "title": "Familias Misioneras"
   }
  }
 }

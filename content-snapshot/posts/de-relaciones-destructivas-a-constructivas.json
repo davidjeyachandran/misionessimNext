@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-09T00:56:11.365Z\"},\"slug\":\"de-relaciones-destructivas-a-constructivas\",\"title\":\"De relaciones destructivas a constructivas\",\"publishDate\":\"2015-08-01T00:00:00.000Z\",\"description\":\"Moda & Compasión (M&C) es una organización que trabaja con mujeres que están superando la pobreza y la injusticia en Estados Unidos, Ecuador, México y muchos países de África.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"6Z3NIJAQdBMum20t51ypq1\"},\"slug\":\"/trafico-humano\",\"title\":\"Tráfico humano\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/3f8fjdfmufPnPnjqyI45RE/9935989d6159ecda041b326d8cc488c3/2015-08-TraficohumanoVAMOS-pdf.png\",\"width\":335,\"height\":509,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "1K6OoKv2xlCEDFwMUq3j2h",
    "publishedAt": "2025-08-09T00:56:11.365Z"
   },
   "slug": "de-relaciones-destructivas-a-constructivas",
@@ -10,10 +11,6 @@
   "description": "Moda & Compasión (M&C) es una organización que trabaja con mujeres que están superando la pobreza y la injusticia en Estados Unidos, Ecuador, México y muchos países de África.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "/trafico-humano",
-   "title": "Tráfico humano"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/3f8fjdfmufPnPnjqyI45RE/9935989d6159ecda041b326d8cc488c3/2015-08-TraficohumanoVAMOS-pdf.png",
    "width": 335,
@@ -80,6 +77,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "/trafico-humano",
+   "title": "Tráfico humano"
   }
  }
 }

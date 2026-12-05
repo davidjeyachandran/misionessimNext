@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:18.027Z\"},\"slug\":\"enviame-a-otro-pais-alli-voy-a-aprender\",\"title\":\"“Envíame a otro país, allí voy a aprender”\",\"publishDate\":\"2022-09-01T00:12:00.000Z\",\"description\":\"Estar inmerso en un idioma te ayudará a aprender mejor. Sin embargo, ir a otro país no siempre significa que aprenderás más.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30fDXQzKmJOTIJAirgJwD1/cadfa3aec00a836dcaf13977f76baca9/doc-12_4.jpg\",\"width\":831,\"height\":447,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-05T21:17:18.027Z\"},\"slug\":\"enviame-a-otro-pais-alli-voy-a-aprender\",\"title\":\"“Envíame a otro país, allí voy a aprender”\",\"publishDate\":\"2022-09-01T00:12:00.000Z\",\"description\":\"Estar inmerso en un idioma te ayudará a aprender mejor. Sin embargo, ir a otro país no siempre significa que aprenderás más.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5sMxIym3kyLD3SCtW6NFh\"},\"slug\":\"/idioma-y-cultura-2022\",\"title\":\"Idioma y cultura\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/30fDXQzKmJOTIJAirgJwD1/cadfa3aec00a836dcaf13977f76baca9/doc-12_4.jpg\",\"width\":831,\"height\":447,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "694FTRfVA0vtAADBND3hM4",
    "publishedAt": "2026-09-05T21:17:18.027Z"
   },
   "slug": "enviame-a-otro-pais-alli-voy-a-aprender",
@@ -10,6 +11,10 @@
   "description": "Estar inmerso en un idioma te ayudará a aprender mejor. Sin embargo, ir a otro país no siempre significa que aprenderás más.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/idioma-y-cultura-2022",
+   "title": "Idioma y cultura"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/30fDXQzKmJOTIJAirgJwD1/cadfa3aec00a836dcaf13977f76baca9/doc-12_4.jpg",
    "width": 831,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/idioma-y-cultura-2022",
-   "title": "Idioma y cultura"
   }
  }
 }

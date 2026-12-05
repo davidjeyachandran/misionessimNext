@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:34.367Z\"},\"slug\":\"presentando-el-desafio-misionero\",\"title\":\"Presentando el desafío misionero\",\"publishDate\":\"2013-12-01T00:06:00.000Z\",\"description\":\"Hace 58 años, el Pastor Andrés Robert estaba de viaje y alguien le regalo un libro en inglés escrito por el Dr. Oswald J. Smith.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1hGaKofhrFE3XqUruNntMn/12d73c19b623341ad1d66d44ffcc34c9/doc-6_4.jpg\",\"width\":241,\"height\":338,\"description\":null},\"revista\":{\"sys\":{\"id\":\"49DqUNSlOQHaxQRyyrDOwd\"},\"slug\":\"/la-movilizacion-misionera\",\"title\":\"La Movilización Misionera\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-11-09T10:12:34.367Z\"},\"slug\":\"presentando-el-desafio-misionero\",\"title\":\"Presentando el desafío misionero\",\"publishDate\":\"2013-12-01T00:06:00.000Z\",\"description\":\"Hace 58 años, el Pastor Andrés Robert estaba de viaje y alguien le regalo un libro en inglés escrito por el Dr. Oswald J. Smith.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"49DqUNSlOQHaxQRyyrDOwd\"},\"slug\":\"/la-movilizacion-misionera\",\"title\":\"La Movilización Misionera\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1hGaKofhrFE3XqUruNntMn/12d73c19b623341ad1d66d44ffcc34c9/doc-6_4.jpg\",\"width\":241,\"height\":338,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5s777Fa7XFuCwSpZG3sX4Y",
    "publishedAt": "2026-11-09T10:12:34.367Z"
   },
   "slug": "presentando-el-desafio-misionero",
@@ -10,6 +11,10 @@
   "description": "Hace 58 años, el Pastor Andrés Robert estaba de viaje y alguien le regalo un libro en inglés escrito por el Dr. Oswald J. Smith.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/la-movilizacion-misionera",
+   "title": "La Movilización Misionera"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1hGaKofhrFE3XqUruNntMn/12d73c19b623341ad1d66d44ffcc34c9/doc-6_4.jpg",
    "width": 241,
@@ -40,10 +45,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/la-movilizacion-misionera",
-   "title": "La Movilización Misionera"
   }
  }
 }

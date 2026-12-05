@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:40:46.521Z\"},\"slug\":\"ninos-que-oran-por-pueblos-sin-biblia\",\"title\":\"Niños que oran por pueblos sin Biblia\",\"publishDate\":\"2023-09-01T00:00:00.000Z\",\"description\":\"Movilización de la niñez misionera\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"ImjoFXjUDbBGF70tADbG8\"},\"slug\":\"no-alcanzados\",\"title\":\"No Alcanzados \"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/5LQ24uQhl0MZGfHVsUHAP6/c2005cb48277d125c85d32fac23df2de/noalcanzadosvamossep23-pdf.png\",\"width\":672,\"height\":532,\"description\":\"\"}}",
  "post": {
   "sys": {
+   "id": "29EjE6TIehr1rPoBtofk5o",
    "publishedAt": "2025-08-08T23:40:46.521Z"
   },
   "slug": "ninos-que-oran-por-pueblos-sin-biblia",
@@ -10,6 +11,10 @@
   "description": "Movilización de la niñez misionera",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "no-alcanzados",
+   "title": "No Alcanzados "
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/5LQ24uQhl0MZGfHVsUHAP6/c2005cb48277d125c85d32fac23df2de/noalcanzadosvamossep23-pdf.png",
    "width": 672,
@@ -112,10 +117,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "no-alcanzados",
-   "title": "No Alcanzados "
   }
  }
 }

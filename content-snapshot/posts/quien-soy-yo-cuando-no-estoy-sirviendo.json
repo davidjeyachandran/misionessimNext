@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:05.509Z\"},\"slug\":\"quien-soy-yo-cuando-no-estoy-sirviendo\",\"title\":\"¿Quién soy yo cuando no estoy sirviendo?\",\"publishDate\":\"2023-12-01T00:09:00.000Z\",\"description\":\"Para los misioneros, uno de los retos de su reingreso es redescubrir su identidad y cómo expresarla en su comunidad de origen.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1tPeaX05w3DKy6s2JHZVYW/147c3a05249af6c1e62d73fc30d01653/doc-9_5.jpg\",\"width\":353,\"height\":812,\"description\":null},\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-22T11:10:05.509Z\"},\"slug\":\"quien-soy-yo-cuando-no-estoy-sirviendo\",\"title\":\"¿Quién soy yo cuando no estoy sirviendo?\",\"publishDate\":\"2023-12-01T00:09:00.000Z\",\"description\":\"Para los misioneros, uno de los retos de su reingreso es redescubrir su identidad y cómo expresarla en su comunidad de origen.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"59Gkq2xy4ljQK7tpwCZ8Et\"},\"slug\":\"regresando-a-casa\",\"title\":\"Regresando a casa\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1tPeaX05w3DKy6s2JHZVYW/147c3a05249af6c1e62d73fc30d01653/doc-9_5.jpg\",\"width\":353,\"height\":812,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "20jkFdSZLLKBBUgeJeBNqW",
    "publishedAt": "2026-09-22T11:10:05.509Z"
   },
   "slug": "quien-soy-yo-cuando-no-estoy-sirviendo",

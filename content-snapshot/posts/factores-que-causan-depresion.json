@@ -2,6 +2,7 @@
  "fingerprint": "{\"sys\":{\"publishedAt\":\"2025-08-08T23:38:30.525Z\"},\"slug\":\"factores-que-causan-depresion\",\"title\":\"Factores que causan depresión\",\"publishDate\":\"2021-02-18T00:00:00.000Z\",\"description\":\"Factores que causan depresión\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"2pNUolzltICqRsiAfpJgD2\"},\"slug\":\"/salud-mental\",\"title\":\"Salud Mental\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/4r91qS8sgbRG8WF0bO29V7/36b8476aeeb3c50b7367f6eccce80123/sin_titulo_9.png\",\"width\":667,\"height\":275,\"description\":\"Hero blog image for <a href=\\\"/blog/2021-02/factores-que-causan-depresion\\\">vista</a>\"}}",
  "post": {
   "sys": {
+   "id": "2fWim3H6uMvRnUHySfyVAz",
    "publishedAt": "2025-08-08T23:38:30.525Z"
   },
   "slug": "factores-que-causan-depresion",
@@ -10,6 +11,10 @@
   "description": "Factores que causan depresión",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "/salud-mental",
+   "title": "Salud Mental"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/4r91qS8sgbRG8WF0bO29V7/36b8476aeeb3c50b7367f6eccce80123/sin_titulo_9.png",
    "width": 667,
@@ -520,10 +525,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "/salud-mental",
-   "title": "Salud Mental"
   }
  }
 }

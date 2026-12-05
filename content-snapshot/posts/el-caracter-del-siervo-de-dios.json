@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:43.151Z\"},\"slug\":\"el-caracter-del-siervo-de-dios\",\"title\":\"El carácter del siervo de Dios\",\"publishDate\":\"2025-09-01T00:28:00.000Z\",\"description\":\"El carácter del siervo de Dios se forma a lo largo de la vida cristiana, bajo la obra continua del Espíritu Santo.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1cpmtDoOobuwoVbXMKlxwv/822c935cb9f7ed6a0134d11f60d6b94d/doc-28_4.jpg\",\"width\":279,\"height\":394,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-09-26T11:38:43.151Z\"},\"slug\":\"el-caracter-del-siervo-de-dios\",\"title\":\"El carácter del siervo de Dios\",\"publishDate\":\"2025-09-01T00:28:00.000Z\",\"description\":\"El carácter del siervo de Dios se forma a lo largo de la vida cristiana, bajo la obra continua del Espíritu Santo.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5Rrku2gJjGQKglafbt8AMQ\"},\"slug\":\"caracter-misionero\",\"title\":\"Carácter misionero\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/1cpmtDoOobuwoVbXMKlxwv/822c935cb9f7ed6a0134d11f60d6b94d/doc-28_4.jpg\",\"width\":279,\"height\":394,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5MO2IyWyDSeepJKZgBxdaN",
    "publishedAt": "2026-09-26T11:38:43.151Z"
   },
   "slug": "el-caracter-del-siervo-de-dios",
@@ -10,10 +11,6 @@
   "description": "El carácter del siervo de Dios se forma a lo largo de la vida cristiana, bajo la obra continua del Espíritu Santo.",
   "categories": null,
   "tags": null,
-  "revista": {
-   "slug": "caracter-misionero",
-   "title": "Carácter misionero"
-  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/1cpmtDoOobuwoVbXMKlxwv/822c935cb9f7ed6a0134d11f60d6b94d/doc-28_4.jpg",
    "width": 279,
@@ -260,6 +257,10 @@
      "block": []
     }
    }
+  },
+  "revista": {
+   "slug": "caracter-misionero",
+   "title": "Carácter misionero"
   }
  }
 }

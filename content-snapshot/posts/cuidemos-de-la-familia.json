@@ -1,7 +1,8 @@
 {
- "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:04.654Z\"},\"slug\":\"cuidemos-de-la-familia\",\"title\":\"Cuidemos de la familia\",\"publishDate\":\"2025-03-01T00:17:00.000Z\",\"description\":\"Un tema muy importante en el cuidado integral es la familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/IHtGlnzXWmLL0WIVVAeUU/899772334c4b0947f97811ecff6c4837/doc-17_3.jpg\",\"width\":207,\"height\":284,\"description\":null},\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"}}",
+ "fingerprint": "{\"sys\":{\"publishedAt\":\"2026-10-06T07:32:04.654Z\"},\"slug\":\"cuidemos-de-la-familia\",\"title\":\"Cuidemos de la familia\",\"publishDate\":\"2025-03-01T00:17:00.000Z\",\"description\":\"Un tema muy importante en el cuidado integral es la familia.\",\"categories\":null,\"tags\":null,\"author\":null,\"revista\":{\"sys\":{\"id\":\"5cF4KxVOXpbTwV1F45wOYW\"},\"slug\":\"cuidado-integral-biblico-y-solidario\",\"title\":\"Cuidado Integral bíblico y solidario\"},\"heroImage\":{\"url\":\"https://images.ctfassets.net/i46buyptg48q/IHtGlnzXWmLL0WIVVAeUU/899772334c4b0947f97811ecff6c4837/doc-17_3.jpg\",\"width\":207,\"height\":284,\"description\":null}}",
  "post": {
   "sys": {
+   "id": "5Unik8PHm1gZTUd5IpbvSs",
    "publishedAt": "2026-10-06T07:32:04.654Z"
   },
   "slug": "cuidemos-de-la-familia",
@@ -10,6 +11,10 @@
   "description": "Un tema muy importante en el cuidado integral es la familia.",
   "categories": null,
   "tags": null,
+  "revista": {
+   "slug": "cuidado-integral-biblico-y-solidario",
+   "title": "Cuidado Integral bíblico y solidario"
+  },
   "heroImage": {
    "url": "https://images.ctfassets.net/i46buyptg48q/IHtGlnzXWmLL0WIVVAeUU/899772334c4b0947f97811ecff6c4837/doc-17_3.jpg",
    "width": 207,
@@ -76,10 +81,6 @@
      "block": []
     }
    }
-  },
-  "revista": {
-   "slug": "cuidado-integral-biblico-y-solidario",
-   "title": "Cuidado Integral bíblico y solidario"
   }
  }
 }
