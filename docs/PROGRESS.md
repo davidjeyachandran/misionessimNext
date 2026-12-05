@@ -2007,3 +2007,46 @@ visitors, including unknown URLs, make zero Contentful calls. Still to do:
 create the Preview API token and secret, a manual `vercel deploy` from the
 branch to test the Contentful Preview button, and a check of the Vercel
 Output Directory before merging.
+
+### 2026-12-05 — Content insights admin planned
+
+Planned, not built. The plan is in
+[plan-content-insights.md](plan-content-insights.md). Weekly GA4 and Search
+Console data per post feeds three tabs on the search Worker's `/admin`: posts
+that need work, strong posts with adjacent-content suggestions (missing
+queries, unlinked related posts, Historias matches, unmet site searches), and
+content gaps. Each post links to its Contentful entry. Login is passwordless:
+Cloudflare Access one-time PIN for the 3 editors' emails (P0, dashboard only).
+The public site still has no login (ADR 0002 stays; ADR 0003 to come).
+
+Revised after a grilling session: 3 picks a week (2 strengthen strong posts,
+1 fix), a Monday email to the product manager and content person (the
+director reads the dashboard only), AI drafts kept in the dashboard with a
+*Crear en Contentful* button, Historias never edited (link targets only),
+draft voice matched to the 3 most recent blog posts, and results checked at
+4, 8 and 12 weeks.
+
+Second revision: reuse the existing Google service account; AI drafts and
+*Crear en Contentful* moved to "Later" (no Claude API key needed for the first
+build). The build waits on new GA events, which David is adding first; P1 will
+then pull key events per page.
+
+### 2026-12-05 — Editor header, snapshot re-sync, post-deploy smoke test
+
+- The floating *Editar en Contentful* link is now `<EditorHeader>`
+  (`app/_components/EditorHeader.tsx`), added to posts, editions and the blog,
+  archive and revista listings. With `?edit` it shows Editar (pages backed by
+  one entry), Nuevo artículo, and a secondary Nueva revista. The create
+  buttons open the filtered entry list: Contentful's "Add entry" URLs carry
+  a freshly created entry id and can't be reused.
+- `content-snapshot/` fully re-synced (`--full`): post files predated
+  `sys { id }` in the query, so built post pages had no entry id and no
+  Editar button. The snapshot is due to be removed after December.
+- New read-only smoke test for a deployed site: `yarn test:smoke`
+  (production by default, `SMOKE_BASE_URL=…` for a preview or local
+  `yarn start`). Key pages, header menu, blog and revista click-through, a
+  revista PDF download, two `vercel.json` redirects, Vercel cache, the draft
+  endpoint and the editor header. No forms. Against the live site before the
+  draft-preview deploy, 19 of 21 pass; the two failures (`/api/draft`, the
+  editor header) are the features not yet deployed. Locally the redirect and
+  PDF checks fail because `vercel.json` only applies on Vercel.

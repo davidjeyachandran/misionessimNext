@@ -28,6 +28,7 @@
     "seo:meta": "node --env-file=.env.local scripts/apply-seo-meta.mjs",
     "migrate:cms": "node --env-file=.env.local node_modules/.bin/tsx scripts/run-migration.ts",
     "test:unit": "vitest run",
+    "test:smoke": "playwright test -c playwright.smoke.config.ts",
     "import:recovered": "node --env-file=.env.local node_modules/.bin/tsx scripts/import-recovered-posts.ts",
     "check:revista-rewrites": "tsx scripts/check-revista-rewrites.ts",
     "check:image-proxy": "tsx scripts/check-image-proxy.ts",
