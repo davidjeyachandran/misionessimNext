@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { draftMode } from "next/headers";
 import { notFound } from "next/navigation";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
-import { getAllRevistas, getRevistaBySlug, getRevistaNeighbours } from "../../../lib/contentful";
+import {
+  getAllRevistas,
+  getDraftRevistaBySlug,
+  getRevistaBySlug,
+  getRevistaNeighbours,
+} from "../../../lib/contentful";
+import { draftRevistaPath } from "../../../lib/draft-preview";
+import { DraftBar } from "../../_components/DraftBar";
 import { socialImage } from "../../../lib/social-image";
 import { fechaToEdicion } from "../../../lib/dates";
 import { PostCard } from "../../blog/_components/PostCard";
@@ -34,8 +42,17 @@ const BTN = "inline-flex items-center justify-center gap-2 rounded-btn px-8 py-3
 const BTN_SOLID = `${BTN} bg-brand text-white hover:bg-brand-dark`;
 const BTN_OUTLINE = `${BTN} border-2 border-brand text-brand hover:bg-brand hover:text-white`;
 
-// Unknown params 404 without calling Contentful (docs/adr/0001).
+// Unknown params 404 without calling Contentful; Draft Mode still renders
+// them, which is how never-published editions are previewed (docs/adr/0001).
 export const dynamicParams = false;
+
+// Metadata and page share one set of fetches per request via React cache().
+async function loadRevista(slug: string) {
+  const { isEnabled: isDraft } = await draftMode();
+  if (!isDraft) return { revista: await getRevistaBySlug(slug), draft: null };
+  const revista = await getDraftRevistaBySlug(slug);
+  return { revista, draft: revista && { published: revista.published } };
+}
 
 export async function generateStaticParams() {
   const revistas = await getAllRevistas();
@@ -46,7 +63,7 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const revista = await getRevistaBySlug(slug);
+  const { revista } = await loadRevista(slug);
   if (!revista) return {};
   const card = socialImage(revista.coverImage);
   return {
@@ -76,9 +93,11 @@ const PREFETCH = false;
 
 export default async function RevistaPage({ params }: Props) {
   const { slug } = await params;
-  const revista = await getRevistaBySlug(slug);
+  const { revista, draft } = await loadRevista(slug);
+  const isDraft = draft !== null;
   if (!revista) notFound();
-  const neighbours = await getRevistaNeighbours(slug);
+  // Neighbours need the published catalogue; a draft view skips them.
+  const neighbours = isDraft ? null : await getRevistaNeighbours(slug);
   // Readers are steered to the online articles first; the PDF stays visible
   // but secondary. With no articles linked, the PDF is the way to read it.
   const postCount = revista.posts.length;
@@ -95,7 +114,8 @@ export default async function RevistaPage({ params }: Props) {
         </Link>
       </nav>
 
-      <RevistaTracking edition={slug} />
+      {/* Editors' clicks in a draft view stay out of GA. */}
+      {!isDraft && <RevistaTracking edition={slug} />}
 
       <header className="mb-12 flex flex-col gap-8 sm:flex-row">
         {revista.coverImage?.url && (
@@ -222,7 +242,15 @@ export default async function RevistaPage({ params }: Props) {
         </section>
       )}
 
-      <EditionNav {...neighbours} />
+      {neighbours && <EditionNav {...neighbours} />}
+      {draft && (
+        <DraftBar
+          kind="revista"
+          entryId={revista.id}
+          path={draftRevistaPath(revista)}
+          published={draft.published}
+        />
+      )}
     </main>
   );
 }

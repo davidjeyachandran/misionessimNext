@@ -15,6 +15,10 @@ export function draftPostPath(entry: DraftEntry, now: Date = new Date()): string
   return `/blog/${segment}/${encodeURIComponent(entry.slug)}/`;
 }
 
+export function draftRevistaPath(entry: { slug: string }): string {
+  return `/revistavamos/${encodeURIComponent(entry.slug)}/`;
+}
+
 export function isValidPreviewSecret(
   given: string | null,
   expected: string | undefined,
@@ -25,8 +29,10 @@ export function isValidPreviewSecret(
   return a.length === b.length && timingSafeEqual(a, b);
 }
 
-// Exiting a never-published post's preview would land on a 404.
+// Exiting a never-published entry's preview would land on a 404, so it goes
+// to the section's listing instead.
 export function draftExitPath(path: string, published: boolean): string {
   const local = path.startsWith("/") && !path.startsWith("//") && !path.includes("\\");
-  return local && published ? path : "/blog/";
+  if (local && published) return path;
+  return local && path.startsWith("/revistavamos/") ? "/revistavamos/" : "/blog/";
 }

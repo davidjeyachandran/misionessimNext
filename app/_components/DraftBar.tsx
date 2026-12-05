@@ -9,13 +9,24 @@ async function exitDraftPreview(path: string, published: boolean) {
   redirect(draftExitPath(path, published));
 }
 
+// What the bar says the preview is of; the wording differs per page.
+const NOT_PUBLISHED = {
+  post: "Este artículo aún no está publicado.",
+  revista: "Esta revista aún no está publicada.",
+};
+const HIDDEN = {
+  post: "La navegación del artículo está oculta.",
+  revista: "La navegación entre ediciones está oculta.",
+};
+
 interface Props {
+  kind?: keyof typeof NOT_PUBLISHED;
   entryId?: string;
   path: string;
   published: boolean;
 }
 
-export function DraftBar({ entryId, path, published }: Props) {
+export function DraftBar({ kind = "post", entryId, path, published }: Props) {
   const spaceId = process.env.CONTENTFUL_SPACE_ID ?? "";
   const exit = exitDraftPreview.bind(null, path, published);
 
@@ -27,8 +38,7 @@ export function DraftBar({ entryId, path, published }: Props) {
     >
       <strong className="font-semibold">Vista previa de borrador</strong>
       <span className="text-white/70">
-        {published ? "Incluye cambios sin publicar." : "Este artículo aún no está publicado."} La
-        navegación del artículo está oculta.
+        {published ? "Incluye cambios sin publicar." : NOT_PUBLISHED[kind]} {HIDDEN[kind]}
       </span>
       {entryId && spaceId && (
         <a

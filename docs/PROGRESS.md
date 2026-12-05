@@ -2050,3 +2050,18 @@ then pull key events per page.
   draft-preview deploy, 19 of 21 pass; the two failures (`/api/draft`, the
   editor header) are the features not yet deployed. Locally the redirect and
   PDF checks fail because `vercel.json` only applies on Vercel.
+
+### 2026-12-05 — Revista draft preview
+
+- Revista editions are now previewable, at their normal
+  `/revistavamos/<slug>/` URL. The Preview button URL is the blog one plus
+  `&type=revista`; see "Revista draft preview" in
+  [plan-draft-preview.md](plan-draft-preview.md). A draft edition view costs
+  about 3 Contentful calls (every edition, then its articles).
+- Checked locally with `yarn dev` and curl: 307 to the edition, 401 for a bad
+  secret, 404 for an unknown id or (with the draft cookie) an unknown slug;
+  the draft page shows the Draft bar, the direct asset PDF link and the same
+  36 articles as the live page; visitors get no Draft bar.
+- **To do (David):** add the Revista content type to the Content preview
+  platform in Contentful; not yet tested with a never-published edition.
+

@@ -12,8 +12,10 @@ import {
 } from "./content/revista-catalogue";
 import { type ContentfulClient, createContentfulClient } from "./contentful/client";
 import {
+  fetchAllDraftRevistas,
   fetchAllEntries,
   fetchAllRevistas,
+  fetchDraftEditionEntries,
   fetchPostBySlug,
 } from "./contentful/queries";
 import {
@@ -375,7 +377,8 @@ export function normalizeRevistaSlug(storedSlug: string): string {
 }
 
 export interface RawRevista {
-  sys: { id: string };
+  /** `publishedAt` is only fetched for draft preview; null when never published. */
+  sys: { id: string; publishedAt?: string | null };
   slug: string;
   title: string;
   fecha: string;
@@ -532,5 +535,51 @@ export const getRevistaBySlug = cache(async (slug: string): Promise<Revista | nu
   // meaning (it is the order the VAMOS import created the links in), it capped
   // at 50 articles, and reading it cost one GraphQL call per edition.
   const { sequences } = await getEditionIndex();
+  return { ...card, posts: (sequences.get(card.id) ?? []).map(toCard) };
+});
+
+// ---------------------------------------------------------------------------
+// Draft preview of a Revista edition (docs/plan-draft-preview.md)
+
+export interface DraftRevista extends Revista {
+  /** False for an edition that has never been published. */
+  published: boolean;
+}
+
+// URL slugs are assigned across the whole catalogue (see
+// buildRevistaCatalogue), so a draft edition's slug needs every edition,
+// drafts included: ~2 Preview API calls, shared by one request via cache().
+const getDraftRevistaCatalogue = cache(async () => {
+  const all = await fetchAllDraftRevistas(previewClientFor());
+  // A draft may not have its Fecha yet; it sorts as the oldest.
+  const entries = all.map((entry) => ({ ...entry, id: entry.sys.id, fecha: entry.fecha ?? "" }));
+  return buildRevistaCatalogue(entries).map(({ entry, slug }) => ({
+    ...toRevistaCard(entry, slug),
+    // The first-party /revistavamos/<slug>/<file>.pdf path only exists once a
+    // build has generated its rewrite, so a draft links the asset directly.
+    pdfUrl: draftPdfUrl(entry.revistaPdf?.url),
+    published: Boolean(entry.sys.publishedAt),
+  }));
+});
+
+function draftPdfUrl(assetUrl: string | null | undefined): string | null {
+  if (!assetUrl) return null;
+  return assetUrl.startsWith("//") ? `https:${assetUrl}` : assetUrl;
+}
+
+// For the /api/draft/ redirect: the edition's URL slug, from its entry id.
+export async function getDraftRevistaEntry(id: string): Promise<{ slug: string } | null> {
+  const card = (await getDraftRevistaCatalogue()).find((r) => r.id === id);
+  return card ? { slug: card.slug } : null;
+}
+
+// The edition with its articles, drafts included: the catalogue plus one call.
+// Articles without a publishDate are left out, as on the live page: they have
+// no /blog/<YYYY-MM>/<slug>/ URL to link to.
+export const getDraftRevistaBySlug = cache(async (slug: string): Promise<DraftRevista | null> => {
+  const card = (await getDraftRevistaCatalogue()).find((r) => r.slug === slug);
+  if (!card) return null;
+  const entries = await fetchDraftEditionEntries(previewClientFor(), card.id);
+  const { sequences } = buildEditionIndex(entries);
   return { ...card, posts: (sequences.get(card.id) ?? []).map(toCard) };
 });

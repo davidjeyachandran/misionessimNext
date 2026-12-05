@@ -39,6 +39,7 @@ async function fetchCollection<T>(
   collection: string,
   order: string,
   fields: string,
+  preview = false,
 ): Promise<T[]> {
   const all: T[] = [];
   let skip = 0;
@@ -46,13 +47,13 @@ async function fetchCollection<T>(
     const data = await client.query<
       Record<string, { total: number; items: T[] }>
     >(
-      `query ($limit: Int!, $skip: Int!) {
-        ${collection}(order: ${order}, limit: $limit, skip: $skip) {
+      `query ($limit: Int!, $skip: Int!, $preview: Boolean!) {
+        ${collection}(order: ${order}, limit: $limit, skip: $skip, preview: $preview) {
           total
           items { ${fields} }
         }
       }`,
-      { limit: PAGE_SIZE, skip },
+      { limit: PAGE_SIZE, skip, preview },
     );
     const page = data[collection];
     all.push(...page.items);
@@ -82,6 +83,40 @@ export function fetchAllRevistas(
     "fecha_DESC",
     REVISTA_CARD_FIELDS,
   );
+}
+
+// Draft preview: every revista, drafts included, through the Preview API
+// (~2 calls). `publishedAt` says whether the edition has ever been published;
+// it stays out of REVISTA_CARD_FIELDS so the snapshot's shape is unchanged.
+export function fetchAllDraftRevistas(
+  client: ContentfulClient,
+): Promise<RawRevista[]> {
+  return fetchCollection<RawRevista>(
+    client,
+    "revistaCollection",
+    "fecha_DESC",
+    REVISTA_CARD_FIELDS.replace("sys { id }", "sys { id publishedAt }"),
+    true,
+  );
+}
+
+// Draft preview: the articles linked to one edition, drafts included — one
+// call. An edition holds ~25-30 articles, well under the page size.
+export async function fetchDraftEditionEntries(
+  client: ContentfulClient,
+  revistaId: string,
+): Promise<RawEntry[]> {
+  const data = await client.query<{
+    blogPostCollection: { items: RawEntry[] };
+  }>(
+    `query ($id: String!, $limit: Int!) {
+      blogPostCollection(where: { revista: { sys: { id: $id } } }, limit: $limit, preview: true) {
+        items { ${CATALOGUE_FIELDS} }
+      }
+    }`,
+    { id: revistaId, limit: PAGE_SIZE },
+  );
+  return data.blogPostCollection.items;
 }
 
 // One full post, body included — one GraphQL call.

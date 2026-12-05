@@ -13,9 +13,10 @@
 - **Draft preview** — a view of the site that renders unpublished Contentful
   content on request, for editors only. Visitors always see the Content snapshot.
   Only the previewed entry's own page shows draft content; listings stay
-  published-only. Never-published posts are previewable. Covers Blog posts
-  only (not Revista editions), and each draft page view costs one Contentful
-  call.
+  published-only. Never-published posts and editions are previewable. Covers
+  Blog posts and Revista editions. A draft post view costs one Contentful
+  call; a draft edition view costs about three (its URL slug depends on every
+  edition).
   _Avoid_: preview mode, staging.
 - **Editor** — a person with a Contentful account who maintains site content.
   There is no site login; editors authenticate only in Contentful.

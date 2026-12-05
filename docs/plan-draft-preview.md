@@ -19,12 +19,12 @@ Decisions: [ADR 0001](adr/0001-mostly-static-site-with-draft-mode.md), [ADR 0002
 
 **In scope:**
 - Draft preview for Blog posts
+- Draft preview for Revista pages (added 2026-12-05, see below)
 - Edit link on Blog posts and Revista pages
 
 **Out of scope:**
 - Site login
 - Mi Movilicemos
-- Draft preview for Revista pages
 - Draft content in listings
 - Live Preview SDK and click-to-edit
 - Publishing without a rebuild (on-demand revalidation)
@@ -37,6 +37,8 @@ Decisions: [ADR 0001](adr/0001-mostly-static-site-with-draft-mode.md), [ADR 0002
 | Visitor page view, including unknown URLs | 0 |
 | Draft page view | 1 (Preview API) |
 | Opening a draft through the Preview button | 1 (looks up the entry by ID) |
+| Draft Revista page view | about 3 (every edition, ~2 pages, plus its articles) |
+| Opening a draft Revista through the Preview button | about 2 (every edition) |
 | Rollout builds (local, Vercel preview, production) | about 36 in total |
 
 ## Behaviour
@@ -115,3 +117,15 @@ Vercel only deploys `main`. Branch pushes do not deploy, and merging deploys pro
 - Create a Preview API key in Contentful (the space's API keys section) and use its preview token as `CONTENTFUL_PREVIEW_ACCESS_TOKEN`.
 - Generate `CONTENTFUL_PREVIEW_SECRET` (for example with `openssl rand -hex 32`).
 - Add the Content preview platform in Contentful. This needs space admin; our management token is scoped to another space.
+
+## Revista draft preview (2026-12-05)
+
+Same mechanism and same URLs: the draft cookie makes `/revistavamos/<slug>/` render from the Preview API.
+
+- **Contentful:** add the **Revista** content type to the misionessim.org Content preview platform with `https://www.misionessim.org/api/draft/?secret=<CONTENTFUL_PREVIEW_SECRET>&type=revista&id={entry.sys.id}`. The Blog post URL is unchanged (no `type` means a Blog post).
+- **Route:** with `type=revista`, `/api/draft/` reads every edition through the Preview API, assigns URL slugs with the same `buildRevistaCatalogue` the build uses, and redirects to the edition's path. Revista slugs aren't stored on the entry, so a never-published edition needs the whole catalogue to get its slug.
+- **Page:** in Draft Mode, `app/revistavamos/[slug]/page.tsx` loads the edition and its articles (drafts included, one call filtered by `revista.sys.id`), skips the previous/next edition nav and GA click tracking, and shows the Draft bar. Articles without a publishDate are left out, as on the live page.
+- **PDF:** links straight to the Contentful asset. The first-party `/revistavamos/<slug>/<file>.pdf` path exists only after a build generates its `vercel.json` rewrite.
+- **Exit:** returns to the edition, or to `/revistavamos/` for one never published.
+- **Caveat:** a draft edition whose stored slug matches an older published one is newest, so in draft it takes the base slug and the older edition shows under its `-<year>` slug. Publishing does the same, so the preview matches what will go live.
+
