@@ -39,6 +39,15 @@
         "cd $HOME/websites/historias.misionessim.org && yarn dev"
       ],
       "port": 3000
+    },
+    {
+      "name": "next-analytics-test",
+      "runtimeExecutable": "zsh",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=$HOME/.nvm/versions/node/v20.19.3/bin:$PATH && NEXT_PUBLIC_GA_ID=G-TEST000000 NEXT_PUBLIC_ANALYTICS_HOSTS=localhost yarn dev -p 3011"
+      ],
+      "port": 3011
     }
   ]
 }

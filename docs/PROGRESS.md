@@ -2065,3 +2065,19 @@ then pull key events per page.
 - **To do (David):** add the Revista content type to the Content preview
   platform in Contentful; not yet tested with a never-published edition.
 
+
+### 2026-12-06 — Subscriber and journey tracking (branch feat/subscriber-journey-tracking)
+
+- GA4 now gets movilicemos.org's model: the newsletter `?mid=` as user_id
+  (plus `subscriber` si/no), page parameters on every page_view, and
+  view_search_results, section_view/click, share, mission_step, course_start
+  and generate_lead. Links to movilicemos carry the `mid`. Details and the GA4
+  Admin settings: [analytics.md](analytics.md). Privacy page updated.
+- Decided with David: revista / articulo groups, edition title as
+  content_category, mission content = /sirve-con-sim, /ora, /dar; the
+  /sirve-con-sim message is the goal, and mailto, Hermosos pies signup and
+  the giving-page click are also leads.
+- Checked in the browser against the dataLayer (fake GA ID). Not exercised:
+  a real contact-form send and the no-JS /gracias/ path (unit-tested only).
+- **To do (David):** turn off history-based page views in enhanced
+  measurement before deploying, then the custom dimensions and key events.
