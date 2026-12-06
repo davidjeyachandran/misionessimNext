@@ -44,7 +44,7 @@ const SECTIONS = [
       "También los que nos dejas en el formulario de la campaña «Cuán hermosos son los pies»: tu nombre y tu correo electrónico y, solo si decides contárnoslo, en qué quieres participar (saber más, orar o dar), tu país, tu número de WhatsApp y tu rol en la iglesia.",
       ...(ANALYTICS_ENABLED
         ? [
-            "Por otro, cuando navegas por el sitio se recogen de forma automática algunos datos de uso: las páginas que visitas y cuándo, algunos clics (por ejemplo, si descargas una revista en PDF o abres uno de sus artículos), el país y la ciudad aproximada desde los que llegas, el tipo de dispositivo y navegador que usas, y el enlace o buscador que te trajo hasta aquí.",
+            "Por otro, cuando navegas por el sitio se recogen de forma automática algunos datos de uso: las páginas que visitas y cuándo, algunos clics (por ejemplo, si descargas una revista en PDF, abres uno de sus artículos o envías un formulario, aunque sin su contenido), el país y la ciudad aproximada desde los que llegas, el tipo de dispositivo y navegador que usas, y el enlace o buscador que te trajo hasta aquí.",
             "No utilizamos cookies de publicidad, no vendemos estos datos a nadie y no los cruzamos con lo que nos escribes en el formulario.",
           ]
         : [
@@ -59,6 +59,7 @@ const SECTIONS = [
           paragraphs: [
             "Usamos Google Analytics para entender cómo se usa el sitio: qué contenidos se leen, qué páginas cuesta encontrar y desde qué países nos visitan. Lo hacemos para mejorar el sitio y decidir qué publicar; no lo usamos para mostrarte publicidad ni para venderte nada.",
             "Para poder contarlo, Google Analytics guarda cookies en tu navegador con un identificador aleatorio. Ese identificador permite reconocer tu navegador entre una visita y otra, de modo que varias páginas vistas se cuenten como una sola persona y no como visitantes distintos. No contiene tu nombre ni tu correo electrónico, y no lo unimos a los datos que nos dejas en el formulario de Sirve con SIM.",
+            "Si recibes nuestro boletín por correo, sus enlaces llevan un código de suscriptor: un código aleatorio, no tu nombre ni tu correo electrónico. Al llegar al sitio desde uno de esos enlaces, lo guardamos en tu navegador y se lo enviamos a Google Analytics, de modo que tus visitas, también las siguientes, quedan asociadas a tu suscripción al boletín. Es el mismo código que usa movilicemos.org, al que lo pasamos cuando sigues uno de nuestros enlaces hacia allí, para reconocer como una sola a la misma persona suscrita en ambos sitios. Para dejar de asociarlas, borra los datos de este sitio en tu navegador.",
             "El tratamiento lo realiza Google por nuestra instrucción, en sus servidores, que están fuera de tu país. Puedes consultar cómo trata Google esta información en sus propias políticas de privacidad.",
             "Puedes impedir esta recogida cuando quieras: borra o bloquea las cookies desde la configuración de tu navegador, o instala el complemento de inhabilitación de Google Analytics que ofrece la propia Google. El sitio seguirá funcionando igual.",
           ],
