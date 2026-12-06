@@ -28,7 +28,7 @@ import { SiteTracking } from "./SiteTracking";
 export function Analytics({ gaId }: { gaId: string }) {
   return (
     <>
-      <SiteTracking gaId={gaId} />
+      <SiteTracking />
       <Script
         id="ga-loader"
         strategy="lazyOnload"

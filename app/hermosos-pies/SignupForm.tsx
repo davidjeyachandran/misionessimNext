@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { track } from "../../lib/analytics";
+import { track } from "../../lib/analytics-client";
 import { SITE_URL } from "../../lib/site";
 import { COUNTRIES } from "../sirve-con-sim/countries";
 import { DIAL_CODES, PINNED_COUNTRIES, QUIERO, ROLES } from "./signup-options";

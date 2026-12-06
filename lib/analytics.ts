@@ -34,13 +34,3 @@ declare global {
   }
 }
 
-/**
- * Sends a GA4 event. A no-op where analytics is off (no `gtag`); where it is
- * on, SiteTracking defines `gtag` on first render, so the event is queued even
- * before gtag.js has loaded.
- */
-export function track(event: string, params: Record<string, string> = {}): void {
-  if (typeof window !== "undefined" && typeof window.gtag === "function") {
-    window.gtag("event", event, params);
-  }
-}

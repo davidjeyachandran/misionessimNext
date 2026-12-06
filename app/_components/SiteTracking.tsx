@@ -2,13 +2,13 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { journeyStep, JOURNEY_KEYS, courseFromUrl, leadFromThankYou, leadFromUrl, trackParams } from "../../lib/analytics-journey";
-import { pageParams, type ContentGroup } from "../../lib/analytics-page";
-import { liveHosts, resolveMid, withMid } from "../../lib/analytics-subscriber";
+import { pageView, subscriberId } from "../../lib/analytics-client";
+import { courseFromUrl, leadFromUrl, trackParams } from "../../lib/analytics-journey";
+import { withMid } from "../../lib/analytics-subscriber";
 
 /**
  * GA4 subscriber and journey tracking, with the same names as movilicemos.org
- * (see docs/analytics.md for the whole model):
+ * (the whole model: docs/analytics.md):
  *
  * - On mount: the newsletter subscriber ID (`?mid=`, remembered in
  *   localStorage) as `user_id`, the user property `subscriber` = si / no, and
@@ -25,101 +25,16 @@ import { liveHosts, resolveMid, withMid } from "../../lib/analytics-subscriber";
  *   (`section_view` at 20% visible, once; `section_click`).
  * - Links to movilicemos.org carry the subscriber ID across.
  *
+ * The queue, subscriber ID and page_view live in lib/analytics-client.ts.
  * Only gtag.js itself waits for the window load (Analytics.tsx): everything
  * here just queues onto dataLayer, which gtag.js drains whenever it arrives.
  */
 
-declare global {
-  interface Window {
-    dataLayer?: unknown[];
-  }
-}
-
-// Module state, not refs: Strict Mode runs effects twice in development, and
-// a configured tag or a sent page_view must not be repeated.
-let configured = false;
-let mid: string | null = null;
-let lastPath: string | null = null;
-let lastHref = "";
 let listening = false;
 const observed = new WeakSet<Element>();
 
-function gtag(...args: unknown[]) {
-  window.gtag?.(...args);
-}
-
 function event(name: string, params: Record<string, string> = {}) {
-  gtag("event", name, params);
-}
-
-function session(key: string, value?: string): string | null {
-  try {
-    if (value === undefined) return window.sessionStorage.getItem(key);
-    window.sessionStorage.setItem(key, value);
-  } catch {
-    // Blocked storage: no journey across pages, nothing else lost.
-  }
-  return null;
-}
-
-function configure(gaId: string) {
-  if (configured) return;
-  configured = true;
-  window.dataLayer = window.dataLayer || [];
-  window.gtag =
-    window.gtag ||
-    function () {
-      // gtag.js reads the `arguments` object itself, not an array.
-      // eslint-disable-next-line prefer-rest-params
-      window.dataLayer!.push(arguments);
-    };
-
-  if (liveHosts().includes(window.location.hostname)) {
-    mid = resolveMid(window.location.search, () => window.localStorage);
-  }
-  gtag("js", new Date());
-  if (mid) gtag("set", { user_id: mid });
-  gtag("set", "user_properties", { subscriber: mid ? "si" : "no" });
-  gtag("config", gaId, { send_page_view: false });
-}
-
-function marker(): HTMLElement | null {
-  return document.querySelector<HTMLElement>("[data-analytics-page]");
-}
-
-function pageView() {
-  const path = window.location.pathname;
-  if (path === lastPath) return;
-  const first = lastPath === null;
-  lastPath = path;
-
-  const own = marker()?.dataset;
-  const page = pageParams(path, {
-    group: (own?.analyticsGroup as ContentGroup | undefined) || undefined,
-    category: own?.analyticsCategory,
-  });
-  gtag("set", page);
-  event("page_view", {
-    page_location: window.location.href,
-    page_title: document.title,
-    ...(first ? {} : { page_referrer: lastHref }),
-  });
-  lastHref = window.location.href;
-
-  const step = journeyStep(
-    { mission: session(JOURNEY_KEYS.mission), route: session(JOURNEY_KEYS.route) },
-    page,
-    path,
-  );
-  if (step.missionStepFrom !== null) event("mission_step", { step_from: step.missionStepFrom });
-  session(JOURNEY_KEYS.mission, step.store.mission);
-  session(JOURNEY_KEYS.route, step.store.route);
-
-  // A no-JavaScript form post comes back to its thank-you page.
-  if (first) {
-    const lead = leadFromThankYou(path, document.referrer, window.location.host);
-    if (lead) event("generate_lead", { lead_type: lead });
-  }
+  window.gtag?.("event", name, params);
 }
 
 function sectionName(el: Element): string {
@@ -131,12 +46,18 @@ function observeSections() {
   const observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
+        // 20% of the section, as on movilicemos.org — or, for a section
+        // taller than five screens (an edition's article grid), 20% of the
+        // screen, since 20% of it could never be in view at once.
+        const seen =
+          entry.intersectionRatio >= 0.2 ||
+          entry.intersectionRect.height >= 0.2 * (entry.rootBounds?.height ?? window.innerHeight);
+        if (!entry.isIntersecting || !seen) continue;
         event("section_view", { section: sectionName(entry.target) });
         observer.unobserve(entry.target);
       }
     },
-    { threshold: 0.2 },
+    { threshold: Array.from({ length: 21 }, (_, i) => i / 20) },
   );
   document.querySelectorAll("[data-track-section]").forEach((el) => {
     if (observed.has(el)) return;
@@ -153,6 +74,7 @@ function linkFrom(e: Event): HTMLAnchorElement | null {
 /** Puts the subscriber ID on a movilicemos link before the browser follows it, by any means. */
 function carryMid(e: Event) {
   const link = linkFrom(e);
+  const mid = subscriberId();
   if (!link || !mid) return;
   const href = withMid(link.href, mid);
   if (href !== link.href) link.href = href;
@@ -163,7 +85,8 @@ function onClick(e: MouseEvent) {
   carryMid(e);
 
   const tagged = target?.closest?.<HTMLElement>("[data-track]");
-  if (tagged?.dataset.track && !marker()?.hasAttribute("data-analytics-draft")) {
+  const draft = document.querySelector("[data-analytics-page]")?.hasAttribute("data-analytics-draft");
+  if (tagged?.dataset.track && !draft) {
     event(tagged.dataset.track, trackParams(tagged.dataset));
   }
 
@@ -197,18 +120,18 @@ function onClick(e: MouseEvent) {
   }
 }
 
-export function SiteTracking({ gaId }: { gaId: string }) {
+export function SiteTracking() {
   const pathname = usePathname();
 
   useEffect(() => {
-    configure(gaId);
+    pageView();
     if (listening) return;
     listening = true;
     document.addEventListener("click", onClick);
     // Middle-click, "open in new tab" and keyboard all start with one of these.
     document.addEventListener("pointerdown", carryMid);
     document.addEventListener("focusin", carryMid);
-  }, [gaId]);
+  }, []);
 
   useEffect(() => {
     pageView();

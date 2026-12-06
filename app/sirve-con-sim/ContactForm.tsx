@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { track } from "../../lib/analytics";
+import { track } from "../../lib/analytics-client";
 import { SITE_URL } from "../../lib/site";
 import { CONTACT_EMAIL, WHATSAPP_URL } from "./contact";
 import { COUNTRIES } from "./countries";

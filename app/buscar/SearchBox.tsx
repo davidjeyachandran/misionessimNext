@@ -2,7 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
-import { track } from "../../lib/analytics";
+import { track } from "../../lib/analytics-client";
 import { ResultCard } from "./ResultCard";
 import { SiteFilter } from "./SiteFilter";
 import { SearchError, logClick, search, type Scope, type SearchResponse } from "./search-api";
