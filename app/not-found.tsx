@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NotFoundTracking } from "./_components/NotFoundTracking";
+import { PageAnalytics } from "./_components/PageAnalytics";
 
 export const metadata: Metadata = {
   title: "Página no encontrada",
@@ -24,6 +25,7 @@ export default function NotFound() {
   return (
     <main className="page-offset mx-auto max-w-3xl px-4 py-16 text-center">
       <NotFoundTracking />
+      <PageAnalytics group="otro" />
       <p className="font-heading text-sm font-bold uppercase tracking-widest text-brand">Error 404</p>
       <h1 className="mt-3 font-heading text-4xl font-bold leading-tight text-ink sm:text-5xl">
         Esta página no está en el camino

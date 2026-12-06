@@ -16,6 +16,7 @@ import { socialImage } from "../../../lib/social-image";
 import { fechaToEdicion } from "../../../lib/dates";
 import { PostCard } from "../../blog/_components/PostCard";
 import { EditionNav } from "../_components/EditionNav";
+import { PageAnalytics } from "../../_components/PageAnalytics";
 import { RevistaTracking } from "../_components/RevistaTracking";
 import { EditorHeader } from "../../_components/EditorHeader";
 
@@ -115,6 +116,7 @@ export default async function RevistaPage({ params }: Props) {
       </nav>
 
       {/* Editors' clicks in a draft view stay out of GA. */}
+      <PageAnalytics category={revista.title} draft={isDraft} />
       {!isDraft && <RevistaTracking edition={slug} />}
 
       <header className="mb-12 flex flex-col gap-8 sm:flex-row">
@@ -131,6 +133,7 @@ export default async function RevistaPage({ params }: Props) {
                   "aria-label": `Ir a los artículos: ${revista.title}`,
                   "data-track": "revista_articles_jump",
                   "data-track-location": "cover",
+                  "data-track-edition": slug,
                 }
               : {
                   href: revista.pdfUrl ?? undefined,
@@ -139,6 +142,7 @@ export default async function RevistaPage({ params }: Props) {
                   "aria-label": `Descargar PDF: ${revista.title}`,
                   "data-track": "revista_pdf_click",
                   "data-track-location": "cover",
+                  "data-track-edition": slug,
                 })}
             className="block w-full shrink-0 sm:w-[460px]"
           >
@@ -184,6 +188,7 @@ export default async function RevistaPage({ params }: Props) {
                 href="#articulos"
                 data-track="revista_articles_jump"
                 data-track-location="header"
+                data-track-edition={slug}
                 className={BTN_SOLID}
               >
                 {postCount === 1 ? "Leer el artículo" : `Leer los ${postCount} artículos`}
@@ -197,6 +202,7 @@ export default async function RevistaPage({ params }: Props) {
                 rel="noopener noreferrer"
                 data-track="revista_pdf_click"
                 data-track-location="header"
+                data-track-edition={slug}
                 className={hasPosts ? BTN_OUTLINE : BTN_SOLID}
               >
                 <DownloadIcon />
@@ -209,7 +215,7 @@ export default async function RevistaPage({ params }: Props) {
 
       {hasPosts && (
         // scroll-mt clears the fixed site header when jumping to #articulos.
-        <section id="articulos" className="scroll-mt-[calc(var(--header-h)+1.5rem)]">
+        <section id="articulos" data-track-section="articulos" className="scroll-mt-[calc(var(--header-h)+1.5rem)]">
           <h2 className="font-heading mb-6 text-2xl font-bold text-ink">
             Artículos de esta edición
             <span className="ml-2 text-base font-normal text-muted">({postCount})</span>
@@ -232,6 +238,7 @@ export default async function RevistaPage({ params }: Props) {
                 rel="noopener noreferrer"
                 data-track="revista_pdf_click"
                 data-track-location="footer"
+                data-track-edition={slug}
                 className={`${BTN_OUTLINE} shrink-0`}
               >
                 <DownloadIcon />

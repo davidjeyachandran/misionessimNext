@@ -7,6 +7,7 @@ import { draftMode } from "next/headers";
 import { notFound } from "next/navigation";
 import { DraftBar } from "../../../_components/DraftBar";
 import { EditorHeader } from "../../../_components/EditorHeader";
+import { PageAnalytics } from "../../../_components/PageAnalytics";
 import { draftPostPath } from "../../../../lib/draft-preview";
 import {
   getAllBlogPostSlugs,
@@ -281,6 +282,7 @@ export default async function BlogPostPage({ params }: Props) {
       data-contentful-entry={post.sys?.id}
     >
       <EditorHeader entryId={post.sys?.id} />
+      <PageAnalytics category={post.revista?.title} draft={isDraft} />
       <script type="application/ld+json" dangerouslySetInnerHTML={structuredData} />
       <nav className="mb-6 text-sm text-muted">
         <Link href="/" className="hover:text-ink transition-colors" prefetch={PREFETCH}>Inicio</Link>

@@ -1,6 +1,7 @@
 "use client";
 
 import Script from "next/script";
+import { SiteTracking } from "./SiteTracking";
 
 /**
  * gtag.js, deferred until after the window `load` event.
@@ -17,23 +18,17 @@ import Script from "next/script";
  * `afterInteractive` — and it waits for idle after load, which puts gtag.js
  * wholly outside the LCP window.
  *
- * Route changes are still counted by GA4's enhanced measurement ("page changes
- * based on browser history events"), since this fires `config` only once on
- * mount — that setting has to stay on in the property or an SPA navigation
- * goes uncounted.
+ * SiteTracking defines `gtag`, queues `js`/`config` (with the subscriber ID)
+ * and sends each page_view itself, including on SPA route changes, so that
+ * every page_view carries its own page's parameters. gtag.js drains that
+ * queue whenever it arrives. Enhanced measurement's "page changes based on
+ * browser history events" must therefore be OFF in the property, or every
+ * route change counts twice.
  */
 export function Analytics({ gaId }: { gaId: string }) {
   return (
     <>
-      {/* Defines `gtag` and queues `js`/`config` onto dataLayer. gtag.js drains
-          that queue whenever it arrives, so the two are order-independent. */}
-      <Script
-        id="ga-init"
-        strategy="lazyOnload"
-        dangerouslySetInnerHTML={{
-          __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`,
-        }}
-      />
+      <SiteTracking gaId={gaId} />
       <Script
         id="ga-loader"
         strategy="lazyOnload"
