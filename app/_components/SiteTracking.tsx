@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { journeyStep, JOURNEY_KEYS, courseFromUrl, leadFromThankYou, trackParams } from "../../lib/analytics-journey";
+import { journeyStep, JOURNEY_KEYS, courseFromUrl, leadFromThankYou, leadFromUrl, trackParams } from "../../lib/analytics-journey";
 import { pageParams, type ContentGroup } from "../../lib/analytics-page";
 import { liveHosts, resolveMid, withMid } from "../../lib/analytics-subscriber";
 
@@ -20,7 +20,8 @@ import { liveHosts, resolveMid, withMid } from "../../lib/analytics-subscriber";
  *   then `mission_step` when this tab steps onto mission content.
  * - Delegated clicks: `[data-track]` elements (their `data-track-*`
  *   attributes are the parameters), `mailto:` links (`generate_lead`), the
- *   online courses (`course_start`), and `[data-track-section]` sections
+ *   online courses (`course_start`), the giving page (`generate_lead`
+ *   donar), and `[data-track-section]` sections
  *   (`section_view` at 20% visible, once; `section_click`).
  * - Links to movilicemos.org carry the subscriber ID across.
  *
@@ -186,8 +187,11 @@ function onClick(e: MouseEvent) {
     return;
   }
   try {
-    const course = courseFromUrl(new URL(link.href));
+    const url = new URL(link.href);
+    const course = courseFromUrl(url);
     if (course) event("course_start", { course });
+    const lead = leadFromUrl(url);
+    if (lead) event("generate_lead", { lead_type: lead });
   } catch {
     // Not a URL GA needs to hear about.
   }

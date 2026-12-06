@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { track } from "../../lib/analytics";
 import { SITE_URL } from "../../lib/site";
 import { CONTACT_EMAIL, WHATSAPP_URL } from "./contact";
 import { COUNTRIES } from "./countries";
@@ -133,6 +134,8 @@ export function ContactForm() {
         throw new Error(`El servidor respondió ${res.status}`);
       }
       setStatus("sent");
+      // The site's goal: a message sent through Sirve con SIM.
+      track("generate_lead", { lead_type: "sirve_con_sim" });
       form.reset();
     } catch (err) {
       setStatus("error");

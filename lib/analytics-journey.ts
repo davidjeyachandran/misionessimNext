@@ -38,6 +38,17 @@ export function courseFromUrl(url: URL): string | null {
 }
 
 /**
+ * `generate_lead` for a click through to SIM's giving page (both "dar"
+ * buttons on /dar/ go there): `donar`.
+ */
+export function leadFromUrl(url: URL): string | null {
+  const host = url.hostname.toLowerCase();
+  return (host === "simusa.org" || host === "www.simusa.org") && url.pathname.startsWith("/es-donar")
+    ? "donar"
+    : null;
+}
+
+/**
  * The form-thank-you pages a no-JavaScript form post lands on, with the lead
  * each stands for. With JavaScript the forms send `generate_lead` themselves:
  * Sirve con SIM thanks the reader in place, and Hermosos pies reaches its

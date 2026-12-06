@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { courseFromUrl, journeyStep, leadFromThankYou, trackParams } from "../../lib/analytics-journey";
+import { courseFromUrl, journeyStep, leadFromThankYou, leadFromUrl, trackParams } from "../../lib/analytics-journey";
 import { pageParams } from "../../lib/analytics-page";
 
 describe("journeyStep", () => {
@@ -33,6 +33,14 @@ describe("courseFromUrl", () => {
   it("names the online courses", () => {
     expect(courseFromUrl(new URL("https://cursos.movilicemos.org/curso/x"))).toBe("cursos-movilicemos");
     expect(courseFromUrl(new URL("https://movilicemos.org/curso-vamos/intro"))).toBeNull();
+  });
+});
+
+describe("leadFromUrl", () => {
+  it("counts the giving page", () => {
+    expect(leadFromUrl(new URL("https://www.simusa.org/es-donar?fund-code=P090588"))).toBe("donar");
+    expect(leadFromUrl(new URL("https://www.simusa.org/"))).toBeNull();
+    expect(leadFromUrl(new URL("https://misionessim.org/dar/"))).toBeNull();
   });
 });
 

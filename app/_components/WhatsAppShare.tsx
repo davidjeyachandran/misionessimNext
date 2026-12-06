@@ -1,3 +1,4 @@
+import { shareUrl } from "../../lib/analytics-subscriber";
 import { SITE_URL } from "../../lib/site";
 
 interface WhatsAppShareProps {
@@ -25,9 +26,18 @@ export function WhatsAppShare({
   label = "Compartir en WhatsApp",
   ...rest
 }: WhatsAppShareProps) {
-  const url = `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+  const page = path.startsWith("/") ? path : `/${path}`;
+  // utm_medium=share, as on movilicemos.org, so visits from shared links are told apart.
+  const url = shareUrl(`${SITE_URL}${page}`, "whatsapp");
   const href = `https://wa.me/?text=${encodeURIComponent(`${text}\n${url}`)}`;
-  return <WhatsAppLink href={href} label={label} {...rest} />;
+  return (
+    <WhatsAppLink
+      href={href}
+      label={label}
+      track={{ "data-track": "share", "data-track-method": "whatsapp", "data-track-content-type": "pagina", "data-track-item-id": page }}
+      {...rest}
+    />
+  );
 }
 
 interface WhatsAppLinkProps {
@@ -35,10 +45,12 @@ interface WhatsAppLinkProps {
   label: string;
   tone?: "light" | "dark";
   className?: string;
+  /** `data-track` attributes for SiteTracking (the share event). */
+  track?: Record<`data-track${string}`, string>;
 }
 
 /* WhatsApp-styled pill link to any WhatsApp URL, e.g. a channel invite. */
-export function WhatsAppLink({ href, label, tone = "light", className = "" }: WhatsAppLinkProps) {
+export function WhatsAppLink({ href, label, tone = "light", className = "", track }: WhatsAppLinkProps) {
   const colors =
     tone === "light"
       ? "border-[#1e8f4e] text-[#1e8f4e] hover:bg-[#1e8f4e] hover:text-white"
@@ -49,6 +61,7 @@ export function WhatsAppLink({ href, label, tone = "light", className = "" }: Wh
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      {...track}
       className={`inline-flex items-center gap-2 rounded-full border-2 px-5 py-2 text-sm font-semibold transition-colors ${colors} ${className}`.trim()}
     >
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">

@@ -2,6 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
+import { track } from "../../lib/analytics";
 import { ResultCard } from "./ResultCard";
 import { SiteFilter } from "./SiteFilter";
 import { SearchError, logClick, search, type Scope, type SearchResponse } from "./search-api";
@@ -47,6 +48,12 @@ export function SearchBox() {
       : answer.data
         ? { kind: "done", q: answer.q, data: answer.data }
         : { kind: "error" };
+
+  // GA4's view_search_results, as on movilicemos.org: once per new term, not
+  // again when only the Todos / SIM / Historias filter changes.
+  useEffect(() => {
+    if (active) track("view_search_results", { search_term: urlQuery });
+  }, [active, urlQuery]);
 
   useEffect(() => {
     if (!active) return;

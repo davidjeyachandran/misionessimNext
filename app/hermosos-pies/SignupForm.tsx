@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import { track } from "../../lib/analytics";
 import { SITE_URL } from "../../lib/site";
 import { COUNTRIES } from "../sirve-con-sim/countries";
 import { DIAL_CODES, PINNED_COUNTRIES, QUIERO, ROLES } from "./signup-options";
@@ -85,6 +86,7 @@ function StepOne({ onSent }: { onSent: (lead: { nombre: string; email: string })
     setError(false);
     try {
       await send(data);
+      track("generate_lead", { lead_type: "hermosos_pies" });
       onSent({ nombre: data.nombre, email: data.email });
     } catch {
       setError(true);
