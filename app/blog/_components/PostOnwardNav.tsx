@@ -110,6 +110,7 @@ export function PostOnwardNav({ nav }: { nav: PostNavigation }) {
       {edition && editionHref && (
         <section
           aria-label="Edición a la que pertenece este artículo"
+          data-track-section="edicion"
           className="mt-12 flex flex-col gap-6 rounded-btn bg-linen p-6 sm:flex-row sm:items-center"
         >
           {/* `sm:contents` dissolves this wrapper once the section is a row, so
@@ -166,7 +167,7 @@ export function PostOnwardNav({ nav }: { nav: PostNavigation }) {
       )}
 
       {edition && editionHref && more.length > 0 && (
-        <section className="mt-14">
+        <section className="mt-14" data-track-section="related">
           <div className="mb-6 flex items-baseline justify-between gap-6">
             <h2 className="font-heading text-2xl font-bold text-ink">
               Sigue leyendo esta edición

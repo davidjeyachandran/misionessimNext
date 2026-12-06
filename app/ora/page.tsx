@@ -236,7 +236,7 @@ export default async function OraPage() {
       </section>
 
       {/* Recursos sobre la oración */}
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-16" data-track-section="recursos_oracion">
         <h2 className="font-heading text-3xl font-bold text-ink">
           Recursos sobre la oración
         </h2>

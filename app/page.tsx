@@ -175,7 +175,7 @@ export default async function Home() {
       <VideoPromo />
 
       {/* ============ BLOG ============ */}
-      <section className="blog section">
+      <section className="blog section" data-track-section="ultimos_articulos">
         <div className="container">
           <div className="blog-head reveal">
             <div>
