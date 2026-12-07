@@ -2065,6 +2065,14 @@ then pull key events per page.
 - **To do (David):** add the Revista content type to the Content preview
   platform in Contentful; not yet tested with a never-published edition.
 
+### 2026-12-06 — Draft preview deployed (David)
+
+- The editor header, snapshot re-sync and Revista draft preview commits are
+  pushed and deployed; `yarn test:smoke` run against production after the
+  deploy.
+- PR #7 closed.
+- Vercel and Contentful checked: `CONTENTFUL_PREVIEW_ACCESS_TOKEN`,
+  `CONTENTFUL_PREVIEW_SECRET` and the Content preview URL are set.
 
 ### 2026-12-06 — Subscriber and journey tracking (branch feat/subscriber-journey-tracking)
 
