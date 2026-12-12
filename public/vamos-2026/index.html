@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VAMOS Wrapped 2026</title>
+<meta name="claude:search" content="Un resumen del año para el equipo editorial de una revista misionera, al estilo del resumen anual de una app de música. Se toca o desliza entre tarjetas a pantalla completa con ediciones publicadas, lecturas, artículos más leídos, el archivo, búsquedas, países, descargas de Movilicemos y hábitos de lectura. Tarjetas en rojo, azul marino y crema con portadas y fotos de la revista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800;900&family=Work+Sans:wght@400;600&display=swap">
+<style>
+/* VOICE occasion: warm thanks from the site to its editorial team, playful but not loud
+   IDEA a phone-shaped story deck, one big stat per card, like a year-end music recap
+   PICTURE each card is its own picture: the team photo, the four covers, a dot per 100 views, 121 editions in a row
+   COLOUR misionessim.org: brand red #c91430, deep red #900201, navy #002f49, cream #fef1d5, teal #167e92, linen #fdf7f4
+   TYPE Raleway 900 for numbers and titles + Work Sans for text, as on the site
+   LAYOUT laptop: wide card, text left and picture right, arrows beside it; phone: the deck is the whole screen */
+:root{color-scheme:dark;--red:#c91430;--wine:#900201;--navy:#002f49;--cream:#fef1d5;--teal:#167e92;--linen:#fdf7f4;--ink:#0a0117;--muted:#696f8c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#00182a;color:#fff;font:16px/1.5 "Work Sans",system-ui,sans-serif;display:grid;place-items:center;overflow:hidden}
+.stage{display:flex;align-items:center;gap:18px;padding:16px;height:100%;width:100%;justify-content:center}
+.phone{position:relative;width:min(440px,100%);height:min(100%,860px);border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px #ffffff14}
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.card{flex:0 0 100%;isolation:isolate;height:100%;scroll-snap-align:start;position:relative;overflow-y:auto;padding:64px 26px 84px;display:flex;flex-direction:column;gap:14px}
+.bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:4px;z-index:5;pointer-events:none}
+.bars i{flex:1;height:3px;border-radius:2px;background:#ffffff4d;overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+.brand{position:absolute;top:24px;left:26px;z-index:5;font:800 13px Raleway,sans-serif;opacity:.9;pointer-events:none}
+.nav{position:absolute;bottom:18px;left:0;right:0;display:flex;justify-content:space-between;padding:0 18px;z-index:5;pointer-events:none}
+button{pointer-events:auto;width:48px;height:48px;border-radius:50%;border:0;background:#00000040;color:#fff;font:700 20px "Work Sans";cursor:pointer;backdrop-filter:blur(6px)}
+button:hover{background:#00000066}button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button:disabled{opacity:.25;cursor:default}
+.side{display:none}
+@media(min-width:620px){.side{display:block;background:#ffffff14}.nav button{display:none}}
+@media(max-width:620px){#classics .row:nth-child(5){display:none}.stage{padding:0}.phone{border-radius:0;height:100%}}
+h1,h2,.big{font-family:Raleway,"Work Sans",sans-serif;font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,10.5vw,48px)}
+h2{font-size:clamp(26px,7.5vw,34px)}
+.big{font-size:clamp(72px,23vw,108px);line-height:.9}
+.k{font-weight:600;font-size:17px;margin:0}
+p{margin:0;max-width:38ch}
+.small{font-size:13px;opacity:.85}
+.photo{position:absolute;inset:0;z-index:-1}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo img.globo{object-position:64% center}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#002f49f0 74%)}
+.end{margin-top:auto}
+.c-red{background:var(--red)}.c-wine{background:var(--wine)}.c-navy{background:var(--navy)}.c-teal{background:var(--teal)}
+.c-cream{background:var(--cream);color:var(--ink)}.c-linen{background:var(--linen);color:var(--ink)}
+.c-cream .bars i,.c-linen .bars i{background:#0a011726}
+.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.covers figure{margin:0;display:flex;flex-direction:column;gap:6px;font-size:12px;line-height:1.3}
+.covers img{width:100%;aspect-ratio:543/768;object-fit:cover;border-radius:4px;box-shadow:0 6px 14px #0004}
+.covers b{font-size:13px}
+.dots{display:grid;grid-template-columns:repeat(auto-fill,7px);gap:3px;margin-block:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#0a011724}
+.dots i.us{background:var(--red)}
+.race{display:grid;gap:14px}
+.race b{display:block;font-size:15px}
+.meter{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.meter span{height:10px;border-radius:5px;background:currentColor}
+.race .pace{font-size:13px;opacity:.8}
+.race .hot .meter span{background:var(--cream)}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center}
+.row img{width:52px;height:52px;border-radius:6px;object-fit:cover}
+.row b{font-size:15px;display:block;line-height:1.25}
+.row small{display:block;font-size:13px;color:var(--muted)}
+.q{margin:6px 0 0;font:800 19px/1.3 Raleway,sans-serif;border-left:4px solid var(--red);padding-left:14px;max-width:32ch;text-wrap:balance}
+.verse{margin:0;font-size:19px;line-height:1.45;font-style:italic;max-width:34ch}
+.verse cite{display:block;margin-top:8px;font:800 14px Raleway,sans-serif;font-style:normal;color:var(--cream)}
+.row .meter{color:var(--red)}
+.row .meter em{font-style:normal;color:var(--ink)}
+.strip{display:flex;align-items:end;gap:1px;height:150px}
+.strip span{flex:1;background:#ffffff59;border-radius:1px 1px 0 0;min-height:2px}
+.strip span.now{background:var(--cream)}
+.axis{display:flex;justify-content:space-between;font-size:12px;opacity:.8}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;height:200px}
+.months div{display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:4px;font-size:12px}
+.months small{font-size:11px;font-weight:600;opacity:.9}
+.months span{width:100%;border-radius:4px 4px 0 0;background:#ffffff40}
+.months .hi span{background:var(--cream)}
+.months .part span{background:repeating-linear-gradient(45deg,#ffffff40 0 3px,#0000 3px 6px)}
+.months em{display:block;flex:none;height:8px;width:8px;border-radius:50%;background:var(--red);visibility:hidden}
+.months em.on{visibility:visible}
+.key{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:4px}
+.land{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:6px 10px;align-items:center;font-size:15px}
+.land .meter{color:var(--navy)}
+.land .meter.top{color:var(--red)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:12px;font-weight:600}
+.week div{padding:8px 0;border-radius:8px;background:#0a01171a}
+.week .w{background:var(--red);color:#fff}
+.hours{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:2px;align-items:end;height:120px}
+.hours span{background:#0a011733;border-radius:2px 2px 0 0}
+.hours span.hi{background:var(--red)}
+.split{display:flex;height:14px;border-radius:7px;overflow:hidden}
+.split span:first-child{background:var(--navy)}.split span:last-child{background:var(--red)}
+.ink-muted{color:var(--muted)}
+.fine{margin-top:clamp(20px,5vh,48px);font-size:12px;opacity:.7}
+.team{justify-content:center;padding-top:56px}
+.teamph{margin:0 -26px;position:relative}
+.teamph img{display:block;width:100%;height:auto}
+.teamph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;background:linear-gradient(#002f4900,#002f49)}
+:root{--u:1px}
+.txt,.vis{display:contents}
+@media(min-width:900px) and (min-height:540px){
+:root{--u:1.5px}
+.phone{width:min(1120px,calc(100% - 140px));height:min(100%,700px)}
+.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center;padding:72px 64px}
+.txt,.vis{display:flex;flex-direction:column;gap:16px}
+.txt .end{display:none}
+.brand{left:64px}
+h1{font-size:clamp(42px,4.2vw,58px)}
+h2{font-size:clamp(30px,2.9vw,40px)}
+.big{font-size:clamp(104px,10vw,146px)}
+p{font-size:18px;max-width:34ch}
+.small{font-size:14px}
+.months{height:290px}
+.strip{height:260px}
+.hours{height:200px}
+.dots{grid-template-columns:repeat(auto-fill,10px);gap:4px}
+.dots i{width:10px;height:10px}
+.row{grid-template-columns:68px minmax(0,1fr)}
+.row img{width:68px;height:68px}
+.row b{font-size:17px}
+.covers{gap:14px}
+.ph{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.ph .photo{inset:0 42% 0 0}
+.ph .photo::after{background:linear-gradient(90deg,#0000 60%,#002f49)}
+.ph .txt{grid-column:2}
+.photo img.globo{object-position:33% center}
+.card.team{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:24px;padding:64px 64px 36px}
+.teamph{margin:0 auto}
+.teamph img{height:min(46vh,370px);width:auto;max-width:100%;border-radius:12px}
+.teamph::after{display:none}
+.team .txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);grid-template-areas:"h v" "n v";gap:12px 56px;align-items:start}
+.team h1{grid-area:h;font-size:clamp(38px,3.4vw,46px);white-space:nowrap}.team .verse{grid-area:v}.team .fine{grid-area:n;margin-top:0;align-self:end}
+.card.team.open{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding:72px 64px}
+.open .teamph img{width:100%;height:auto}
+.open .txt{display:flex;flex-direction:column;gap:16px}
+.open h1{white-space:normal;font-size:clamp(42px,4.2vw,58px)}
+}
+@media(prefers-reduced-motion:no-preference){.card.seen .pop{animation:pop .6s cubic-bezier(.2,1.4,.4,1) both}@keyframes pop{from{transform:scale(.6);opacity:0}}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <button class="side" id="prevS" aria-label="Tarjeta anterior">&larr;</button>
+  <div class="phone">
+    <div class="bars" id="bars"></div>
+    <div class="brand">Revista VAMOS · 2026</div>
+    <div class="deck" id="deck" tabindex="0" aria-label="Resumen 2026 de la Revista VAMOS">
+
+      <section class="card c-navy team open">
+        <div class="teamph"><img src="img/team-equipo.webp" width="1300" height="879" alt="Equipo de SIM Latinoamérica reunido en un parque"></div>
+        <div class="txt">
+          <p class="k">SIM Latinoamérica</p>
+          <h1>Equipo VAMOS, este es su 2026.</h1>
+          <p>Cuatro ediciones, 135 artículos y lectores en 107 países. Esto es lo que pasó con lo que escribieron.</p>
+          <p class="small">Toquen o deslicen para empezar</p>
+        </div>
+      </section>
+
+      <section class="card c-red">
+        <div class="txt"><p class="k">Este año publicaron</p>
+          <div class="big pop">4</div>
+          <h2>ediciones y 135 artículos</h2>
+          <p>Lucha espiritual, El clamor macedonio, Conectando con la comunidad y Expectativas y realidades.</p></div>
+        <div class="vis"><div class="covers" id="covers"></div>
+          <p class="small">Una edición cada trimestre, sin fallar ni una.</p></div>
+      </section>
+
+      <section class="card c-cream">
+        <div class="txt"><p class="k">Las páginas de VAMOS se vieron unas</p>
+          <div class="big pop">37,900</div>
+          <h2>veces este año</h2></div>
+        <div class="vis"><div class="dots" id="dots" aria-label="Un punto por cada 100 páginas vistas en el sitio"></div>
+          <p>Cada punto son 100 páginas vistas en misionessim.org. Los <b style="color:var(--red)">rojos son de la revista</b>: ediciones, artículos y el archivo. Seis de cada diez páginas que se vieron en el sitio fueron de VAMOS.</p></div>
+      </section>
+
+      <section class="card c-navy">
+        <div class="txt"><p class="k">La carrera de 2026</p>
+          <h2>Conectando con la comunidad fue la edición más leída del año.</h2>
+          <p>Y la de diciembre arrancó fuerte: en sus primeros 8 días, Expectativas y realidades ya suma 642 visitas, unas 80 por día.</p></div>
+        <div class="vis"><div class="race" id="race"></div>
+          <p class="small">Visitas a la página de la edición más a sus artículos, del 1 de enero al 8 de diciembre.</p></div>
+      </section>
+
+      <section class="card c-linen">
+        <div class="txt"><p class="k">De las ediciones de 2026</p>
+          <h2>Los artículos más leídos</h2>
+          <p>Batalla espiritual, Alemania y el llamado: los temas que más buscaron los lectores este año.</p></div>
+        <div class="vis"><div class="rows" id="top26"></div></div>
+      </section>
+
+      <section class="card c-teal">
+        <div class="txt"><p class="k">Su archivo nunca descansa</p>
+          <div class="big pop">121</div>
+          <h2>de 121 ediciones tuvieron lectores este año</h2>
+          <p>Desde «Iglesia y misiones», de diciembre de 2009, hasta la de este mes. Las ediciones anteriores a 2026 sumaron 18,800 visitas, cuatro veces lo que sumaron las nuevas.</p></div>
+        <div class="vis"><div class="strip" id="strip" aria-label="Visitas en 2026 a cada edición, de 2009 a 2026"></div>
+          <div class="axis"><span>2009</span><span>2014</span><span>2019</span><span>2026</span></div>
+          <p class="small">Cada barra es una edición, en orden de publicación. Las cuatro de 2026, en crema.</p></div>
+      </section>
+
+      <section class="card c-cream">
+        <div class="txt"><p class="k">Los clásicos</p>
+          <h2>Lo más leído de todo el sitio fue de una edición de 2025.</h2>
+          <p>«10 cualidades de un discípulo de Cristo» tuvo 423 lecturas. Detrás vienen artículos de 2020, 2021 y 2022 que la gente sigue encontrando.</p>
+          <p class="q">Cada edición sigue trabajando años después de publicada. Lo que escriben hoy lo va a leer alguien en 2030.</p></div>
+        <div class="vis"><div class="rows" id="classics"></div></div>
+      </section>
+
+      <section class="card c-navy">
+        <div class="txt"><p class="k">Google los encuentra cada vez más</p>
+          <div class="big pop">+85%</div>
+          <h2>más visitas desde buscadores que se quedaron a leer</h2>
+          <p>De 306 en enero a 565 en noviembre. El salto llegó en septiembre, después del cambio al nuevo sitio.</p></div>
+        <div class="vis"><div class="months" id="months" aria-label="Visitas con interacción desde buscadores, por mes"></div>
+          <p class="small"><span class="key"></span>mes de una edición nueva. Diciembre va por la primera semana.</p></div>
+      </section>
+
+      <section class="card c-linen">
+        <div class="txt"><p class="k">Leyeron desde</p>
+          <div class="big pop" style="color:var(--red)">107</div>
+          <h2>países</h2>
+          <p>Perú va primero, con México y Estados Unidos casi empatados detrás. Los 21 países de Latinoamérica están en la lista, de Belice a Uruguay.</p></div>
+        <div class="vis"><div class="land" id="lands"></div>
+          <p class="small ink-muted">Visitas con interacción por país. Las visitas automáticas de Singapur y China no cuentan.</p></div>
+      </section>
+
+      <section class="card c-navy ph">
+        <div class="photo"><img src="img/m-globo.jpg" alt="Una persona pequeña mira un globo terráqueo enorme con Latinoamérica al frente" class="globo"></div>
+        <div class="txt">
+          <div class="end"></div>
+          <p class="k">Y en Movilicemos.org</p>
+          <div class="big pop">31,171</div>
+          <h2>descargas de recursos desde 84 países</h2>
+          <p>Unos 1,640 archivos distintos, entre manuales, cursos, presentaciones y videos, con descargas todos los meses del año.</p>
+          <p class="q" style="border-color:var(--cream)">En Cuba, 109 personas se llevaron 935 archivos: unos 9 cada una, casi el doble por persona que en cualquier otro país.</p>
+        </div>
+      </section>
+
+      <section class="card c-cream">
+        <div class="txt"><p class="k">Sus lectores leen</p>
+          <h2>los martes, a las 10 de la mañana o a las 7 de la noche</h2>
+          <p>El fin de semana es más tranquilo. Y leen tanto en computadora como en el celular, casi mitad y mitad.</p></div>
+        <div class="vis"><div class="week" id="week"></div>
+          <div class="hours" id="hours" aria-label="Visitas por hora del día, hora de Lima"></div>
+          <div class="axis"><span>0 h</span><span>6 h</span><span>12 h</span><span>18 h</span><span>23 h</span></div>
+          <div class="split" aria-label="Computadora 51 %, celular 48 %, tableta 1 %"><span style="width:51%"></span><span style="width:49%"></span></div>
+          <div class="axis"><span>Computadora 51 %</span><span>Celular 48 % · tableta 1 %</span></div></div>
+      </section>
+
+      <section class="card c-navy team">
+        <div class="teamph"><img src="img/team-bustos.webp" width="1400" height="618" alt="Equipo de SIM Latinoamérica en un parque"></div>
+        <div class="txt">
+          <h1>Gracias por 2026.</h1>
+          <blockquote class="verse">«Por lo tanto, mis queridos hermanos, manténganse firmes e inconmovibles, progresando siempre en la obra del Señor, conscientes de que su trabajo en el Señor no es en vano.»<cite>1 Corintios 15:58, NVI</cite></blockquote>
+          <p class="small fine">Datos de Google Analytics de misionessim.org y movilicemos.org en 2026. Países, horarios y buscadores cuentan solo visitas con interacción.</p>
+        </div>
+      </section>
+
+    </div>
+    <div class="nav"><button id="prev" aria-label="Tarjeta anterior">&larr;</button><button id="next" aria-label="Tarjeta siguiente">&rarr;</button></div>
+  </div>
+  <button class="side" id="nextS" aria-label="Tarjeta siguiente">&rarr;</button>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toLocaleString('es-PE');
+
+const eds=[['lucha','Lucha espiritual','Marzo',30,1332,282],['clamor','El clamor macedonio','Junio',29,992,190],['conectando','Conectando con la comunidad','Septiembre',40,1624,98],['expectativas','Expectativas y realidades','Diciembre',36,642,8]];
+$('covers').innerHTML=eds.map(([k,t,m,a])=>`<figure><img src="img/c-${k}.jpg" alt="Portada de ${esc(t)}"><b>${m}</b><span>${a} artículos</span></figure>`).join('');
+
+$('dots').innerHTML=Array.from({length:609},(_,i)=>`<i class="${i<379?'us':''}"></i>`).join('');
+
+const rmax=Math.max(...eds.map(e=>e[4]));
+$('race').innerHTML=[...eds].sort((a,b)=>b[4]-a[4]).map(([k,t,m,a,v,d])=>`<div class="${k==='expectativas'?'hot':''}"><b>${esc(t)}</b><div class="meter"><span style="width:${(v/rmax*70).toFixed(1)}%"></span>${fmt(v)}</div><span class="pace">${m} · ${Math.round(v/d)} visitas al día</span></div>`).join('');
+
+const top26=[['luz','Luz en medio de la oscuridad','Lucha espiritual',123],['alemania','Alemania: una puerta abierta para jóvenes con llamado misionero','El clamor macedonio',118],['llamado','Más allá de una tarea, una invitación a reflejar Su luz','El clamor macedonio',115],['batalla','Tipos de batalla espiritual y cómo enfrentarlos','Lucha espiritual',109],['c-conectando','8 pasos para iniciar un ministerio deportivo','Conectando con la comunidad',83]];
+const rows=(list,max)=>list.map(([img,t,e,v])=>`<div class="row"><img src="img/${img.startsWith('c-')?img:'a-'+img}.jpg" alt=""><div><b>${esc(t)}</b><small>${esc(e)}</small><div class="meter"><span style="width:${(v/max*62).toFixed(1)}%"></span><em>${v}</em></div></div></div>`).join('');
+$('top26').innerHTML=rows(top26,123);
+const classics=[['discipulador','10 cualidades de un discípulo de Cristo que hace discípulos','Discípulos que hacen discípulos · 2025',423],['iglesia','¿Qué es la iglesia según la Biblia?','Plantación de iglesias · 2020',242],['trabajo','¿Qué dice la Biblia sobre el trabajo?','Tu trabajo en el Reino · 2022',236],['juan','«El que a mí viene, no le echo fuera»','Hinduismo · 2021',211],['cultura','Cultura y cosmovisión: por qué importan en la misión','Idioma y cultura · 2022',182]];
+$('classics').innerHTML=rows(classics,423);
+
+const strip=[71,19,14,12,109,140,21,27,19,11,16,16,8,26,24,26,22,85,43,25,35,378,20,27,31,37,21,66,164,40,42,43,31,47,61,43,57,27,39,47,43,31,33,51,70,133,97,109,212,119,87,43,58,100,227,163,36,285,225,160,163,45,120,270,48,261,96,177,338,288,131,29,212,125,67,34,339,202,124,204,126,312,202,46,336,217,118,290,280,147,119,114,54,199,156,354,181,397,185,346,108,126,850,369,230,173,154,500,189,428,284,246,197,399,1101,717,1047,1332,992,1624,642];
+const smax=Math.max(...strip);
+$('strip').innerHTML=strip.map((v,i)=>`<span class="${i>=strip.length-4?'now':''}" style="height:${(v/smax*100).toFixed(1)}%"></span>`).join('');
+
+const M=['E','F','M','A','M','J','J','A','S','O','N','D'];
+const org=[306,287,349,285,274,292,256,318,435,494,565,175];
+const omax=Math.max(...org);
+$('months').innerHTML=M.map((m,i)=>`<div class="${i===10?'hi':''} ${i===11?'part':''}"><small>${i===0||i===10?org[i]:''}</small><span style="height:calc(${(org[i]/omax*150).toFixed(1)}*var(--u))"></span><em class="${[2,5,8,11].includes(i)?'on':''}"></em>${m}</div>`).join('');
+
+const lands=[['Perú',1973],['México',1693],['EE. UU.',1687],['Argentina',1320],['Colombia',1035],['Venezuela',847],['Chile',698],['Bolivia',619],['Guatemala',575],['Ecuador',501]];
+$('lands').innerHTML=lands.map(([c,n],i)=>`<span>${esc(c)}</span><div class="meter ${i===0?'top':''}"><span style="width:${(n/1973*72).toFixed(1)}%"></span>${fmt(n)}</div>`).join('');
+
+const wk=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
+$('week').innerHTML=wk.map(d=>`<div class="${d==='Mar'?'w':''}">${d}</div>`).join('');
+const hrs=[456,238,183,174,223,285,403,536,696,808,946,903,806,758,858,869,938,921,878,947,933,917,870,572];
+const hmax=Math.max(...hrs);
+$('hours').innerHTML=hrs.map((v,h)=>`<span class="${h===10||h===19?'hi':''}" style="height:${(v/hmax*100).toFixed(1)}%"></span>`).join('');
+
+const deck=$('deck'),cards=[...deck.children],n=cards.length;
+$('bars').innerHTML=cards.map(()=>'<i><b></b></i>').join('');
+const fills=[...$('bars').querySelectorAll('b')];
+let cur=0;
+const go=i=>{i=Math.max(0,Math.min(n-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const update=()=>{cur=Math.round(deck.scrollLeft/deck.clientWidth);fills.forEach((f,i)=>f.style.width=i<=cur?'100%':'0');
+  cards[cur].classList.add('seen');const ink=getComputedStyle(cards[cur]).color;fills.forEach(f=>f.style.background=ink);document.querySelector('.brand').style.color=ink;
+  for(const b of [$('prev'),$('prevS')])b.disabled=cur===0;for(const b of [$('next'),$('nextS')])b.disabled=cur===n-1};
+deck.addEventListener('scroll',()=>requestAnimationFrame(update),{passive:true});
+const ro=new ResizeObserver(()=>deck.scrollLeft=cur*deck.clientWidth);ro.observe(deck);
+$('prev').onclick=$('prevS').onclick=e=>{e.stopPropagation();go(cur-1)};
+$('next').onclick=$('nextS').onclick=e=>{e.stopPropagation();go(cur+1)};
+deck.addEventListener('click',e=>{const r=deck.getBoundingClientRect();go(e.clientX-r.left<r.width*.3?cur-1:cur+1)});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+update();
+}
+</script>
+</body>
+</html>
