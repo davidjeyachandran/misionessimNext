@@ -1,0 +1,43 @@
+/**
+ * Fixed English names for blog categories, so category labels and URLs stay
+ * stable across translation runs (the LLM never translates them). British
+ * spelling. A category missing here fails the translation run loudly.
+ */
+export const CATEGORY_EN: Record<string, string> = {
+  "Arte en misiones": "Arts in mission",
+  "Batalla Espiritual": "Spiritual warfare",
+  "Capacitación": "Training",
+  "Carácter": "Character",
+  "conferencia misionera": "Mission conference",
+  "Contextualización": "Contextualisation",
+  "Cuidado integral": "Member care",
+  "Discipulado": "Discipleship",
+  "En el campo": "On the field",
+  "Evangelismo, movilización y discipulado": "Evangelism, mobilisation and discipleship",
+  "Familia": "Family",
+  "Finanzas": "Finances",
+  "Iglesia": "Church",
+  "Iglesia, pastores y líderes": "Church, pastors and leaders",
+  "Idiomas": "Languages",
+  "Islam": "Islam",
+  "Llamado": "Calling",
+  "Medios digitales": "Digital media",
+  "Migración": "Migration",
+  "Misión Urbana": "Urban mission",
+  "Misiones transculturales": "Cross-cultural mission",
+  "Mujeres en misiones": "Women in mission",
+  "Niños, adolescentes y jóvenes": "Children and young people",
+  "No alcanzados": "Unreached peoples",
+  "Oportunidades de servicio": "Opportunities to serve",
+  "Oración": "Prayer",
+  "Pastor": "Pastors",
+  "Plantación de iglesias": "Church planting",
+  "Religiones del mundo": "World religions",
+  "Sin categoría": "Uncategorised",
+  "Soltería": "Singleness",
+  "Tecnología": "Technology",
+  "Trabajo": "Work",
+  "Trabajo en equipo": "Teamwork",
+  "Vida espiritual": "Spiritual life",
+  "Voluntariado": "Volunteering",
+};

@@ -209,3 +209,4 @@ export/vamos-*/
 
 # Wrangler local state (search-worker)
 **/.wrangler/
+.translation-work/

@@ -35,7 +35,8 @@
     "sync:contentful": "node --env-file=.env.local node_modules/.bin/tsx scripts/sync-contentful.ts",
     "build:search-index": "node --env-file=.env.local node_modules/.bin/tsx scripts/build-search-index.ts",
     "check:search-index": "tsx scripts/check-search-index.ts",
-    "setup:deploy-webhook": "tsx scripts/setup-contentful-deploy-webhook.ts"
+    "setup:deploy-webhook": "tsx scripts/setup-contentful-deploy-webhook.ts",
+    "translate:posts": "tsx scripts/translate-posts.ts"
   },
   "dependencies": {
     "@contentful/rich-text-react-renderer": "^16.2.1",
