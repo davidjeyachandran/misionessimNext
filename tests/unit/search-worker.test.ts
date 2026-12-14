@@ -206,7 +206,10 @@ async function call(h: Harness, body: unknown, origin: string | null = "https://
     { waitUntil: (p) => void h.waits.push(p) },
   );
   await Promise.all(h.waits);
-  return { res, json: (await res.json()) as { error?: string; searchId?: string; results?: Result[] } };
+  return {
+    res,
+    json: (await res.json()) as { error?: string; searchId?: string; corrected?: string | null; results?: Result[] },
+  };
 }
 
 interface Result {
@@ -390,6 +393,18 @@ describe("ranking", () => {
     h.queryDims.set("agua aldea pozo nuevo", 1);
     const uncapped = await call(h, { q: "agua aldea pozo nuevo", site: "sim" });
     expect(uncapped.json.results![0]).toMatchObject({ title: "Agua para la aldea", tier: 4 });
+  });
+
+  it("searches with the corrected word when the query is misspelled", async () => {
+    const { json } = await call(h, { q: "Fulsni", site: "sim" });
+    expect(json.corrected).toBe("fulani");
+    expect(titles(json.results)).toContain("Los fulani de Níger");
+    expect(json.results![0].passage.highlights.length + json.results![0].tier).toBeGreaterThan(0);
+  });
+
+  it("reports no correction for a correctly spelled query", async () => {
+    const { json } = await call(h, { q: "fulani", site: "sim" });
+    expect(json.corrected).toBeNull();
   });
 
   it("returns no results when nothing matches", async () => {

@@ -118,9 +118,15 @@ export function SearchBox() {
         {state.kind === "done" && results.length === 0 && (
           <p className="text-muted">No se encontraron resultados para «{state.q}».</p>
         )}
+        {state.kind === "done" && results.length > 0 && state.data.corrected && (
+          <p className="text-muted">
+            Mostrando resultados para <strong className="font-semibold text-ink">«{state.data.corrected}»</strong>
+          </p>
+        )}
         {state.kind === "done" && results.length > 0 && (
           <p className="sr-only">
-            {results.length} {results.length === 1 ? "resultado" : "resultados"} para «{state.q}»
+            {results.length} {results.length === 1 ? "resultado" : "resultados"} para «
+            {state.data.corrected ?? state.q}»
           </p>
         )}
       </div>

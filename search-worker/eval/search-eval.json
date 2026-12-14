@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "Reviewed by David 2026-11-29: expectations accepted as drafted; duplicates may both show; junk queries may return loose results (shown with a relevance label); English queries out of scope. 2026-11-29: Claude widened 5 queries' expectations with clearly on-topic pages the first draft missed (listed per query as addedAfterReview) — David to confirm.",
+  "status": "Reviewed by David 2026-11-29: expectations accepted as drafted; duplicates may both show; junk queries may return loose results (shown with a relevance label); English queries out of scope. 2026-11-29: Claude widened 5 queries' expectations with clearly on-topic pages the first draft missed (listed per query as addedAfterReview) — David to confirm. 2026-12-14: Claude added 6 `typo` queries from the search log; each expects the top 3 for its correct spelling (typo fixing should find the same pages).",
   "scoring": "hit@k = at least one `expect` URL in the top k; MRR uses the best-ranked `expect` URL. `watch` queries have no expectation and are reported only (e.g. how many results junk gets).",
   "queries": [
     {
@@ -294,6 +294,72 @@
       "q": "cats",
       "expect": [],
       "note": "Junk query from the log. A few loosely related results are acceptable (David); reported, not scored."
+    },
+    {
+      "id": "typo-cuidado-integral",
+      "kind": "typo",
+      "q": "Cuidado integrL",
+      "expect": [
+        "https://misionessim.org/blog/2021-12/el-cuidado-integral-uno-de-los-grandes-cambios/",
+        "https://misionessim.org/blog/2020-01/el-cuidado-integral-no-solo-es-para-el-misionero/",
+        "https://misionessim.org/blog/2025-03/incluso-pablo-necesitaba-el-cuidado-integral/"
+      ],
+      "note": "Misspelling from the search log (Dec 2026). Expect: the top 3 for the correct spelling «cuidado integral» on 2026-12-14."
+    },
+    {
+      "id": "typo-aprendices-orales",
+      "kind": "typo",
+      "q": "Apredices orsles",
+      "expect": [
+        "https://misionessim.org/blog/2013-09/oralidad-en-el-discipulado-llegando-mas-lejos-con-los-aprendices-orales/",
+        "https://misionessim.org/revistavamos/alcanzando-los-aprendices-de-orales/",
+        "https://misionessim.org/blog/2016-10/yo-recuerdo-una-historia/"
+      ],
+      "note": "Misspelling from the search log (Dec 2026). Expect: the top 3 for the correct spelling «aprendices orales» on 2026-12-14."
+    },
+    {
+      "id": "typo-revista-discipulado",
+      "kind": "typo",
+      "q": "Revista disipulado",
+      "expect": [
+        "https://misionessim.org/revistavamos/el-discipulado/",
+        "https://misionessim.org/revistavamos/la-movilizacion-es-discipulado/",
+        "https://historias.misionessim.org/simuk/a-tale-of-two-cities/"
+      ],
+      "note": "Misspelling from the search log (Dec 2026). Expect: the top 3 for the correct spelling «revista discipulado» on 2026-12-14."
+    },
+    {
+      "id": "typo-edicion-discipulado",
+      "kind": "typo",
+      "q": "Edicion dicipulado",
+      "expect": [
+        "https://misionessim.org/revistavamos/el-discipulado/",
+        "https://misionessim.org/revistavamos/la-movilizacion-es-discipulado/",
+        "https://misionessim.org/blog/2025-06/jesus-redefinio-el-discipulado/"
+      ],
+      "note": "Misspelling from the search log (Dec 2026). Expect: the top 3 for the correct spelling «edicion discipulado» on 2026-12-14."
+    },
+    {
+      "id": "typo-revista-llamados",
+      "kind": "typo",
+      "q": "Revist llamados",
+      "expect": [
+        "https://historias.misionessim.org/simfr/antoine-feticheur-vaincu-par-dieu/",
+        "https://historias.misionessim.org/simfr/laissez-les-enfants-vulnerables-venir-a-moi/",
+        "https://misionessim.org/blog/2012-09/llamados-a-la-meta/"
+      ],
+      "note": "Misspelling from the search log (Dec 2026). Expect: the top 3 for the correct spelling «revista llamados» on 2026-12-14."
+    },
+    {
+      "id": "typo-revista-oracion",
+      "kind": "typo",
+      "q": "Revista de la oracio",
+      "expect": [
+        "https://misionessim.org/revistavamos/la-oracion/",
+        "https://historias.misionessim.org/dmg/missionare-in-vorbereitung/",
+        "https://historias.misionessim.org/simnz/three-moments-thoughts-on-prayer/"
+      ],
+      "note": "Misspelling from the search log (Dec 2026). Expect: the top 3 for the correct spelling «revista de la oracion» on 2026-12-14."
     }
   ]
 }

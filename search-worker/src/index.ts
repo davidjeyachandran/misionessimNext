@@ -15,6 +15,7 @@ import { runScheduled } from "./cron";
 import type { Env, ExecutionContextLike, ScheduledControllerLike } from "./env";
 import { ensureIndexes, indexStatus } from "./indexes";
 import { rank, type RankParams } from "./rank";
+import { correctQuery } from "./spell";
 
 export const SITES_ALL: readonly Site[] = ["sim", "historias"];
 type Scope = "all" | Site;
@@ -130,7 +131,11 @@ export async function handleSearch(
   const [indexes, vector] = await Promise.all([ensureIndexes(env.INDEX, sites), embedQuery(env, req.q)]);
   if (indexes.length === 0) throw new HttpError(503, "index_unavailable");
 
-  const results = rank(indexes, parseQuery(req.q), vector, rankParams(env));
+  // A misspelled word matches no page, so search with the closest real word
+  // instead, and embed that corrected text too (one extra call, typos only).
+  const { query, corrected } = correctQuery(indexes, parseQuery(req.q));
+  const queryVector = corrected ? ((await embedQuery(env, corrected)) ?? vector) : vector;
+  const results = rank(indexes, query, queryVector, rankParams(env));
   const searchId = crypto.randomUUID();
   const top = results[0];
   if (env.LOG_SEARCHES !== "false") ctx.waitUntil(
@@ -146,6 +151,7 @@ export async function handleSearch(
     status: 200,
     body: {
       searchId,
+      corrected,
       results: results.map((r) => ({
         url: r.doc.url,
         title: r.doc.title,

@@ -17,6 +17,7 @@ import { parseQuery } from "../shared/query";
 import type { R2Like } from "../src/env";
 import { loadSiteIndex, type SiteIndex } from "../src/indexes";
 import { rank, type RankParams } from "../src/rank";
+import { correctQuery } from "../src/spell";
 import { embedBatch, workersAiFromEnv } from "../../scripts/search/workers-ai";
 
 const dir = path.dirname(new URL(import.meta.url).pathname);
@@ -77,13 +78,21 @@ interface Score {
   perQuery: Array<{ id: string; rank: number | null; top: string; tier: number | null; n: number }>;
 }
 
-function score(name: string, params: RankParams, indexes: SiteIndex[], queries: EvalQuery[], vecs: Map<string, Float32Array>): Score {
+function score(
+  name: string,
+  params: RankParams,
+  indexes: SiteIndex[],
+  queries: EvalQuery[],
+  vecs: Map<string, Float32Array>,
+  spell = true,
+): Score {
   const perQuery: Score["perQuery"] = [];
   const watch: Record<string, number> = {};
   let total = 0;
   for (const q of queries) {
     const scoped = q.scope && q.scope !== "all" ? indexes.filter((i) => i.site === q.scope) : indexes;
-    const results = rank(scoped, parseQuery(q.q), vecs.get(q.q)!, params);
+    const { query, corrected } = spell ? correctQuery(scoped, parseQuery(q.q)) : { query: parseQuery(q.q), corrected: null };
+    const results = rank(scoped, query, vecs.get(corrected ?? q.q)!, params);
     total += results.length;
     const urls = results.map((r) => r.doc.url);
     const ranks = q.expect.map((u) => urls.indexOf(u)).filter((r) => r >= 0);
@@ -112,7 +121,10 @@ async function main() {
     indexes.push(await loadSiteIndex(bucket, site, version));
     console.log(`loaded ${site} ${version}: ${indexes.at(-1)!.docs.length} docs`);
   }
-  const vecs = await queryVectors(queries);
+  // The Worker embeds the corrected text when it fixes a typo: embed both.
+  const corrections = new Map(queries.map((q) => [q.q, correctQuery(indexes, parseQuery(q.q))]));
+  const texts = [...new Set(queries.flatMap((q) => [q.q, corrections.get(q.q)!.corrected ?? q.q]))];
+  const vecs = await queryVectors(texts.map((t) => ({ q: t }) as EvalQuery));
 
   // "current" = the deployed settings (wrangler.toml [vars]).
   const base: RankParams = { minScore: 0.5, maxResults: 10, wBm25: 0.5, wSem: 0.5, dupCos: 0.97, tier4MaxTerms: 3 };
@@ -126,10 +138,11 @@ async function main() {
       }
 
   const scores = grid.map(([name, p]) => score(name, p, indexes, queries, vecs));
+  scores.push(score("current, no typo fixing", base, indexes, queries, vecs, false));
   const ranked = [...scores].sort((a, b) => b.mrr - a.mrr || b.hit3 - a.hit3 || a.avgResults - b.avgResults);
   const fmt = (s: Score) =>
     `${s.name.padEnd(30)} hit@1 ${s.hit1.toFixed(2)}  hit@3 ${s.hit3.toFixed(2)}  hit@10 ${s.hit10.toFixed(2)}  MRR ${s.mrr.toFixed(3)}  cats=${Object.values(s.watch)[0] ?? "-"}`;
-  console.log(`\n${fmt(scores[0])}\n--- top 12 of ${scores.length} ---`);
+  console.log(`\n${fmt(scores[0])}\n${fmt(scores.at(-1)!)}\n--- top 12 of ${scores.length} ---`);
   ranked.slice(0, 12).forEach((s) => console.log(fmt(s)));
 
   for (const which of (arg("show") ?? "current,best").split(",")) {

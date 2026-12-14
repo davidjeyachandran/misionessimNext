@@ -22,6 +22,8 @@ export interface SearchResult {
 
 export interface SearchResponse {
   searchId: string;
+  /** Set when misspelled words were replaced: the normalised text actually searched. */
+  corrected?: string | null;
   results: SearchResult[];
 }
 
