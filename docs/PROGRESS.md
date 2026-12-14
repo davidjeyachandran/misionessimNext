@@ -2089,3 +2089,39 @@ then pull key events per page.
   a real contact-form send and the no-JS /gracias/ path (unit-tested only).
 - **To do (David):** turn off history-based page views in enhanced
   measurement before deploying, then the custom dimensions and key events.
+
+### 2026-12-14 — Site search: typo fixing deployed
+
+The search log showed misspellings returning 0–4 results («Cuidado integrL»,
+«Apredices orsles», «Revista disipulado», «Revist llamados»). Missing accents
+were never the problem: queries and index are both accent-free.
+
+- **How it works** (`search-worker/src/spell.ts`): a query word no page has
+  is replaced by the closest indexed word. That means one typo (a missing,
+  extra, wrong or swapped letter), or two for words of 10+ letters. A tie
+  goes to the word on more pages, and the word must be in ≥ 3 chunks across
+  both sites. A word on only 1–2 chunks is fixed only when a word one typo
+  away is ≥ 100× as common («oracio» → «oracion»).
+- **Left alone:** quoted queries, stopwords, numbers, words under 5 letters.
+  The first draft turned "cats" into «caos» and "planting" into «plantan».
+- **`VARIANTS`** in spell.ts holds hand-picked fixes the rules can't make:
+  `sanzon → sanson` (Sansón is on only one chunk). Add entries from the
+  admin's zero-result searches.
+- **Corrected queries:** the Worker embeds the corrected text and returns
+  `corrected`, and both sites show «Mostrando resultados para «…»». That's
+  misionessim 85adecf and Historias 0009e615, both committed and not
+  pushed. Checked in the browser on both, with the field injected.
+- **Eval:** 6 `typo` queries added. Each expects the top 3 for its correct
+  spelling. With typo fixing MRR is 0.922; without it, 0.822. No other query
+  changed, and "cats" still gets 1 result. Correction adds 0.3–2 ms per
+  search. Unit tests: 361 passing.
+- **Deployed** to production as version 718584ae (rollback: 01f8bf46).
+  Live check: «Cuidado integrL» → 10 results, «Apredices orsles» → 9
+  (was 0), «fulani» unchanged. These 4 test searches are in the production
+  log.
+- **Not fixed:** «Cuidado i tegral» (stray space) and «1Manteniendo»
+  (number stuck to the word).
+- **Content gap:** Sansón was searched 7 times this month and the site has
+  no page about him.
+- **Not logged:** the search log still stores only what was typed, not the
+  correction. Seeing bad corrections in the admin would need a D1 column.
