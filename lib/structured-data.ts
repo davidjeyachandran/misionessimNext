@@ -114,6 +114,8 @@ export interface ArticleInput {
   dateModified?: string | null;
   categories?: string[] | null;
   tags?: string[] | null;
+  /** BCP 47 language of the article; the Spanish site by default. */
+  inLanguage?: string;
 }
 
 export function articleGraph(article: ArticleInput): JsonLdObject {
@@ -150,6 +152,6 @@ export function articleGraph(article: ArticleInput): JsonLdObject {
     publisher: { "@id": ORGANIZATION_ID },
     ...(article.categories?.length ? { articleSection: article.categories } : {}),
     ...(article.tags?.length ? { keywords: article.tags } : {}),
-    inLanguage: "es",
+    inLanguage: article.inLanguage ?? "es",
   };
 }

@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
   // Contentful, while Draft Mode can still render never-published posts.
   trailingSlash: true,
   reactStrictMode: true,
+  // One root layout per language (app/(es), app/(en)) leaves no single layout
+  // for unmatched URLs, so the site-wide 404 is app/global-not-found.tsx.
+  experimental: {
+    globalNotFound: true,
+  },
   images: {
     // Not the default image optimizer: that would bill Vercel per image. A
     // custom loader rewrites Contentful asset URLs to their Images API (CDN-side resize + WebP), giving <Image> real

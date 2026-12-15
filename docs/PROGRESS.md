@@ -2125,3 +2125,13 @@ were never the problem: queries and index are both accent-free.
   no page about him.
 - **Not logged:** the search log still stores only what was typed, not the
   correction. Seeing bad corrections in the admin would need a D1 column.
+
+## 2026-12-15 — English blog (/en/blog/), first 10 posts
+
+- **Decisions** recorded in [ADR 0004](adr/0004-english-blog-translations.md): blog posts only, British spelling, files in `content-en/posts/`, `/en/blog/<yyyy-mm>/<same-slug>/`, no automatic redirects.
+- **Tooling** (committed a524f4a): `yarn translate:posts extract|apply|stale`. Round-trip test covers every post body.
+- **10 sample posts** translated (by Claude, in-session) and live in the build.
+- **Routes:** the existing pages moved into `app/(es)/` with no URL changes; `app/(en)/en/blog/` adds the index, pagination and post pages. `app/global-not-found.tsx` handles unmatched URLs (experimental flag in next.config.ts).
+- **Spanish side:** translated posts get the hreflang pair, a "Read in English" link and a banner for English-preferring browsers. The sitemap lists the English pages with alternates.
+- **Checked:** unit tests (361), production build, `next start` status codes and `<html lang>` on both languages and the 404s, smoke tests (3 fail locally only because `next start` ignores vercel.json redirects/rewrites).
+- **Open:** translating the remaining ~1,900 posts needs an API step in the script (model choice, cost, review); `/en/` itself 404s; GA has no language dimension yet.

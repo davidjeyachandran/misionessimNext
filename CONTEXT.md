@@ -2,6 +2,9 @@
 
 - **Misiones SIM** — the public Spanish-language SIM site served by this repo.
 - **Blog post** — a published article displayed at `/blog/YYYY-MM/slug/`.
+- **English translation** — a British-English version of a Blog post, stored
+  in `content-en/posts/` (not Contentful) and shown at
+  `/en/blog/YYYY-MM/slug/`. Only Blog posts are translated (ADR 0004).
 - **Revista VAMOS** — a magazine edition displayed at `/revistavamos/slug/`,
   with a first-party PDF path.
 - **Published catalogue** — the normalized collection of Blog posts and

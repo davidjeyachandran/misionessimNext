@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
-import { PER_PAGE as BLOG_PER_PAGE } from "./blog/_lib/config";
-import { PER_PAGE as REVISTA_PER_PAGE } from "./revistavamos/_lib/config";
+import { PER_PAGE as BLOG_PER_PAGE } from "./(es)/blog/_lib/config";
+import { PER_PAGE as REVISTA_PER_PAGE } from "./(es)/revistavamos/_lib/config";
 import {
   getReleasedBlogPostSlugs,
   getAllCategories,
@@ -12,6 +12,8 @@ import {
 import { isExcludedFromSitemap } from "../lib/content/duplicate-posts";
 import { listingPagesAfterFirst } from "../lib/content/sitemap-pages";
 import { SITE_URL } from "../lib/site";
+import { englishPostPath, getEnglishPosts, hasEnglishPost } from "../lib/translation/en-posts";
+import { EN_PER_PAGE } from "./(en)/en/blog/_components/EnBlogIndex";
 
 // Emit a static sitemap.xml at build time (required under `output: 'export'`).
 export const dynamic = "force-static";
@@ -85,6 +87,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Noindexed and redirected near-duplicates are left out. `posts` itself stays
   // whole: the listing pages below paginate over the same released catalogue
   // the blog index renders (held-back, future-dated posts are already gone).
+  // Posts with an English translation carry the hreflang pair here too.
   const postEntries: MetadataRoute.Sitemap = posts
     .filter((p) => !isExcludedFromSitemap(p.slug))
     .map((p) => ({
@@ -92,7 +95,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: p.publishDate || undefined,
       changeFrequency: "monthly",
       priority: 0.7,
+      ...(hasEnglishPost(p.slug) ? { alternates: { languages: postLanguages(p) } } : {}),
     }));
+
+  // English blog (/en/blog/): translated posts only, see lib/translation/en-posts.ts.
+  const englishPosts = (await getEnglishPosts()).filter((p) => !isExcludedFromSitemap(p.slug));
+  const englishEntries: MetadataRoute.Sitemap = [
+    { url: url("/en/blog"), changeFrequency: "weekly", priority: 0.6 },
+    ...englishPosts.map((p): MetadataRoute.Sitemap[number] => ({
+      url: url(englishPostPath(p)),
+      lastModified: p.publishDate || undefined,
+      changeFrequency: "monthly",
+      priority: 0.6,
+      alternates: { languages: postLanguages(p) },
+    })),
+    ...listingPagesAfterFirst(englishPosts, EN_PER_PAGE).map(
+      ({ page, lastModified }): MetadataRoute.Sitemap[number] => ({
+        url: url(`/en/blog/page/${page}`),
+        lastModified: lastModified || undefined,
+        changeFrequency: "weekly",
+        priority: 0.4,
+      }),
+    ),
+  ];
 
   // Pages 2..N of the blog index. `posts` is the catalogue order the index
   // renders (newest first), so each page is dated by the newest post on it.
@@ -132,7 +157,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ).flat();
 
   // Tag archives are single-page: there is no `tag/[tag]/page/[page]/` route
-  // (see app/blog/tag/[tag]/page.tsx), so listing paged tag URLs here would
+  // (see app/(es)/blog/tag/[tag]/page.tsx), so listing paged tag URLs here would
   // put 404s in the sitemap. If that route is ever added, mirror the category
   // block above.
   const tagEntries: MetadataRoute.Sitemap = tags.map((t) => ({
@@ -152,5 +177,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...categoryEntries,
     ...categoryPagedEntries,
     ...tagEntries,
+    ...englishEntries,
   ];
+}
+
+function postLanguages(p: { slug: string; publishDate: string }) {
+  const es = url(`/blog/${publishDateToSegment(p.publishDate)}/${p.slug}`);
+  return { es, en: url(englishPostPath(p)), "x-default": es };
 }

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import type { Lang } from "../../lib/i18n";
 
 // Site chrome opts out of prefetching. Next's default (`prefetch="auto"`)
 // prefetches the *full* route for static routes, and on a static export that
@@ -27,25 +28,40 @@ const NAV_LINKS = [
   { label: "Dar", href: "/dar/", external: false },
 ];
 
-export function SiteHeader() {
+// English covers the blog only (lib/i18n.ts), so its menu is the English blog
+// plus a way back to the Spanish site. No search: the index is Spanish-only.
+const EN_NAV_LINKS = [
+  { label: "Blog", href: "/en/blog/", external: false },
+  { label: "Stories", href: "https://historias.misionessim.org/", external: true },
+  { label: "Español", href: "/", external: false },
+];
+
+const UI = {
+  es: { home: "/", brand: "SIM Latinoamérica", nav: "Menú principal", external: " (sitio externo, se abre en una pestaña nueva)", open: "Abrir menú", close: "Cerrar menú" },
+  en: { home: "/en/blog/", brand: "SIM Latin America", nav: "Main menu", external: " (external site, opens in a new tab)", open: "Open menu", close: "Close menu" },
+};
+
+export function SiteHeader({ lang = "es" }: { lang?: Lang }) {
   const [open, setOpen] = useState(false);
+  const ui = UI[lang];
+  const links = lang === "en" ? EN_NAV_LINKS : NAV_LINKS;
 
   return (
     <header className={`site-header${open ? " nav-open" : ""}`} id="siteHeader">
       <div className="header-inner">
-        <Link href="/" className="brand" aria-label="SIM Latinoamérica" prefetch={PREFETCH}>
+        <Link href={ui.home} className="brand" aria-label={ui.brand} prefetch={PREFETCH}>
           <Image
             src="/home/SIM-Logotipo.png"
-            alt="SIM Latinoamérica"
+            alt={ui.brand}
             width={195}
             height={32}
             priority
             unoptimized
           />
         </Link>
-        <nav className="main-nav" id="mainNav" aria-label="Menú principal">
+        <nav className="main-nav" id="mainNav" aria-label={ui.nav}>
           <ul>
-            {NAV_LINKS.map((link) => (
+            {links.map((link) => (
               <li key={link.label}>
                 {link.external ? (
                   // Opens in a new tab; the arrow flags that the destination
@@ -59,7 +75,7 @@ export function SiteHeader() {
                   >
                     {link.label}
                     <span aria-hidden="true">↗</span>
-                    <span className="sr-only"> (sitio externo, se abre en una pestaña nueva)</span>
+                    <span className="sr-only">{ui.external}</span>
                   </a>
                 ) : (
                   <Link href={link.href} onClick={() => setOpen(false)} prefetch={PREFETCH}>
@@ -68,6 +84,8 @@ export function SiteHeader() {
                 )}
               </li>
             ))}
+            {lang === "es" && (
+            <>
             <li>
               <Link
                 href="/buscar/"
@@ -93,12 +111,14 @@ export function SiteHeader() {
                 Servir con SIM
               </Link>
             </li>
+            </>
+            )}
           </ul>
         </nav>
         <button
           className="nav-toggle"
           id="navToggle"
-          aria-label={open ? "Cerrar menú" : "Abrir menú"}
+          aria-label={open ? ui.close : ui.open}
           aria-expanded={open}
           aria-controls="mainNav"
           onClick={() => setOpen((v) => !v)}

@@ -56,7 +56,8 @@ function normalize(pathname: string): string {
 }
 
 export function contentGroup(pathname: string): ContentGroup {
-  const path = normalize(pathname);
+  // The English blog (/en/blog/…) mirrors the Spanish one, so it groups the same.
+  const path = normalize(pathname).replace(/^\/en(?=\/)/, "");
   if (path === "/") return "inicio";
 
   if (path === "/blog" || /^\/blog\/page\/\d+$/.test(path)) return "listado";
