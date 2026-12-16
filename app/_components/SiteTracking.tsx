@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { pageView, subscriberId } from "../../lib/analytics-client";
+import { pageView, subscriberId, track } from "../../lib/analytics-client";
 import { courseFromUrl, leadFromUrl, trackParams } from "../../lib/analytics-journey";
 import { withMid } from "../../lib/analytics-subscriber";
 
@@ -13,11 +13,11 @@ import { withMid } from "../../lib/analytics-subscriber";
  * - On mount: the newsletter subscriber ID (`?mid=`, remembered in
  *   localStorage) as `user_id`, the user property `subscriber` = si / no, and
  *   `config` with `send_page_view: false`.
- * - On every route change: the page parameters (`content_group`,
- *   `content_category`, `resource_format`, `mission_content`) set for every
- *   later event, then `page_view` — sent here rather than by enhanced
- *   measurement, which would fire before the new page's parameters were set —
- *   then `mission_step` when this tab steps onto mission content.
+ * - On every route change: `page_view` with the page parameters
+ *   (`content_group`, `content_category`, `resource_format`,
+ *   `mission_content`), which every later event of the route carries too —
+ *   sent here rather than by enhanced measurement, which would not carry
+ *   them — then `mission_step` when this tab steps onto mission content.
  * - Delegated clicks: `[data-track]` elements (their `data-track-*`
  *   attributes are the parameters), `mailto:` links (`generate_lead`), the
  *   online courses (`course_start`), the giving page (`generate_lead`
@@ -34,7 +34,7 @@ let listening = false;
 const observed = new WeakSet<Element>();
 
 function event(name: string, params: Record<string, string> = {}) {
-  window.gtag?.("event", name, params);
+  track(name, params);
 }
 
 function sectionName(el: Element): string {

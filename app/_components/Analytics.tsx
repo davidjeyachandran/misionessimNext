@@ -20,7 +20,7 @@ import { SiteTracking } from "./SiteTracking";
  *
  * SiteTracking defines `gtag`, queues `js`/`config` (with the subscriber ID)
  * and sends each page_view itself, including on SPA route changes, so that
- * every page_view carries its own page's parameters. gtag.js drains that
+ * every page_view and event carries its own page's parameters. gtag.js drains that
  * queue whenever it arrives. Enhanced measurement's "page changes based on
  * browser history events" must therefore be OFF in the property, or every
  * route change counts twice.

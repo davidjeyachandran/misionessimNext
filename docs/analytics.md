@@ -20,7 +20,7 @@ localStorage `mid`; without one, the saved ID is used. It is sent as GA4
 movilicemos.org and cursos.movilicemos.org get `?mid=` added at click time.
 Blocked storage: the URL's ID counts for that page only.
 
-## Page parameters (set before every page_view)
+## Page parameters (on every page_view and event)
 
 | Route | content_group | content_category | mission_content |
 |---|---|---|---|
@@ -37,7 +37,10 @@ Blocked storage: the URL's ID counts for that page only.
 course pages). Mission content is `MISSION_PATHS` in `lib/analytics-mission.ts`.
 
 page_view is sent by SiteTracking (`send_page_view: false` on config), on the
-first load and every SPA route change, after the parameters are set.
+first load and every SPA route change. The parameters are added to each
+event's own (`eventParams`), page_view included, not set with
+`gtag('set', …)`: gtag.js no longer sends custom parameters set that way
+(found 2026-12-16; GA4 had none of them until then).
 
 ## Events
 

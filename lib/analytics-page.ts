@@ -2,8 +2,10 @@ import { MISSION_PATHS } from "./analytics-mission";
 
 /**
  * GA4 page parameters, named as on movilicemos.org so the two properties can
- * be compared report for report. Every event on a page carries them, because
- * SiteTracking sets them with `gtag('set', …)` before that page's page_view.
+ * be compared report for report. Every event on a page carries them: they are
+ * added to each event's own parameters (eventParams), page_view included.
+ * gtag('set', …) would not do: gtag.js no longer sends custom parameters
+ * given to it that way.
  *
  * movilicemos's groups are inicio, recurso, curso, pagina, categoria, listado
  * and otro; here an edition of Revista VAMOS is `revista` and one of its
@@ -89,4 +91,12 @@ export function pageParams(pathname: string, overrides: PageOverrides = {}): Pag
     resource_format: "",
     mission_content: mission ? "si" : "no",
   };
+}
+
+/** An event's parameters with its page's in front; the event's own win. */
+export function eventParams(
+  page: PageParams | null,
+  params: Record<string, string> = {},
+): Record<string, string> {
+  return { ...(page ?? {}), ...params };
 }

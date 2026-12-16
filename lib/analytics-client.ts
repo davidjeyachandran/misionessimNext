@@ -1,6 +1,6 @@
 import { ANALYTICS_ENABLED, GA_MEASUREMENT_ID } from "./analytics";
 import { journeyStep, JOURNEY_KEYS, leadFromThankYou } from "./analytics-journey";
-import { pageParams, type ContentGroup } from "./analytics-page";
+import { eventParams, pageParams, type ContentGroup, type PageParams } from "./analytics-page";
 import { liveHosts, resolveMid } from "./analytics-subscriber";
 
 /**
@@ -8,7 +8,8 @@ import { liveHosts, resolveMid } from "./analytics-subscriber";
  * queue, the subscriber ID and each route's page_view. Shared by SiteTracking
  * and `track()`, so whichever runs first on a page — SiteTracking's effect or
  * a page component's own event on mount, whose effects run first — the
- * dataLayer always reads config → page parameters → page_view → events.
+ * dataLayer always reads config → page_view → events, each event with its
+ * route's page parameters.
  * Browser only: call from effects and event handlers.
  */
 
@@ -24,13 +25,15 @@ let configured = false;
 let mid: string | null = null;
 let lastPath: string | null = null;
 let lastHref = "";
+// The current route's parameters, added to every event (see eventParams).
+let page: PageParams | null = null;
 
 function gtag(...args: unknown[]) {
   window.gtag?.(...args);
 }
 
 function event(name: string, params: Record<string, string> = {}) {
-  gtag("event", name, params);
+  gtag("event", name, eventParams(page, params));
 }
 
 function session(key: string, value?: string): string | null {
@@ -78,11 +81,10 @@ export function pageView(): void {
   lastPath = path;
 
   const own = marker()?.dataset;
-  const page = pageParams(path, {
+  page = pageParams(path, {
     group: (own?.analyticsGroup as ContentGroup | undefined) || undefined,
     category: own?.analyticsCategory,
   });
-  gtag("set", page);
   event("page_view", {
     page_location: window.location.href,
     page_title: document.title,
@@ -112,11 +114,12 @@ export function subscriberId(): string | null {
 }
 
 /**
- * Sends a GA4 event, after this route's page_view. A no-op where
- * NEXT_PUBLIC_GA_ID is unset. Before gtag.js has loaded, it is queued.
+ * Sends a GA4 event, after this route's page_view and with its page
+ * parameters. A no-op where NEXT_PUBLIC_GA_ID is unset. Before gtag.js has
+ * loaded, it is queued.
  */
-export function track(event: string, params: Record<string, string> = {}): void {
+export function track(name: string, params: Record<string, string> = {}): void {
   if (!ANALYTICS_ENABLED || typeof window === "undefined") return;
   pageView();
-  gtag("event", event, params);
+  event(name, params);
 }

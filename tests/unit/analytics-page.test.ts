@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { contentGroup, isMissionContent, pageParams } from "../../lib/analytics-page";
+import { contentGroup, eventParams, isMissionContent, pageParams } from "../../lib/analytics-page";
 
 describe("contentGroup", () => {
   it.each([
@@ -73,5 +73,21 @@ describe("pageParams", () => {
       content_group: "otro",
       mission_content: "no",
     });
+  });
+});
+
+describe("eventParams", () => {
+  const page = pageParams("/sirve-con-sim/");
+
+  it("adds the page's parameters to the event's", () => {
+    expect(eventParams(page, { section: "related" })).toEqual({ ...page, section: "related" });
+  });
+
+  it("lets the event's own parameters win", () => {
+    expect(eventParams(page, { content_group: "otro" }).content_group).toBe("otro");
+  });
+
+  it("sends the event's alone before any page_view", () => {
+    expect(eventParams(null, { lead_type: "email" })).toEqual({ lead_type: "email" });
   });
 });
