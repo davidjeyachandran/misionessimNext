@@ -1,0 +1,18 @@
+nid,modo,ruta,nota
+3223,append,/recursos/llamado-etapa-de-envio-etapa-inicial/requisitos-y-pasos-para-ser-misionero,top serve-intent page (US 184 views/yr)
+1594,append,/recursos/capacitacion-misionera/perfil-del-misionero-0,
+2361,append,/recursos/llamado-iglesia-misionera-antes-de-ir/capsulas-misioneras-tu-y-las-misiones,
+2387,append,/recursos/llamado-capacitacion-misionera/como-puedes-participar-en-las-misiones,
+2358,append,/recursos/llamado/15-excusas-que-hacemos-para-no-obedecer-el-llamado-misionero,
+3400,append,/recursos/llamado-antes-de-ir/como-reconocer-el-llamado-de-un-misionero,
+3228,append,/recursos/llamado-iglesia-misionera/como-reconocer-el-llamado-de-un-misionero,
+1573,append,/recursos/capacitacion-misionera-antes-de-ir-etapa-inicial/el-llamado-misionero,
+3229,append,/recursos/llamado-capacitacion-misionera/evaluacion-personal-para-misioneros,
+2390,append,/recursos/llamado-liderazgo-folletos/dios-me-esta-llamando-al-campo-misionero-que-hago,
+3433,append,/recursos/agencias-misioneras-y-alianzas/conociendo-sim,body empty: the CTA becomes the body
+1812,append,/recursos/agencias-misioneras-y-alianzas/algunas-agencias,
+1523,append,/recursos/agencias-misioneras-y-alianzas/agencias-misioneras-si-o-no,
+35,append,/curso-vamos/conociendo-sim,course lesson
+1719,append,/curso-rumbo/4-ir-y-servir,course lesson
+2263,append,/curso-vamos/3-lo-que-debes-saber-antes-de-ir-al-campo,course lesson
+40,button,/acerca-de,adds a button to the ds-actions row of the closing band
