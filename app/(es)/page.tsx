@@ -201,7 +201,7 @@ export default async function Home() {
                     {post.heroImage?.url && (
                       <Image
                         src={post.heroImage.url}
-                        alt={post.heroImage.description ?? post.title}
+                        alt={post.heroImage.description || post.title}
                         fill
                         sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc((100vw - 70px) / 2), 380px"
                       />

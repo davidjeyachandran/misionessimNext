@@ -112,7 +112,7 @@ export async function RevistaIndexView({ page }: { page: number }) {
                 {newest.coverImage?.url && (
                   <Image
                     src={newest.coverImage.url}
-                    alt={newest.coverImage.description ?? `Portada: ${newest.title}`}
+                    alt={newest.coverImage.description || `Portada: ${newest.title}`}
                     fill
                     className="object-contain"
                     quality={COVER_QUALITY}
@@ -162,7 +162,7 @@ export async function RevistaIndexView({ page }: { page: number }) {
                 {revista.coverImage?.url && (
                   <Image
                     src={revista.coverImage.url}
-                    alt={revista.coverImage.description ?? `Portada: ${revista.title}`}
+                    alt={revista.coverImage.description || `Portada: ${revista.title}`}
                     fill
                     className="object-contain transition-transform duration-300 group-hover:scale-105"
                     quality={COVER_QUALITY}

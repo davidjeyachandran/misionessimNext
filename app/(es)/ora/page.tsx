@@ -288,7 +288,7 @@ export default async function OraPage() {
                     <Link href={href} className="relative block aspect-[3/2] overflow-hidden rounded-md">
                       <Image
                         src={post.heroImage.url}
-                        alt={post.heroImage.description ?? post.title}
+                        alt={post.heroImage.description || post.title}
                         fill
                         className="object-cover transition-transform duration-300 group-hover:scale-105"
                         sizes="(max-width: 768px) 100vw, 33vw"
