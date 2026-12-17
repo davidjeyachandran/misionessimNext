@@ -57,6 +57,11 @@ function normalize(pathname: string): string {
   return path === "" ? "/" : path;
 }
 
+/**
+ * GA4 `content_group` for a path: which kind of page it is (home, listing,
+ * category, article, revista, fixed page, or other). Listings include their
+ * paginated pages; anything unrecognised is "otro".
+ */
 export function contentGroup(pathname: string): ContentGroup {
   // The English blog (/en/blog/…) mirrors the Spanish one, so it groups the same.
   const path = normalize(pathname).replace(/^\/en(?=\/)/, "");

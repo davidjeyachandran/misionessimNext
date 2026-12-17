@@ -2135,3 +2135,12 @@ were never the problem: queries and index are both accent-free.
 - **Spanish side:** translated posts get the hreflang pair, a "Read in English" link and a banner for English-preferring browsers. The sitemap lists the English pages with alternates.
 - **Checked:** unit tests (361), production build, `next start` status codes and `<html lang>` on both languages and the 404s, smoke tests (3 fail locally only because `next start` ignores vercel.json redirects/rewrites).
 - **Open:** translating the remaining ~1,900 posts needs an API step in the script (model choice, cost, review); `/en/` itself 404s; GA has no language dimension yet.
+
+## 2026-12-17 — Housekeeping pass (tests, deps, lint, a11y, docs)
+
+- **Tests:** `structured-data` (JSON-LD, including `</script>` escaping), English date formatting, and the category map (every category in `content-en/` has an English name). 380 unit tests pass.
+- **Dependencies:** removed `@next/third-parties`, which `Analytics.tsx` replaced. Lockfile bumps within existing ranges. Production build checked. Not touched: `next`/`eslint-config-next` 16.5, `react` 19.3 (both pinned), Playwright 1.66 (needs a browser download), and majors (TypeScript 7, ESLint 10, Vitest 5, `@types/node` 26).
+- **Lint and types:** `tsc --noEmit` and `eslint .` both report nothing now. The 7 type errors were already there before the upgrade.
+- **Accessibility** (axe-core on 12 pages against `next start`): revista cover and Ora image links had no accessible name because Contentful sends `""` for a blank image description, so `??` didn't fall back. Changed to `||`. The /buscar Historias link is underlined now. **Open, design call:** text contrast just under 4.5:1: `text-teal` on cream (4.46, the VAMOS label on revista posts) and `text-muted` on the tinted panels on /recursos (4.17) and /nosotros (4.41).
+- **Docs:** README rewritten (it still described the app as not yet scaffolded).
+- **Note:** `out/` is a stale build from 1 December. The site isn't a static export any more, so don't audit it.

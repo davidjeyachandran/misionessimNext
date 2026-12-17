@@ -118,6 +118,10 @@ export interface ArticleInput {
   inLanguage?: string;
 }
 
+/**
+ * Article entity for a blog post or revista page. Optional fields are left out
+ * rather than emitted empty, and dateModified falls back to datePublished.
+ */
 export function articleGraph(article: ArticleInput): JsonLdObject {
   const url = abs(article.path);
   // Same capped, crawler-friendly rendition the social cards advertise, rather
