@@ -208,10 +208,6 @@ export function unescapeMarkdown(text: string): string {
   return text.replace(MARKDOWN_ESCAPE_RE, "$1");
 }
 
-function textNode(value: string, marks: RichTextMark[] = []): RichTextNode {
-  return { nodeType: "text", data: {}, value, marks };
-}
-
 function paragraph(text: string): RichTextNode {
   return { nodeType: "paragraph", data: {}, content: parseInline(text) };
 }

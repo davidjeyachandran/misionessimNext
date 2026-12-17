@@ -32,7 +32,7 @@ test("home mission card images do not emit Next.js aspect-ratio warnings", async
     await expect(media).toBeVisible();
     await expect(image).toBeVisible();
     await expect
-      .poll(() => image.evaluate((element) => element.complete && element.naturalWidth > 0))
+      .poll(() => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0))
       .toBe(true);
 
     const mediaBox = await media.boundingBox();

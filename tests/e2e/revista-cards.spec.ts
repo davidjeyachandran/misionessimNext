@@ -12,7 +12,7 @@ for (const viewport of [
     await expect(covers.first()).toBeVisible();
     expect(await covers.count()).toBeGreaterThan(1);
     await expect
-      .poll(() => covers.first().evaluate((image) => image.complete && image.naturalWidth > 0))
+      .poll(() => covers.first().evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0))
       .toBe(true);
 
     const coverStyles = await covers.evaluateAll((images) =>

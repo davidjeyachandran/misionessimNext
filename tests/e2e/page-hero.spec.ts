@@ -26,7 +26,7 @@ for (const viewport of VIEWPORTS) {
       await expect(hero).toBeVisible();
       await expect(image).toBeVisible();
       await expect
-        .poll(() => image.evaluate((element) => element.complete && element.naturalWidth > 0))
+        .poll(() => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0))
         .toBe(true);
 
       const cssGradients = await hero.locator("*").evaluateAll((elements) =>

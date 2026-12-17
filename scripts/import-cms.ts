@@ -40,7 +40,6 @@ import type { AssetProps, PlainClientAPI } from "contentful-management";
 import { markdownToRichText, type RichTextNode } from "./lib/markdown-to-richtext";
 
 const POSTS_DIR = path.join(process.cwd(), "export", "posts");
-const MEDIA_DIR = path.join(process.cwd(), "export", "media");
 const COLLISION_DIFF_PATH = path.join(process.cwd(), "export", "collision-diff.json");
 const PLAN_OUT_PATH = path.join(process.cwd(), "export", "import-plan.json");
 
