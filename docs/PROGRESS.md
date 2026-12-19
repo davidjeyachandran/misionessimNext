@@ -2144,3 +2144,14 @@ were never the problem: queries and index are both accent-free.
 - **Accessibility** (axe-core on 12 pages against `next start`): revista cover and Ora image links had no accessible name because Contentful sends `""` for a blank image description, so `??` didn't fall back. Changed to `||`. The /buscar Historias link is underlined now. **Open, design call:** text contrast just under 4.5:1: `text-teal` on cream (4.46, the VAMOS label on revista posts) and `text-muted` on the tinted panels on /recursos (4.17) and /nosotros (4.41).
 - **Docs:** README rewritten (it still described the app as not yet scaffolded).
 - **Note:** `out/` is a stale build from 1 December. The site isn't a static export any more, so don't audit it.
+
+## 2026-12-19 — Search re-check: meta rewrites at 4 weeks
+
+Fresh Search Console pull to 2026-12-16 in `.notes/gsc/2026-12-19/` (`gsc-refresh.py`). GA not re-pulled.
+
+- **Batch 1 (11 pages, live 2026-11-15) holds up.** Comparing the 4 weeks before (19 Oct–15 Nov) with the 4 weeks after (17 Nov–14 Dec): clicks went from 9.8 to 27 a week (×2.8) and CTR from 0.41% to 0.59%. The rest of the blog went from 73 to 99 clicks a week (×1.4), and its CTR fell from 1.96% to 1.59%. The last two weeks are the strongest yet: 29.5 clicks a week at 0.72% CTR, while the rest of the blog eased.
+- **Clear wins:** 10-cualidades-de-un-discipulador (CTR 0.9% → 3.2%, position 5.1), atar y desatar (0 → 4 clicks a week), trabajo en equipo, nomadismo (finally 0.4% CTR in the last two weeks).
+- **Still weak:** el-que-viene-a-mi (~1.5k impressions a week, 0.2% CTR; the people searching want the verse itself), nuestras-armas (impressions down by about a third), cultura y cosmovisión (impressions fell from ~290 to ~110 a week in the last two weeks), características-de-un-buen-misionero (no clicks).
+- **Batch 2 (7 pages) went live with the 2026-12-06 deploy** (titles checked live). That's only 10 days of data: 9 clicks from 2.8k impressions against 12 from 3.2k in the 10 days before. Too early to read. es-ala-el-dios-verdadero has 0 clicks from about 700 impressions a week at position 10.3. Its problem is ranking, not the snippet.
+- **Site-wide:** about 200–240 clicks and 13–15k impressions a week since 16 Nov. The week of 7 Dec dipped slightly (199 clicks, 12.9k impressions), probably the run-up to Christmas.
+- **Next:** measure batch 2 around 2027-01-05 (4 weeks after the deploy), as part of the mid-January full refresh.
