@@ -49,7 +49,7 @@ event's own (`eventParams`), page_view included, not set with
 | `view_search_results` | search_term | a new term on `/buscar/` |
 | `section_view` | section | a `data-track-section` section is 20% visible (or fills 20% of the screen), once |
 | `section_click` | section, link_url, link_text | a link in such a section |
-| `share` | method, content_type, item_id | WhatsApp share button; shared link has `utm_medium=share` |
+| `share` | method, content_type (`pagina`, `articulo`, `revista`), item_id | WhatsApp share button (Hermosos Pies, every article, every edition); shared link has `utm_medium=share` |
 | `mission_step` | step_from | arriving on mission content from a non-mission page, same tab (sessionStorage `mov_mision`, `mov_ruta`) |
 | `course_start` | course = `cursos-movilicemos` | click to cursos.movilicemos.org |
 | `generate_lead` | lead_type | `sirve_con_sim` (the goal: message sent), `hermosos_pies` (signup), `email` (mailto: click), `donar` (click to the giving page); no-JS form posts count on their `/gracias/` page |

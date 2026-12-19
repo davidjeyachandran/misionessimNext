@@ -7,6 +7,8 @@ interface WhatsAppShareProps {
   /** Site-relative path of the page being shared, e.g. "/ora/". */
   path: string;
   label?: string;
+  /** GA `content_type` of the share event: the kind of page being shared. */
+  contentType?: "pagina" | "articulo" | "revista";
   /** "light" for white bands, "dark" for coloured ones. */
   tone?: "light" | "dark";
   className?: string;
@@ -24,6 +26,7 @@ export function WhatsAppShare({
   text,
   path,
   label = "Compartir en WhatsApp",
+  contentType = "pagina",
   ...rest
 }: WhatsAppShareProps) {
   const page = path.startsWith("/") ? path : `/${path}`;
@@ -34,7 +37,7 @@ export function WhatsAppShare({
     <WhatsAppLink
       href={href}
       label={label}
-      track={{ "data-track": "share", "data-track-method": "whatsapp", "data-track-content-type": "pagina", "data-track-item-id": page }}
+      track={{ "data-track": "share", "data-track-method": "whatsapp", "data-track-content-type": contentType, "data-track-item-id": page }}
       {...rest}
     />
   );

@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import { DraftBar } from "../../../../_components/DraftBar";
 import { EditorHeader } from "../../../../_components/EditorHeader";
 import { PageAnalytics } from "../../../../_components/PageAnalytics";
+import { WhatsAppShare } from "../../../../_components/WhatsAppShare";
 import { draftPostPath } from "../../../../../lib/draft-preview";
 import {
   getAllBlogPostSlugs,
@@ -255,6 +256,19 @@ export default async function BlogPostPage({ params }: Props) {
       {post.body?.json && (
         <div className="prose-custom text-ink">
           {documentToReactComponents(post.body.json, richTextOptions)}
+        </div>
+      )}
+
+      {/* At the end of the article, where a reader decides to pass it on.
+          Not in a draft view: its URL only works for editors. */}
+      {!isDraft && (
+        <div className="mt-10">
+          <WhatsAppShare
+            path={canonicalPath}
+            text={post.title}
+            label="Compartir este artículo"
+            contentType="articulo"
+          />
         </div>
       )}
 

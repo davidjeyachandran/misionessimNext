@@ -19,6 +19,7 @@ import { EditionNav } from "../_components/EditionNav";
 import { PageAnalytics } from "../../../_components/PageAnalytics";
 import { RevistaTracking } from "../_components/RevistaTracking";
 import { EditorHeader } from "../../../_components/EditorHeader";
+import { WhatsAppShare } from "../../../_components/WhatsAppShare";
 
 function DownloadIcon() {
   return (
@@ -210,6 +211,16 @@ export default async function RevistaPage({ params }: Props) {
               </a>
             )}
           </div>
+          {!isDraft && (
+            <div className="mt-1">
+              <WhatsAppShare
+                path={`/revistavamos/${slug}/`}
+                text={`Revista VAMOS: ${revista.title}`}
+                label="Compartir esta edición"
+                contentType="revista"
+              />
+            </div>
+          )}
         </div>
       </header>
 
