@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-// "El carácter determinará mi influencia" is article 4 of the 24 in the March
+// "El carácter determinará mi influencia" is article 24 of the 44 in the March
 // 2024 edition "Soy influencer" — a real VAMOS article with neighbours on both
 // sides. "Camino de generosidad" belongs to no edition.
 const IN_EDITION = "/blog/2024-03/el-caracter-determinara-mi-influencia/";
@@ -17,14 +17,19 @@ test("an edition article carries its edition, its place in it and its neighbours
   const edition = page.locator(band);
   await expect(edition).toBeVisible();
   await expect(edition.getByRole("heading", { name: "Soy influencer" })).toBeVisible();
-  await expect(edition.getByText("Artículo 4 de 24 en esta edición")).toBeVisible();
+  await expect(edition.getByText("Artículo 24 de 44 en esta edición")).toBeVisible();
   await expect(edition.getByRole("link", { name: "Ver la edición" })).toHaveAttribute(
     "href",
     "/revistavamos/soy-influencer/",
   );
 
-  // One tick per article, filled up to the current one.
-  await expect(edition.locator("div.flex.gap-\\[3px\\] > div")).toHaveCount(24);
+  // Over 40 articles the ticks give way to a solid bar, filled up to the
+  // current one: 24 of 44.
+  await expect(edition.locator("div.flex.gap-\\[3px\\] > div")).toHaveCount(0);
+  await expect(edition.locator("div.bg-brand[style*='width']")).toHaveAttribute(
+    "style",
+    /width:\s*54\.54/,
+  );
 
   const links = page.locator(`${steps} a`);
   await expect(links).toHaveCount(2);
@@ -53,9 +58,9 @@ test("the edition page lists the same articles in the same order", async ({ page
 
   await expect(page).toHaveURL(/\/revistavamos\/soy-influencer\/$/);
   const articles = page.locator("main article");
-  await expect(articles).toHaveCount(24);
-  // Article 4 of the running order is the one we came from.
-  await expect(articles.nth(3).getByRole("link").first()).toHaveAttribute("href", IN_EDITION);
+  await expect(articles).toHaveCount(44);
+  // Article 24 of the running order is the one we came from.
+  await expect(articles.nth(23).getByRole("link").first()).toHaveAttribute("href", IN_EDITION);
 });
 
 test("an article outside any edition steps through the blog instead", async ({ page }) => {
