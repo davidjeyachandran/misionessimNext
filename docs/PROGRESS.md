@@ -1852,7 +1852,7 @@ Tests: `tests/unit/search-worker-admin.test.ts`, 22 tests, including real RSA-si
 **Real searches are already in the log:** the new `/buscar/` reached production on 2026-11-28. There are 11 searches (e.g. "Jeyachandran", "Powell", "disability", "Cats"), probably David's own testing. They're left in place.
 - Tuning signal: "Cats" returned 6 meaning-only results, more evidence that `MIN_SCORE` 0.45 is too low.
 
-**Waiting on David:** create the Access application (README steps 1–2) and send the team domain and AUD tag. Then set them in `wrangler.toml` and deploy.
+**Done:** the Access application was created and its team domain and AUD tag set in `wrangler.toml` (a602b31). The admin is live; David confirmed 2026-12-19.
 
 Next: P8 (eval and tuning). Needs David's 15–20 eval queries.
 
@@ -2155,3 +2155,19 @@ Fresh Search Console pull to 2026-12-16 in `.notes/gsc/2026-12-19/` (`gsc-refres
 - **Batch 2 (7 pages) went live with the 2026-12-06 deploy** (titles checked live). That's only 10 days of data: 9 clicks from 2.8k impressions against 12 from 3.2k in the 10 days before. Too early to read. es-ala-el-dios-verdadero has 0 clicks from about 700 impressions a week at position 10.3. Its problem is ranking, not the snippet.
 - **Site-wide:** about 200–240 clicks and 13–15k impressions a week since 16 Nov. The week of 7 Dec dipped slightly (199 clicks, 12.9k impressions), probably the run-up to Christmas.
 - **Next:** measure batch 2 around 2027-01-05 (4 weeks after the deploy), as part of the mid-January full refresh.
+
+## 2026-12-19 — Search eval: David's answers to the review questions
+
+The five questions at the end of `search-worker/eval/REVIEW.md`:
+
+1. **Mariama** (misionessim and Historias): it's the same story, so show one copy. Keep custom code to a minimum.
+2. **«quiénes son los fulani»** (`sim/` and `simuk/`): same story as Mariama.
+3. **«cats» and other junk:** no results, without custom code.
+4. **English queries:** not a goal.
+5. **More real queries:** none for now.
+
+**Offline eval** (`search-worker/eval/offline.ts`, 50 settings): raising `MIN_SCORE` from 0.5 to 0.55 empties «cats» (it showed 1 result) and leaves every scored query where it was (hit@1 0.87, hit@3 1.00, MRR 0.922). That's a settings change only. The 0.5 cutoff came from 2c2095c, which lowered it so English queries could find posts; with English no longer a goal, that reason is gone. **Applied:** `MIN_SCORE` is now 0.55 in `wrangler.toml` (both Workers), the code default, the offline eval baseline and the docs. It takes effect once the Worker is deployed.
+
+**Duplicates without ranking code:** the ranker already collapses two docs that share a `canonical` URL and keeps the copy whose URL is the canonical one (`rank.ts` `isDuplicate`/`preferred`). Both collectors currently set `canonical` to the page's own URL. Proposed fix: an optional `canonical` field on the duplicate copy's own content, passed through by the collector. On Historias, the story page would also emit it as `<link rel="canonical">`. Exceptions then live in the content, not in search code.
+
+**Applied, in the Historias repo:** a story's JSON can now carry `canonical` (an absolute URL). The story page uses it as its rel=canonical, and `generate-sitemap.mjs` leaves the story out. Since the search collector indexes only sitemap URLs, the copy drops out of search too, with no change to the Worker or either collector. Two copies are marked: `simau/mariama-receives-life-giving-treatment` → misionessim's `/blog/2020-09/tratamiento-de-mariama/`, and `simuk/who-are-the-fulani` → `sim/fulani-culture-nomadic-life-gospel-ministry`. Checked: the sitemap drops exactly those 2 URLs, the collector returns 1,520 docs without them, `tsc` passes, and 200 tests pass. The copies are still reachable and listed on Historias. This takes effect after a Historias deploy plus a search-index republish.

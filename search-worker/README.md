@@ -36,7 +36,7 @@ The sites only call `POST /api/search` and `/api/click`. They hold no secrets.
 | `.env.local` in both repos (never Vercel) | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_AI_TOKEN` | Embedding during the index build (Workers AI token) |
 | `.env.local` in both repos (never Vercel) | `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Uploading the index. The R2 token is scoped to the `misionessim-search` bucket, read/write. |
 | Vercel, both projects | `NEXT_PUBLIC_SEARCH_API` | Optional: `https://search.misionessim.org` is the default. Local dev uses the dev Worker via `.env.development.local`. |
-| `wrangler.toml` `[vars]` | `SITES`, `ALLOWED_ORIGINS`, `MIN_SCORE` (0.5), `TIER4_MAX_TERMS` (3), `W_BM25`/`W_SEM` (0.5/0.5), `DUP_COS` (0.97), `MAX_RESULTS` (10), `DAILY_CAP` (1000), `LOG_SEARCHES` | Ranking and limits. None are secret. Change a value, then deploy. |
+| `wrangler.toml` `[vars]` | `SITES`, `ALLOWED_ORIGINS`, `MIN_SCORE` (0.55), `TIER4_MAX_TERMS` (3), `W_BM25`/`W_SEM` (0.5/0.5), `DUP_COS` (0.97), `MAX_RESULTS` (10), `DAILY_CAP` (1000), `LOG_SEARCHES` | Ranking and limits. None are secret. Change a value, then deploy. |
 | `wrangler.toml` `[vars]` | `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD` | Verifying Cloudflare Access tokens on `/admin` (not secret) |
 | Cloudflare Access | Policy: David's email | Protects `/admin` and `/admin/*` |
 

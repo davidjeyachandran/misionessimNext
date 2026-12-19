@@ -130,7 +130,7 @@ Estimated size: ~10–11k chunks, so `vectors.bin` is ~45 MB and `chunks.json` ~
 ## 2. Worker
 
 **Bindings:** `AI`, `DB` (D1), a Rate Limiting binding, `INDEX` (R2 bucket `misionessim-search`: indexes and monthly exports), and Cron Triggers.
-**Vars:** `SITES=sim,historias`, `ALLOWED_ORIGINS`, `MIN_SCORE=0.5`, `TIER4_MAX_TERMS=3`, `W_BM25=0.5`, `W_SEM=0.5`, `DUP_COS=0.97`, `MAX_RESULTS=10`, `DAILY_CAP=1000`, `LOG_SEARCHES` (`"false"` on the dev Worker), `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`. The Worker has no secrets.
+**Vars:** `SITES=sim,historias`, `ALLOWED_ORIGINS`, `MIN_SCORE=0.55`, `TIER4_MAX_TERMS=3`, `W_BM25=0.5`, `W_SEM=0.5`, `DUP_COS=0.97`, `MAX_RESULTS=10`, `DAILY_CAP=1000`, `LOG_SEARCHES` (`"false"` on the dev Worker), `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD`. The Worker has no secrets.
 There is no `ADMIN_TOKEN`: the admin routes sit behind Cloudflare Access (§5).
 
 ### Loading the indexes
@@ -173,10 +173,10 @@ Request: `{ q: string, site: "sim" | "historias", scope?: "all" | "sim" | "histo
    | 2 | All query terms in the title |
    | 3 | Exact phrase in the body |
    | 4 | All query terms in the body, for queries of up to `TIER4_MAX_TERMS` (3) content words |
-   | 5 | Meaning only: semantic score ≥ `MIN_SCORE` (0.5) |
+   | 5 | Meaning only: semantic score ≥ `MIN_SCORE` (0.55) |
 
    - Longer questions skip tier 4. A page that merely contains all six words of «cómo recaudar fondos para ir a la misión» shouldn't outrank a better answer, so those pages compete in tier 5 on their combined score, with their keyword score still counting.
-   - `MIN_SCORE` was tuned on the eval: 0.55 gave junk like "cats" no results, but it also dropped real matches for English words such as "disability", whose Spanish posts score 0.51–0.56. So it went back to 0.5. Misspellings score about the same as junk and aren't corrected.
+   - `MIN_SCORE` was tuned on the eval: 0.55 gave junk like "cats" no results, but it also dropped real matches for English words such as "disability", whose Spanish posts score 0.51–0.56. So it went back to 0.5. On 2026-12-19 David ruled English queries out of scope and asked for no results on junk, so it is 0.55 again (the offline eval showed no change for any scored query). Misspellings score about the same as junk and aren't corrected.
 
    - If the query has quotes, only tiers 1 and 3 qualify. No meaning-only results are added.
    - For a one-word query, "phrase" and "all terms" are the same thing.
